@@ -25,6 +25,7 @@ $baseUrl = $lovdataNo . '/register/lovtidend';
 $updateDate = date('d.m.Y H:i:s');
 
 $lawsNotPresent = array();
+$errors = array();
 
 $obj = new stdClass();
 $obj->lastUpdated = $updateDate;
@@ -96,6 +97,7 @@ for($year = date('Y'); $year >= 1980; $year--) {
 
 		// For each announcement => download
 		foreach ($items['links'] as $link) {
+			try {
 			if (str_starts_with($link['href'], '/dokument/LTI/forskrift/')) {
 				// Example: /dokument/LTI/forskrift/2020-02-04-107
 				$cacheFolder = 'LTI-forskrift';
@@ -129,9 +131,6 @@ for($year = date('Y'); $year >= 1980; $year--) {
 				$announcementCacheFile,
 				$lovdataNo . $link['href']
 			);
-            $objYear->itemCount++;
-
-
             // Check if document is truncated and has "Vis hele dokumentet" button
             if (str_contains($announcement, 'Vis hele dokumentet')) {
                 logInfo('   - Document is truncated, downloading full version');
@@ -465,6 +464,7 @@ for($year = date('Y'); $year >= 1980; $year--) {
                 }
             }
 
+            $objYear->itemCount++;
             if ($cacheFolder == 'LTI-forskrift') {
                 $objAnn->type = 'forskrift';
                 $objYear->itemsNationalRegulation[] = $objAnn;
@@ -511,8 +511,20 @@ for($year = date('Y'); $year >= 1980; $year--) {
 			else {
                 //logInfo('XML link not found: ' . $announcementCacheFile);
 			}
+			} catch (Exception $e) {
+				$errors[] = array('year' => $year, 'url' => $lovdataNo . $link['href'], 'error' => $e->getMessage());
+				logError('collected error ' . $year . ' ' . $lovdataNo . $link['href'] . ': ' . $e->getMessage());
+			}
 		}
 	}
+}
+
+if (count($errors) > 0) {
+    echo '=== ERROR REPORT: ' . count($errors) . ' entries failed, no output files written ===' . chr(10);
+    foreach ($errors as $err) {
+        echo $err['year'] . ' ' . $err['url'] . ' :: ' . $err['error'] . chr(10);
+    }
+    exit(3);
 }
 
 file_put_contents(__DIR__ . '/norsk-lovtidend.json', json_encode($obj, JSON_PRETTY_PRINT ^ JSON_UNESCAPED_SLASHES ^ JSON_UNESCAPED_UNICODE));
