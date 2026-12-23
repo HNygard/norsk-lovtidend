@@ -1,6 +1,8 @@
 <?php
 const SHORT_TITLE_OVERRIDES = array(
     'LOV-2026-06-23-75' => 'Epsteinkommisjonsloven',
+    'LOV-2026-06-19-63' => 'alternativdrivstoffinfrastrukturloven',
+    'LOV-2026-06-12-25' => 'negativsosialkontrolloven',
 );
 
 function resolveShortName($objAnn) {
