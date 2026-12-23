@@ -1,0 +1,472 @@
+
+<!DOCTYPE html
+>
+<html lang="no" class="no-js">
+
+<head>
+	
+	<!-- Le styles --><link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Caveat">
+	<!-- Modaal -->
+	<link rel="stylesheet" href="/resources/css/modaal.min.css"><!--[if lt IE 9]><![endif]--><!-- Le scripts --><script>
+			var dev = false;
+		</script>
+		<!-- Plausible -->
+		<script defer data-domain="lovdata.no" src="https://plausible.io/js/plausible.js"></script>
+		<!-- End Plausible --><!-- Modaal --><link rel="icon" href="/resources/img/logo/new/lovdata-logosymbol-stortingsrod.svg" type="image/svg+xml" sizes="16x16 32x32 48x48 64x64">
+	<link rel="apple-touch-icon-precomposed" href="/resources/img/logo/new/lovdata-logosymbol-stortingsrod.svg" type="image/svg+xml" sizes="152x152">
+	<link rel="apple-touch-icon" href="/resources/img/logo/new/lovdata-logosymbol-stortingsrod.svg" type="image/svg+xml" sizes="152x152">
+
+	<meta charset="utf-8">
+	<title>Forskrift om opptak ved Lovisenberg diakonale høgskole - Lovdata</title>
+	<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5">
+	<meta name="google-site-verification" content="ENJVlOsNC5zBiaC_PChgiRbBrUBjN6P-Owo6nwS9--Q"/>
+	<meta name="application-name" content="Lovdata"/>
+	<meta property="fb:admins" content="711945576, 714678011"/>
+		<meta name="robots" content="noodp">
+		<meta name="description" content="Forskrift om opptak ved LDH">
+		<meta name="twitter:card" content="summary"/>
+		<meta name="twitter:description" content="Forskrift om opptak ved LDH">
+		<meta name="twitter:site" content="@lovdata"/>
+		<meta name="twitter:title" content="Forskrift om opptak ved Lovisenberg diakonale høgskole"/>
+</head>
+
+	<body class="template-document">
+
+	<div aria-hidden="true" class="print-logo">
+		<img src="/resources/img/logo/new/lovdata-logo-primaer.svg" alt="Lovdata-logo"/>
+	</div>
+
+	<div id="skiplinks">
+		<a href="#main-content">Til hovedinnhold</a>
+	</div>
+
+<header>
+	<div class="ld-navbar" id="ld-navbar">
+
+		<a class="logo" href="/" aria-label="Til forsiden"></a>
+
+				<button class="open-search" aria-label="Åpne søk">
+			<i class="ss-icon ss-symbolicons-block" aria-hidden="true">&#x1F50D;</i>
+		</button>
+
+		<div class="middleContainer">
+			<a tabindex="0" role="button" aria-label="Åpne/lukk meny" class="menu_toggler" aria-expanded="false">
+				<span></span>
+			</a>
+
+			<form class="mainSearch" role="search" id="sok" action="/sok" METHOD="get">
+
+
+				<script>
+					document.addEventListener("DOMContentLoaded", function () {
+						const searchInput = document.getElementById("globSearch");
+						const form = document.querySelector("form");
+
+						form.addEventListener("submit", function () {
+							searchInput.classList.add("loading");
+						});
+
+						searchInput.addEventListener('keydown', event => { //Turn textarea into input.
+							if (event.code === 'Enter') {
+								event.preventDefault();
+								form.submit();
+								searchInput.classList.add("loading");
+							}
+						});
+					});
+
+					var searchInDocumentPlaceholder = '';
+					var searchInDocument = '';
+
+					// JavaScript function to monitor input and apply changes
+					document.addEventListener("DOMContentLoaded", function () {
+						const searchInput = document.getElementById("globSearch");
+						const form = document.getElementById("sok");
+						const wordCounter = document.getElementById("word-counter");
+						const freeSearchHelpText = document.getElementById("freesearch-help-text");
+						const bottomInfo = document.getElementById("search-bottom-info");
+
+						searchInput.placeholder = 'Søk med opp til fem søkeord eller skriv lengre for å gjøre et frisøk'
+
+						// Handle changes to the form class and action
+						searchInput.addEventListener("input", function () {
+							var startsWithQuote = (searchInput.value.startsWith("\"") || searchInput.value.startsWith("\'") || searchInput.value.startsWith("«"));
+							var blankSpaceCount = (searchInput.value.match(/ ./g) || []).length;
+							if (blankSpaceCount !== 0) {
+								blankSpaceCount += 1;
+							}
+
+							if (blankSpaceCount > 5 && !startsWithQuote) {
+								wordCounter.style.visibility = "visible"
+								searchInput.classList.add("expanded");
+
+								// Change the form action to "/frisok"
+								form.setAttribute("action", "/frisok");
+								form.setAttribute("method", "POST");
+								wordCounter.innerHTML = searchInput.value.length + "/500";
+								freeSearchHelpText.innerHTML = 'Nå gjør du et frisøk. Du kan stille et spørsmål, forklare en situasjon eller beskrive hva du leter etter.'
+								searchInput.classList.add("frisok-icon")
+							} else {
+								if (blankSpaceCount === 0) {
+									bottomInfo.style.display = "none"
+								} else {
+									bottomInfo.style.display = "flex"
+									wordCounter.innerHTML = blankSpaceCount + "/5";
+									freeSearchHelpText.innerHTML = 'Bruk mer enn fem søkeord for å gjøre et frisøk.'
+								}
+
+								searchInput.classList.remove("expanded");
+								searchInput.classList.remove("frisok-icon")
+
+								form.setAttribute("action", "/sok"); // Set the form action back to "/sok"
+								form.setAttribute("method", "GET");
+							}
+						});
+
+						const updateHeightOfSearchBox = () => {
+							var expandedSearchField = 0
+							searchInput.style.height = 'auto';
+							const newHeightOfInput = expandedSearchField + searchInput.scrollHeight;
+							searchInput.style.height = newHeightOfInput + 'px';
+						};
+						searchInput.addEventListener('input', updateHeightOfSearchBox);
+					});
+				</script>
+
+				<div class="search">
+					<label class="sr-only" for="globSearch">Søketekst</label>
+					<span class="search-box-container">
+						<div class="search-box-container-absolute">
+							<textarea class="search-input" type="text" id="globSearch" name="q"
+							
+							placeholder="Søk med opp til fem søkeord eller skriv lengre for å gjøre et frisøk"></textarea>
+							<div class="search-bottom-info" id="search-bottom-info">
+								<div class="freesearch-help-text" id="freesearch-help-text"></div>
+								<div class="word-counter" id="word-counter" title="Dersom du bruker mer enn fem søkeord vil du utføre et frisøk"></div>
+							</div>
+						</div>
+					</span>
+					<input type="submit" class="submit" value="Søk">
+					<div class="close-mobile-search">Avbryt</div>
+				</div>
+			</form>
+		</div>
+		<a class="pro-login" href="/pro&#x2f;LTI&#x2f;forskrift&#x2f;2025-12-16-2962" title="Logg inn"><span>Logg inn</span><i class="ss-icon ss-symbolicons-block">&#x1F512;</i></a>
+	</div>
+</header>
+	<nav aria-labelledby="menuHeader">
+		<h1 class="sr-only" id="menuHeader">Hovedmeny</h1>
+		<!-- Menu content -->
+		<div class="leftPanel">
+		<div class="left-menu" aria-hidden="true">
+			<div class="menu-item-container hidden">
+				<ul class="top-level-menu">
+					<li class="resIcon top-level">
+						<div class="gmi-container leftIcon">
+							<button class="gliding-menu-item menuTgl" aria-expanded="false">Rettskilder</button>
+						</div>
+						<ul class="second-level-menu hiddenSubMenu" aria-hidden="true">
+							<li class="lovIcon second-level-icon resources">
+								<div class="gmi-container leftIcon">
+									<a class="gliding-menu-item" href="/register/lover">Lover</a>
+								</div>
+							</li>
+							<li class="sntForIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/forskrifter">Sentrale forskrifter mv.</a></div>
+							</li>
+							<li class="lokForIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/lokaleForskrifter">Lokale forskrifter</a></div>
+							</li>
+							<li class="ltIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/lovtidend">Norsk Lovtidend</a></div>
+							</li>
+							<li class="storVedIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/stortingsvedtak">Stortingsvedtak</a></div>
+							</li>
+							<li class="eosIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/eosAvtalen">EØS-avtalen</a></div>
+							</li>
+							<li class="traIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/traktater">Norges traktater</a></div>
+							</li>
+							<li class="decIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/avgjørelser">Rettsavgjørelser</a></div>
+							</li>
+							<li class="trrIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/trygderetten">Trygderettssaker</a></div>
+							</li>
+							<li class="tarIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/tariffavtaler">Tariffavtaler</a></div>
+							</li>
+							<li class="forarbeidIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/husleietvistutvalget">Husleietvistutvalget</a></div>
+							</li>
+							<li class="forarbeidIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/personvernnemnda">Personvernnemnda</a></div>
+							</li>
+							<li class="sphIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/sph">Statens Personalhåndbok</a></div>
+							</li>
+							<li class="lovIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/loverEngelsk">Translated acts</a></div>
+							</li>
+							<li class="sntForIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/forskrifterEngelsk">Translated regulations</a></div>
+							</li>
+							<li class="decIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/avgjørelserEngelsk">Translated decisions</a></div>
+							</li>
+						</ul>
+					</li>
+					<li class="servIcon top-level">
+						<div class="gmi-container leftIcon">
+							<button class="gliding-menu-item menuTgl">Tjenester</button>
+						</div>
+						<ul class="second-level-menu hiddenSubMenu" aria-hidden="true">
+							<li class="proIcon second-level-icon">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="https://pro.lovdata.no">Lovdata Pro</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="https://www.europalov.no">Europalov.no</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/api">API</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/rss">RSS-feed</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/eli">ELI (beta)</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/publikasjoner">E-publikasjoner</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/tjenester/tidsskrift">Tidsskrifter</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="https://hjelp.lovdata.no/article/170-sokeoppdrag-og-utskrifter">Søkeoppdrag</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="http://hjelp.lovdata.no/article/97-kursinformasjon">Kurs</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/eksamen">Eksamen</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/landslov">Landsloven</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/22juli">22. juli-saken</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/advokater">Advokatoversikt</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/lenker">Lenker</a>
+								</div>
+							</li>
+						</ul>
+					</li>
+					<li class="infIcon top-level">
+						<div class="gmi-container leftIcon">
+							<button class="gliding-menu-item menuTgl">Om Lovdata</button>
+						</div>
+						<ul class="second-level-menu hiddenSubMenu" aria-hidden="true">
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/om_lovdata">Generell informasjon</a></div>
+							</li>
+							<li>
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/brukeravtale">Brukeravtale</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/redaktoransvar">Redaktøransvar</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/kontakt">Kontakt oss</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/milopolicy">Miljøpolicy</a></div>
+							</li>
+						</ul>
+					</li>
+				</ul>
+
+				<ul class="top-level-menu">
+					<li class="menuItm grlIcon top-level btmIcon">
+						<div class="gmi-container leftIcon"><a class="gliding-menu-item grl" href="https://grunnloven.lovdata.no">Grunnloven</a></div>
+					</li>
+					<li class="menuItm cookIcon top-level btmIcon">
+						<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/info/personvern">Personvern</a></div>
+					</li>
+					<li class="menuItm linkedinIcon top-level btmIcon">
+						<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="https://www.linkedin.com/company/lovdata/">Linkedin</a></div>
+					</li>
+				</ul>
+			</div>
+		</div>
+		</div>
+	</nav>
+
+<main id="main-content" class="docMain">
+
+
+	<script type="text/javascript">
+		var documentURL = "/dokument/LTI/forskrift/2025-12-16-2962";
+	</script>
+
+	<section aria-labelledby="toolHeader">
+		<h1 class="sr-only" id="toolHeader">Verktøylinje</h1>
+		<div class="fixed-header">
+			<div class="dropdown-wrap">
+				<div class="bgcDoc">
+					<p aria-hidden="true">Forskrift om opptak ved Lovisenberg diakonale høgskole</p>
+				</div>
+			</div>
+			<a class="open-meta-list open-meta-list-dropdown"><i class="ss-icon  ss-symbolicons-block">&#xEE00;</i></a>
+			<ul class="meta-list">
+				<li>
+					<a role="button" aria-label="Skriv ut" href="javascript:print()" class="tooltip-parent" data-toggle="tooltip" data-placement="bottom" title="Skriv ut"><i aria-hidden="true" class="ss-icon ss-symbolicons-block">&#x2399;</i></a>
+				</li>
+						<li>
+							<a role="button" tabindex="0" aria-label="Del dokument" class="tooltip-parent share-dokument" data-toggle="tooltip" data-placement="bottom" title="Del dokument" data-id="https://lovdata.no/LTI/forskrift/2025-12-16-2962"><i aria-hidden="true" class="ss-icon  ss-symbolicons-block">&#xF601;</i></a>
+						</li>
+			</ul>
+			<ul class="meta-list-dropdown">
+				<li class="mobile-only"><a><i class="ss-icon ss-symbolicons-block">&#x2399;</i>Skriv ut</a></li>
+						<li><a tabindex="0" role="button" class="share-dokument" data-id="https://lovdata.no/LTI/forskrift/2025-12-16-2962"><i aria-hidden="true" class="ss-icon  ss-symbolicons-block">&#xF601;</i>Del dokument</a></li>
+			</ul>
+		</div>
+
+	</section>
+
+
+	<div class="outer-main-content specialDoc gazetteBorder ">
+				<div class="docStatusBanner gazette"><p>Opprinnelig kunngjort versjon</p></div>
+				<div class="printDocStatusBanner gazette"><p>Opprinnelig kunngjort versjon</p></div>
+		<div class="lt-inner-main-content main-content" > 
+			<div class="header inner-max-width">
+				<p class="hjemmel small gray"></p>
+			</div>
+
+			<div id="map" class="map"></div>
+
+<div id="maincolOneColumn"><div id="lovdataDocument" class=" commentWidget desktop"><div class="lt-ajour-varsel"><a href="/static/lovtidend/ltavd1/2026/sf-20251216-2962.pdf" target="blank" role="button" class="btn btn-default docView"><img src="/resources/images/blue-document-pdf.png" alt="PDF-ikon" class="freeBtnIcon"/>PDF-versjon</a><a href="/static/lovtidend/ltavd1/2026/sf-20251216-2962.pdf.asc" target="blank" role="button" class="btn btn-default docView"><img src="/resources/images/lock.png" alt="Hengelås-ikon" class="freeBtnIcon"/>Signatur</a><a href="/xml/LTI/sf-20251216-2962.xml" target="blank" role="button" class="btn btn-default docView"><img src="/resources/images/blue-document-node.png" alt="Dokument-ikon" class="freeBtnIcon"/>XML-versjon</a><a class="reference btn btn-default docView" href="/SF/forskrift/2025-12-16-2962">➦ Gå til ajourført versjon</a></div><div class=" metaWrapper" id="documentMeta"><table style="width:100%" class="metaTitle"><tr><td class="metaTitleEmblem mediumIcons lightgray"><img width="40" style="background-size: 100%" src="/resources/images/document/lovtidend-skjold.png" alt="Norsk Lovtidend logo"/></td><td class="metaTitleText"><h1 aria-labelledby="docStatus">Forskrift om opptak ved Lovisenberg diakonale høgskole</h1></td></tr></table><table class=" meta" style="width:100%"><tbody><tr class="odd"><th class=" metafieldLabel">Dato</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_dato">FOR-2025-12-16-2962</td></tr><tr class="even"><th class=" metafieldLabel">Departement</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_departement">Kunnskapsdepartementet</td></tr><tr class="odd"><th class=" metafieldLabel">Ikrafttredelse</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_ikraft">01.01.2026</td></tr><tr class="even"><th class=" metafieldLabel">Endrer</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_endrer"><a data-id="forskrift/2020-03-10-1636" class=" reference" href="/forskrift/2020-03-10-1636">FOR-2020-03-10-1636</a></td></tr><tr class="odd"><th class=" metafieldLabel">Hjemmel</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_hjemmel"><a data-id="lov/2024-03-08-9/§8-1" class=" reference" href="/lov/2024-03-08-9/%C2%A78-1">LOV-2024-03-08-9-§8-1</a>, <a data-id="lov/2024-03-08-9/§8-2" class=" reference" href="/lov/2024-03-08-9/%C2%A78-2">LOV-2024-03-08-9-§8-2</a>, <a data-id="lov/2024-03-08-9/§8-3" class=" reference" href="/lov/2024-03-08-9/%C2%A78-3">LOV-2024-03-08-9-§8-3</a>, <a data-id="lov/2024-03-08-9/§8-4" class=" reference" href="/lov/2024-03-08-9/%C2%A78-4">LOV-2024-03-08-9-§8-4</a>, <a data-id="lov/2024-03-08-9/§8-5" class=" reference" href="/lov/2024-03-08-9/%C2%A78-5">LOV-2024-03-08-9-§8-5</a>, <a data-id="forskrift/2024-06-28-1392" class=" reference" href="/forskrift/2024-06-28-1392">FOR-2024-06-28-1392</a>, <a data-id="forskrift/2017-01-06-13" class=" reference" href="/forskrift/2017-01-06-13">FOR-2017-01-06-13</a></td></tr><tr class="even"><th class=" metafieldLabel">Kunngjort</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_kunngjort">12.01.2026   kl. 14.45</td></tr><tr class="odd"><th class=" metafieldLabel">Journalnr</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_journalfoert">2026-0020</td></tr><tr class="even"><th class=" metafieldLabel">Korttittel</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_korttittel">Forskrift om opptak ved LDH</td></tr></tbody></table></div><div class="metaBottom"></div><hr class="red"/><div id="documentBody"><p data-uid="0" class="morTag_mf small no-text-indent marg"><strong class=" ">Hjemmel:</strong> Fastsatt av styret for Lovisenberg diakonale høgskole 16. desember 2025 med hjemmel i <a data-id="lov/2024-03-08-9/§8-1" class=" reference" href="/lov/2024-03-08-9/%C2%A78-1">lov 8. mars 2024 nr. 9 om universiteter og høyskoler (universitets- og høyskoleloven) § 8-1</a>, <a data-id="lov/2024-03-08-9/§8-2" class=" reference" href="/lov/2024-03-08-9/%C2%A78-2">§ 8-2</a>, <a data-id="lov/2024-03-08-9/§8-3" class=" reference" href="/lov/2024-03-08-9/%C2%A78-3">§ 8-3</a>, <a data-id="lov/2024-03-08-9/§8-4" class=" reference" href="/lov/2024-03-08-9/%C2%A78-4">§ 8-4</a> og <a data-id="lov/2024-03-08-9/§8-5" class=" reference" href="/lov/2024-03-08-9/%C2%A78-5">§ 8-5</a>, <a data-id="forskrift/2024-06-28-1392" class=" reference" href="/forskrift/2024-06-28-1392">forskrift 28. juni 2024 nr. 1392 til universitets- og høyskoleloven (universitets- og høyskoleforskriften)</a> og <a data-id="forskrift/2017-01-06-13" class=" reference" href="/forskrift/2017-01-06-13">forskrift 6. januar 2017 nr. 13 om opptak til høgare utdanning</a>.</p><a class="namedAnchor" name="kap1"></a><div data-level="1" data-id="KAPITTEL_1" data-refID="kap1" class="morTag_b kapittel" id="KAPITTEL_1"><h2 class="  ">Kapittel 1. Generelle bestemmelser</h2><a class="documentPart_scrollMargin" name="§1-1"></a><a name="PARAGRAF_1-1"></a><div data-id="PARAGRAF_1-1" class="morTag_p paragraf" id="PARAGRAF_1-1"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 1-1.</span><span class=" paragrafTittel "><em class=" ">Virkeområde</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Forskriften gjelder opptak til studier ved Lovisenberg diakonale høgskole (LDH).</p><p data-uid="0" class="morTag_a avsnitt">For opptak til grunnutdanning, gjelder <a data-id="forskrift/2017-01-06-13" class=" reference" href="/forskrift/2017-01-06-13">forskrift om opptak til høgare utdanning</a>.</p><p data-uid="0" class="morTag_a avsnitt">Forskriften gir regler om opptak til studier.</p><p data-uid="0" class="morTag_a avsnitt">Strider forskriften mot nasjonale lover eller forskrifter, gjelder lovens eller nasjonale forskrifters bestemmelser.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2025-12-16-2962/§1-1" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§1-2"></a><a name="PARAGRAF_1-2"></a><div data-id="PARAGRAF_1-2" class="morTag_p paragraf" id="PARAGRAF_1-2"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 1-2.</span><span class=" paragrafTittel "><em class=" ">Opptaksrammer</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Høgskolestyret fastsetter opptaksrammer for studiene.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2025-12-16-2962/§1-2" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§1-3"></a><a name="PARAGRAF_1-3"></a><div data-id="PARAGRAF_1-3" class="morTag_p paragraf" id="PARAGRAF_1-3"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 1-3.</span><span class=" paragrafTittel "><em class=" ">Søknadsfrister og svarfrister</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">For studier med opptak gjennom Samordna opptak, gjelder de fastsatte nasjonale søknadsfristene.</p><p data-uid="0" class="morTag_a avsnitt">Søknadsfrister for øvrige studier fastsettes av LDH og blir kunngjort på LDHs nettsider senest en måned før fristens utløp.</p><p data-uid="0" class="morTag_a avsnitt">En søker som har fått tilbud om studieplass eller ventelisteplass må svare innen angitt svarfrist for å beholde plassen.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2025-12-16-2962/§1-3" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§1-4"></a><a name="PARAGRAF_1-4"></a><div data-id="PARAGRAF_1-4" class="morTag_p paragraf" id="PARAGRAF_1-4"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 1-4.</span><span class=" paragrafTittel "><em class=" ">Dokumentasjon</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">For at søknaden skal behandles, må all utdanning, praksis og andre forhold som skal gi grunnlag for opptak, dokumenteres med elektronisk deling eller skannet kopi av originale dokumenter. Skannet dokumentasjon skal lastes opp i søknaden.</p><p data-uid="0" class="morTag_a avsnitt">Godkjente dokumenter det ikke har vært mulig å fremskaffe innen søknadsfristen, skal ettersendes snarest mulig etter at de er søkeren i hende.</p><p data-uid="0" class="morTag_a avsnitt">Studenter må på forespørsel fra LDH, fremvise originaldokumenter som er grunnlaget for opptak til studier, eller for utstedelse av vitnemål/karakterutskrift fra LDH. Studenter som ikke fremviser de forespurte originaldokumentene for kontroll, mister studieretten, jf. <a data-id="forskrift/2024-12-03-3571/§4-2" class=" reference" href="/forskrift/2024-12-03-3571/%C2%A74-2">forskrift om studier og eksamen ved LDH § 4-2 bokstav h</a>. Vitnemål/karakterutskrift vil bli holdt tilbake til de forespurte originaldokumentene er fremvist og kontrollert.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2025-12-16-2962/§1-4" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§1-5"></a><a name="PARAGRAF_1-5"></a><div data-id="PARAGRAF_1-5" class="morTag_p paragraf" id="PARAGRAF_1-5"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 1-5.</span><span class=" paragrafTittel "><em class=" ">Betinget opptak</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">LDH kan etter nærmere vurdering gi betinget tilbud om opptak dersom søker mangler del(er) av opptaksgrunnlaget. Forutsetningen er at søker kvalifiserer seg før oppstart av studiet.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2025-12-16-2962/§1-5" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§1-6"></a><a name="PARAGRAF_1-6"></a><div data-id="PARAGRAF_1-6" class="morTag_p paragraf" id="PARAGRAF_1-6"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 1-6.</span><span class=" paragrafTittel "><em class=" ">Reservert studieplass</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Søker som blir tatt opp som student ved LDH kan søke om å reservere studieplassen i inntil to år. Søknad om reservasjon av studieplass kan innvilges på bakgrunn av graviditet, militærtjeneste eller annen tungtveiende grunn. Reservert studieplass er med forbehold om at studiet blir igangsatt.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2025-12-16-2962/§1-6" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§1-7"></a><a name="PARAGRAF_1-7"></a><div data-id="PARAGRAF_1-7" class="morTag_p paragraf" id="PARAGRAF_1-7"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 1-7.</span><span class=" paragrafTittel "><em class=" ">Oppmøte første studiedag</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Søkere må møte til registrering første studiedag for å beholde studieplassen, jf. <a data-id="forskrift/2024-12-03-3571/§4-2" class=" reference" href="/forskrift/2024-12-03-3571/%C2%A74-2">forskrift om studier og eksamen ved LDH § 4-2 bokstav a</a>.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2025-12-16-2962/§1-7" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§1-8"></a><a name="PARAGRAF_1-8"></a><div data-id="PARAGRAF_1-8" class="morTag_p paragraf" id="PARAGRAF_1-8"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 1-8.</span><span class=" paragrafTittel "><em class=" ">Politiattest</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Studenter som er tatt opp til studier som inkluderer praksisstudier må levere politiattest ved studiestart. Attesten kan ikke være eldre enn 3 måneder.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2025-12-16-2962/§1-8" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§1-9"></a><a name="PARAGRAF_1-9"></a><div data-id="PARAGRAF_1-9" class="morTag_p paragraf" id="PARAGRAF_1-9"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 1-9.</span><span class=" paragrafTittel "><em class=" ">Trekk av studier</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Et studium kan trekkes etter utlysning dersom LDH vurderer at det ikke vil være forsvarlig å gjennomføre studiet.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2025-12-16-2962/§1-9" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§1-10"></a><a name="PARAGRAF_1-10"></a><div data-id="PARAGRAF_1-10" class="morTag_p paragraf" id="PARAGRAF_1-10"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 1-10.</span><span class=" paragrafTittel "><em class=" ">Klage</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Enkeltvedtak som er fattet med hjemmel i denne forskriften kan påklages, jf. <a data-id="lov/1967-02-10/§28" class=" reference" href="/lov/1967-02-10/%C2%A728">forvaltningsloven § 28</a>. Klagefristen er tre uker fra søker mottok vedtaksbrev eller fra begrunnelse ble gitt.</p><p data-uid="0" class="morTag_a avsnitt">Nasjonal klagenemnd er klageinstans for vedtak om opptak gjennom Samordna opptak.</p><p data-uid="0" class="morTag_a avsnitt">Høyskolens nemnd for studentsaker er klageinstans for vedtak om lokale opptak og vedtak på bakgrunn av realkompetanse og dispensasjon.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2025-12-16-2962/§1-10" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div></div><a class="namedAnchor" name="kap2"></a><div data-level="1" data-id="KAPITTEL_2" data-refID="kap2" class="morTag_b kapittel" id="KAPITTEL_2"><h2 class="  ">Kapittel 2. Opptakskrav</h2><a class="documentPart_scrollMargin" name="§2-1"></a><a name="PARAGRAF_2-1"></a><div data-id="PARAGRAF_2-1" class="morTag_p paragraf" id="PARAGRAF_2-1"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 2-1.</span><span class=" paragrafTittel "><em class=" ">Krav om generell studiekompetanse</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Opptak til alle studier ved LDH som omfattes av denne forskrift krever generell studiekompetanse eller tilsvarende, fastsatt i de til enhver tid gjeldende lover og forskrifter.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2025-12-16-2962/§2-1" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§2-2"></a><a name="PARAGRAF_2-2"></a><div data-id="PARAGRAF_2-2" class="morTag_p paragraf" id="PARAGRAF_2-2"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 2-2.</span><span class=" paragrafTittel "><em class=" ">Opptak til bachelor i sykepleie</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Bachelor i sykepleie ved LDH har opptak via Samordna opptak. For å få opptak til bachelorstudiet kreves enten generell studiekompetanse, jf. <a data-id="forskrift/2017-01-06-13/kap2" class=" reference" href="/forskrift/2017-01-06-13/kap2">forskrift om opptak til høgare utdanning kapittel 2</a>, eller realkompetanse.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2025-12-16-2962/§2-2" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§2-3"></a><a name="PARAGRAF_2-3"></a><div data-id="PARAGRAF_2-3" class="morTag_p paragraf" id="PARAGRAF_2-3"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 2-3.</span><span class=" paragrafTittel "><em class=" ">Overflyttingsopptak</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">LDH kan åpne for søknader om overflytting til bachelor i sykepleie fra og med 2. studieår for søkere som har bestått tilsvarende emner ved et annet lærested. Søkere må dekke alle opptakskrav som gjelder ved ordinært opptak. LDH kan sette ytterligere opptakskrav for overflyttingssøkere.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2025-12-16-2962/§2-3" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§2-4"></a><a name="PARAGRAF_2-4"></a><div data-id="PARAGRAF_2-4" class="morTag_p paragraf" id="PARAGRAF_2-4"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 2-4.</span><span class=" paragrafTittel "><em class=" ">Opptak til masterstudier og videreutdanninger</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">For opptak til masterstudier og videreutdanninger kreves det fullført bachelorgrad eller tilsvarende utdanning. På masterstudier er det krav til karaktersnitt C eller bedre fra fullført bachelorgrad.</p><p data-uid="0" class="morTag_a avsnitt">For søkere som ikke har oppnådd karaktersnitt C kan LDH gjøre en individuell vurdering av relevant utdanning gjennomført etter bachelorgrad som kan kompensere for minstekravet.</p><p data-uid="0" class="morTag_a avsnitt">Søkere til masterstudier eller videreutdanninger som bygger på definerte yrkesutdanninger må ha norsk autorisasjon innenfor yrket.</p><p data-uid="0" class="morTag_a avsnitt">Opptakskrav skal fremgå av studieplanen for det enkelte studium.</p><p data-uid="0" class="morTag_a avsnitt">Ved opptak til felles mastergrad (joint degree) med andre høyskoler/universiteter, gjelder opptakskravene ved den institusjonen som foretar opptaket.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2025-12-16-2962/§2-4" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§2-5"></a><a name="PARAGRAF_2-5"></a><div data-id="PARAGRAF_2-5" class="morTag_p paragraf" id="PARAGRAF_2-5"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 2-5.</span><span class=" paragrafTittel "><em class=" ">Påbyggsopptak</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">LDH kan åpne for søknader om påbygg til mastergrad for søkere som har bestått deler av masterprogrammet eller videreutdanning som dekker deler av studiet. LDH fastsetter opptakskrav for påbyggingssøkere som sikrer tilsvarende nivå som for studenter med ordinært masteropptak.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2025-12-16-2962/§2-5" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§2-6"></a><a name="PARAGRAF_2-6"></a><div data-id="PARAGRAF_2-6" class="morTag_p paragraf" id="PARAGRAF_2-6"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 2-6.</span><span class=" paragrafTittel "><em class=" ">Krav til norsk- og engelskkunnskaper</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Søkere med utenlandsk utdanning må dokumentere norsk- og engelskkunnskaper på nivå med kravet til generell studiekompetanse i <a data-id="forskrift/2017-01-06-13" class=" reference" href="/forskrift/2017-01-06-13">forskrift om opptak til høgare utdanning</a>.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2025-12-16-2962/§2-6" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div></div><a class="namedAnchor" name="kap3"></a><div data-level="1" data-id="KAPITTEL_3" data-refID="kap3" class="morTag_b kapittel" id="KAPITTEL_3"><h2 class="  ">Kapittel 3. Realkompetanse</h2><a class="documentPart_scrollMargin" name="§3-1"></a><a name="PARAGRAF_3-1"></a><div data-id="PARAGRAF_3-1" class="morTag_p paragraf" id="PARAGRAF_3-1"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 3-1.</span><span class=" paragrafTittel "><em class=" ">Opptak til bachelor i sykepleie på bakgrunn av realkompetanse</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Søkere som er 25 år eller eldre i opptaksåret og ikke har generell studiekompetanse, kan bli vurdert ut fra realkompetanse.</p><p data-uid="0" class="morTag_a avsnitt">Utfyllende kriterier for vurdering av realkompetansesøknader fastsettes i retningslinjer for opptak ved LDH.</p><p data-uid="0" class="morTag_a avsnitt">Søkere rangeres i forhold til poengberegnede søkere ved hjelp av en skjønnsmessig vurdering, jf. <a data-id="forskrift/2017-01-06-13/§7-12" class=" reference" href="/forskrift/2017-01-06-13/%C2%A77-12">forskrift om opptak til høgare utdanning §§ 7-12</a> og <a data-id="forskrift/2017-01-06-13/§7-13" class=" reference" href="/forskrift/2017-01-06-13/%C2%A77-13">7-13</a>. For å få tilbud om studieplass kreves likeverdige ferdigheter og kunnskaper med søkere som får tilbud om opptak etter rangering på grunnlag av poengberegning. I denne rangeringen legges det vekt på en helhetsvurdering av søkerens samlede kompetanse. Selv om søkeren er kvalifisert etter bestemmelsene om realkompetanse, gir ikke dette i seg selv rett til studieplass.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2025-12-16-2962/§3-1" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§3-2"></a><a name="PARAGRAF_3-2"></a><div data-id="PARAGRAF_3-2" class="morTag_p paragraf" id="PARAGRAF_3-2"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 3-2.</span><span class=" paragrafTittel "><em class=" ">Opptak til masterstudier og videreutdanninger på bakgrunn av realkompetanse</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Søkere kan søke om opptak på bakgrunn av realkompetanse. LDH avgjør hva som gir realkompetanse til studiene. For å være kvalifisert for opptak til masterstudier og videreutdanninger med krav om bestått bachelorgrad, må søkerens realkompetanse være på nivå med 3-årig bachelorutdanning eller tilsvarende.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2025-12-16-2962/§3-2" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div></div><a class="namedAnchor" name="kap4"></a><div data-level="1" data-id="KAPITTEL_4" data-refID="kap4" class="morTag_b kapittel" id="KAPITTEL_4"><h2 class="  ">Kapittel 4. Rangering og kvoter</h2><a class="documentPart_scrollMargin" name="§4-1"></a><a name="PARAGRAF_4-1"></a><div data-id="PARAGRAF_4-1" class="morTag_p paragraf" id="PARAGRAF_4-1"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 4-1.</span><span class=" paragrafTittel "><em class=" ">Rangert opptak til masterstudier og videreutdanninger</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Ved rangert opptak rangeres søkere etter konkurransepoeng. Konkurransepoeng beregnes på bakgrunn av karakterer fra bachelorutdanning, tilleggsutdanning og relevant praksis utover minstekravet. Utregning av konkurransepoeng gjøres på følgende måte:</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">a.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Det regnes ut en vektet gjennomsnittskarakter for bachelorutdanning / tilsvarende utdanning som inngår i opptaksgrunnlaget for det aktuelle masterprogrammet.</td></tr></table><p data-level="1" data-uid="0" class="morTag_na leftMargin_1 avsnitt">Omregningsskala:</p><div class="lovdataDocumentTable  margin_3 border_1  body_margin_3 body_border_1 font_  tabell"><table class="lovdataDocumentTable  margin_3 border_1  body_margin_3 body_border_1 font_  morTableWidthPercent75"><colgroup><col class="morTableWidthPercent23" span="2"/><col class="morTableWidthPercent22" span="1"/></colgroup><thead><tr><th class="  morTableVerticalAlignTop morTableAlignCenter"><em class=" ">Bokstavkarakter</em></th><th class="  morTableVerticalAlignTop morTableAlignCenter"><em class=" ">Tallkarakter</em></th><th class="  morTableVerticalAlignTop morTableAlignCenter"><em class=" ">Poeng</em></th></tr></thead><tbody><tr><td class="  morTableVerticalAlignTop morTableAlignCenter">A</td><td class="  morTableVerticalAlignTop morTableAlignCenter">1,0–2,1</td><td class="  morTableVerticalAlignTop morTableAlignCenter">5</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignCenter">B</td><td class="  morTableVerticalAlignTop morTableAlignCenter">2,2–2,5</td><td class="  morTableVerticalAlignTop morTableAlignCenter">4</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignCenter">C</td><td class="  morTableVerticalAlignTop morTableAlignCenter">2,6–2,7</td><td class="  morTableVerticalAlignTop morTableAlignCenter">3</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignCenter">D</td><td class="  morTableVerticalAlignTop morTableAlignCenter">2,8–3,0</td><td class="  morTableVerticalAlignTop morTableAlignCenter">2</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignCenter">E</td><td class="  morTableVerticalAlignTop morTableAlignCenter">3,1–4,0</td><td class="  morTableVerticalAlignTop morTableAlignCenter">1</td></tr></tbody></table></div><p data-level="1" data-uid="0" class="morTag_na leftMargin_1 avsnitt">Emner med vurderingsuttrykket «Bestått» blir ikke inkludert i poengberegningen.</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">b.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">For studier med tilleggspoeng for praksis, gis det 0,5 tilleggspoeng per halvår for relevant praksis etter avsluttet utdanning som utgjør søkerens opptaksgrunnlag, maksimalt 2 poeng. Det gis ikke tilleggspoeng for praksis som inngår i opptakskravet.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">c.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">For studier med tilleggspoeng for utdanning, gis det 0,5 tilleggspoeng per 30 studiepoeng for høyere utdanning tatt etter opptaksgrunnlaget, maksimalt 2 poeng.</td></tr></table><p data-uid="0" class="morTag_a avsnitt">Søkere som er vurdert som kvalifiserte etter realkompetansevurdering, rangeres skjønnsmessig i forhold til øvrige søkere etter en helhetsvurdering av søkerens samlede kompetanse.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2025-12-16-2962/§4-1" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§4-2"></a><a name="PARAGRAF_4-2"></a><div data-id="PARAGRAF_4-2" class="morTag_p paragraf" id="PARAGRAF_4-2"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 4-2.</span><span class=" paragrafTittel "><em class=" ">Løpende opptak</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Ved løpende opptak rangeres søkere på bakgrunn av søknadstidspunkt.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2025-12-16-2962/§4-2" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§4-3"></a><a name="PARAGRAF_4-3"></a><div data-id="PARAGRAF_4-3" class="morTag_p paragraf" id="PARAGRAF_4-3"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 4-3.</span><span class=" paragrafTittel "><em class=" ">Kvoter</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">LDH kan fastsette egne kvoter for enkelte søkergrupper.</p><p data-uid="0" class="morTag_a avsnitt">En andel av studieplassene kan forbeholdes studenter med praksisplass på eget arbeidssted.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2025-12-16-2962/§4-3" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div></div><a class="namedAnchor" name="kap5"></a><div data-level="1" data-id="KAPITTEL_5" data-refID="kap5" class="morTag_b kapittel" id="KAPITTEL_5"><h2 class="  ">Kapittel 5. Utfyllende bestemmelser og ikrafttredelse</h2><a class="documentPart_scrollMargin" name="§5-1"></a><a name="PARAGRAF_5-1"></a><div data-id="PARAGRAF_5-1" class="morTag_p paragraf" id="PARAGRAF_5-1"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 5-1.</span><span class=" paragrafTittel "><em class=" ">Utfyllende bestemmelser</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Høgskolestyret kan gi utfyllende regler innenfor rammen av denne forskriften.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2025-12-16-2962/§5-1" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§5-2"></a><a name="PARAGRAF_5-2"></a><div data-id="PARAGRAF_5-2" class="morTag_p paragraf" id="PARAGRAF_5-2"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 5-2.</span><span class=" paragrafTittel "><em class=" ">Ikrafttredelse</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Forskriften trer i kraft fra 1. januar 2026. Fra samme tid oppheves <a data-id="forskrift/2020-03-10-1636" class=" reference" href="/forskrift/2020-03-10-1636">forskrift 10. mars 2020 nr. 1636 om opptak ved Lovisenberg diakonale høgskole AS (LDH)</a>.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2025-12-16-2962/§5-2" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div></div></div></div></div>
+		</div>
+	</div>
+	<ul class="pager">
+
+		<li class="previous">
+        
+		</li>
+				<li class="complete">
+
+				</li>
+		<li class="next ">
+
+		</li>
+	</ul>
+
+
+	</div> <!-- / Wrapper-->
+
+	<div class="modal fade" id="deleModal" tabindex="-1" role="dialog" aria-labelledby="del" aria-hidden="true">
+		<div class="modal-dialog">
+			<div class="modal-content">
+				<div class="modal-header">
+					<button type="button" class="close" data-dismiss="modal" aria-hidden="true">&times;</button>
+					<p id="del" class="modal-title">Del dokument</p>
+				</div>
+						<div class="modal-body">
+							<input id="urlTextInput" aria-label="Lenken som fører til denne siden" class="form-control dele-url" value="https://lovdata.no/LTI/forskrift/2025-12-16-2962" autoselect/>
+							<a class="btn btn-primary btn-block URL" tabindex="0" role="button">Kopier URL</a>
+							<a class="btn btn-primary btn-block twitter" href="" target="_blank" role="button">Del på X</a>
+							<a class="btn btn-primary btn-block facebook" href="" target="_blank" role="button">Del på Facebook</a>
+							<a class="btn btn-primary btn-block linkedin" href="" target="_blank" role="button">Del på LinkedIn</a>
+							<a class="btn btn-primary btn-block email" href="" role="button">Del på e-post</a>
+						</div>
+			</div>
+			<!-- /.modal-content -->
+		</div>
+		<!-- /.modal-dialog -->
+	</div><!-- /.modal -->
+
+</main>
+
+	<script type="text/javascript">
+		$('.btn.btn-primary.btn-block.URL').click(function () {
+			$(".btn.btn-primary.btn-block.URL").select();
+			// Copy text to clipboard
+			document.execCommand('copy');
+		});
+		$(document).ready(function () {
+			var isSafari = /Safari/.test(navigator.userAgent) && /Apple Computer/.test(navigator.vendor);
+			if (navigator.userAgent.match(/(iPhone|iPod|iPad)/i) || isSafari) { // iOS + Safari does not like to have this decoded
+			} else if (location.hash != '' && decodeURIComponent(location.hash) != location.hash) {
+				location.hash = decodeURIComponent(location.hash);
+			} else if (window.location.hash == '') {
+			}
+		});
+	</script>
+
+
+
+<aside role="region" aria-labelledby="faq" class="help closed hidden-xs">
+	<h1 class="sr-only" id="faq">Brukerveiledning</h1>
+	<div class="open-help">
+		<button aria-label="Åpne informasjon om brukerveiledning" aria-expanded="false">
+			<span aria-hidden="true" class="toggle-open ss-icon ss-symbolicons-block">&#x2753;</span>
+			<span aria-hidden="true" class="toggle-close ss-icon ss-symbolicons-block">&#x2421;</span>
+		</button>
+		<noscript>
+			<a aria-label="Gå til hjelpeside" class="open-help-noscript" href="/info/faq"></a>
+		</noscript>
+	</div>
+	<div class="help-container hiddenSidePanel" aria-hidden="true">
+		<h2>Trenger du brukerveiledning?</h2>
+		<p><a class="infolink" href="/info/faq">Få svar på ofte stilte spørsmål her (FAQ)</a></p>
+		<p>Lovdata kan dessverre ikke svare på spørsmål angående juridiske problemer. Lovdata kan heller ikke bidra med å tolke regelverket eller finne frem til rettsregler som passer i et bestemt tilfelle. Kontakt den offentlige etaten spørsmålet gjelder, eventuelt advokat eller rettshjelper hvis du har behov for slik bistand.</p>
+
+		<h2>Fant du ikke det du lette etter?</h2>
+		<p>Send en e-post til <a class="infolink" href="mailto:support@lovdata.no">support@lovdata.no</a></p>
+	</div>
+</aside>
+<footer class="footer">
+	<a href="/info/personvern#cookies" class="cookieInfo" aria-hidden="true"><i class="ss-icon ss-symbolicons-line">&#x1F36A;</i><span class="cookie-label">Om informasjonskapsler</span></a>
+	<ul class="footer-nav">
+		<li><a lang="en" href="/info/information_in_english">Information in English</a></li>
+		<li class="ld-hidden-xs"><p tabindex="0" class="popover-parent" data-placement="top" data-toggle="popover" data-trigger="focus hover" title="" data-content="Hold inne Ctrl-tasten (Cmd-tasten på Mac). Trykk samtidig på + for å forstørre eller - for å forminske.">Juster tekststørrelse<span class="sr-only">Hold inne Ctrl-tasten (Cmd-tasten på Mac). Trykk samtidig på + for å forstørre eller - for å forminske.</span></p></li>
+		<li class="visible-xs"><a href="/info/faq">Hjelp</a></li>
+		<li><a href="/info/kontakt">Kontakt</a></li>
+		<li><a href="/info/brukeravtale">Brukeravtale</a></li>
+	</ul>
+</footer>
+
+	</body>
+</html>
+

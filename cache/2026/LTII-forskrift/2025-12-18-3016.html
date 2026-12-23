@@ -1,0 +1,472 @@
+
+<!DOCTYPE html
+>
+<html lang="no" class="no-js">
+
+<head>
+	
+	<!-- Le styles --><link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Caveat">
+	<!-- Modaal -->
+	<link rel="stylesheet" href="/resources/css/modaal.min.css"><!--[if lt IE 9]><![endif]--><!-- Le scripts --><script>
+			var dev = false;
+		</script>
+		<!-- Plausible -->
+		<script defer data-domain="lovdata.no" src="https://plausible.io/js/plausible.js"></script>
+		<!-- End Plausible --><!-- Modaal --><link rel="icon" href="/resources/img/logo/new/lovdata-logosymbol-stortingsrod.svg" type="image/svg+xml" sizes="16x16 32x32 48x48 64x64">
+	<link rel="apple-touch-icon-precomposed" href="/resources/img/logo/new/lovdata-logosymbol-stortingsrod.svg" type="image/svg+xml" sizes="152x152">
+	<link rel="apple-touch-icon" href="/resources/img/logo/new/lovdata-logosymbol-stortingsrod.svg" type="image/svg+xml" sizes="152x152">
+
+	<meta charset="utf-8">
+	<title>Forskrift for tømming av slamavskiljarar, tette tankar og minireinseanlegg, Askvoll, Fjaler, Hyllestad og Sunnfjord kommunar, Vestland - Lovdata</title>
+	<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5">
+	<meta name="google-site-verification" content="ENJVlOsNC5zBiaC_PChgiRbBrUBjN6P-Owo6nwS9--Q"/>
+	<meta name="application-name" content="Lovdata"/>
+	<meta property="fb:admins" content="711945576, 714678011"/>
+		<meta name="robots" content="noodp">
+		<meta name="description" content="Forskrift for tømming av slamavskiljarar, tette tankar og minireinseanlegg, Askvoll, Fjaler, Hyllestad og Sunnfjord kommunar, Vestland">
+		<meta name="twitter:card" content="summary"/>
+		<meta name="twitter:description" content="Forskrift for tømming av slamavskiljarar, tette tankar og minireinseanlegg, Askvoll, Fjaler, Hyllestad og Sunnfjord kommunar, Vestland">
+		<meta name="twitter:site" content="@lovdata"/>
+		<meta name="twitter:title" content="Forskrift for tømming av slamavskiljarar, tette tankar og minireinseanlegg, Askvoll, Fjaler, Hyllestad og Sunnfjord kommunar, Vestland"/>
+</head>
+
+	<body class="template-document">
+
+	<div aria-hidden="true" class="print-logo">
+		<img src="/resources/img/logo/new/lovdata-logo-primaer.svg" alt="Lovdata-logo"/>
+	</div>
+
+	<div id="skiplinks">
+		<a href="#main-content">Til hovedinnhold</a>
+	</div>
+
+<header>
+	<div class="ld-navbar" id="ld-navbar">
+
+		<a class="logo" href="/" aria-label="Til forsiden"></a>
+
+				<button class="open-search" aria-label="Åpne søk">
+			<i class="ss-icon ss-symbolicons-block" aria-hidden="true">&#x1F50D;</i>
+		</button>
+
+		<div class="middleContainer">
+			<a tabindex="0" role="button" aria-label="Åpne/lukk meny" class="menu_toggler" aria-expanded="false">
+				<span></span>
+			</a>
+
+			<form class="mainSearch" role="search" id="sok" action="/sok" METHOD="get">
+
+
+				<script>
+					document.addEventListener("DOMContentLoaded", function () {
+						const searchInput = document.getElementById("globSearch");
+						const form = document.querySelector("form");
+
+						form.addEventListener("submit", function () {
+							searchInput.classList.add("loading");
+						});
+
+						searchInput.addEventListener('keydown', event => { //Turn textarea into input.
+							if (event.code === 'Enter') {
+								event.preventDefault();
+								form.submit();
+								searchInput.classList.add("loading");
+							}
+						});
+					});
+
+					var searchInDocumentPlaceholder = '';
+					var searchInDocument = '';
+
+					// JavaScript function to monitor input and apply changes
+					document.addEventListener("DOMContentLoaded", function () {
+						const searchInput = document.getElementById("globSearch");
+						const form = document.getElementById("sok");
+						const wordCounter = document.getElementById("word-counter");
+						const freeSearchHelpText = document.getElementById("freesearch-help-text");
+						const bottomInfo = document.getElementById("search-bottom-info");
+
+						searchInput.placeholder = 'Søk med opp til fem søkeord eller skriv lengre for å gjøre et frisøk'
+
+						// Handle changes to the form class and action
+						searchInput.addEventListener("input", function () {
+							var startsWithQuote = (searchInput.value.startsWith("\"") || searchInput.value.startsWith("\'") || searchInput.value.startsWith("«"));
+							var blankSpaceCount = (searchInput.value.match(/ ./g) || []).length;
+							if (blankSpaceCount !== 0) {
+								blankSpaceCount += 1;
+							}
+
+							if (blankSpaceCount > 5 && !startsWithQuote) {
+								wordCounter.style.visibility = "visible"
+								searchInput.classList.add("expanded");
+
+								// Change the form action to "/frisok"
+								form.setAttribute("action", "/frisok");
+								form.setAttribute("method", "POST");
+								wordCounter.innerHTML = searchInput.value.length + "/500";
+								freeSearchHelpText.innerHTML = 'Nå gjør du et frisøk. Du kan stille et spørsmål, forklare en situasjon eller beskrive hva du leter etter.'
+								searchInput.classList.add("frisok-icon")
+							} else {
+								if (blankSpaceCount === 0) {
+									bottomInfo.style.display = "none"
+								} else {
+									bottomInfo.style.display = "flex"
+									wordCounter.innerHTML = blankSpaceCount + "/5";
+									freeSearchHelpText.innerHTML = 'Bruk mer enn fem søkeord for å gjøre et frisøk.'
+								}
+
+								searchInput.classList.remove("expanded");
+								searchInput.classList.remove("frisok-icon")
+
+								form.setAttribute("action", "/sok"); // Set the form action back to "/sok"
+								form.setAttribute("method", "GET");
+							}
+						});
+
+						const updateHeightOfSearchBox = () => {
+							var expandedSearchField = 0
+							searchInput.style.height = 'auto';
+							const newHeightOfInput = expandedSearchField + searchInput.scrollHeight;
+							searchInput.style.height = newHeightOfInput + 'px';
+						};
+						searchInput.addEventListener('input', updateHeightOfSearchBox);
+					});
+				</script>
+
+				<div class="search">
+					<label class="sr-only" for="globSearch">Søketekst</label>
+					<span class="search-box-container">
+						<div class="search-box-container-absolute">
+							<textarea class="search-input" type="text" id="globSearch" name="q"
+							
+							placeholder="Søk med opp til fem søkeord eller skriv lengre for å gjøre et frisøk"></textarea>
+							<div class="search-bottom-info" id="search-bottom-info">
+								<div class="freesearch-help-text" id="freesearch-help-text"></div>
+								<div class="word-counter" id="word-counter" title="Dersom du bruker mer enn fem søkeord vil du utføre et frisøk"></div>
+							</div>
+						</div>
+					</span>
+					<input type="submit" class="submit" value="Søk">
+					<div class="close-mobile-search">Avbryt</div>
+				</div>
+			</form>
+		</div>
+		<a class="pro-login" href="/pro&#x2f;LTII&#x2f;forskrift&#x2f;2025-12-18-3016" title="Logg inn"><span>Logg inn</span><i class="ss-icon ss-symbolicons-block">&#x1F512;</i></a>
+	</div>
+</header>
+	<nav aria-labelledby="menuHeader">
+		<h1 class="sr-only" id="menuHeader">Hovedmeny</h1>
+		<!-- Menu content -->
+		<div class="leftPanel">
+		<div class="left-menu" aria-hidden="true">
+			<div class="menu-item-container hidden">
+				<ul class="top-level-menu">
+					<li class="resIcon top-level">
+						<div class="gmi-container leftIcon">
+							<button class="gliding-menu-item menuTgl" aria-expanded="false">Rettskilder</button>
+						</div>
+						<ul class="second-level-menu hiddenSubMenu" aria-hidden="true">
+							<li class="lovIcon second-level-icon resources">
+								<div class="gmi-container leftIcon">
+									<a class="gliding-menu-item" href="/register/lover">Lover</a>
+								</div>
+							</li>
+							<li class="sntForIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/forskrifter">Sentrale forskrifter mv.</a></div>
+							</li>
+							<li class="lokForIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/lokaleForskrifter">Lokale forskrifter</a></div>
+							</li>
+							<li class="ltIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/lovtidend">Norsk Lovtidend</a></div>
+							</li>
+							<li class="storVedIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/stortingsvedtak">Stortingsvedtak</a></div>
+							</li>
+							<li class="eosIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/eosAvtalen">EØS-avtalen</a></div>
+							</li>
+							<li class="traIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/traktater">Norges traktater</a></div>
+							</li>
+							<li class="decIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/avgjørelser">Rettsavgjørelser</a></div>
+							</li>
+							<li class="trrIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/trygderetten">Trygderettssaker</a></div>
+							</li>
+							<li class="tarIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/tariffavtaler">Tariffavtaler</a></div>
+							</li>
+							<li class="forarbeidIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/husleietvistutvalget">Husleietvistutvalget</a></div>
+							</li>
+							<li class="forarbeidIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/personvernnemnda">Personvernnemnda</a></div>
+							</li>
+							<li class="sphIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/sph">Statens Personalhåndbok</a></div>
+							</li>
+							<li class="lovIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/loverEngelsk">Translated acts</a></div>
+							</li>
+							<li class="sntForIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/forskrifterEngelsk">Translated regulations</a></div>
+							</li>
+							<li class="decIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/avgjørelserEngelsk">Translated decisions</a></div>
+							</li>
+						</ul>
+					</li>
+					<li class="servIcon top-level">
+						<div class="gmi-container leftIcon">
+							<button class="gliding-menu-item menuTgl">Tjenester</button>
+						</div>
+						<ul class="second-level-menu hiddenSubMenu" aria-hidden="true">
+							<li class="proIcon second-level-icon">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="https://pro.lovdata.no">Lovdata Pro</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="https://www.europalov.no">Europalov.no</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/api">API</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/rss">RSS-feed</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/eli">ELI (beta)</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/publikasjoner">E-publikasjoner</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/tjenester/tidsskrift">Tidsskrifter</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="https://hjelp.lovdata.no/article/170-sokeoppdrag-og-utskrifter">Søkeoppdrag</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="http://hjelp.lovdata.no/article/97-kursinformasjon">Kurs</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/eksamen">Eksamen</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/landslov">Landsloven</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/22juli">22. juli-saken</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/advokater">Advokatoversikt</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/lenker">Lenker</a>
+								</div>
+							</li>
+						</ul>
+					</li>
+					<li class="infIcon top-level">
+						<div class="gmi-container leftIcon">
+							<button class="gliding-menu-item menuTgl">Om Lovdata</button>
+						</div>
+						<ul class="second-level-menu hiddenSubMenu" aria-hidden="true">
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/om_lovdata">Generell informasjon</a></div>
+							</li>
+							<li>
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/brukeravtale">Brukeravtale</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/redaktoransvar">Redaktøransvar</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/kontakt">Kontakt oss</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/milopolicy">Miljøpolicy</a></div>
+							</li>
+						</ul>
+					</li>
+				</ul>
+
+				<ul class="top-level-menu">
+					<li class="menuItm grlIcon top-level btmIcon">
+						<div class="gmi-container leftIcon"><a class="gliding-menu-item grl" href="https://grunnloven.lovdata.no">Grunnloven</a></div>
+					</li>
+					<li class="menuItm cookIcon top-level btmIcon">
+						<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/info/personvern">Personvern</a></div>
+					</li>
+					<li class="menuItm linkedinIcon top-level btmIcon">
+						<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="https://www.linkedin.com/company/lovdata/">Linkedin</a></div>
+					</li>
+				</ul>
+			</div>
+		</div>
+		</div>
+	</nav>
+
+<main id="main-content" class="docMain">
+
+
+	<script type="text/javascript">
+		var documentURL = "/dokument/LTII/forskrift/2025-12-18-3016";
+	</script>
+
+	<section aria-labelledby="toolHeader">
+		<h1 class="sr-only" id="toolHeader">Verktøylinje</h1>
+		<div class="fixed-header">
+			<div class="dropdown-wrap">
+				<div class="bgcDoc">
+					<p aria-hidden="true">Forskrift for tømming av slamavskiljarar, tette tankar og minireinseanlegg, Askvoll, Fjaler, Hyllestad og Sunnfjord kommunar, Vestland</p>
+				</div>
+			</div>
+			<a class="open-meta-list open-meta-list-dropdown"><i class="ss-icon  ss-symbolicons-block">&#xEE00;</i></a>
+			<ul class="meta-list">
+				<li>
+					<a role="button" aria-label="Skriv ut" href="javascript:print()" class="tooltip-parent" data-toggle="tooltip" data-placement="bottom" title="Skriv ut"><i aria-hidden="true" class="ss-icon ss-symbolicons-block">&#x2399;</i></a>
+				</li>
+						<li>
+							<a role="button" tabindex="0" aria-label="Del dokument" class="tooltip-parent share-dokument" data-toggle="tooltip" data-placement="bottom" title="Del dokument" data-id="https://lovdata.no/LTII/forskrift/2025-12-18-3016"><i aria-hidden="true" class="ss-icon  ss-symbolicons-block">&#xF601;</i></a>
+						</li>
+			</ul>
+			<ul class="meta-list-dropdown">
+				<li class="mobile-only"><a><i class="ss-icon ss-symbolicons-block">&#x2399;</i>Skriv ut</a></li>
+						<li><a tabindex="0" role="button" class="share-dokument" data-id="https://lovdata.no/LTII/forskrift/2025-12-18-3016"><i aria-hidden="true" class="ss-icon  ss-symbolicons-block">&#xF601;</i>Del dokument</a></li>
+			</ul>
+		</div>
+
+	</section>
+
+
+	<div class="outer-main-content specialDoc gazetteBorder ">
+				<div class="docStatusBanner gazette"><p>Opprinnelig kunngjort versjon</p></div>
+				<div class="printDocStatusBanner gazette"><p>Opprinnelig kunngjort versjon</p></div>
+		<div class="lt-inner-main-content main-content" > 
+			<div class="header inner-max-width">
+				<p class="hjemmel small gray"></p>
+			</div>
+
+			<div id="map" class="map"></div>
+
+<div id="maincolOneColumn"><div id="lovdataDocument" class=" commentWidget desktop"><div class="lt-ajour-varsel"><a href="/static/lovtidend/ltavd2/2026/lf-20251218-3016.pdf" target="blank" role="button" class="btn btn-default docView"><img src="/resources/images/blue-document-pdf.png" alt="PDF-ikon" class="freeBtnIcon"/>PDF-versjon</a><a href="/static/lovtidend/ltavd2/2026/lf-20251218-3016.pdf.asc" target="blank" role="button" class="btn btn-default docView"><img src="/resources/images/lock.png" alt="Hengelås-ikon" class="freeBtnIcon"/>Signatur</a><a href="/xml/LTII/lf-20251218-3016.xml" target="blank" role="button" class="btn btn-default docView"><img src="/resources/images/blue-document-node.png" alt="Dokument-ikon" class="freeBtnIcon"/>XML-versjon</a><a class="reference btn btn-default docView" href="/LF/forskrift/2025-12-18-3016">➦ Gå til ajourført versjon</a></div><div class=" metaWrapper" id="documentMeta"><table style="width:100%" class="metaTitle"><tr><td class="metaTitleEmblem mediumIcons lightgray"><img width="40" style="background-size: 100%" src="/resources/images/document/lovtidend-skjold.png" alt="Norsk Lovtidend logo"/></td><td class="metaTitleText"><h1 aria-labelledby="docStatus">Forskrift for tømming av slamavskiljarar, tette tankar og minireinseanlegg, Askvoll, Fjaler, Hyllestad og Sunnfjord kommunar, Vestland</h1></td></tr></table><table class=" meta" style="width:100%"><tbody><tr class="odd"><th class=" metafieldLabel">Dato</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_dato">FOR-2025-12-18-3016</td></tr><tr class="even"><th class=" metafieldLabel">Ikrafttredelse</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_ikraft">01.01.2026</td></tr><tr class="odd"><th class=" metafieldLabel">Gjelder for</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_gjelder">Askvoll, Fjaler, Hyllestad og Sunnfjord kommunar, Vestland</td></tr><tr class="even"><th class=" metafieldLabel">Hjemmel</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_hjemmel"><a data-id="lov/1981-03-13-6/§26" class=" reference" href="/lov/1981-03-13-6/%C2%A726">LOV-1981-03-13-6-§26</a>, <a data-id="lov/1981-03-13-6/§30" class=" reference" href="/lov/1981-03-13-6/%C2%A730">LOV-1981-03-13-6-§30</a>, <a data-id="lov/1981-03-13-6/§34" class=" reference" href="/lov/1981-03-13-6/%C2%A734">LOV-1981-03-13-6-§34</a>, <a data-id="forskrift/2004-06-01-931/§12-6" class=" reference" href="/forskrift/2004-06-01-931/%C2%A712-6">FOR-2004-06-01-931-§12-6</a></td></tr><tr class="odd"><th class=" metafieldLabel">Kunngjort</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_kunngjort">03.02.2026   kl. 15.05</td></tr><tr class="even"><th class=" metafieldLabel">Journalnr</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_journalfoert">2026-0120</td></tr></tbody></table></div><div class="metaBottom"></div><hr class="red"/><div id="documentBody"><p data-uid="0" class="morTag_mf small no-text-indent marg"><strong class=" ">Heimel:</strong> Fastsett av Askvoll kommunestyre 10. desember 2025, Fjaler kommunestyre 11. desember 2025, Hyllestad kommunestyre 16. desember 2025 og Sunnfjord kommunestyre 18. desember 2025 med heimel i <a data-id="lov/1981-03-13-6/§26" class=" reference" href="/lov/1981-03-13-6/%C2%A726">lov 13. mars 1981 nr. 6 om vern mot forurensninger og om avfall (forurensningsloven) § 26</a>, <a data-id="lov/1981-03-13-6/§30" class=" reference" href="/lov/1981-03-13-6/%C2%A730">§ 30</a> og <a data-id="lov/1981-03-13-6/§34" class=" reference" href="/lov/1981-03-13-6/%C2%A734">§ 34</a>, og <a data-id="forskrift/2004-06-01-931/§12-6" class=" reference" href="/forskrift/2004-06-01-931/%C2%A712-6">forskrift 1. juni 2004 nr. 931 om begrensning av forurensning (forurensningsforskriften) § 12-6</a>.</p><a class="documentPart_scrollMargin" name="§1"></a><a name="PARAGRAF_1"></a><div data-id="PARAGRAF_1" class="morTag_p paragraf" id="PARAGRAF_1"><h2 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 1.</span><span class=" paragrafTittel "><em class=" ">Føremål</em></span></span></h2><p data-uid="0" class="morTag_a avsnitt">Forskrifta har som føremål å sikre miljømessig, økonomisk og helsemessig forsvarleg innsamling, transport, behandling og disponering av slam frå slamanlegg i kommunane som er deltakarar i Sunnfjord Miljøverk IKS (SUM).</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTII/forskrift/2025-12-18-3016/§1" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§2"></a><a name="PARAGRAF_2"></a><div data-id="PARAGRAF_2" class="morTag_p paragraf" id="PARAGRAF_2"><h2 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 2.</span><span class=" paragrafTittel "><em class=" ">Mynde</em></span></span></h2><p data-uid="0" class="morTag_a avsnitt">SUM er eit interkommunalt renovasjonsselskap for kommunane Askvoll, Fjaler, Hyllestad og Sunnfjord. SUM er av kommunestyra i eigarkommunane tildelt einerett for innsamling, transport og behandling av avløpsslam.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTII/forskrift/2025-12-18-3016/§2" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§3"></a><a name="PARAGRAF_3"></a><div data-id="PARAGRAF_3" class="morTag_p paragraf" id="PARAGRAF_3"><h2 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 3.</span><span class=" paragrafTittel "><em class=" ">Verkeområde</em></span></span></h2><p data-uid="0" class="morTag_a avsnitt">Forskrifta gjeld tømming, transport og behandling av slam frå slamavskiljarar, tette tankar, minireinseanlegg, privat og andre slamanlegg kor kommunen er ureiningsmynde.</p><p data-uid="0" class="morTag_a avsnitt">Alle eigedommar mv. der det er slike anlegg skal vere med i den kommunale ordninga og betale for tømming.</p><p data-uid="0" class="morTag_a avsnitt">Forskrifta gjeld også for tømming av tette oppsamlingstankar med ubehandla sanitært avløpsvatn og slam jf. <a data-id="lov/1981-03-13-6/§26" class=" reference" href="/lov/1981-03-13-6/%C2%A726">forureiningslova § 26</a>.</p><p data-uid="0" class="morTag_a avsnitt">Forskrifta fastset retningslinjer for slamgebyr. Kommunestyret fastset slamgebyrets størrelse årleg.</p><p data-uid="0" class="morTag_a avsnitt">Oljeutskiljarar, feittutskiljarar og oppsamlingstankar for industrielt avløpsvatn eller liknande ikkje-sanitært avløpsvatn er ikkje omfatta av denne forskrifta.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTII/forskrift/2025-12-18-3016/§3" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§4"></a><a name="PARAGRAF_4"></a><div data-id="PARAGRAF_4" class="morTag_p paragraf" id="PARAGRAF_4"><h2 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 4.</span><span class=" paragrafTittel "><em class=" ">Definisjonar</em></span></span></h2><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5"></td><td class=" morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Abonnent:</em> Eigar av eigedom som er omfatta av tømmeordninga jf. § 3. Ved bortfeste av eigedom for 30 år eller meir, blir fester rekna som abonnent om ikkje anna er avtalt. Det same gjeld når fester har rett til å få festet forlenga, slik at den samla festetida blir 30 år eller meir.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5"></td><td class=" morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Avløpsvatn:</em> Alle typar avløp frå hushald, fritidsbustader, verksemder og liknande som er omfatta av kommunale regler for avløps- og reinseanlegg under kommunal godkjenning. Her er også medrekna gråvatn, som er avløpsvatn frå bustadar og hytter utan vassklosett, og svartvatn som er avløpsvatn berre frå toalett.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5"></td><td class=" morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Ordinær tømming:</em> Planlagt tømming som skjer i den førehandsvarsla perioden kor tømming skjer i aktuelt område etter fastsett tømmefrekvens i samsvar med eigedommens utsleppsløyve.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5"></td><td class=" morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Ekstratømming:</em> Tømming utanom fastsett tømmeplan. Må bestillast av abonnent og skal utførast innan to veker.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5"></td><td class=" morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Tømmeplan:</em> Ruteplan, fastsett av SUM, for å gjennomføre ein effektiv og rasjonell tømming av slam for eit større område. Tømmeplan tar omsyn til tømmefrekvens gitt i utsleppsløyvet.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5"></td><td class=" morTableVerticalAlignTop morTableAlignLeft"><em class=" ">SUM:</em> Den instans som er gjeve ansvar for å utøve forskrifta. (sjå § 2)</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5"></td><td class=" morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Slamanlegg:</em> slamavskiljarar, tette tankar, minireinseanlegg mv. for sanitært avløpsvatn.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5"></td><td class=" morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Tette oppsamlingstankar:</em> Tankar for oppsamling av sanitærvatn utan avløp.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5"></td><td class=" morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Unntak frå lovpålagt tømming og kontroll:</em> Eigedom permanent unntatt frå slamtømmingsordninga, der fritak vert gitt av kommunen.</td></tr></table><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTII/forskrift/2025-12-18-3016/§4" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§5"></a><a name="PARAGRAF_5"></a><div data-id="PARAGRAF_5" class="morTag_p paragraf" id="PARAGRAF_5"><h2 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 5.</span><span class=" paragrafTittel "><em class=" ">Kommunal innsamling av slam</em></span></span></h2><p data-uid="0" class="morTag_a avsnitt">I samsvar med <a data-id="lov/1981-03-13-6/§26" class=" reference" href="/lov/1981-03-13-6/%C2%A726">forureiningslova § 26</a> er det tvungen kommunal slamtømming frå mindre sanitæranlegg. Alle eigedommar i kommunen kor det oppstår slikt slam er omfatta av slamtømmingsordninga. Ingen kan utføre tømming av slam frå sanitæranlegg utan skriftleg samtykke frå SUM.</p><p data-uid="0" class="morTag_a avsnitt">Ved tømming av anlegg kor det blir oppdaga feil eller manglar, vil det bli gitt melding vidare til kommunens ureiningsmynde som vil følge opp anlegget i samsvar med <a data-id="forskrift/2004-06-01-931" class=" reference" href="/forskrift/2004-06-01-931">forurensningsforskrifta</a> og lokale forskrifter.</p><p data-uid="0" class="morTag_a avsnitt">Eigar pliktar å halde tilsyn med anlegget. Dersom anlegget ikkje blir tømt med vedteken tømmefrekvens, skal eigaren av anlegget ta kontakt med SUM for å sørge for at tømming blir utført. SUM er ikkje ansvarleg for skader og ulemper pga. tiltetting etc. Abonnenten plikter å halde tilsyn slik at overfløyming ikkje skjer.</p><p data-uid="0" class="morTag_a avsnitt">Forskrifta gjeld i heile kommunen. Kommunen kan frita einskilde eigedommar eller geografiske område kor det ikkje er mogleg med tilfredsstillande tilkomst.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTII/forskrift/2025-12-18-3016/§5" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§6"></a><a name="PARAGRAF_6"></a><div data-id="PARAGRAF_6" class="morTag_p paragraf" id="PARAGRAF_6"><h2 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 6.</span><span class=" paragrafTittel "><em class=" ">Abonnenten sine plikter</em></span></span></h2><p data-uid="0" class="morTag_a avsnitt">Abonnenten skal sørgje for at anlegg som skal tømmast er lett tilgjengeleg for tømming med bil. Overdekking av kumlokk o.l. med snø, is, jord, stein eller anna skal vere fjerna av abonnenten før tømming. Abonnenten er pliktig til å halde ved like eige anlegg og omgåande utbetre skader på anlegget.</p><p data-uid="0" class="morTag_a avsnitt">Avløpsvatnet skal ikkje bli tilført uønskt stoff som medfører redusert slamkvalitet, redusert reinsegrad, helsefare eller andre miljøulemper.</p><p data-uid="0" class="morTag_a avsnitt">Abonnenten er pliktig til å melde frå til kommunen om endring i tekniske installasjonar og anleggsutføring, jf. <a data-id="lov/2008-06-27-71" class=" reference" href="/lov/2008-06-27-71">plan- og bygningslovens</a> føresegner.</p><p data-uid="0" class="morTag_a avsnitt">Abonnenten plikter å opplyse, samt på eige initiativ å innhente informasjon om tilhøve som kan ha innverknad for eige anlegg.</p><p data-uid="0" class="morTag_a avsnitt">Abonnenten plikter å innordne seg SUM sin tømmeplan. Det er eigar si plikt å sørgje for at tømming vert utført. Eigar må ta kontakt med SUM dersom tanken skal tømmast utanom den fastsette tømmeplan, eller dersom SUM ikkje har registrert tømmefrekvens i samsvar med forskrifta eller gitt utsleppsløyve.</p><p data-uid="0" class="morTag_a avsnitt">Berre toalettpapir, avløpsvatn og urin/ekskrement kan skylast ned i tanken. Ved tømming av slamavskiljarar blir innhaldet suge opp og separert, reinsa vatn blir returnert på tanken. Ved tømming av tette septiktankar blir heile tanken tømt utan retur av reinsa vatn. Tanken må ikkje innehalde framandelement som f.eks. Q-tips, bleier, bind, våtserviettar, tekstilar etc. Det er også viktig at tanken ikkje blir tilført større mengder med anna flytande material, til dømes frityrolje. Dette må i staden bli levert i tette behaldarar på en gjenvinningsstasjon. Ureining kan føre til at tanken ikkje lar seg tømme.</p><p data-uid="0" class="morTag_a avsnitt">Framandelement løyser seg dårleg opp og tettar og øydelegg rør, slangar og filtre i avvatningseiningane. Dersom husstanden gjentatte gonger kastar framandelement eller anna i tanken som skaper driftsproblem for slambehandlinga, kan abonnenten bli belasta med ekstra behandlingsgebyr.</p><p data-uid="0" class="morTag_a avsnitt">Når ein eigedom med eige slamanlegg blir kopla ut skal det gjennomførast ei sluttømming slik at alt sanitærvatn blir behandla på godkjent måte. Sluttømming skal meldast til kommunen.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTII/forskrift/2025-12-18-3016/§6" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§7"></a><a name="PARAGRAF_7"></a><div data-id="PARAGRAF_7" class="morTag_p paragraf" id="PARAGRAF_7"><h2 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 7.</span><span class=" paragrafTittel "><em class=" ">Tilkomst eller hindringar</em></span></span></h2><p data-uid="0" class="morTag_a avsnitt">Plassering av nye anlegg må godkjennast av kommunen før utsleppsløyve blir gitt. Det må vere køyrbar tilkomstveg fram til slamanlegget. Tilkomstvegen skal ha snuplass, kurvatur og stigningsforhold slik at det kan køyrast med slambil, ev. anna slamkøyretøy.</p><p data-uid="0" class="morTag_a avsnitt">Det skal takast mest mogleg omsyn til kva for ei årstid som gir den beste framkomst til den enkelte abonnent. Utover dette har ikkje den som tømmer eller SUM ansvar for skade på og vedlikehald av privat veg og plass, med mindre det kan påvisast aktløyse.</p><p data-uid="0" class="morTag_a avsnitt">Hele anlegget må kunne tømmast frå same oppstillingsplass, og botntank kan være maksimum 6 meter lågare enn høgaste terrengpunkt mellom botntank og oppstillingsplass. Avstand frå oppstillingsplass på veg og til tank skal være maksimalt 30 m.</p><p data-uid="0" class="morTag_a avsnitt">SUM eller den som tømmer har ikkje ansvar for skade på og vedlikehald av privat veg og plass, med mindre det kan påvisast aktløyse. Tømming kan utsetjast av tryggleiksomsyn dersom vintertilkomst etter SUMs vurdering ikkje er forsvarleg.</p><p data-uid="0" class="morTag_a avsnitt">Dersom abonnenten ikkje har køyrbar tilkomstveg for slamtømmekøyretøy eller kai for slik tilkomst, må abonnenten sjølv sørge for at slam blir brakt frem til anvist oppstillingsstad. Slamhandteringa skal godkjennast av SUM.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTII/forskrift/2025-12-18-3016/§7" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§8"></a><a name="PARAGRAF_8"></a><div data-id="PARAGRAF_8" class="morTag_p paragraf" id="PARAGRAF_8"><h2 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 8.</span><span class=" paragrafTittel "><em class=" ">Tilgjengelegheit til anlegget</em></span></span></h2><p data-uid="0" class="morTag_a avsnitt">Den som tømmer anlegget har rett til å plassere nødvendig utstyr på eigedommen for å få utført tømminga.</p><p data-uid="0" class="morTag_a avsnitt">Dersom abonnenten etter førehandsvarsel ikkje har klargjort slamanlegget inkl. tilkomstveg for tømming, eller frakta fram slammet mv., blir ikkje ordinær tømming gjennomført. Abonnent må då bestille ekstratømming.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTII/forskrift/2025-12-18-3016/§8" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§9"></a><a name="PARAGRAF_9"></a><div data-id="PARAGRAF_9" class="morTag_p paragraf" id="PARAGRAF_9"><h2 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 9.</span><span class=" paragrafTittel "><em class=" ">SUM sine plikter</em></span></span></h2><p data-uid="0" class="morTag_a avsnitt">SUM plikter å informere om den kommunale ordninga og sørgje for at innsamling og behandling av slam frå eigedommar som er omfatta av forskrifta, blir gjennomført.</p><p data-uid="0" class="morTag_a avsnitt">Tømming av slamanlegg skal gjennomførast etter eit fast mønster. For å dekke abonnentane sine ulike behov skal SUM i tillegg til ordinær tømming kunne tilby ekstratømming.</p><p data-uid="0" class="morTag_a avsnitt">Skader som skuldast aktløyse frå SUM si side, vil SUM utbetre uavhengig av eigartilhøve til tanken. Tømminga skal utførast slik at bebuarane ikkje blir sjenert av unødig lukt og støy.</p><p data-uid="0" class="morTag_a avsnitt">Anlegget skal etterlatast i lukka stand. Grinder, porter, lokk og dører skal lukkast. Innsamlingseiningane skal være slik innretta at tømming og transport kan skje på ein hygienisk og estetisk måte.</p><p data-uid="0" class="morTag_a avsnitt">SUM har rett til å tilbakeføre rejektvatn (reinsa avløpsvatn) frå innsamlingseininga til slamavskiljarar. Tette tankar vert heilt tømde. For minireinseanlegg skal bruksrettleiing frå leverandør følgjast, der dei fleste krev at anlegget tømmast heilt.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTII/forskrift/2025-12-18-3016/§9" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§10"></a><a name="PARAGRAF_10"></a><div data-id="PARAGRAF_10" class="morTag_p paragraf" id="PARAGRAF_10"><h2 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 10.</span><span class=" paragrafTittel "><em class=" ">Tømmefrekvens</em></span></span></h2><p data-uid="0" class="morTag_a avsnitt"></p><div class="lovdataDocumentTable  margin_1 border_1  body_margin_1 body_border_1 font_  tabell"><table class="lovdataDocumentTable  margin_1 border_1  body_margin_1 body_border_1 font_  morTableWidthPercent97"><colgroup><col class="morTableWidthPercent39" span="2"/></colgroup><thead><tr><th class="  morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Type anlegg</em></th><th class="  morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Tømmefrekvens</em></th></tr></thead><tbody><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">Eigedommar med fast busetnad og med minireinseanlegg</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Kvart år</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">Eigedommar med fast busetnad som er kopla til slamavskiljar</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Kvart 2. år</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">Eigedommar utan fast busetnad (hytte og fritidseigedommar) som er kopla til slamavskiljar</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Kvart 4. år</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">Tette tankar</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Kvart år</td></tr></tbody></table></div><p data-uid="0" class="morTag_a avsnitt">For alle eigedomar med minireinseanlegg er tømmefrekvensen kvart år. Tømmefrekvenser for andre anlegg angis særskilt.</p><p data-uid="0" class="morTag_a avsnitt">Slamtømming skal skje i samsvar med kommunens instruks/metoder for slamtømming.</p><p data-uid="0" class="morTag_a avsnitt">Dersom abonnent vil ha endra tømmefrekvens på slamtanken må søknaden stilast til heimkommunen. Det vert ikkje godkjent tømmefrekvens sjeldnare enn kvart 4. år. Kommunen kan pålegge abonnent anna tømmefrekvens viss det er vurdert som naudsynt.</p><p data-uid="0" class="morTag_a avsnitt">SUM sin tømmeplan skal maksimalt variere med åtte veker i høve til fastsett tømmefrekvens og siste utførte tømming.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTII/forskrift/2025-12-18-3016/§10" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§11"></a><a name="PARAGRAF_11"></a><div data-id="PARAGRAF_11" class="morTag_p paragraf" id="PARAGRAF_11"><h2 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 11.</span><span class=" paragrafTittel "><em class=" ">Gebyr</em></span></span></h2><p data-uid="0" class="morTag_a avsnitt">Slamgebyret vert fastsett årleg av kommunane i eit eige gebyrvedtak, etter forslag og innstilling frå SUM og i samsvar med <a data-id="lov/1981-03-13-6/§34" class=" reference" href="/lov/1981-03-13-6/%C2%A734">forureiningslova § 34</a>.</p><p data-uid="0" class="morTag_a avsnitt">Sjølv om abonnenten nektar tømming eller at tømming av ein anna grunn ikkje finn stad skal det likevel betalast gebyr.</p><p data-uid="0" class="morTag_a avsnitt">Abonnenten skal betale eit årleg gebyr. Slamgebyret gjeld for heile kalendermånader, og reknast frå den første dagen i månaden etter eigedomen blei gebyrpliktig.</p><p data-uid="0" class="morTag_a avsnitt">Gebyret varierer etter størrelsen på anlegget samt frekvens for tømming.</p><p data-uid="0" class="morTag_a avsnitt">Gebyr for slamtømming med påkomne renter og kostnader er sikra med lovbestemt pant etter <a data-id="lov/1980-02-08-2/§6-1" class=" reference" href="/lov/1980-02-08-2/%C2%A76-1">pantelova § 6-1</a>. Om renteplikt ved for sein betaling, tilbakebetaling og inndriving av slamgebyr gjeld reglane i <a data-id="lov/1975-06-06-29/§26" class=" reference" href="/lov/1975-06-06-29/%C2%A726">lov 6. juni 1975 nr. 29 om eigedomsskatt til kommunane (eigedomsskattelova) § 26</a> og <a data-id="lov/1975-06-06-29/§27" class=" reference" href="/lov/1975-06-06-29/%C2%A727">§ 27</a> tilsvarande.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTII/forskrift/2025-12-18-3016/§11" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§12"></a><a name="PARAGRAF_12"></a><div data-id="PARAGRAF_12" class="morTag_p paragraf" id="PARAGRAF_12"><h2 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 12.</span><span class=" paragrafTittel "><em class=" ">Unntak</em></span></span></h2><p data-uid="0" class="morTag_a avsnitt">Kommunen kan i spesielle tilfelle og etter søknad, gi dispensasjon frå denne forskrifta. Dersom det er argument for anna tømmefrekvens enn angitt kan abonnent søkje om endring i denne. Frekvens kan berre justerast slik at dei vert tilpassa ordinære tømmerunder. Søknaden må være grunngitt, og medhald må ikkje medføre ureiningsfare.</p><p data-uid="0" class="morTag_a avsnitt">Etter søknad kan kommunen gi fritak for gebyr når gebyrpliktig eigedom har stengt av tilførsel av vatn og til tank, og desse er plombert av autorisert røyrleggarverksemd. Tanken skal tømmast før plombering. Ved innvilga søknad om fritak blir abonnementet avslutta frå 1. termin etter at stadfesting om plombert tank er mottatt. Kostnader ved plombering og ev. opning blir bestilt / dekt fullt ut av abonnenten.</p><p data-uid="0" class="morTag_a avsnitt">Kommunen kan i spesielle tilfelle etter søknad gi dispensasjon frå ein eller fleire av føresegner i forskrifta. Det er ei føresetnad at en slik dispensasjon er i tråd med forskriftas formål. Det kan settast vilkår ved dispensasjonen.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTII/forskrift/2025-12-18-3016/§12" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§13"></a><a name="PARAGRAF_13"></a><div data-id="PARAGRAF_13" class="morTag_p paragraf" id="PARAGRAF_13"><h2 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 13.</span><span class=" paragrafTittel "><em class=" ">Klage</em></span></span></h2><p data-uid="0" class="morTag_a avsnitt"><a data-id="lov/1967-02-10" class=" reference" href="/lov/1967-02-10">Forvaltningslova</a> sine reglar gjeld for behandling av saker etter denne forskrifta.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTII/forskrift/2025-12-18-3016/§13" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§14"></a><a name="PARAGRAF_14"></a><div data-id="PARAGRAF_14" class="morTag_p paragraf" id="PARAGRAF_14"><h2 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 14.</span><span class=" paragrafTittel "><em class=" ">Sanksjoner og straff</em></span></span></h2><p data-uid="0" class="morTag_a avsnitt">Kommunen kan pålegge den enkelte abonnent å utbetre eller etablere nye slamanlegg viss dette er naudsynt for å sikre tilstrekkeleg kapasitet i anlegget, for å sikre god behandling av slammet eller for å hindre at det oppstår unødige utslepp.</p><p data-uid="0" class="morTag_a avsnitt">Brot på denne forskrifta kan straffast med bøter jf. <a data-id="lov/1981-03-13-6/kap10" class=" reference" href="/lov/1981-03-13-6/kap10">forureiningslova kapitel 10</a> <a data-id="lov/1981-03-13-6/§79" class=" reference" href="/lov/1981-03-13-6/%C2%A779">§ 79 andre ledd</a>.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTII/forskrift/2025-12-18-3016/§14" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§15"></a><a name="PARAGRAF_15"></a><div data-id="PARAGRAF_15" class="morTag_p paragraf" id="PARAGRAF_15"><h2 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 15.</span><span class=" paragrafTittel "><em class=" ">Ikraftsetjing</em></span></span></h2><p data-uid="0" class="morTag_a avsnitt">Forskrifta trer i kraft 1. januar 2026.</p><p data-uid="0" class="morTag_a avsnitt">Denne forskrifta erstattar «Kommunal forskrift for innsamling m.v. av hushaldningsavfall, tøming av slamavskiljarar, tette tankar m.v. og for gebyr for renovasjon og slamtøming (kalla renovasjonsforskrifta)» vedtatt av kommunane Askvoll, Fjaler, Førde, Gaular, Hyllestad, Jølster og Naustdal.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTII/forskrift/2025-12-18-3016/§15" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div></div></div></div>
+		</div>
+	</div>
+	<ul class="pager">
+
+		<li class="previous">
+        
+		</li>
+				<li class="complete">
+
+				</li>
+		<li class="next ">
+
+		</li>
+	</ul>
+
+
+	</div> <!-- / Wrapper-->
+
+	<div class="modal fade" id="deleModal" tabindex="-1" role="dialog" aria-labelledby="del" aria-hidden="true">
+		<div class="modal-dialog">
+			<div class="modal-content">
+				<div class="modal-header">
+					<button type="button" class="close" data-dismiss="modal" aria-hidden="true">&times;</button>
+					<p id="del" class="modal-title">Del dokument</p>
+				</div>
+						<div class="modal-body">
+							<input id="urlTextInput" aria-label="Lenken som fører til denne siden" class="form-control dele-url" value="https://lovdata.no/LTII/forskrift/2025-12-18-3016" autoselect/>
+							<a class="btn btn-primary btn-block URL" tabindex="0" role="button">Kopier URL</a>
+							<a class="btn btn-primary btn-block twitter" href="" target="_blank" role="button">Del på X</a>
+							<a class="btn btn-primary btn-block facebook" href="" target="_blank" role="button">Del på Facebook</a>
+							<a class="btn btn-primary btn-block linkedin" href="" target="_blank" role="button">Del på LinkedIn</a>
+							<a class="btn btn-primary btn-block email" href="" role="button">Del på e-post</a>
+						</div>
+			</div>
+			<!-- /.modal-content -->
+		</div>
+		<!-- /.modal-dialog -->
+	</div><!-- /.modal -->
+
+</main>
+
+	<script type="text/javascript">
+		$('.btn.btn-primary.btn-block.URL').click(function () {
+			$(".btn.btn-primary.btn-block.URL").select();
+			// Copy text to clipboard
+			document.execCommand('copy');
+		});
+		$(document).ready(function () {
+			var isSafari = /Safari/.test(navigator.userAgent) && /Apple Computer/.test(navigator.vendor);
+			if (navigator.userAgent.match(/(iPhone|iPod|iPad)/i) || isSafari) { // iOS + Safari does not like to have this decoded
+			} else if (location.hash != '' && decodeURIComponent(location.hash) != location.hash) {
+				location.hash = decodeURIComponent(location.hash);
+			} else if (window.location.hash == '') {
+			}
+		});
+	</script>
+
+
+
+<aside role="region" aria-labelledby="faq" class="help closed hidden-xs">
+	<h1 class="sr-only" id="faq">Brukerveiledning</h1>
+	<div class="open-help">
+		<button aria-label="Åpne informasjon om brukerveiledning" aria-expanded="false">
+			<span aria-hidden="true" class="toggle-open ss-icon ss-symbolicons-block">&#x2753;</span>
+			<span aria-hidden="true" class="toggle-close ss-icon ss-symbolicons-block">&#x2421;</span>
+		</button>
+		<noscript>
+			<a aria-label="Gå til hjelpeside" class="open-help-noscript" href="/info/faq"></a>
+		</noscript>
+	</div>
+	<div class="help-container hiddenSidePanel" aria-hidden="true">
+		<h2>Trenger du brukerveiledning?</h2>
+		<p><a class="infolink" href="/info/faq">Få svar på ofte stilte spørsmål her (FAQ)</a></p>
+		<p>Lovdata kan dessverre ikke svare på spørsmål angående juridiske problemer. Lovdata kan heller ikke bidra med å tolke regelverket eller finne frem til rettsregler som passer i et bestemt tilfelle. Kontakt den offentlige etaten spørsmålet gjelder, eventuelt advokat eller rettshjelper hvis du har behov for slik bistand.</p>
+
+		<h2>Fant du ikke det du lette etter?</h2>
+		<p>Send en e-post til <a class="infolink" href="mailto:support@lovdata.no">support@lovdata.no</a></p>
+	</div>
+</aside>
+<footer class="footer">
+	<a href="/info/personvern#cookies" class="cookieInfo" aria-hidden="true"><i class="ss-icon ss-symbolicons-line">&#x1F36A;</i><span class="cookie-label">Om informasjonskapsler</span></a>
+	<ul class="footer-nav">
+		<li><a lang="en" href="/info/information_in_english">Information in English</a></li>
+		<li class="ld-hidden-xs"><p tabindex="0" class="popover-parent" data-placement="top" data-toggle="popover" data-trigger="focus hover" title="" data-content="Hold inne Ctrl-tasten (Cmd-tasten på Mac). Trykk samtidig på + for å forstørre eller - for å forminske.">Juster tekststørrelse<span class="sr-only">Hold inne Ctrl-tasten (Cmd-tasten på Mac). Trykk samtidig på + for å forstørre eller - for å forminske.</span></p></li>
+		<li class="visible-xs"><a href="/info/faq">Hjelp</a></li>
+		<li><a href="/info/kontakt">Kontakt</a></li>
+		<li><a href="/info/brukeravtale">Brukeravtale</a></li>
+	</ul>
+</footer>
+
+	</body>
+</html>
+

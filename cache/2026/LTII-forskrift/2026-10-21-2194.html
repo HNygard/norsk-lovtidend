@@ -1,0 +1,472 @@
+
+<!DOCTYPE html
+>
+<html lang="no" class="no-js">
+
+<head>
+	
+	<!-- Le styles --><link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Caveat">
+	<!-- Modaal -->
+	<link rel="stylesheet" href="/resources/css/modaal.min.css"><!--[if lt IE 9]><![endif]--><!-- Le scripts --><script>
+			var dev = false;
+		</script>
+		<!-- Plausible -->
+		<script defer data-domain="lovdata.no" src="https://plausible.io/js/plausible.js"></script>
+		<!-- End Plausible --><!-- Modaal --><link rel="icon" href="/resources/img/logo/new/lovdata-logosymbol-stortingsrod.svg" type="image/svg+xml" sizes="16x16 32x32 48x48 64x64">
+	<link rel="apple-touch-icon-precomposed" href="/resources/img/logo/new/lovdata-logosymbol-stortingsrod.svg" type="image/svg+xml" sizes="152x152">
+	<link rel="apple-touch-icon" href="/resources/img/logo/new/lovdata-logosymbol-stortingsrod.svg" type="image/svg+xml" sizes="152x152">
+
+	<meta charset="utf-8">
+	<title>Forskrift om SFO, skulefritidsordninga, Sykkylven kommune, Møre og Romsdal - Lovdata</title>
+	<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5">
+	<meta name="google-site-verification" content="ENJVlOsNC5zBiaC_PChgiRbBrUBjN6P-Owo6nwS9--Q"/>
+	<meta name="application-name" content="Lovdata"/>
+	<meta property="fb:admins" content="711945576, 714678011"/>
+		<meta name="robots" content="noodp">
+		<meta name="description" content="Forskrift om SFO, skulefritidsordninga, Sykkylven kommune, Møre og Romsdal">
+		<meta name="twitter:card" content="summary"/>
+		<meta name="twitter:description" content="Forskrift om SFO, skulefritidsordninga, Sykkylven kommune, Møre og Romsdal">
+		<meta name="twitter:site" content="@lovdata"/>
+		<meta name="twitter:title" content="Forskrift om SFO, skulefritidsordninga, Sykkylven kommune, Møre og Romsdal"/>
+</head>
+
+	<body class="template-document">
+
+	<div aria-hidden="true" class="print-logo">
+		<img src="/resources/img/logo/new/lovdata-logo-primaer.svg" alt="Lovdata-logo"/>
+	</div>
+
+	<div id="skiplinks">
+		<a href="#main-content">Til hovedinnhold</a>
+	</div>
+
+<header>
+	<div class="ld-navbar" id="ld-navbar">
+
+		<a class="logo" href="/" aria-label="Til forsiden"></a>
+
+				<button class="open-search" aria-label="Åpne søk">
+			<i class="ss-icon ss-symbolicons-block" aria-hidden="true">&#x1F50D;</i>
+		</button>
+
+		<div class="middleContainer">
+			<a tabindex="0" role="button" aria-label="Åpne/lukk meny" class="menu_toggler" aria-expanded="false">
+				<span></span>
+			</a>
+
+			<form class="mainSearch" role="search" id="sok" action="/sok" METHOD="get">
+
+
+				<script>
+					document.addEventListener("DOMContentLoaded", function () {
+						const searchInput = document.getElementById("globSearch");
+						const form = document.querySelector("form");
+
+						form.addEventListener("submit", function () {
+							searchInput.classList.add("loading");
+						});
+
+						searchInput.addEventListener('keydown', event => { //Turn textarea into input.
+							if (event.code === 'Enter') {
+								event.preventDefault();
+								form.submit();
+								searchInput.classList.add("loading");
+							}
+						});
+					});
+
+					var searchInDocumentPlaceholder = '';
+					var searchInDocument = '';
+
+					// JavaScript function to monitor input and apply changes
+					document.addEventListener("DOMContentLoaded", function () {
+						const searchInput = document.getElementById("globSearch");
+						const form = document.getElementById("sok");
+						const wordCounter = document.getElementById("word-counter");
+						const freeSearchHelpText = document.getElementById("freesearch-help-text");
+						const bottomInfo = document.getElementById("search-bottom-info");
+
+						searchInput.placeholder = 'Søk med opp til fem søkeord eller skriv lengre for å gjøre et frisøk'
+
+						// Handle changes to the form class and action
+						searchInput.addEventListener("input", function () {
+							var startsWithQuote = (searchInput.value.startsWith("\"") || searchInput.value.startsWith("\'") || searchInput.value.startsWith("«"));
+							var blankSpaceCount = (searchInput.value.match(/ ./g) || []).length;
+							if (blankSpaceCount !== 0) {
+								blankSpaceCount += 1;
+							}
+
+							if (blankSpaceCount > 5 && !startsWithQuote) {
+								wordCounter.style.visibility = "visible"
+								searchInput.classList.add("expanded");
+
+								// Change the form action to "/frisok"
+								form.setAttribute("action", "/frisok");
+								form.setAttribute("method", "POST");
+								wordCounter.innerHTML = searchInput.value.length + "/500";
+								freeSearchHelpText.innerHTML = 'Nå gjør du et frisøk. Du kan stille et spørsmål, forklare en situasjon eller beskrive hva du leter etter.'
+								searchInput.classList.add("frisok-icon")
+							} else {
+								if (blankSpaceCount === 0) {
+									bottomInfo.style.display = "none"
+								} else {
+									bottomInfo.style.display = "flex"
+									wordCounter.innerHTML = blankSpaceCount + "/5";
+									freeSearchHelpText.innerHTML = 'Bruk mer enn fem søkeord for å gjøre et frisøk.'
+								}
+
+								searchInput.classList.remove("expanded");
+								searchInput.classList.remove("frisok-icon")
+
+								form.setAttribute("action", "/sok"); // Set the form action back to "/sok"
+								form.setAttribute("method", "GET");
+							}
+						});
+
+						const updateHeightOfSearchBox = () => {
+							var expandedSearchField = 0
+							searchInput.style.height = 'auto';
+							const newHeightOfInput = expandedSearchField + searchInput.scrollHeight;
+							searchInput.style.height = newHeightOfInput + 'px';
+						};
+						searchInput.addEventListener('input', updateHeightOfSearchBox);
+					});
+				</script>
+
+				<div class="search">
+					<label class="sr-only" for="globSearch">Søketekst</label>
+					<span class="search-box-container">
+						<div class="search-box-container-absolute">
+							<textarea class="search-input" type="text" id="globSearch" name="q"
+							
+							placeholder="Søk med opp til fem søkeord eller skriv lengre for å gjøre et frisøk"></textarea>
+							<div class="search-bottom-info" id="search-bottom-info">
+								<div class="freesearch-help-text" id="freesearch-help-text"></div>
+								<div class="word-counter" id="word-counter" title="Dersom du bruker mer enn fem søkeord vil du utføre et frisøk"></div>
+							</div>
+						</div>
+					</span>
+					<input type="submit" class="submit" value="Søk">
+					<div class="close-mobile-search">Avbryt</div>
+				</div>
+			</form>
+		</div>
+		<a class="pro-login" href="/pro&#x2f;LTII&#x2f;forskrift&#x2f;2026-10-21-2194" title="Logg inn"><span>Logg inn</span><i class="ss-icon ss-symbolicons-block">&#x1F512;</i></a>
+	</div>
+</header>
+	<nav aria-labelledby="menuHeader">
+		<h1 class="sr-only" id="menuHeader">Hovedmeny</h1>
+		<!-- Menu content -->
+		<div class="leftPanel">
+		<div class="left-menu" aria-hidden="true">
+			<div class="menu-item-container hidden">
+				<ul class="top-level-menu">
+					<li class="resIcon top-level">
+						<div class="gmi-container leftIcon">
+							<button class="gliding-menu-item menuTgl" aria-expanded="false">Rettskilder</button>
+						</div>
+						<ul class="second-level-menu hiddenSubMenu" aria-hidden="true">
+							<li class="lovIcon second-level-icon resources">
+								<div class="gmi-container leftIcon">
+									<a class="gliding-menu-item" href="/register/lover">Lover</a>
+								</div>
+							</li>
+							<li class="sntForIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/forskrifter">Sentrale forskrifter mv.</a></div>
+							</li>
+							<li class="lokForIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/lokaleForskrifter">Lokale forskrifter</a></div>
+							</li>
+							<li class="ltIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/lovtidend">Norsk Lovtidend</a></div>
+							</li>
+							<li class="storVedIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/stortingsvedtak">Stortingsvedtak</a></div>
+							</li>
+							<li class="eosIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/eosAvtalen">EØS-avtalen</a></div>
+							</li>
+							<li class="traIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/traktater">Norges traktater</a></div>
+							</li>
+							<li class="decIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/avgjørelser">Rettsavgjørelser</a></div>
+							</li>
+							<li class="trrIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/trygderetten">Trygderettssaker</a></div>
+							</li>
+							<li class="tarIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/tariffavtaler">Tariffavtaler</a></div>
+							</li>
+							<li class="forarbeidIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/husleietvistutvalget">Husleietvistutvalget</a></div>
+							</li>
+							<li class="forarbeidIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/personvernnemnda">Personvernnemnda</a></div>
+							</li>
+							<li class="sphIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/sph">Statens Personalhåndbok</a></div>
+							</li>
+							<li class="lovIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/loverEngelsk">Translated acts</a></div>
+							</li>
+							<li class="sntForIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/forskrifterEngelsk">Translated regulations</a></div>
+							</li>
+							<li class="decIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/avgjørelserEngelsk">Translated decisions</a></div>
+							</li>
+						</ul>
+					</li>
+					<li class="servIcon top-level">
+						<div class="gmi-container leftIcon">
+							<button class="gliding-menu-item menuTgl">Tjenester</button>
+						</div>
+						<ul class="second-level-menu hiddenSubMenu" aria-hidden="true">
+							<li class="proIcon second-level-icon">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="https://pro.lovdata.no">Lovdata Pro</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="https://www.europalov.no">Europalov.no</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/api">API</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/rss">RSS-feed</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/eli">ELI (beta)</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/publikasjoner">E-publikasjoner</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/tjenester/tidsskrift">Tidsskrifter</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="https://hjelp.lovdata.no/article/170-sokeoppdrag-og-utskrifter">Søkeoppdrag</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="http://hjelp.lovdata.no/article/97-kursinformasjon">Kurs</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/eksamen">Eksamen</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/landslov">Landsloven</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/22juli">22. juli-saken</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/advokater">Advokatoversikt</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/lenker">Lenker</a>
+								</div>
+							</li>
+						</ul>
+					</li>
+					<li class="infIcon top-level">
+						<div class="gmi-container leftIcon">
+							<button class="gliding-menu-item menuTgl">Om Lovdata</button>
+						</div>
+						<ul class="second-level-menu hiddenSubMenu" aria-hidden="true">
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/om_lovdata">Generell informasjon</a></div>
+							</li>
+							<li>
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/brukeravtale">Brukeravtale</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/redaktoransvar">Redaktøransvar</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/kontakt">Kontakt oss</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/milopolicy">Miljøpolicy</a></div>
+							</li>
+						</ul>
+					</li>
+				</ul>
+
+				<ul class="top-level-menu">
+					<li class="menuItm grlIcon top-level btmIcon">
+						<div class="gmi-container leftIcon"><a class="gliding-menu-item grl" href="https://grunnloven.lovdata.no">Grunnloven</a></div>
+					</li>
+					<li class="menuItm cookIcon top-level btmIcon">
+						<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/info/personvern">Personvern</a></div>
+					</li>
+					<li class="menuItm linkedinIcon top-level btmIcon">
+						<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="https://www.linkedin.com/company/lovdata/">Linkedin</a></div>
+					</li>
+				</ul>
+			</div>
+		</div>
+		</div>
+	</nav>
+
+<main id="main-content" class="docMain">
+
+
+	<script type="text/javascript">
+		var documentURL = "/dokument/LTII/forskrift/2026-10-21-2194";
+	</script>
+
+	<section aria-labelledby="toolHeader">
+		<h1 class="sr-only" id="toolHeader">Verktøylinje</h1>
+		<div class="fixed-header">
+			<div class="dropdown-wrap">
+				<div class="bgcDoc">
+					<p aria-hidden="true">Forskrift om SFO, skulefritidsordninga, Sykkylven kommune, Møre og Romsdal</p>
+				</div>
+			</div>
+			<a class="open-meta-list open-meta-list-dropdown"><i class="ss-icon  ss-symbolicons-block">&#xEE00;</i></a>
+			<ul class="meta-list">
+				<li>
+					<a role="button" aria-label="Skriv ut" href="javascript:print()" class="tooltip-parent" data-toggle="tooltip" data-placement="bottom" title="Skriv ut"><i aria-hidden="true" class="ss-icon ss-symbolicons-block">&#x2399;</i></a>
+				</li>
+						<li>
+							<a role="button" tabindex="0" aria-label="Del dokument" class="tooltip-parent share-dokument" data-toggle="tooltip" data-placement="bottom" title="Del dokument" data-id="https://lovdata.no/LTII/forskrift/2026-10-21-2194"><i aria-hidden="true" class="ss-icon  ss-symbolicons-block">&#xF601;</i></a>
+						</li>
+			</ul>
+			<ul class="meta-list-dropdown">
+				<li class="mobile-only"><a><i class="ss-icon ss-symbolicons-block">&#x2399;</i>Skriv ut</a></li>
+						<li><a tabindex="0" role="button" class="share-dokument" data-id="https://lovdata.no/LTII/forskrift/2026-10-21-2194"><i aria-hidden="true" class="ss-icon  ss-symbolicons-block">&#xF601;</i>Del dokument</a></li>
+			</ul>
+		</div>
+
+	</section>
+
+
+	<div class="outer-main-content specialDoc gazetteBorder ">
+				<div class="docStatusBanner gazette"><p>Opprinnelig kunngjort versjon</p></div>
+				<div class="printDocStatusBanner gazette"><p>Opprinnelig kunngjort versjon</p></div>
+		<div class="lt-inner-main-content main-content" > 
+			<div class="header inner-max-width">
+				<p class="hjemmel small gray"></p>
+			</div>
+
+			<div id="map" class="map"></div>
+
+<div id="maincolOneColumn"><div id="lovdataDocument" class=" commentWidget desktop"><div class="lt-ajour-varsel"><a href="/static/lovtidend/ltavd2/2026/lf-20261021-2194.pdf" target="blank" role="button" class="btn btn-default docView"><img src="/resources/images/blue-document-pdf.png" alt="PDF-ikon" class="freeBtnIcon"/>PDF-versjon</a><a href="/static/lovtidend/ltavd2/2026/lf-20261021-2194.pdf.asc" target="blank" role="button" class="btn btn-default docView"><img src="/resources/images/lock.png" alt="Hengelås-ikon" class="freeBtnIcon"/>Signatur</a><a href="/xml/LTII/lf-20261021-2194.xml" target="blank" role="button" class="btn btn-default docView"><img src="/resources/images/blue-document-node.png" alt="Dokument-ikon" class="freeBtnIcon"/>XML-versjon</a><a class="reference btn btn-default docView" href="/LF/forskrift/2026-10-21-2194">➦ Gå til ajourført versjon</a></div><div class=" metaWrapper" id="documentMeta"><table style="width:100%" class="metaTitle"><tr><td class="metaTitleEmblem mediumIcons lightgray"><img width="40" style="background-size: 100%" src="/resources/images/document/lovtidend-skjold.png" alt="Norsk Lovtidend logo"/></td><td class="metaTitleText"><h1 aria-labelledby="docStatus">Forskrift om SFO, skulefritidsordninga, Sykkylven kommune, Møre og Romsdal</h1></td></tr></table><table class=" meta" style="width:100%"><tbody><tr class="odd"><th class=" metafieldLabel">Dato</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_dato">FOR-2026-10-21-2194</td></tr><tr class="even"><th class=" metafieldLabel">Ikrafttredelse</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_ikraft">01.01.2027</td></tr><tr class="odd"><th class=" metafieldLabel">Endrer</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_endrer"><a data-id="forskrift/2024-11-13-2776" class=" reference" href="/forskrift/2024-11-13-2776">FOR-2024-11-13-2776</a></td></tr><tr class="even"><th class=" metafieldLabel">Gjelder for</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_gjelder">Sykkylven kommune, Møre og Romsdal</td></tr><tr class="odd"><th class=" metafieldLabel">Hjemmel</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_hjemmel"><a data-id="lov/2023-06-09-30/§4-5" class=" reference" href="/lov/2023-06-09-30/%C2%A74-5">LOV-2023-06-09-30-§4-5</a></td></tr><tr class="even"><th class=" metafieldLabel">Kunngjort</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_kunngjort">30.10.2026   kl. 14.50</td></tr><tr class="odd"><th class=" metafieldLabel">Journalnr</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_journalfoert">2026-1398</td></tr></tbody></table></div><div class="metaBottom"></div><hr class="red"/><div id="documentBody"><p data-uid="0" class="morTag_mf small no-text-indent marg"><strong class=" ">Heimel:</strong> Fastsett av Levekårsutvalet i Sykkylven kommune 21. oktober 2026 med heimel i <a data-id="lov/2023-06-09-30/§4-5" class=" reference" href="/lov/2023-06-09-30/%C2%A74-5">lov 9. juni 2023 nr. 30 om grunnskoleopplæringa og den vidaregåande opplæringa (opplæringslova) § 4-5</a> og etter delegert mynde.</p><a class="namedAnchor" name=""></a><div data-level="1" data-id="KAPITTEL_1" data-refID="" class="morTag_b kapittel" id="KAPITTEL_1"><h2 class="  ">Innleiing</h2><p data-uid="0" class="morTag_a avsnitt">Lokal forskrift om skulefritidsordninga (heretter forkorta SFO) er felles for dei kommunale skulane i Sykkylven. Innanfor rammene til lokal forskrift og nasjonal rammeplan for SFO vert det gitt rom for skulevise variasjonar, satsingar og planar.</p><p data-uid="0" class="morTag_a avsnitt">Forskrifta er fastsett av Levekårsutvalet i Sykkylven kommune 21. oktober 2026 med heimel i <a data-id="lov/2023-06-09-30/§4-5" class=" reference" href="/lov/2023-06-09-30/%C2%A74-5">lov 9. juni 2023 nr. 30 om grunnskoleopplæringa og den vidaregåande opplæringa (opplæringslova) § 4-5 sjette ledd</a> og etter delegert mynde.</p><p data-uid="0" class="morTag_a avsnitt">SFO er ikkje ein del av grunnskuleopplæringa og er eit frivillig tilbod. SFO i Sykkylven kommune skal drivast i samsvar med skulen sitt verdigrunnlag og sentralt vedtekne lover og forskrifter.</p><p data-uid="0" class="morTag_a avsnitt">Kommunen pliktar å ha eit tilbod om SFO før og etter skuletid for 1.–4. trinn og for elevar med særlege behov på 1.–7. trinn. Kommunen har ikkje plikt til å ha SFO i skuleferiane. Elevar på 1.–3. trinn har rett til 12 timar gratis SFO per veke. Dersom kommunen tilbyr SFO i skuleferiane, gjeld retten til 12 timar gratis SFO også i desse vekene.</p><a class="documentPart_scrollMargin" name="§1"></a><a name="PARAGRAF_1"></a><div data-id="PARAGRAF_1" class="morTag_p paragraf" id="PARAGRAF_1"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 1.</span><span class=" paragrafTittel "><em class=" ">Heimel og verkeområde</em></span></span></h3><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTII/forskrift/2026-10-21-2194/§1" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§1-1"></a><a name="PARAGRAF_1-1"></a><div data-id="PARAGRAF_1-1" class="morTag_p paragraf" id="PARAGRAF_1-1"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 1-1.</span><span class=" paragrafTittel "><em class=" ">Heimel</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Lokal forskrift om SFO er heimla i <a data-id="lov/2023-06-09-30/§4-5" class=" reference" href="/lov/2023-06-09-30/%C2%A74-5">opplæringslova § 4-5 sjette ledd</a> og <a data-id="forskrift/2024-06-03-900/§2-2" class=" reference" href="/forskrift/2024-06-03-900/%C2%A72-2">opplæringsforskrifta §§ 2-2</a> til <a data-id="forskrift/2024-06-03-900/§2-5" class=" reference" href="/forskrift/2024-06-03-900/%C2%A72-5">2-5</a>. SFO er også underlagt forskrift om rammeplan for skulefritidsordninga og forskrift om helse og miljø i barnehagar, skular og skulefritidsordningar.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTII/forskrift/2026-10-21-2194/§1-1" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§1-2"></a><a name="PARAGRAF_1-2"></a><div data-id="PARAGRAF_1-2" class="morTag_p paragraf" id="PARAGRAF_1-2"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 1-2.</span><span class=" paragrafTittel "><em class=" ">Verkeområde</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Forskrifta gir reglar om den kommunale skulefritidsordninga (SFO) i Sykkylven kommune, og gjeld for elevar på 1.–4. trinn og for elevar med særlege behov på 1.–7. trinn.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTII/forskrift/2026-10-21-2194/§1-2" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§2"></a><a name="PARAGRAF_2"></a><div data-id="PARAGRAF_2" class="morTag_p paragraf" id="PARAGRAF_2"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 2.</span><span class=" paragrafTittel "><em class=" ">Føremål og retningsliner</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">SFO skal legge til rette for leik, kultur- og fritidsaktivitetar med utgangspunkt i alder, funksjonsnivå og interesser hos barna. I samarbeid og forståing med heimen skal SFO dekke behovet barna har for omsorg og tilsyn, og barn med nedsett funksjonsevne skal få gode utviklingskår. SFO skal også gi rom for rekreasjon og kvile. SFO skal fremje den fysiske og psykiske helsa til barna, og fremje trygge og gode relasjonar. <a data-id="lov/2023-06-09-30/kap12" class=" reference" href="/lov/2023-06-09-30/kap12">Opplæringslova kapittel 12</a> (skulemiljøet til elevane) gjeld også for SFO.</p><p data-uid="0" class="morTag_a avsnitt">SFO skal vere ein arena for dagleg fysisk aktivitet som kan fremje rørslegleda og den motoriske utviklinga til barna. Det skal leggast til rette for aktivitetar både innandørs og utandørs. SFO skal bidra til barna si meistring, livsglede og oppleving av eigenverdi.</p><p data-uid="0" class="morTag_a avsnitt">Med utgangspunkt i barna si skaparglede, engasjement og utforskartrong skal SFO gi ei god ramme for heilskapleg utvikling og læring. SFO skal prioritere tid og rom for leik, både gjennom sjølvvalde aktivitetar og vaksenstyrte aktivitetar. Dette skal vere tilpassa barn i ulik alder og med ulikt funksjonsnivå.</p><p data-uid="0" class="morTag_a avsnitt">SFO skal også oppmuntre barna til å reflektere og handle etisk og miljøbevisst, vise solidaritet og ta gjennomtenkte val. SFO kan tilby tilrettelagde aktivitetar som støttar opp under innhaldet i skulen. Tilnærminga i SFO skal likevel vere anna enn i skulen. Leik og barnestyrt aktivitet skal ha stor plass.</p><p data-uid="0" class="morTag_a avsnitt">SFO skal planlegge innhald og arbeidsmåtar, og arbeidet skal evaluerast jamleg. Med utgangspunkt i lokale forhold skal dette bidra til å realisere rammeplanen for SFO.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTII/forskrift/2026-10-21-2194/§2" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§3"></a><a name="PARAGRAF_3"></a><div data-id="PARAGRAF_3" class="morTag_p paragraf" id="PARAGRAF_3"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 3.</span><span class=" paragrafTittel "><em class=" ">Inkludering og medverknad</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">I planlegginga av innhaldet skal SFO vere bevisst på at aktivitetar også kan verke ekskluderande på enkeltbarn eller grupper. Dette kan til dømes vere på grunn av økonomi, behov for særskild tilrettelegging eller språkleg og kulturell bakgrunn. SFO skal vurdere korleis det heilskaplege tilbodet kan tilpassast for å vere mest mogleg inkluderande.</p><p data-uid="0" class="morTag_a avsnitt">SFO skal aktivt bidra til å danne fellesskap der alle barn kan delta og få ei oppleving av å høyre til. SFO skal bidra til at barna opplever likeverd, sosial tilhøyrsle og sosialt fellesskap med andre barn og personalet. Dette føreset respekt for ulikskap og anerkjenning av mangfald, og kan også bidra til å jamne ut sosiale skilnadar.</p><p data-uid="0" class="morTag_a avsnitt">SFO skal fremje demokrati. Barna har rett til medverknad tilpassa alder og føresetnader. Dette gjeld også for innhaldet i SFO og i arbeidet for eit trygt og godt fysisk og psykososialt miljø. SFO skal også legge til rette for god dialog og samarbeid med dei føresette.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTII/forskrift/2026-10-21-2194/§3" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§4"></a><a name="PARAGRAF_4"></a><div data-id="PARAGRAF_4" class="morTag_p paragraf" id="PARAGRAF_4"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 4.</span><span class=" paragrafTittel "><em class=" ">Eigarforhold og leiing</em></span></span></h3><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTII/forskrift/2026-10-21-2194/§4" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§4-1"></a><a name="PARAGRAF_4-1"></a><div data-id="PARAGRAF_4-1" class="morTag_p paragraf" id="PARAGRAF_4-1"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 4-1.</span><span class=" paragrafTittel "><em class=" ">Eigarforhold</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Sykkylven kommune ved kommunestyret er eigar av SFO ved kommunale skular. Etter delegeringsreglementet i kommunen er SFO lagt under Levekårsutvalet. Administrativt ligg SFO under kommunedirektøren, delegert til kommunalsjef oppvekst.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTII/forskrift/2026-10-21-2194/§4-1" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§4-2"></a><a name="PARAGRAF_4-2"></a><div data-id="PARAGRAF_4-2" class="morTag_p paragraf" id="PARAGRAF_4-2"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 4-2.</span><span class=" paragrafTittel "><em class=" ">Leiing</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Rektor/einingsleiar har det overordna økonomiske, administrative og pedagogiske ansvaret for ordninga ved den enkelte skule. I tillegg skal skulen ha ein SFO-leiar som har ansvar for den daglege drifta av SFO. SFO-leiar er ein del av skulen sitt leiarteam og rapporterer til rektor.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTII/forskrift/2026-10-21-2194/§4-2" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§4-3"></a><a name="PARAGRAF_4-3"></a><div data-id="PARAGRAF_4-3" class="morTag_p paragraf" id="PARAGRAF_4-3"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 4-3.</span><span class=" paragrafTittel "><em class=" ">FAU og foreldremøte</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Det skal veljast ein foreldrerepresentant til foreldra sitt arbeidsutval (FAU) blant foreldre/føresette som har barn i SFO. FAU fungerer som foreldreråd også for SFO. Foreldrekontakten skal sikre barna og føresette sine interesser i SFO og fungere som bindeledd mellom barna, føresette og leiinga ved skulen og SFO. Alle føresette som har barn i SFO skal kallast inn til minst eitt foreldremøte i løpet av skuleåret.</p><p data-uid="0" class="morTag_a avsnitt">Eit utvida FAU, som også inkluderer politisk representant, skal ha eitt møte i løpet av hausthalvåret og eitt møte i løpet av vårhalvåret. Utvida FAU fungerer som styre ved den enkelte skule. SFO-leiar har møte- og uttalerett i utvida FAU.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTII/forskrift/2026-10-21-2194/§4-3" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§5"></a><a name="PARAGRAF_5"></a><div data-id="PARAGRAF_5" class="morTag_p paragraf" id="PARAGRAF_5"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 5.</span><span class=" paragrafTittel "><em class=" ">Opptak av elevar</em></span></span></h3><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTII/forskrift/2026-10-21-2194/§5" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§5-1"></a><a name="PARAGRAF_5-1"></a><div data-id="PARAGRAF_5-1" class="morTag_p paragraf" id="PARAGRAF_5-1"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 5-1.</span><span class=" paragrafTittel "><em class=" ">Opptaksmynde</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Rektor ved den enkelte skule er opptaksmynde. Vedtak blir fatta i samarbeid med SFO-leiar.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTII/forskrift/2026-10-21-2194/§5-1" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§5-2"></a><a name="PARAGRAF_5-2"></a><div data-id="PARAGRAF_5-2" class="morTag_p paragraf" id="PARAGRAF_5-2"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 5-2.</span><span class=" paragrafTittel "><em class=" ">Opptakskriterium</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Eleven skal som hovudregel gå på SFO ved den skulen eleven går på. Kommunen skal dimensjonere tilbodet slik at elevar som søkjer innan den fastsette søknadsfristen, kan få retten oppfylt frå starten av det aktuelle SFO-året.</p><p data-uid="0" class="morTag_a avsnitt">Elevar på 1.–3. trinn har rett til SFO-plass i eit omfang som gjer det mogleg å nytte retten til 12 timar gratis SFO per veke. For SFO-tid utover dei lovfesta 12 timane på 1.–3. trinn, og for elevar på 4. trinn, skal alle som søkjer så langt det er råd få tildelt plass. Dersom det er fleire søkjarar enn SFO har kapasitet til, blir elevar med særlege behov prioriterte framfor andre søkjarar.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTII/forskrift/2026-10-21-2194/§5-2" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§5-3"></a><a name="PARAGRAF_5-3"></a><div data-id="PARAGRAF_5-3" class="morTag_p paragraf" id="PARAGRAF_5-3"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 5-3.</span><span class=" paragrafTittel "><em class=" ">Hovudopptak</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Hovudopptaket skjer om våren med søknadsfrist 1. mars og gjeld for oppstart ved starten av SFO-året. Elevar på 1.–3. trinn som søkjer innan fristen, har rett til 12 timar gratis SFO frå starten av det aktuelle SFO-året. For elevar på 1.–3. trinn som søkjer etter søknadsfristen, gjeld retten frå det tidspunktet eleven får plass.</p><p data-uid="0" class="morTag_a avsnitt">Om det er ledige plassar, kan elevar bli tekne inn også i løpet av SFO-året. Elevane vert tildelte plass til dei går ut 4. trinn eller til skriftleg oppseiing vert levert frå føresette. Føresette treng ikkje søkje om fornya SFO-plass ved nytt SFO-år frå og med 2. trinn, med mindre dei ønskjer å endre type SFO-opphald.</p><p data-uid="0" class="morTag_a avsnitt">Søknad om plass i SFO skal sendast elektronisk gjennom kommunen sitt til ei kvar tid gjeldande søknadssystem. Føresette skal stadfeste at dei er kjende med innhaldet i lokal SFO-forskrift før søknaden kan sendast.</p><p data-uid="0" class="morTag_a avsnitt">SFO-året startar 1. august og vert avslutta 31. juli påfølgjande år. Den faktiske oppstarten og avslutninga av opphaldstilbodet kan variere frå år til år, avhengig av plasseringa av kommunen sin fellesferie og SFO sine planleggingsdagar. Datoane går fram av den årlege SFO-ruta på kommunen sine nettsider. For retten til gratis SFO etter § 6-4 blir trinnskiftet rekna frå 1. august.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTII/forskrift/2026-10-21-2194/§5-3" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§5-4"></a><a name="PARAGRAF_5-4"></a><div data-id="PARAGRAF_5-4" class="morTag_p paragraf" id="PARAGRAF_5-4"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 5-4.</span><span class=" paragrafTittel "><em class=" ">Kjøp av enkeltdagar på SFO</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Barneskulane i Sykkylven kommune kan unntaksvis tildele elevar dagsopphald i SFO for å avhjelpe heilt spesielle situasjonar. Dette er meint som ei moglegheit for å avhjelpe eit kortvarig behov, for eksempel ved sjukdom, familiar med spesielle behov eller hendingar som ikkje kan planleggast, og skal ikkje vare meir enn nokre få dagar. Dagsprisen er oppgitt på kommunen sine nettsider.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTII/forskrift/2026-10-21-2194/§5-4" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§5-5"></a><a name="PARAGRAF_5-5"></a><div data-id="PARAGRAF_5-5" class="morTag_p paragraf" id="PARAGRAF_5-5"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 5-5.</span><span class=" paragrafTittel "><em class=" ">SFO-tilbod for elevar med særlege behov på 1.–7. trinn</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Kommunen skal ha SFO-tilbod for elevar med særlege behov på 1.–7. trinn. For elevar på 5.–7. trinn skal behovet vurderast konkret på grunnlag av opplysningane i saka. Kommunen kan be om den dokumentasjonen som er nødvendig for å vurdere om eleven har særlege behov for SFO. Opplysningar frå føresette, skulen, helse- og omsorgstenester og andre som kjenner eleven, kan inngå i vurderinga.</p><p data-uid="0" class="morTag_a avsnitt">Tilbodet til elevar med særlege behov på 5.–7. trinn er utan foreldrebetaling, jf. <a data-id="forskrift/2024-06-03-900/§2-3" class=" reference" href="/forskrift/2024-06-03-900/%C2%A72-3">opplæringsforskrifta § 2-3</a>. Kommunen kan krevje betaling for kost.</p><p data-uid="0" class="morTag_a avsnitt">Elevar med særlege behov har ikkje rett til individuelt tilrettelagd opplæring i SFO fordi SFO ikkje er ein del av grunnskuleopplæringa. PP-tenesta er ikkje sakkunnig instans for SFO. Kommunen kan likevel legge vekt på råd og vurderingar frå instansar som kjenner eleven og kan ha relevant informasjon om behov og funksjonsnivå.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTII/forskrift/2026-10-21-2194/§5-5" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§5-6"></a><a name="PARAGRAF_5-6"></a><div data-id="PARAGRAF_5-6" class="morTag_p paragraf" id="PARAGRAF_5-6"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 5-6.</span><span class=" paragrafTittel "><em class=" ">Klagerett</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Tildeling av plass og avslag på søknad om plass er enkeltvedtak med klagerett etter <a data-id="lov/1967-02-10" class=" reference" href="/lov/1967-02-10">forvaltningslova</a>. Formannskapet er klageinstans, dersom ikkje anna følgjer av kommunen sitt gjeldande delegeringsreglement.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTII/forskrift/2026-10-21-2194/§5-6" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§6"></a><a name="PARAGRAF_6"></a><div data-id="PARAGRAF_6" class="morTag_p paragraf" id="PARAGRAF_6"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 6.</span><span class=" paragrafTittel "><em class=" ">Opphaldstilbod og prisar</em></span></span></h3><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTII/forskrift/2026-10-21-2194/§6" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§6-1"></a><a name="PARAGRAF_6-1"></a><div data-id="PARAGRAF_6-1" class="morTag_p paragraf" id="PARAGRAF_6-1"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 6-1.</span><span class=" paragrafTittel "><em class=" ">Tilbod</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Sykkylven kommune tilbyr ulike SFO-tilbod med differensierte opphaldstider og prisar. Informasjon om tilboda skal til ei kvar tid vere tilgjengeleg på kommunen sine nettsider. Endringar av SFO-tilbod skal godkjennast av Levekårsutvalet. Alle tilbod skal organiserast slik at retten til 12 timar gratis SFO på 1.–3. trinn kan oppfyllast.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTII/forskrift/2026-10-21-2194/§6-1" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§6-2"></a><a name="PARAGRAF_6-2"></a><div data-id="PARAGRAF_6-2" class="morTag_p paragraf" id="PARAGRAF_6-2"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 6-2.</span><span class=" paragrafTittel "><em class=" ">Prisar</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">SFO er finansiert av foreldrebetaling og Sykkylven kommune. Satsen for foreldrebetalinga vert fastsett av kommunestyret årleg. Eventuelle endringar gjeld frå 1. januar og vert oppdaterte på nettsidene til kommunen.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTII/forskrift/2026-10-21-2194/§6-2" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§6-3"></a><a name="PARAGRAF_6-3"></a><div data-id="PARAGRAF_6-3" class="morTag_p paragraf" id="PARAGRAF_6-3"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 6-3.</span><span class=" paragrafTittel "><em class=" ">Foreldrebetaling</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Følgjande reglar gjeld for foreldrebetalinga:</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">•</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Foreldrebetaling skal krevjast inn med 11 betalingsterminar (månadar), frå 1. august til og med 30. juni. Juli er betalingsfri. Foreldrebetalinga vert kravd inn for heile månadar. For elevar som blir innmelde etter skulestart, vert det kravd foreldrebetaling frå og med den 1. i månaden eleven er meldt inn i den betalingspliktige delen av ordninga.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">•</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Det blir ikkje gitt fråtrekk for fråvær. Ved langvarig sjukdom kan familiar søkje om permisjon og betalingsfritak, jf. § 7.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">•</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Manglande foreldrebetaling kan gi grunnlag for oppseiing av den betalingspliktige delen av SFO-plassen etter skriftleg varsel. Dette kan ikkje føre til at ein elev på 1.–3. trinn mistar eller får avgrensa den lovfesta retten til 12 timar gratis SFO per veke.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">•</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Dersom ein familie har uteståande restansar for opphald i SFO eller barnehage, kan dette ikkje vere til hinder for at ein elev på 1.–3. trinn får oppfylt retten til 12 timar gratis SFO. For betalingspliktig SFO-tid utover den lovfesta retten kan kommunen følgje ordinære reglar for innkrevjing og oppseiing.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">•</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Betaling for kost (mat) kjem i tillegg til ordinær foreldrebetaling og kan også krevjast for dei 12 gratis timane.</td></tr></table><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTII/forskrift/2026-10-21-2194/§6-3" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§6-4"></a><a name="PARAGRAF_6-4"></a><div data-id="PARAGRAF_6-4" class="morTag_p paragraf" id="PARAGRAF_6-4"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 6-4.</span><span class=" paragrafTittel "><em class=" ">Tolv timar gratis SFO for elevar på 1.–3. trinn</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Elevar på 1.–3. trinn har rett til 12 klokketimar gratis SFO per veke. Dei 12 timane kan ikkje overførast til ei anna veke eller reknast som gjennomsnitt over fleire veker.</p><p data-uid="0" class="morTag_a avsnitt">I ordinære skuleveker med fem SFO-dagar er gratistida fordelt på alle fem dagane. Gratistida er 2 timar og 24 minutt kvar dag, rekna frå skuleslutt. Dette gir til saman 12 klokketimar per veke.</p><p data-uid="0" class="morTag_a avsnitt">I veker der det ikkje er ordinær undervisning på éin eller fleire av dagane SFO held ope, blir dei 12 gratis klokketimane fordelt annleis enn i ordinære skuleveker. SFO skal informere føresette om kva dagar og tidspunkt gratistimane gjeld.</p><p data-uid="0" class="morTag_a avsnitt">Gratistimane kan ikkje nyttast på andre tidspunkt innanfor opningstida. Opphald utanfor dei fastsette gratistidene inngår i den betalingspliktige delen av SFO-tilbodet.</p><p data-uid="0" class="morTag_a avsnitt">Kommunen kan krevje betaling for kost.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTII/forskrift/2026-10-21-2194/§6-4" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§6-5"></a><a name="PARAGRAF_6-5"></a><div data-id="PARAGRAF_6-5" class="morTag_p paragraf" id="PARAGRAF_6-5"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 6-5.</span><span class=" paragrafTittel "><em class=" ">Redusert foreldrebetaling på grunn av låg inntekt</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Kommunen skal etter søknad redusere foreldrebetalinga for SFO på 1.–4. trinn i samsvar med <a data-id="forskrift/2024-06-03-900/§2-4" class=" reference" href="/forskrift/2024-06-03-900/%C2%A72-4">opplæringsforskrifta §§ 2-4</a> og <a data-id="forskrift/2024-06-03-900/§2-5" class=" reference" href="/forskrift/2024-06-03-900/%C2%A72-5">2-5</a>.</p><p data-uid="0" class="morTag_a avsnitt">Foreldrebetalinga per elev skal ikkje overstige seks prosent av inntektene til hushaldet når vilkåra i forskrifta er oppfylte.</p><p data-uid="0" class="morTag_a avsnitt">Når ein søknad om redusert foreldrebetaling er innvilga for ein elev på 1.–3. trinn, skal kommunen deretter trekkje frå verdien av dei 12 gratistimane i foreldrebetalinga.</p><p data-uid="0" class="morTag_a avsnitt">Kommunen kan krevje betaling for kost.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTII/forskrift/2026-10-21-2194/§6-5" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§6-6"></a><a name="PARAGRAF_6-6"></a><div data-id="PARAGRAF_6-6" class="morTag_p paragraf" id="PARAGRAF_6-6"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 6-6.</span><span class=" paragrafTittel "><em class=" ">Gratis SFO for elevar med særlege behov på 5.–7. trinn</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Elevar med særlege behov på 5.–7. trinn som får SFO-tilbod etter <a data-id="forskrift/2024-06-03-900/§5-5" class=" reference" href="/forskrift/2024-06-03-900/%C2%A75-5">§ 5-5</a>, skal ha tilbodet gratis i samsvar med <a data-id="forskrift/2024-06-03-900/§2-3" class=" reference" href="/forskrift/2024-06-03-900/%C2%A72-3">opplæringsforskrifta § 2-3</a>. Kommunen kan krevje betaling for kost.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTII/forskrift/2026-10-21-2194/§6-6" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§6-7"></a><a name="PARAGRAF_6-7"></a><div data-id="PARAGRAF_6-7" class="morTag_p paragraf" id="PARAGRAF_6-7"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 6-7.</span><span class=" paragrafTittel "><em class=" ">Søskenmoderasjon</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Dersom fleire barn i same familie har SFO-plass, gir Sykkylven kommune søskenmoderasjon på 25 prosent for barn nummer to og 40 prosent frå og med barn nummer tre.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTII/forskrift/2026-10-21-2194/§6-7" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§7"></a><a name="PARAGRAF_7"></a><div data-id="PARAGRAF_7" class="morTag_p paragraf" id="PARAGRAF_7"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 7.</span><span class=" paragrafTittel "><em class=" ">Endring av tildelt tilbod</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Endring av tildelt tilbod i løpet av SFO-året skal avgjerast av SFO/skulen etter skriftleg varsel/søknad frå føresette i kommunen sitt elektroniske system.</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">•</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Auke av opphaldstid kan gjerast straks dersom det er plass i SFO.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">•</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Reduksjon av betalingspliktig opphaldstid har oppseiingsfrist på to månadar, gjeldande frå den 1. i etterfølgjande månad. Ein må betale for den betalingspliktige plassen i oppseiingstida sjølv om ein ikkje nyttar heile plassen.</td></tr></table><p data-uid="0" class="morTag_a avsnitt">Elevar på 1.–3. trinn kan redusere den betalingspliktige delen av plassen og framleis behalde retten til 12 timar gratis SFO etter § 6-4. Endringsreglane kan ikkje avgrense denne lovfesta retten.</p><p data-uid="0" class="morTag_a avsnitt">Barn i SFO som på grunn av alvorleg og langvarig sjukdom må ha permisjon eller gå ut av den betalingspliktige delen av ordninga, kan etter søknad få avkorta opphaldsbetaling eller oppseiingstid. Kommunen kan krevje nødvendig dokumentasjon.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTII/forskrift/2026-10-21-2194/§7" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§8"></a><a name="PARAGRAF_8"></a><div data-id="PARAGRAF_8" class="morTag_p paragraf" id="PARAGRAF_8"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 8.</span><span class=" paragrafTittel "><em class=" ">Oppseiing av plass</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">SFO-plassen skal seiast opp skriftleg. Oppseiingstida er to månadar og gjeld frå den 1. i etterfølgjande månad. Ein må betale for den betalingspliktige plassen i oppseiingstida sjølv om ein ikkje nyttar den. Dersom den betalingspliktige plassen vert sagt opp etter 31. mars, må ein betale ut skuleåret til og med juni.</p><p data-uid="0" class="morTag_a avsnitt">For elevar på 1.–3. trinn kan oppseiing av den betalingspliktige delen av plassen ikkje tolkast som at eleven seier frå seg den lovfesta retten til 12 timar gratis SFO, med mindre føresette uttrykkeleg melder eleven heilt ut av SFO.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTII/forskrift/2026-10-21-2194/§8" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§9"></a><a name="PARAGRAF_9"></a><div data-id="PARAGRAF_9" class="morTag_p paragraf" id="PARAGRAF_9"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 9.</span><span class=" paragrafTittel "><em class=" ">Opningstider</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">SFO har følgjande opningstider:</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">•</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Frå klokka 07.15 til skulestart.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">•</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Frå skuleslutt til klokka 16.15.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">•</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Langdagar i skuleferiar/skulestengde dagar: klokka 07.15–16.15.</td></tr></table><p data-uid="0" class="morTag_a avsnitt">SFO held stengt laurdagar, søndagar og heilagdagar, fem planleggingsdagar, julaftan, i romjula, i påskeveka og fire veker i fellesferien (sommarferie). Den årlege SFO-ruta viser nøyaktige opnings- og stengedagar.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTII/forskrift/2026-10-21-2194/§9" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§10"></a><a name="PARAGRAF_10"></a><div data-id="PARAGRAF_10" class="morTag_p paragraf" id="PARAGRAF_10"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 10.</span><span class=" paragrafTittel "><em class=" ">Langdagar i skuleferiar</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Langdagar er dagar der det ikkje er undervisning. SFO held desse dagane ope klokka 07.15–16.15. Oversikt over langdagane går fram av den årlege SFO-ruta. Det er bindande påmelding til langdagar.</p><p data-uid="0" class="morTag_a avsnitt">I skuleferiar kan to eller fleire skulefritidsordningar samarbeide om å tilby heildagstilbod. Samarbeid mellom dei kommunale SFO-ordningane kan vere aktuelt for å kunne gi eit tilbod når det er få elevar påmeldt på éin skule. Det må vere minst sju påmelde barn på den enkelte skule for at SFO skal halde ope på langdagar.</p><p data-uid="0" class="morTag_a avsnitt">Når kommunen tilbyr SFO i ei skuleferieveke, skal elevar på 1.–3. trinn få 12 timar gratis SFO etter tidsrammene i § 6-4.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTII/forskrift/2026-10-21-2194/§10" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§11"></a><a name="PARAGRAF_11"></a><div data-id="PARAGRAF_11" class="morTag_p paragraf" id="PARAGRAF_11"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 11.</span><span class=" paragrafTittel "><em class=" ">Måltid</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Alle SFO-avdelingane skal ha fruktservering. Elles er det opp til den enkelte avdelinga om tilbodet skal baserast på servering av måltid eller matpakke. Dersom SFO-avdelinga vel å ta betaling for matservering, skal prisen ikkje overstige sjølvkost.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTII/forskrift/2026-10-21-2194/§11" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§12"></a><a name="PARAGRAF_12"></a><div data-id="PARAGRAF_12" class="morTag_p paragraf" id="PARAGRAF_12"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 12.</span><span class=" paragrafTittel "><em class=" ">Bemanning</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Bemanninga vert tilpassa behov på dei ulike SFO-ordningane av rektor/einingsleiar i samarbeid med SFO-leiar. Bemanninga skal stå i forhold til talet på barn som er til stades, barna sin alder og føresetnader, aktivitetane som blir gjennomførte og behovet for tilrettelegging for enkelte barn eller grupper av barn.</p><p data-uid="0" class="morTag_a avsnitt">Det er ikkje fastsett nasjonal bemanningsnorm eller nasjonalt kompetansekrav for personale i SFO. Bemanninga skal likevel vere forsvarleg og tilstrekkeleg til at SFO kan oppfylle krava i <a data-id="lov/2023-06-09-30" class=" reference" href="/lov/2023-06-09-30">opplæringslova</a>, rammeplanen og regelverket om helse, miljø og tryggleik. Barn med særlege behov for ekstra tilsyn og omsorg kan utløyse tilleggsressursar i SFO.</p><p data-uid="0" class="morTag_a avsnitt">Skulefritidsordninga er ansvarleg for barna sin tryggleik. Tilsynet må i praksis vere forsvarleg ut frå risikoen for at skade eller ulykke kan skje, jf. forskrift om helse og miljø i barnehagar, skular og skulefritidsordningar.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTII/forskrift/2026-10-21-2194/§12" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§13"></a><a name="PARAGRAF_13"></a><div data-id="PARAGRAF_13" class="morTag_p paragraf" id="PARAGRAF_13"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 13.</span><span class=" paragrafTittel "><em class=" ">Leike- og opphaldsareal</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">SFO har base ved kvar barneskule og har tilgang til nødvendige tilleggsareal på skulen. SFO kan nytte skulen sitt areal både ute og inne. Arealet inne og ute skal vere tilpassa den aktiviteten som vert driven i den enkelte SFO-avdelinga.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTII/forskrift/2026-10-21-2194/§13" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§14"></a><a name="PARAGRAF_14"></a><div data-id="PARAGRAF_14" class="morTag_p paragraf" id="PARAGRAF_14"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 14.</span><span class=" paragrafTittel "><em class=" ">Skyss til og frå SFO</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Elevar som har plass i SFO og som på grunn av nedsett funksjonsevne, mellombels skade eller sjukdom har behov for skyss, har rett til gratis skyss til og frå SFO etter <a data-id="lov/2023-06-09-30/§4-1" class=" reference" href="/lov/2023-06-09-30/%C2%A74-1">opplæringslova § 4-1</a>. Retten gjeld uavhengig av avstanden mellom heimen og SFO-avdelinga og gjeld ikkje i skuleferiane.</p><p data-uid="0" class="morTag_a avsnitt">Søknad om tilrettelagd skyss skal sendast til kommunen. Kommunen kan be om den dokumentasjonen som er nødvendig for å vurdere om vilkåra for skyss er oppfylte.</p><p data-uid="0" class="morTag_a avsnitt">Elevar som har rett til ordinær skuleskyss på grunn av avstand eller særleg farleg eller vanskeleg skuleveg, har ikkje av den grunn rett til skyss til og frå SFO.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTII/forskrift/2026-10-21-2194/§14" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§15"></a><a name="PARAGRAF_15"></a><div data-id="PARAGRAF_15" class="morTag_p paragraf" id="PARAGRAF_15"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 15.</span><span class=" paragrafTittel "><em class=" ">Reglar for orden, åtferd og trygt miljø i SFO</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt"><a data-id="forskrift/2024-05-28-1224" class=" reference" href="/forskrift/2024-05-28-1224">Forskrift om skulereglar for grunnskulen i Sykkylven kommune</a> gjeld ikkje for SFO. Følgjande reglar gjeld i SFO:</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">•</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Barna skal vise omsyn og respekt for andre og bidra til eit trygt og inkluderande miljø.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">•</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Barna skal følgje rimelege beskjedar frå dei tilsette når dette er nødvendig av omsyn til tryggleik, aktivitetar og forsvarleg drift.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">•</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Vald, truslar, mobbing, diskriminering, trakassering og andre krenkingar er ikkje tillatne.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">•</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Barn skal ikkje ta med eller bruke rusmiddel eller farlege gjenstandar.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">•</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Barna skal ta vare på utstyr, inventar og lokale.</td></tr></table><p data-uid="0" class="morTag_a avsnitt">Ved brot på reglane skal SFO som hovudregel møte barnet med samtale, rettleiing og samarbeid med føresette. Tiltak skal vere saklege, førehaldsmessige og tilpassa barnet. Barnet skal få høve til å uttale seg, og barnet sitt beste skal vere eit grunnleggande omsyn.</p><p data-uid="0" class="morTag_a avsnitt">Oppseiing eller utestenging frå dei 12 lovfesta gratistimane på 1.–3. trinn kan ikkje brukast som reaksjon på åtferd. <a data-id="lov/2023-06-09-30/kap12" class=" reference" href="/lov/2023-06-09-30/kap12">Opplæringslova kapittel 12</a> om eit trygt og godt skulemiljø gjeld for SFO.</p><p data-uid="0" class="morTag_a avsnitt">Tilsette i SFO kan berre gripe inn fysisk mot elevar når vilkåra i <a data-id="lov/2023-06-09-30/kap13" class=" reference" href="/lov/2023-06-09-30/kap13">opplæringslova kapittel 13</a> er oppfylte. SFO skal arbeide kontinuerleg og systematisk for å førebyggje situasjonar der fysiske inngrep blir nødvendig, og reglane om meldeplikt og dokumentasjon skal følgjast.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTII/forskrift/2026-10-21-2194/§15" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§16"></a><a name="PARAGRAF_16"></a><div data-id="PARAGRAF_16" class="morTag_p paragraf" id="PARAGRAF_16"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 16.</span><span class=" paragrafTittel "><em class=" ">Gebyr ved for sein henting</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Føresette har ansvar for at barnet blir henta innan den fastsette opphaldstida og seinast ved SFO si stengetid.</p><p data-uid="0" class="morTag_a avsnitt">Ved henting etter SFO si stengetid kan kommunen krevje gebyr for å dekkje ekstra løns- og driftskostnader. Gebyret gjeld også ved for sein henting frå eit tilbod med 12 timar gratis SFO.</p><p data-uid="0" class="morTag_a avsnitt">Storleiken på gebyret blir fastsett av kommunestyret i samband med det årlege betalingsregulativet.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTII/forskrift/2026-10-21-2194/§16" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§17"></a><a name="PARAGRAF_17"></a><div data-id="PARAGRAF_17" class="morTag_p paragraf" id="PARAGRAF_17"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 17.</span><span class=" paragrafTittel "><em class=" ">Legemiddelhandtering</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">SFO skal følgje dei same rutinane for legemiddelhandtering og medisinering som gjeld for barn i barnehagen og skulen. Rutinane er tilgjengelege på kommunen sine nettsider.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTII/forskrift/2026-10-21-2194/§17" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§18"></a><a name="PARAGRAF_18"></a><div data-id="PARAGRAF_18" class="morTag_p paragraf" id="PARAGRAF_18"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 18.</span><span class=" paragrafTittel "><em class=" ">Politiattest</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Personar som skal tilsetjast fast eller mellombels i SFO, skal legge fram politiattest i samsvar med <a data-id="lov/2023-06-09-30/§17-11" class=" reference" href="/lov/2023-06-09-30/%C2%A717-11">opplæringslova § 17-11</a> og tilhøyrande forskriftsreglar. Reglane om politiattest for personar i praksis og andre som utfører oppgåver i SFO skal følgjast.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTII/forskrift/2026-10-21-2194/§18" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§19"></a><a name="PARAGRAF_19"></a><div data-id="PARAGRAF_19" class="morTag_p paragraf" id="PARAGRAF_19"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 19.</span><span class=" paragrafTittel "><em class=" ">Teieplikt og opplysningsplikt</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Tilsette og andre som utfører arbeid eller teneste i SFO har teieplikt etter gjeldande reglar i <a data-id="lov/1967-02-10" class=" reference" href="/lov/1967-02-10">forvaltningslova</a> og anna relevant lovverk. Tilsette har opplysningsplikt til barnevernet og andre offentlege instansar når vilkåra i lovverket er oppfylte.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTII/forskrift/2026-10-21-2194/§19" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§20"></a><a name="PARAGRAF_20"></a><div data-id="PARAGRAF_20" class="morTag_p paragraf" id="PARAGRAF_20"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 20.</span><span class=" paragrafTittel "><em class=" ">Ulykkesforsikring</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">I Sykkylven kommune er barna i SFO forsikra gjennom same forsikringsordning som gjeld for skuleelevar. Dette gjeld dersom det oppstår skade under opphald i SFO eller deltaking i aktivitetar arrangert av SFO.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTII/forskrift/2026-10-21-2194/§20" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§21"></a><a name="PARAGRAF_21"></a><div data-id="PARAGRAF_21" class="morTag_p paragraf" id="PARAGRAF_21"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 21.</span><span class=" paragrafTittel "><em class=" ">Endring av lokal SFO-forskrift</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Endring av denne forskrifta skal vedtakast av Levekårsutvalet, i samsvar med gjeldande delegeringsreglement.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTII/forskrift/2026-10-21-2194/§21" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§22"></a><a name="PARAGRAF_22"></a><div data-id="PARAGRAF_22" class="morTag_p paragraf" id="PARAGRAF_22"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 22.</span><span class=" paragrafTittel "><em class=" ">Iverksetjing</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Forskrifta trer i kraft 1. januar 2027. Frå same tidspunkt blir <a data-id="forskrift/2024-11-13-2776" class=" reference" href="/forskrift/2024-11-13-2776">forskrift 13. november 2024 nr. 2776 om SFO, skulefritidsordninga, Sykkylven kommune, Møre og Romsdal</a>, oppheva.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTII/forskrift/2026-10-21-2194/§22" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div></div></div></div></div>
+		</div>
+	</div>
+	<ul class="pager">
+
+		<li class="previous">
+        
+		</li>
+				<li class="complete">
+
+				</li>
+		<li class="next ">
+
+		</li>
+	</ul>
+
+
+	</div> <!-- / Wrapper-->
+
+	<div class="modal fade" id="deleModal" tabindex="-1" role="dialog" aria-labelledby="del" aria-hidden="true">
+		<div class="modal-dialog">
+			<div class="modal-content">
+				<div class="modal-header">
+					<button type="button" class="close" data-dismiss="modal" aria-hidden="true">&times;</button>
+					<p id="del" class="modal-title">Del dokument</p>
+				</div>
+						<div class="modal-body">
+							<input id="urlTextInput" aria-label="Lenken som fører til denne siden" class="form-control dele-url" value="https://lovdata.no/LTII/forskrift/2026-10-21-2194" autoselect/>
+							<a class="btn btn-primary btn-block URL" tabindex="0" role="button">Kopier URL</a>
+							<a class="btn btn-primary btn-block twitter" href="" target="_blank" role="button">Del på X</a>
+							<a class="btn btn-primary btn-block facebook" href="" target="_blank" role="button">Del på Facebook</a>
+							<a class="btn btn-primary btn-block linkedin" href="" target="_blank" role="button">Del på LinkedIn</a>
+							<a class="btn btn-primary btn-block email" href="" role="button">Del på e-post</a>
+						</div>
+			</div>
+			<!-- /.modal-content -->
+		</div>
+		<!-- /.modal-dialog -->
+	</div><!-- /.modal -->
+
+</main>
+
+	<script type="text/javascript">
+		$('.btn.btn-primary.btn-block.URL').click(function () {
+			$(".btn.btn-primary.btn-block.URL").select();
+			// Copy text to clipboard
+			document.execCommand('copy');
+		});
+		$(document).ready(function () {
+			var isSafari = /Safari/.test(navigator.userAgent) && /Apple Computer/.test(navigator.vendor);
+			if (navigator.userAgent.match(/(iPhone|iPod|iPad)/i) || isSafari) { // iOS + Safari does not like to have this decoded
+			} else if (location.hash != '' && decodeURIComponent(location.hash) != location.hash) {
+				location.hash = decodeURIComponent(location.hash);
+			} else if (window.location.hash == '') {
+			}
+		});
+	</script>
+
+
+
+<aside role="region" aria-labelledby="faq" class="help closed hidden-xs">
+	<h1 class="sr-only" id="faq">Brukerveiledning</h1>
+	<div class="open-help">
+		<button aria-label="Åpne informasjon om brukerveiledning" aria-expanded="false">
+			<span aria-hidden="true" class="toggle-open ss-icon ss-symbolicons-block">&#x2753;</span>
+			<span aria-hidden="true" class="toggle-close ss-icon ss-symbolicons-block">&#x2421;</span>
+		</button>
+		<noscript>
+			<a aria-label="Gå til hjelpeside" class="open-help-noscript" href="/info/faq"></a>
+		</noscript>
+	</div>
+	<div class="help-container hiddenSidePanel" aria-hidden="true">
+		<h2>Trenger du brukerveiledning?</h2>
+		<p><a class="infolink" href="/info/faq">Få svar på ofte stilte spørsmål her (FAQ)</a></p>
+		<p>Lovdata kan dessverre ikke svare på spørsmål angående juridiske problemer. Lovdata kan heller ikke bidra med å tolke regelverket eller finne frem til rettsregler som passer i et bestemt tilfelle. Kontakt den offentlige etaten spørsmålet gjelder, eventuelt advokat eller rettshjelper hvis du har behov for slik bistand.</p>
+
+		<h2>Fant du ikke det du lette etter?</h2>
+		<p>Send en e-post til <a class="infolink" href="mailto:support@lovdata.no">support@lovdata.no</a></p>
+	</div>
+</aside>
+<footer class="footer">
+	<a href="/info/personvern#cookies" class="cookieInfo" aria-hidden="true"><i class="ss-icon ss-symbolicons-line">&#x1F36A;</i><span class="cookie-label">Om informasjonskapsler</span></a>
+	<ul class="footer-nav">
+		<li><a lang="en" href="/info/information_in_english">Information in English</a></li>
+		<li class="ld-hidden-xs"><p tabindex="0" class="popover-parent" data-placement="top" data-toggle="popover" data-trigger="focus hover" title="" data-content="Hold inne Ctrl-tasten (Cmd-tasten på Mac). Trykk samtidig på + for å forstørre eller - for å forminske.">Juster tekststørrelse<span class="sr-only">Hold inne Ctrl-tasten (Cmd-tasten på Mac). Trykk samtidig på + for å forstørre eller - for å forminske.</span></p></li>
+		<li class="visible-xs"><a href="/info/faq">Hjelp</a></li>
+		<li><a href="/info/kontakt">Kontakt</a></li>
+		<li><a href="/info/brukeravtale">Brukeravtale</a></li>
+	</ul>
+</footer>
+
+	</body>
+</html>
+

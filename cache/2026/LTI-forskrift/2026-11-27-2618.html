@@ -1,0 +1,472 @@
+
+<!DOCTYPE html
+>
+<html lang="no" class="no-js">
+
+<head>
+	
+	<!-- Le styles --><link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Caveat">
+	<!-- Modaal -->
+	<link rel="stylesheet" href="/resources/css/modaal.min.css"><!--[if lt IE 9]><![endif]--><!-- Le scripts --><script>
+			var dev = false;
+		</script>
+		<!-- Plausible -->
+		<script defer data-domain="lovdata.no" src="https://plausible.io/js/plausible.js"></script>
+		<!-- End Plausible --><!-- Modaal --><link rel="icon" href="/resources/img/logo/new/lovdata-logosymbol-stortingsrod.svg" type="image/svg+xml" sizes="16x16 32x32 48x48 64x64">
+	<link rel="apple-touch-icon-precomposed" href="/resources/img/logo/new/lovdata-logosymbol-stortingsrod.svg" type="image/svg+xml" sizes="152x152">
+	<link rel="apple-touch-icon" href="/resources/img/logo/new/lovdata-logosymbol-stortingsrod.svg" type="image/svg+xml" sizes="152x152">
+
+	<meta charset="utf-8">
+	<title>Forskrift om avlsfremmende tiltak på honningbier (biavlsforskriften) - Lovdata</title>
+	<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5">
+	<meta name="google-site-verification" content="ENJVlOsNC5zBiaC_PChgiRbBrUBjN6P-Owo6nwS9--Q"/>
+	<meta name="application-name" content="Lovdata"/>
+	<meta property="fb:admins" content="711945576, 714678011"/>
+		<meta name="robots" content="noodp">
+		<meta name="description" content="Biavlsforskriften">
+		<meta name="twitter:card" content="summary"/>
+		<meta name="twitter:description" content="Biavlsforskriften">
+		<meta name="twitter:site" content="@lovdata"/>
+		<meta name="twitter:title" content="Forskrift om avlsfremmende tiltak på honningbier (biavlsforskriften)"/>
+</head>
+
+	<body class="template-document">
+
+	<div aria-hidden="true" class="print-logo">
+		<img src="/resources/img/logo/new/lovdata-logo-primaer.svg" alt="Lovdata-logo"/>
+	</div>
+
+	<div id="skiplinks">
+		<a href="#main-content">Til hovedinnhold</a>
+	</div>
+
+<header>
+	<div class="ld-navbar" id="ld-navbar">
+
+		<a class="logo" href="/" aria-label="Til forsiden"></a>
+
+				<button class="open-search" aria-label="Åpne søk">
+			<i class="ss-icon ss-symbolicons-block" aria-hidden="true">&#x1F50D;</i>
+		</button>
+
+		<div class="middleContainer">
+			<a tabindex="0" role="button" aria-label="Åpne/lukk meny" class="menu_toggler" aria-expanded="false">
+				<span></span>
+			</a>
+
+			<form class="mainSearch" role="search" id="sok" action="/sok" METHOD="get">
+
+
+				<script>
+					document.addEventListener("DOMContentLoaded", function () {
+						const searchInput = document.getElementById("globSearch");
+						const form = document.querySelector("form");
+
+						form.addEventListener("submit", function () {
+							searchInput.classList.add("loading");
+						});
+
+						searchInput.addEventListener('keydown', event => { //Turn textarea into input.
+							if (event.code === 'Enter') {
+								event.preventDefault();
+								form.submit();
+								searchInput.classList.add("loading");
+							}
+						});
+					});
+
+					var searchInDocumentPlaceholder = '';
+					var searchInDocument = '';
+
+					// JavaScript function to monitor input and apply changes
+					document.addEventListener("DOMContentLoaded", function () {
+						const searchInput = document.getElementById("globSearch");
+						const form = document.getElementById("sok");
+						const wordCounter = document.getElementById("word-counter");
+						const freeSearchHelpText = document.getElementById("freesearch-help-text");
+						const bottomInfo = document.getElementById("search-bottom-info");
+
+						searchInput.placeholder = 'Søk med opp til fem søkeord eller skriv lengre for å gjøre et frisøk'
+
+						// Handle changes to the form class and action
+						searchInput.addEventListener("input", function () {
+							var startsWithQuote = (searchInput.value.startsWith("\"") || searchInput.value.startsWith("\'") || searchInput.value.startsWith("«"));
+							var blankSpaceCount = (searchInput.value.match(/ ./g) || []).length;
+							if (blankSpaceCount !== 0) {
+								blankSpaceCount += 1;
+							}
+
+							if (blankSpaceCount > 5 && !startsWithQuote) {
+								wordCounter.style.visibility = "visible"
+								searchInput.classList.add("expanded");
+
+								// Change the form action to "/frisok"
+								form.setAttribute("action", "/frisok");
+								form.setAttribute("method", "POST");
+								wordCounter.innerHTML = searchInput.value.length + "/500";
+								freeSearchHelpText.innerHTML = 'Nå gjør du et frisøk. Du kan stille et spørsmål, forklare en situasjon eller beskrive hva du leter etter.'
+								searchInput.classList.add("frisok-icon")
+							} else {
+								if (blankSpaceCount === 0) {
+									bottomInfo.style.display = "none"
+								} else {
+									bottomInfo.style.display = "flex"
+									wordCounter.innerHTML = blankSpaceCount + "/5";
+									freeSearchHelpText.innerHTML = 'Bruk mer enn fem søkeord for å gjøre et frisøk.'
+								}
+
+								searchInput.classList.remove("expanded");
+								searchInput.classList.remove("frisok-icon")
+
+								form.setAttribute("action", "/sok"); // Set the form action back to "/sok"
+								form.setAttribute("method", "GET");
+							}
+						});
+
+						const updateHeightOfSearchBox = () => {
+							var expandedSearchField = 0
+							searchInput.style.height = 'auto';
+							const newHeightOfInput = expandedSearchField + searchInput.scrollHeight;
+							searchInput.style.height = newHeightOfInput + 'px';
+						};
+						searchInput.addEventListener('input', updateHeightOfSearchBox);
+					});
+				</script>
+
+				<div class="search">
+					<label class="sr-only" for="globSearch">Søketekst</label>
+					<span class="search-box-container">
+						<div class="search-box-container-absolute">
+							<textarea class="search-input" type="text" id="globSearch" name="q"
+							
+							placeholder="Søk med opp til fem søkeord eller skriv lengre for å gjøre et frisøk"></textarea>
+							<div class="search-bottom-info" id="search-bottom-info">
+								<div class="freesearch-help-text" id="freesearch-help-text"></div>
+								<div class="word-counter" id="word-counter" title="Dersom du bruker mer enn fem søkeord vil du utføre et frisøk"></div>
+							</div>
+						</div>
+					</span>
+					<input type="submit" class="submit" value="Søk">
+					<div class="close-mobile-search">Avbryt</div>
+				</div>
+			</form>
+		</div>
+		<a class="pro-login" href="/pro&#x2f;LTI&#x2f;forskrift&#x2f;2026-11-27-2618" title="Logg inn"><span>Logg inn</span><i class="ss-icon ss-symbolicons-block">&#x1F512;</i></a>
+	</div>
+</header>
+	<nav aria-labelledby="menuHeader">
+		<h1 class="sr-only" id="menuHeader">Hovedmeny</h1>
+		<!-- Menu content -->
+		<div class="leftPanel">
+		<div class="left-menu" aria-hidden="true">
+			<div class="menu-item-container hidden">
+				<ul class="top-level-menu">
+					<li class="resIcon top-level">
+						<div class="gmi-container leftIcon">
+							<button class="gliding-menu-item menuTgl" aria-expanded="false">Rettskilder</button>
+						</div>
+						<ul class="second-level-menu hiddenSubMenu" aria-hidden="true">
+							<li class="lovIcon second-level-icon resources">
+								<div class="gmi-container leftIcon">
+									<a class="gliding-menu-item" href="/register/lover">Lover</a>
+								</div>
+							</li>
+							<li class="sntForIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/forskrifter">Sentrale forskrifter mv.</a></div>
+							</li>
+							<li class="lokForIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/lokaleForskrifter">Lokale forskrifter</a></div>
+							</li>
+							<li class="ltIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/lovtidend">Norsk Lovtidend</a></div>
+							</li>
+							<li class="storVedIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/stortingsvedtak">Stortingsvedtak</a></div>
+							</li>
+							<li class="eosIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/eosAvtalen">EØS-avtalen</a></div>
+							</li>
+							<li class="traIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/traktater">Norges traktater</a></div>
+							</li>
+							<li class="decIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/avgjørelser">Rettsavgjørelser</a></div>
+							</li>
+							<li class="trrIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/trygderetten">Trygderettssaker</a></div>
+							</li>
+							<li class="tarIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/tariffavtaler">Tariffavtaler</a></div>
+							</li>
+							<li class="forarbeidIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/husleietvistutvalget">Husleietvistutvalget</a></div>
+							</li>
+							<li class="forarbeidIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/personvernnemnda">Personvernnemnda</a></div>
+							</li>
+							<li class="sphIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/sph">Statens Personalhåndbok</a></div>
+							</li>
+							<li class="lovIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/loverEngelsk">Translated acts</a></div>
+							</li>
+							<li class="sntForIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/forskrifterEngelsk">Translated regulations</a></div>
+							</li>
+							<li class="decIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/avgjørelserEngelsk">Translated decisions</a></div>
+							</li>
+						</ul>
+					</li>
+					<li class="servIcon top-level">
+						<div class="gmi-container leftIcon">
+							<button class="gliding-menu-item menuTgl">Tjenester</button>
+						</div>
+						<ul class="second-level-menu hiddenSubMenu" aria-hidden="true">
+							<li class="proIcon second-level-icon">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="https://pro.lovdata.no">Lovdata Pro</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="https://www.europalov.no">Europalov.no</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/api">API</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/rss">RSS-feed</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/eli">ELI (beta)</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/publikasjoner">E-publikasjoner</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/tjenester/tidsskrift">Tidsskrifter</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="https://hjelp.lovdata.no/article/170-sokeoppdrag-og-utskrifter">Søkeoppdrag</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="http://hjelp.lovdata.no/article/97-kursinformasjon">Kurs</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/eksamen">Eksamen</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/landslov">Landsloven</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/22juli">22. juli-saken</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/advokater">Advokatoversikt</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/lenker">Lenker</a>
+								</div>
+							</li>
+						</ul>
+					</li>
+					<li class="infIcon top-level">
+						<div class="gmi-container leftIcon">
+							<button class="gliding-menu-item menuTgl">Om Lovdata</button>
+						</div>
+						<ul class="second-level-menu hiddenSubMenu" aria-hidden="true">
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/om_lovdata">Generell informasjon</a></div>
+							</li>
+							<li>
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/brukeravtale">Brukeravtale</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/redaktoransvar">Redaktøransvar</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/kontakt">Kontakt oss</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/milopolicy">Miljøpolicy</a></div>
+							</li>
+						</ul>
+					</li>
+				</ul>
+
+				<ul class="top-level-menu">
+					<li class="menuItm grlIcon top-level btmIcon">
+						<div class="gmi-container leftIcon"><a class="gliding-menu-item grl" href="https://grunnloven.lovdata.no">Grunnloven</a></div>
+					</li>
+					<li class="menuItm cookIcon top-level btmIcon">
+						<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/info/personvern">Personvern</a></div>
+					</li>
+					<li class="menuItm linkedinIcon top-level btmIcon">
+						<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="https://www.linkedin.com/company/lovdata/">Linkedin</a></div>
+					</li>
+				</ul>
+			</div>
+		</div>
+		</div>
+	</nav>
+
+<main id="main-content" class="docMain">
+
+
+	<script type="text/javascript">
+		var documentURL = "/dokument/LTI/forskrift/2026-11-27-2618";
+	</script>
+
+	<section aria-labelledby="toolHeader">
+		<h1 class="sr-only" id="toolHeader">Verktøylinje</h1>
+		<div class="fixed-header">
+			<div class="dropdown-wrap">
+				<div class="bgcDoc">
+					<p aria-hidden="true">Forskrift om avlsfremmende tiltak på honningbier (biavlsforskriften)</p>
+				</div>
+			</div>
+			<a class="open-meta-list open-meta-list-dropdown"><i class="ss-icon  ss-symbolicons-block">&#xEE00;</i></a>
+			<ul class="meta-list">
+				<li>
+					<a role="button" aria-label="Skriv ut" href="javascript:print()" class="tooltip-parent" data-toggle="tooltip" data-placement="bottom" title="Skriv ut"><i aria-hidden="true" class="ss-icon ss-symbolicons-block">&#x2399;</i></a>
+				</li>
+						<li>
+							<a role="button" tabindex="0" aria-label="Del dokument" class="tooltip-parent share-dokument" data-toggle="tooltip" data-placement="bottom" title="Del dokument" data-id="https://lovdata.no/LTI/forskrift/2026-11-27-2618"><i aria-hidden="true" class="ss-icon  ss-symbolicons-block">&#xF601;</i></a>
+						</li>
+			</ul>
+			<ul class="meta-list-dropdown">
+				<li class="mobile-only"><a><i class="ss-icon ss-symbolicons-block">&#x2399;</i>Skriv ut</a></li>
+						<li><a tabindex="0" role="button" class="share-dokument" data-id="https://lovdata.no/LTI/forskrift/2026-11-27-2618"><i aria-hidden="true" class="ss-icon  ss-symbolicons-block">&#xF601;</i>Del dokument</a></li>
+			</ul>
+		</div>
+
+	</section>
+
+
+	<div class="outer-main-content specialDoc gazetteBorder ">
+				<div class="docStatusBanner gazette"><p>Opprinnelig kunngjort versjon</p></div>
+				<div class="printDocStatusBanner gazette"><p>Opprinnelig kunngjort versjon</p></div>
+		<div class="lt-inner-main-content main-content" > 
+			<div class="header inner-max-width">
+				<p class="hjemmel small gray"></p>
+			</div>
+
+			<div id="map" class="map"></div>
+
+<div id="maincolOneColumn"><div id="lovdataDocument" class=" commentWidget desktop"><div class="lt-ajour-varsel"><a href="/static/lovtidend/ltavd1/2026/sf-20261127-2618.pdf" target="blank" role="button" class="btn btn-default docView"><img src="/resources/images/blue-document-pdf.png" alt="PDF-ikon" class="freeBtnIcon"/>PDF-versjon</a><a href="/static/lovtidend/ltavd1/2026/sf-20261127-2618.pdf.asc" target="blank" role="button" class="btn btn-default docView"><img src="/resources/images/lock.png" alt="Hengelås-ikon" class="freeBtnIcon"/>Signatur</a><a href="/xml/LTI/sf-20261127-2618.xml" target="blank" role="button" class="btn btn-default docView"><img src="/resources/images/blue-document-node.png" alt="Dokument-ikon" class="freeBtnIcon"/>XML-versjon</a><a class="reference btn btn-default docView" href="/SF/forskrift/2026-11-27-2618">➦ Gå til ajourført versjon</a></div><div class=" metaWrapper" id="documentMeta"><table style="width:100%" class="metaTitle"><tr><td class="metaTitleEmblem mediumIcons lightgray"><img width="40" style="background-size: 100%" src="/resources/images/document/lovtidend-skjold.png" alt="Norsk Lovtidend logo"/></td><td class="metaTitleText"><h1 aria-labelledby="docStatus">Forskrift om avlsfremmende tiltak på honningbier (biavlsforskriften)</h1></td></tr></table><table class=" meta" style="width:100%"><tbody><tr class="odd"><th class=" metafieldLabel">Dato</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_dato">FOR-2026-11-27-2618</td></tr><tr class="even"><th class=" metafieldLabel">Departement</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_departement">Landbruks- og matdepartementet</td></tr><tr class="odd"><th class=" metafieldLabel">Ikrafttredelse</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_ikraft">03.12.2026</td></tr><tr class="even"><th class=" metafieldLabel">Endrer</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_endrer"><a data-id="forskrift/2001-04-18-426" class=" reference" href="/forskrift/2001-04-18-426">FOR-2001-04-18-426</a></td></tr><tr class="odd"><th class=" metafieldLabel">Hjemmel</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_hjemmel"><a data-id="lov/1992-12-04-130/§1" class=" reference" href="/lov/1992-12-04-130/%C2%A71">LOV-1992-12-04-130-§1</a>, <a data-id="lov/1992-12-04-130/§2" class=" reference" href="/lov/1992-12-04-130/%C2%A72">LOV-1992-12-04-130-§2</a>, <a data-id="lov/1992-12-04-130/§3" class=" reference" href="/lov/1992-12-04-130/%C2%A73">LOV-1992-12-04-130-§3</a>, <a data-id="lov/1992-12-04-130/§4" class=" reference" href="/lov/1992-12-04-130/%C2%A74">LOV-1992-12-04-130-§4</a></td></tr><tr class="even"><th class=" metafieldLabel">Kunngjort</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_kunngjort">03.12.2026   kl. 14.15</td></tr><tr class="odd"><th class=" metafieldLabel">Journalnr</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_journalfoert">2026-1377</td></tr><tr class="even"><th class=" metafieldLabel">Korttittel</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_korttittel">Biavlsforskriften</td></tr></tbody></table></div><div class="metaBottom"></div><hr class="red"/><div id="documentBody"><p data-uid="0" class="morTag_mf small no-text-indent marg"><strong class=" ">Hjemmel:</strong> Fastsatt av Landbruks- og matdepartementet 27. november 2026 med hjemmel i <a data-id="lov/1992-12-04-130/§1" class=" reference" href="/lov/1992-12-04-130/%C2%A71">lov 4. desember 1992 nr. 130 om husdyravl § 1</a>, <a data-id="lov/1992-12-04-130/§2" class=" reference" href="/lov/1992-12-04-130/%C2%A72">§ 2</a>, <a data-id="lov/1992-12-04-130/§3" class=" reference" href="/lov/1992-12-04-130/%C2%A73">§ 3</a> og <a data-id="lov/1992-12-04-130/§4" class=" reference" href="/lov/1992-12-04-130/%C2%A74">§ 4</a>.</p><a class="documentPart_scrollMargin" name="§1"></a><a name="PARAGRAF_1"></a><div data-id="PARAGRAF_1" class="morTag_p paragraf" id="PARAGRAF_1"><h2 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 1.</span><span class=" paragrafTittel "><em class=" ">Formål og virkeområde</em></span></span></h2><p data-uid="0" class="morTag_a avsnitt">Formålet med forskriften er å legge til rette for kontrollert avl på honningbier (<em class=" ">Apis mellifera</em>).</p><p data-uid="0" class="morTag_a avsnitt">Forskriften fastsetter bestemmelser om beskyttelse av parestasjoner og om hold av honningbier på beskyttede parestasjoner og i områdene rundt disse.</p><p data-uid="0" class="morTag_a avsnitt">Forskriften fastsetter bestemmelser om opprettelse av reinavlsområder for brune bier og krainerbier og om hold og raserenhetsmåling av honningbier i slike områder.</p><p data-uid="0" class="morTag_a avsnitt">Forskriften retter seg til birøktere og Norges Birøkterlag.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2026-11-27-2618/§1" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§2"></a><a name="PARAGRAF_2"></a><div data-id="PARAGRAF_2" class="morTag_p paragraf" id="PARAGRAF_2"><h2 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 2.</span><span class=" paragrafTittel "><em class=" ">Definisjoner</em></span></span></h2><p data-uid="0" class="morTag_a avsnitt">I forskriften menes med:</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">a.</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><em class=" ">birøkter</em>: en fysisk eller juridisk person som har ansvar for honningbier.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">b.</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><em class=" ">registrert bigårdsplass</em>: et anlegg for hold av honningbier som er registrert etter <a data-id="forskrift/2022-04-06-631" class=" reference" href="/forskrift/2022-04-06-631">dyrehelseforskriften</a>.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">c.</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><em class=" ">parestasjon:</em> en registrert bigårdsplass hvor honningbier holdes for kontrollert naturlig paring.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">d.</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><em class=" ">reinavlsområde</em>: et geografisk avgrenset område hvor det holdes en bestemt rase eller populasjon av honningbier og drives avlsarbeid på denne.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">e.</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><em class=" ">vandring:</em> sesongvis flytting av honningbier fra en bigårdsplass til en annen for å utnytte trekkområder eller utføre pollinering.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">f.</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><em class=" ">brune bier</em>: honningbier av rasen <em class=" ">Apis mellifera mellifera</em>.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">g.</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><em class=" ">krainerbier</em>: honningbier av rasen <em class=" ">Apis mellifera carnica</em>.</td></tr></table><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2026-11-27-2618/§2" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§3"></a><a name="PARAGRAF_3"></a><div data-id="PARAGRAF_3" class="morTag_p paragraf" id="PARAGRAF_3"><h2 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 3.</span><span class=" paragrafTittel "><em class=" ">Beskyttelse av parestasjoner</em></span></span></h2><p data-uid="0" class="morTag_a avsnitt">Norges Birøkterlag kan søke Mattilsynet om å beskytte en parestasjon ved å gjøre restriksjonene i § 4 gjeldende i et område med opptil 20 kilometers radius rundt parestasjonen.</p><p data-uid="0" class="morTag_a avsnitt">Søknaden skal være faglig begrunnet og inneholde:</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">a.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">parestasjonens navn,</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">b.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">opplysninger om parestasjonens beliggenhet eller registreringsnummer,</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">c.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">dokumentasjon som bekrefter at grunneieren har gitt samtykke til å opprette parestasjonen, og</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">d.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">en beskrivelse av området som ønskes restriksjonsbelagt og inntegning av området på kart.</td></tr></table><p data-uid="0" class="morTag_a avsnitt">Mattilsynet kan innvilge søknaden dersom det ikke er registrert andre bigårdsplasser i området fra før eller dersom birøktere som har registrerte bigårdsplasser i området fra før kan unntas fra forbudene i § 4 annet og tredje ledd, jf. § 4 femte ledd.</p><p data-uid="0" class="morTag_a avsnitt">Mattilsynet lister opp beskyttede parestasjoner og de restriksjonsbelagte områdene rundt disse i vedlegg I.</p><p data-uid="0" class="morTag_a avsnitt">Norges Birøkterlag skal informere Mattilsynet snarest mulig dersom en parestasjon på listen i vedlegg I ikke skal brukes i avlsarbeidet lenger.</p><p data-uid="0" class="morTag_a avsnitt">Etter å ha fått informasjon som angitt i femte ledd, kan Mattilsynet fjerne parestasjonen og det restriksjonsbelagte området rundt den fra listen i vedlegg I uten forutgående høring.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2026-11-27-2618/§3" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§4"></a><a name="PARAGRAF_4"></a><div data-id="PARAGRAF_4" class="morTag_p paragraf" id="PARAGRAF_4"><h2 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 4.</span><span class=" paragrafTittel "><em class=" ">Restriksjoner på hold og flytting av honningbier mv. i områder rundt beskyttede parestasjoner</em></span></span></h2><p data-uid="0" class="morTag_a avsnitt">Det er kun tillatt å flytte honningbier til en beskyttet parestasjon på listen i vedlegg I dersom det skjer under kontroll av Norges Birøkterlag.</p><p data-uid="0" class="morTag_a avsnitt">Det er forbudt å holde honningbier i det restriksjonsbelagte området rundt en beskyttet parestasjon.</p><p data-uid="0" class="morTag_a avsnitt">Det er også forbudt å flytte honningbier eller sæd eller embryo fra honningbier til det restriksjonsbelagte området rundt en beskyttet parestasjon.</p><p data-uid="0" class="morTag_a avsnitt">Transport av honningbier eller sæd eller embryo fra honningbier gjennom det restriksjonsbelagt området rundt en parestasjon er kun tillatt dersom det er nødvendig og skjer uten unødig opphold.</p><p data-uid="0" class="morTag_a avsnitt">Mattilsynet kan gjøre unntak fra forbudene i annet og tredje ledd dersom det ikke vil være til skade for avlsarbeidet på parestasjonen.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2026-11-27-2618/§4" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§5"></a><a name="PARAGRAF_5"></a><div data-id="PARAGRAF_5" class="morTag_p paragraf" id="PARAGRAF_5"><h2 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 5.</span><span class=" paragrafTittel "><em class=" ">Opprettelse av reinavlsområder</em></span></span></h2><p data-uid="0" class="morTag_a avsnitt">Norges Birøkterlag kan søke Mattilsynet om å gi et nærmere avgrenset geografisk område status som reinavlsområde for brune bier eller krainerbier.</p><p data-uid="0" class="morTag_a avsnitt">Søknaden skal være faglig begrunnet og inneholde:</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">a.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">opplysninger om hvilken rase av honningbier det drives reinavl på i området,</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">b.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">en beskrivelse av områdets avgrensning og inntegning av området på kart,</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">c.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">en bekreftelse for at det er minst én parestasjon i aktiv drift i området, samt opplysninger om parestasjonenes beliggenhet eller registreringsnummer,</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">d.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">en bekreftelse for at minst en kyndig person skal ha ansvaret for å utføre raserenhetsmålinger som kreves etter § 7 eller § 8, samt denne eller disse personenes navn og kontaktopplysninger, og</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">e.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">en bekreftelse fra det store flertallet av birøktere som har registrerte bigårdsplasser i området om at de har gjort seg kjent med bestemmelsene i § 6 og § 7 og stiller seg bak søknaden.</td></tr></table><p data-uid="0" class="morTag_a avsnitt">Mattilsynet kan innvilge søknaden for en tidsavgrenset periode og lister opp områder med status som reinavlsområde i vedlegg II.</p><p data-uid="0" class="morTag_a avsnitt">Norges Birøkterlag skal utarbeide og oppdatere en samlet oversikt over parestasjonene som er i aktiv drift og navnet og kontaktopplysningene til de kyndige personene som har ansvaret for å utføre raserenhetsmålinger i reinavlsområdene på listen i vedlegg II. Oversikten skal offentliggjøres på Norges Birøkterlags nettside.</p><p data-uid="0" class="morTag_a avsnitt">Norges Birøkterlag skal informere Mattilsynet snarest mulig dersom vilkårene i annet ledd bokstav c–e ikke lenger er oppfylt i et reinavlsområde på listen i vedlegg II. Det samme gjelder dersom det ikke utføres raserenhetsmålinger i området i samsvar med § 7.</p><p data-uid="0" class="morTag_a avsnitt">Etter å ha mottatt slik informasjon kan Mattilsynet oppheve områdets status som reinavlsområde ved å fjerne det fra listen i vedlegg II uten forutgående høring.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2026-11-27-2618/§5" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§6"></a><a name="PARAGRAF_6"></a><div data-id="PARAGRAF_6" class="morTag_p paragraf" id="PARAGRAF_6"><h2 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 6.</span><span class=" paragrafTittel "><em class=" ">Hold av honningbier i et reinavlsområde</em></span></span></h2><p data-uid="0" class="morTag_a avsnitt">Birøktere i et reinavlsområde skal kun holde honningbier av rasen området er opprettet for. Dersom birøkterne skaffer seg honningbier eller sæd eller embryo fra honningbier, som har opprinnelse utenfor reinavlsområdet, skal de kunne dokumentere at honningbiene er raserene eller at sæden eller embryoene stammer fra raserene honningbier.</p><p data-uid="0" class="morTag_a avsnitt">Birøktere som vandrer ut av et reinavlsområde skal påse at bifolkene har merkede bidronninger. Når bifolkene flyttes tilbake, skal birøkteren kontrollere dem og sørge for at eventuelle nye bidronninger av usikker opprinnelse snarest mulig og senest 1. juli året etter skiftes ut med raserene bidronninger som er merket.</p><p data-uid="0" class="morTag_a avsnitt">Birøktere som vandrer inn i et reinavlsområde skal påse at bifolkene har merkede bidronninger. De skal også kunne dokumentere at bidronningene er raserene.</p><p data-uid="0" class="morTag_a avsnitt">Birøktere nevnt i første ledd annet punktum og birøktere nevnt i tredje ledd skal senest 7 dager før honningbienes, sædens eller embryoenes ankomst til reinavlsområdet melde fra til en kontaktperson som er oppført på en liste utarbeidet av Norges Birøkterlag og offentliggjort på Norges Birøkterlags nettside.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2026-11-27-2618/§6" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§7"></a><a name="PARAGRAF_7"></a><div data-id="PARAGRAF_7" class="morTag_p paragraf" id="PARAGRAF_7"><h2 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 7.</span><span class=" paragrafTittel "><em class=" ">Raserenhetsmåling i reinavlsområder</em></span></span></h2><p data-uid="0" class="morTag_a avsnitt">Norges Birøkterlag skal sørge for at det årlig utføres raserenhetsmålinger i hvert reinavlsområde. Resultatet av målingene skal kunne legges fram dersom Mattilsynet ber om det.</p><p data-uid="0" class="morTag_a avsnitt">Dersom birøktere i et reinavlsområde ikke tar ut og sender inn bieprøver som er nødvendige for å utføre målingene når Norges Birøkterlag ber om det, kan Norges Birøkterlag sørge for prøveuttaket selv.</p><p data-uid="0" class="morTag_a avsnitt">Raserenhetsmålingene skal utføres ved at en kyndig person måler og beregner kubitalindeks hos biene i prøver som er fordelt og tatt fra bifolkene i samsvar med vedlegg III del 1.</p><p data-uid="0" class="morTag_a avsnitt">Dersom målingene viser at kubitalindeks hos biene i prøven fra et bifolk ikke oppfyller kravene som er fastsatt for raserene bier i vedlegg III del 2, skal birøkteren snarest mulig og senest 1. juli året etter skifte ut bidronningen med en raseren bidronning, flytte bifolket ut av reinavlsområdet eller avlive bifolket.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2026-11-27-2618/§7" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§8"></a><a name="PARAGRAF_8"></a><div data-id="PARAGRAF_8" class="morTag_p paragraf" id="PARAGRAF_8"><h2 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 8.</span><span class=" paragrafTittel "><em class=" ">Tilsyn og vedtak</em></span></span></h2><p data-uid="0" class="morTag_a avsnitt">Mattilsynet fører tilsyn og kan fatte nødvendige enkeltvedtak for å sikre at denne forskriften og enkeltvedtak etter forskriften blir fulgt, herunder gi pålegg om raserenhetsmåling, utskifting av bidronninger som ikke er raserene og flytting eller avlivning av honningbier.</p><p data-uid="0" class="morTag_a avsnitt">Dersom påleggene ikke etterkommes, det er ukjent hvem som er ansvarlig, eller det er nødvendig å få gjennomført tiltak raskt, kan Mattilsynet selv gjennomføre tiltak som nevnt i første ledd. Tiltak kan gjennomføres for den ansvarliges regning. Skyldige beløp er tvangsgrunnlag for utlegg.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2026-11-27-2618/§8" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§9"></a><a name="PARAGRAF_9"></a><div data-id="PARAGRAF_9" class="morTag_p paragraf" id="PARAGRAF_9"><h2 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 9.</span><span class=" paragrafTittel "><em class=" ">Dispensasjon</em></span></span></h2><p data-uid="0" class="morTag_a avsnitt">Mattilsynet kan i særlige tilfeller dispensere fra bestemmelsene i denne forskriften. Mattilsynet kan ikke dispensere i strid med <a data-id="lov/1992-11-27-109/eøsl" class=" reference" href="/lov/1992-11-27-109/eøsl">EØS-avtalen</a> eller Norges øvrige internasjonale forpliktelser.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2026-11-27-2618/§9" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§10"></a><a name="PARAGRAF_10"></a><div data-id="PARAGRAF_10" class="morTag_p paragraf" id="PARAGRAF_10"><h2 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 10.</span><span class=" paragrafTittel "><em class=" ">Straffebestemmelser</em></span></span></h2><p data-uid="0" class="morTag_a avsnitt">Brudd på denne forskriften eller enkeltvedtak etter forskriften, er straffbart etter <a data-id="lov/1992-12-04-130/§7" class=" reference" href="/lov/1992-12-04-130/%C2%A77">husdyravlsloven § 7</a>.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2026-11-27-2618/§10" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§11"></a><a name="PARAGRAF_11"></a><div data-id="PARAGRAF_11" class="morTag_p paragraf" id="PARAGRAF_11"><h2 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 11.</span><span class=" paragrafTittel "><em class=" ">Overgangsbestemmelser</em></span></span></h2><p data-uid="0" class="morTag_a avsnitt">Norges Birøkterlag skal for reinavlsområdene som var oppført på listen i vedlegg II da forskriften trådte i kraft utarbeide og offentliggjøre oversikten med opplysningene som kreves etter § 5 fjerde ledd og listen over kontaktpersoner som kreves etter § 6 fjerde ledd innen 1. mars 2027.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2026-11-27-2618/§11" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§12"></a><a name="PARAGRAF_12"></a><div data-id="PARAGRAF_12" class="morTag_p paragraf" id="PARAGRAF_12"><h2 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 12.</span><span class=" paragrafTittel "><em class=" ">Ikrafttredelse</em></span></span></h2><p data-uid="0" class="morTag_a avsnitt">Denne forskriften trer i kraft fra den blir kunngjort i Norsk Lovtidend.</p><p data-uid="0" class="morTag_a avsnitt">Fra samme tidspunkt oppheves <a data-id="forskrift/2001-04-18-426" class=" reference" href="/forskrift/2001-04-18-426">forskrift 18. april 2001 nr. 426 om avlsfremmende tiltak på bier</a> og Landbruks- og matdepartementets godkjenning 6. mai 2013 av Norges Birøkterlags bestemmelser 18. april 2001 om bihold innenfor reinavlsområder.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2026-11-27-2618/§12" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="namedAnchor" name="vedleggI"></a><a class="namedAnchor" name="vedleggi"></a><div data-level="1" data-id="KAPITTEL_1" data-refID="vedleggI" class="morTag_b kapittel" id="KAPITTEL_1"><h2 class="  ">Vedlegg I. Liste over beskyttede parestasjoner og restriksjonsbelagte områder rundt disse, jf. § 3</h2><p data-uid="0" class="morTag_a avsnitt"></p><div class="lovdataDocumentTable  margin_1 border_1  body_margin_1 body_border_1 font_  tabell"><table class="lovdataDocumentTable  margin_1 border_1  body_margin_1 body_border_1 font_  morTableWidthPercent96"><colgroup><col class="morTableWidthPercent14" span="1"/><col class="morTableWidthPercent21" span="1"/><col class="morTableWidthPercent42" span="1"/></colgroup><thead><tr><th class="  morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Parestasjon</em></th><th class="  morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Parestasjonens beliggenhet</em><br/><em class=" ">(GPS-koordinater)</em></th><th class="  morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Restriksjonsbelagt område rundt parestasjonen</em></th></tr></thead><tbody><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">Nesbyen, Buskerud</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Lengdegrad:<br/>9.146535° Breddegrad: 60.557274°</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Restriksjonsbelagt område er et område med 20 kilometers radius rundt parestasjonen.</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">Helle i Vaksdal, Vestland</td><td class="  morTableVerticalAlignTop morTableAlignLeft"></td><td class="  morTableVerticalAlignTop morTableAlignLeft">Restriksjonsbelagt område er fra Vaksdal NØ til Bergsbukken, fra Bergsbukken NNØ til Bolstadstrand, fra Bolstadstrand VNV til Stamnes, fra Stamnes SV til Vare, fra Vare SSØ til Olsnes, fra Olsnes Ø til Vaksdal.</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">Rødberg, Buskerud</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Lengdegrad:<br/>8.862047°<br/>Breddegrad: 60.253964°</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Restriksjonsbelagt område er et område med 20 kilometers radius rundt parestasjonen.<br/></td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">Jomfruland, Telemark</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Lengdegrad:<br/>9.60191°<br/>Breddegrad:<br/>58.87338°</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Restriksjonsbelagt område i Kragerø kommune er: Jomfruland, Arøy, Buholmen og Oterøy, unntatt det området av Oterøy som strekker seg en kilometer fra øyas vestligste punkt. Restriksjonsbelagt område i Kragerø kommune er i tillegg: Langøy, Gumøy, Bærøy, Skåtøy, Ærøy og Stråholmen samt den vestlige del av Oterøy som ikke inngår i området beskrevet i forrige avsnitt. I dette området er det likevel tillatt å holde brune bier.</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">Korsneset, Bergen, Vestland</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Lengdegrad:<br/>5.26676°<br/>Breddegrad:<br/>60.22084°</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Restriksjonsbelagt område er hele halvøya Korsneset avgrenset av en rett linje mellom Hovdavika og Nordvika mot nord-øst.</td></tr></tbody></table></div></div><a class="namedAnchor" name="vedleggII"></a><a class="namedAnchor" name="vedleggii"></a><div data-level="1" data-id="KAPITTEL_2" data-refID="vedleggII" class="morTag_b kapittel" id="KAPITTEL_2"><h2 class="  ">Vedlegg II. Områder med status som reinavlsområde, jf. § 5</h2><p data-uid="0" class="morTag_a avsnitt">Reinavlsområdet for krainerbier i Akershus omfatter Hurdal kommune. Statusen gjelder fram til 31. desember 2037.</p><p data-uid="0" class="morTag_a avsnitt">Reinavlsområdet for krainerbier i Innlandet omfatter kommunene Sel, Vågå, Lom, Skjåk, Dovre, Lesja, Nord-Fron, Sør-Fron, Ringebu, Øyer, Lillehammer, Gausdal, Gjøvik, Nordre Land, Søndre Land, Sør-Aurdal, Etnedal, Østre Toten, Vestre Toten og Gran, samt deler av kommunene Jevnaker og Lunner i Akershus. Grensen mot vest går ved Randsfjorden til Jevnaker stasjon i sør, derfra i en rett linje til Stryken stasjon og følger videre kommunegrensen mot Nannestad. Statusen gjelder fram til 31. desember 2037.</p><p data-uid="0" class="morTag_a avsnitt">Reinavlsområdet for krainerbier i Buskerud omfatter Flesberg kommune. Statusen gjelder fram til 31. desember 2037.</p><p data-uid="0" class="morTag_a avsnitt">Reinavlsområdet for krainerbier i Telemark omfatter kommunene Notodden, Hjartdal, Tinn, Seljord med unntak av Vefall/Brekke grunnkrets, og Åsgrend grunnkrets i Kviteseid kommune. Statusen gjelder fram til 31. desember 2037.</p><p data-uid="0" class="morTag_a avsnitt">Reinavlsområdet for brune bier i Agder og Rogaland omfatter kommunene Flekkefjord, Lund, Sokndal og Sirdal. Statusen gjelder inntil annet blir bestemt.</p><p data-uid="0" class="morTag_a avsnitt">Reinavlsområdet for brune bier i Vestland omfatter kommunene Bømlo, Fitjar og Stord. Statusen gjelder fram til 31. desember 2037.</p><p data-uid="0" class="morTag_a avsnitt">Reinavlsområdet for brune bier i Buskerud omfatter kommunene Ål og Hol. Statusen gjelder fram til 31. desember 2037.</p><p data-uid="0" class="morTag_a avsnitt">Reinavlsområdet for krainerbier i Nordland omfatter kommunene Bodø, Fauske, Saltdal og Sørfold. Statusen gjelder fram til 31. desember 2037.</p></div><a class="namedAnchor" name="vedleggIII"></a><a class="namedAnchor" name="vedleggiii"></a><div data-level="1" data-id="KAPITTEL_3" data-refID="vedleggIII" class="morTag_b kapittel" id="KAPITTEL_3"><h2 class="  ">Vedlegg III. Raserenhetsmåling i reinavlsområder, jf. § 7</h2><a class="namedAnchor" name="del1"></a><div data-level="2" data-id="KAPITTEL_3-1" data-refID="del1" class="morTag_o kapittel" id="KAPITTEL_3-1"><h3 class="  ">Del 1. Prøvetaking</h3><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">1.</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Fordeling og omfang av prøver</em></td></tr></table><p data-level="1" data-uid="0" class="morTag_na leftMargin_1 avsnitt">For raserenhetsmåling som kreves etter § 7 skal det tas bieprøver fra</p><table data-level="2" class="morTag_nn leftMargin_2 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="2" class="morTag_nn leftMargin_2 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent10">a.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">minst 50&nbsp;% av bigårdene i reinavlsområdet som ligger nærmere enn tre kilometer målt i luftlinje fra registrerte bigårdsplasser utenfor reinavlsområdet. I hver av bigårdene skal det tas prøve fra minst 15&nbsp;% av bifolkene, herunder alle bifolk som har fått nye bidronninger i løpet av det siste året,</td></tr></table><table data-level="2" class="morTag_nn leftMargin_2 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="2" class="morTag_nn leftMargin_2 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent10">b.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">alle bifolk som brukes som dronegivere på parestasjoner.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">2.</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Prøvemateriale</em></td></tr></table><p data-level="1" data-uid="0" class="morTag_na leftMargin_1 avsnitt">Hver bieprøve skal bestå av minst 20 nykrøpne arbeiderbier («gråtasser») fra bifolket.</p></div><a class="namedAnchor" name="del2"></a><div data-level="2" data-id="KAPITTEL_3-2" data-refID="del2" class="morTag_o kapittel" id="KAPITTEL_3-2"><h3 class="  ">Del 2. Kubitalindeks (Ci) for raserene honningbier</h3><p data-uid="0" class="morTag_a avsnitt"></p><div class="lovdataDocumentTable  margin_1 border_1  body_margin_1 body_border_1 font_  tabell"><table class="lovdataDocumentTable  margin_1 border_1  body_margin_1 body_border_1 font_  morTableWidthPercent95"><thead><tr><th rowspan="2" class="  morTableVerticalAlignTop morTableAlignLeft morTableWidthPercent19"><em class=" ">Rase</em></th><th colspan="3" class=" complexTable morTableVerticalAlignTop morTableAlignCenter morTableWidthPercent19"><em class=" ">Kubitalindeks (Ci)</em></th></tr><tr><th class="  morTableVerticalAlignTop morTableAlignCenter morTableWidthPercent19"><em class=" ">Minimum</em></th><th class="  morTableVerticalAlignTop morTableAlignCenter morTableWidthPercent19"><em class=" ">Maksimum</em></th><th class="  morTableVerticalAlignTop morTableAlignCenter morTableWidthPercent19"><em class=" ">Gjennomsnitt</em></th></tr></thead><tbody><tr><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft morTableWidthPercent19">Brune bier</td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter morTableWidthPercent19">1,2</td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter morTableWidthPercent19">2,2</td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter morTableWidthPercent19">˂ 1,75</td></tr><tr><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft morTableWidthPercent19">Krainerbier</td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter morTableWidthPercent19">2,2</td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter morTableWidthPercent19">6,0</td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter morTableWidthPercent19">&gt; 2,5</td></tr></tbody></table></div></div></div></div></div></div>
+		</div>
+	</div>
+	<ul class="pager">
+
+		<li class="previous">
+        
+		</li>
+				<li class="complete">
+
+				</li>
+		<li class="next ">
+
+		</li>
+	</ul>
+
+
+	</div> <!-- / Wrapper-->
+
+	<div class="modal fade" id="deleModal" tabindex="-1" role="dialog" aria-labelledby="del" aria-hidden="true">
+		<div class="modal-dialog">
+			<div class="modal-content">
+				<div class="modal-header">
+					<button type="button" class="close" data-dismiss="modal" aria-hidden="true">&times;</button>
+					<p id="del" class="modal-title">Del dokument</p>
+				</div>
+						<div class="modal-body">
+							<input id="urlTextInput" aria-label="Lenken som fører til denne siden" class="form-control dele-url" value="https://lovdata.no/LTI/forskrift/2026-11-27-2618" autoselect/>
+							<a class="btn btn-primary btn-block URL" tabindex="0" role="button">Kopier URL</a>
+							<a class="btn btn-primary btn-block twitter" href="" target="_blank" role="button">Del på X</a>
+							<a class="btn btn-primary btn-block facebook" href="" target="_blank" role="button">Del på Facebook</a>
+							<a class="btn btn-primary btn-block linkedin" href="" target="_blank" role="button">Del på LinkedIn</a>
+							<a class="btn btn-primary btn-block email" href="" role="button">Del på e-post</a>
+						</div>
+			</div>
+			<!-- /.modal-content -->
+		</div>
+		<!-- /.modal-dialog -->
+	</div><!-- /.modal -->
+
+</main>
+
+	<script type="text/javascript">
+		$('.btn.btn-primary.btn-block.URL').click(function () {
+			$(".btn.btn-primary.btn-block.URL").select();
+			// Copy text to clipboard
+			document.execCommand('copy');
+		});
+		$(document).ready(function () {
+			var isSafari = /Safari/.test(navigator.userAgent) && /Apple Computer/.test(navigator.vendor);
+			if (navigator.userAgent.match(/(iPhone|iPod|iPad)/i) || isSafari) { // iOS + Safari does not like to have this decoded
+			} else if (location.hash != '' && decodeURIComponent(location.hash) != location.hash) {
+				location.hash = decodeURIComponent(location.hash);
+			} else if (window.location.hash == '') {
+			}
+		});
+	</script>
+
+
+
+<aside role="region" aria-labelledby="faq" class="help closed hidden-xs">
+	<h1 class="sr-only" id="faq">Brukerveiledning</h1>
+	<div class="open-help">
+		<button aria-label="Åpne informasjon om brukerveiledning" aria-expanded="false">
+			<span aria-hidden="true" class="toggle-open ss-icon ss-symbolicons-block">&#x2753;</span>
+			<span aria-hidden="true" class="toggle-close ss-icon ss-symbolicons-block">&#x2421;</span>
+		</button>
+		<noscript>
+			<a aria-label="Gå til hjelpeside" class="open-help-noscript" href="/info/faq"></a>
+		</noscript>
+	</div>
+	<div class="help-container hiddenSidePanel" aria-hidden="true">
+		<h2>Trenger du brukerveiledning?</h2>
+		<p><a class="infolink" href="/info/faq">Få svar på ofte stilte spørsmål her (FAQ)</a></p>
+		<p>Lovdata kan dessverre ikke svare på spørsmål angående juridiske problemer. Lovdata kan heller ikke bidra med å tolke regelverket eller finne frem til rettsregler som passer i et bestemt tilfelle. Kontakt den offentlige etaten spørsmålet gjelder, eventuelt advokat eller rettshjelper hvis du har behov for slik bistand.</p>
+
+		<h2>Fant du ikke det du lette etter?</h2>
+		<p>Send en e-post til <a class="infolink" href="mailto:support@lovdata.no">support@lovdata.no</a></p>
+	</div>
+</aside>
+<footer class="footer">
+	<a href="/info/personvern#cookies" class="cookieInfo" aria-hidden="true"><i class="ss-icon ss-symbolicons-line">&#x1F36A;</i><span class="cookie-label">Om informasjonskapsler</span></a>
+	<ul class="footer-nav">
+		<li><a lang="en" href="/info/information_in_english">Information in English</a></li>
+		<li class="ld-hidden-xs"><p tabindex="0" class="popover-parent" data-placement="top" data-toggle="popover" data-trigger="focus hover" title="" data-content="Hold inne Ctrl-tasten (Cmd-tasten på Mac). Trykk samtidig på + for å forstørre eller - for å forminske.">Juster tekststørrelse<span class="sr-only">Hold inne Ctrl-tasten (Cmd-tasten på Mac). Trykk samtidig på + for å forstørre eller - for å forminske.</span></p></li>
+		<li class="visible-xs"><a href="/info/faq">Hjelp</a></li>
+		<li><a href="/info/kontakt">Kontakt</a></li>
+		<li><a href="/info/brukeravtale">Brukeravtale</a></li>
+	</ul>
+</footer>
+
+	</body>
+</html>
+
