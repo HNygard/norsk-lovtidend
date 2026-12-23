@@ -1,0 +1,472 @@
+
+<!DOCTYPE html
+>
+<html lang="no" class="no-js">
+
+<head>
+	
+	<!-- Le styles --><link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Caveat">
+	<!-- Modaal -->
+	<link rel="stylesheet" href="/resources/css/modaal.min.css"><!--[if lt IE 9]><![endif]--><!-- Le scripts --><script>
+			var dev = false;
+		</script>
+		<!-- Plausible -->
+		<script defer data-domain="lovdata.no" src="https://plausible.io/js/plausible.js"></script>
+		<!-- End Plausible --><!-- Modaal --><link rel="icon" href="/resources/img/logo/new/lovdata-logosymbol-stortingsrod.svg" type="image/svg+xml" sizes="16x16 32x32 48x48 64x64">
+	<link rel="apple-touch-icon-precomposed" href="/resources/img/logo/new/lovdata-logosymbol-stortingsrod.svg" type="image/svg+xml" sizes="152x152">
+	<link rel="apple-touch-icon" href="/resources/img/logo/new/lovdata-logosymbol-stortingsrod.svg" type="image/svg+xml" sizes="152x152">
+
+	<meta charset="utf-8">
+	<title>Forskrift om endring i forskrift om gjenvinning og behandling av avfall (avfallsforskriften) kapittel 10 - Lovdata</title>
+	<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5">
+	<meta name="google-site-verification" content="ENJVlOsNC5zBiaC_PChgiRbBrUBjN6P-Owo6nwS9--Q"/>
+	<meta name="application-name" content="Lovdata"/>
+	<meta property="fb:admins" content="711945576, 714678011"/>
+		<meta name="robots" content="noodp">
+		<meta name="description" content="Endr. i avfallsforskriften">
+		<meta name="twitter:card" content="summary"/>
+		<meta name="twitter:description" content="Endr. i avfallsforskriften">
+		<meta name="twitter:site" content="@lovdata"/>
+		<meta name="twitter:title" content="Forskrift om endring i forskrift om gjenvinning og behandling av avfall (avfallsforskriften) kapittel 10"/>
+</head>
+
+	<body class="template-document">
+
+	<div aria-hidden="true" class="print-logo">
+		<img src="/resources/img/logo/new/lovdata-logo-primaer.svg" alt="Lovdata-logo"/>
+	</div>
+
+	<div id="skiplinks">
+		<a href="#main-content">Til hovedinnhold</a>
+	</div>
+
+<header>
+	<div class="ld-navbar" id="ld-navbar">
+
+		<a class="logo" href="/" aria-label="Til forsiden"></a>
+
+				<button class="open-search" aria-label="Åpne søk">
+			<i class="ss-icon ss-symbolicons-block" aria-hidden="true">&#x1F50D;</i>
+		</button>
+
+		<div class="middleContainer">
+			<a tabindex="0" role="button" aria-label="Åpne/lukk meny" class="menu_toggler" aria-expanded="false">
+				<span></span>
+			</a>
+
+			<form class="mainSearch" role="search" id="sok" action="/sok" METHOD="get">
+
+
+				<script>
+					document.addEventListener("DOMContentLoaded", function () {
+						const searchInput = document.getElementById("globSearch");
+						const form = document.querySelector("form");
+
+						form.addEventListener("submit", function () {
+							searchInput.classList.add("loading");
+						});
+
+						searchInput.addEventListener('keydown', event => { //Turn textarea into input.
+							if (event.code === 'Enter') {
+								event.preventDefault();
+								form.submit();
+								searchInput.classList.add("loading");
+							}
+						});
+					});
+
+					var searchInDocumentPlaceholder = '';
+					var searchInDocument = '';
+
+					// JavaScript function to monitor input and apply changes
+					document.addEventListener("DOMContentLoaded", function () {
+						const searchInput = document.getElementById("globSearch");
+						const form = document.getElementById("sok");
+						const wordCounter = document.getElementById("word-counter");
+						const freeSearchHelpText = document.getElementById("freesearch-help-text");
+						const bottomInfo = document.getElementById("search-bottom-info");
+
+						searchInput.placeholder = 'Søk med opp til fem søkeord eller skriv lengre for å gjøre et frisøk'
+
+						// Handle changes to the form class and action
+						searchInput.addEventListener("input", function () {
+							var startsWithQuote = (searchInput.value.startsWith("\"") || searchInput.value.startsWith("\'") || searchInput.value.startsWith("«"));
+							var blankSpaceCount = (searchInput.value.match(/ ./g) || []).length;
+							if (blankSpaceCount !== 0) {
+								blankSpaceCount += 1;
+							}
+
+							if (blankSpaceCount > 5 && !startsWithQuote) {
+								wordCounter.style.visibility = "visible"
+								searchInput.classList.add("expanded");
+
+								// Change the form action to "/frisok"
+								form.setAttribute("action", "/frisok");
+								form.setAttribute("method", "POST");
+								wordCounter.innerHTML = searchInput.value.length + "/500";
+								freeSearchHelpText.innerHTML = 'Nå gjør du et frisøk. Du kan stille et spørsmål, forklare en situasjon eller beskrive hva du leter etter.'
+								searchInput.classList.add("frisok-icon")
+							} else {
+								if (blankSpaceCount === 0) {
+									bottomInfo.style.display = "none"
+								} else {
+									bottomInfo.style.display = "flex"
+									wordCounter.innerHTML = blankSpaceCount + "/5";
+									freeSearchHelpText.innerHTML = 'Bruk mer enn fem søkeord for å gjøre et frisøk.'
+								}
+
+								searchInput.classList.remove("expanded");
+								searchInput.classList.remove("frisok-icon")
+
+								form.setAttribute("action", "/sok"); // Set the form action back to "/sok"
+								form.setAttribute("method", "GET");
+							}
+						});
+
+						const updateHeightOfSearchBox = () => {
+							var expandedSearchField = 0
+							searchInput.style.height = 'auto';
+							const newHeightOfInput = expandedSearchField + searchInput.scrollHeight;
+							searchInput.style.height = newHeightOfInput + 'px';
+						};
+						searchInput.addEventListener('input', updateHeightOfSearchBox);
+					});
+				</script>
+
+				<div class="search">
+					<label class="sr-only" for="globSearch">Søketekst</label>
+					<span class="search-box-container">
+						<div class="search-box-container-absolute">
+							<textarea class="search-input" type="text" id="globSearch" name="q"
+							
+							placeholder="Søk med opp til fem søkeord eller skriv lengre for å gjøre et frisøk"></textarea>
+							<div class="search-bottom-info" id="search-bottom-info">
+								<div class="freesearch-help-text" id="freesearch-help-text"></div>
+								<div class="word-counter" id="word-counter" title="Dersom du bruker mer enn fem søkeord vil du utføre et frisøk"></div>
+							</div>
+						</div>
+					</span>
+					<input type="submit" class="submit" value="Søk">
+					<div class="close-mobile-search">Avbryt</div>
+				</div>
+			</form>
+		</div>
+		<a class="pro-login" href="/pro&#x2f;LTI&#x2f;forskrift&#x2f;2023-05-26-782" title="Logg inn"><span>Logg inn</span><i class="ss-icon ss-symbolicons-block">&#x1F512;</i></a>
+	</div>
+</header>
+	<nav aria-labelledby="menuHeader">
+		<h1 class="sr-only" id="menuHeader">Hovedmeny</h1>
+		<!-- Menu content -->
+		<div class="leftPanel">
+		<div class="left-menu" aria-hidden="true">
+			<div class="menu-item-container hidden">
+				<ul class="top-level-menu">
+					<li class="resIcon top-level">
+						<div class="gmi-container leftIcon">
+							<button class="gliding-menu-item menuTgl" aria-expanded="false">Rettskilder</button>
+						</div>
+						<ul class="second-level-menu hiddenSubMenu" aria-hidden="true">
+							<li class="lovIcon second-level-icon resources">
+								<div class="gmi-container leftIcon">
+									<a class="gliding-menu-item" href="/register/lover">Lover</a>
+								</div>
+							</li>
+							<li class="sntForIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/forskrifter">Sentrale forskrifter mv.</a></div>
+							</li>
+							<li class="lokForIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/lokaleForskrifter">Lokale forskrifter</a></div>
+							</li>
+							<li class="ltIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/lovtidend">Norsk Lovtidend</a></div>
+							</li>
+							<li class="storVedIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/stortingsvedtak">Stortingsvedtak</a></div>
+							</li>
+							<li class="eosIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/eosAvtalen">EØS-avtalen</a></div>
+							</li>
+							<li class="traIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/traktater">Norges traktater</a></div>
+							</li>
+							<li class="decIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/avgjørelser">Rettsavgjørelser</a></div>
+							</li>
+							<li class="trrIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/trygderetten">Trygderettssaker</a></div>
+							</li>
+							<li class="tarIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/tariffavtaler">Tariffavtaler</a></div>
+							</li>
+							<li class="forarbeidIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/husleietvistutvalget">Husleietvistutvalget</a></div>
+							</li>
+							<li class="forarbeidIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/personvernnemnda">Personvernnemnda</a></div>
+							</li>
+							<li class="sphIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/sph">Statens Personalhåndbok</a></div>
+							</li>
+							<li class="lovIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/loverEngelsk">Translated acts</a></div>
+							</li>
+							<li class="sntForIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/forskrifterEngelsk">Translated regulations</a></div>
+							</li>
+							<li class="decIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/avgjørelserEngelsk">Translated decisions</a></div>
+							</li>
+						</ul>
+					</li>
+					<li class="servIcon top-level">
+						<div class="gmi-container leftIcon">
+							<button class="gliding-menu-item menuTgl">Tjenester</button>
+						</div>
+						<ul class="second-level-menu hiddenSubMenu" aria-hidden="true">
+							<li class="proIcon second-level-icon">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="https://pro.lovdata.no">Lovdata Pro</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="https://www.europalov.no">Europalov.no</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/api">API</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/rss">RSS-feed</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/eli">ELI (beta)</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/publikasjoner">E-publikasjoner</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/tjenester/tidsskrift">Tidsskrifter</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="https://hjelp.lovdata.no/article/170-sokeoppdrag-og-utskrifter">Søkeoppdrag</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="http://hjelp.lovdata.no/article/97-kursinformasjon">Kurs</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/eksamen">Eksamen</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/landslov">Landsloven</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/22juli">22. juli-saken</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/advokater">Advokatoversikt</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/lenker">Lenker</a>
+								</div>
+							</li>
+						</ul>
+					</li>
+					<li class="infIcon top-level">
+						<div class="gmi-container leftIcon">
+							<button class="gliding-menu-item menuTgl">Om Lovdata</button>
+						</div>
+						<ul class="second-level-menu hiddenSubMenu" aria-hidden="true">
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/om_lovdata">Generell informasjon</a></div>
+							</li>
+							<li>
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/brukeravtale">Brukeravtale</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/redaktoransvar">Redaktøransvar</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/kontakt">Kontakt oss</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/milopolicy">Miljøpolicy</a></div>
+							</li>
+						</ul>
+					</li>
+				</ul>
+
+				<ul class="top-level-menu">
+					<li class="menuItm grlIcon top-level btmIcon">
+						<div class="gmi-container leftIcon"><a class="gliding-menu-item grl" href="https://grunnloven.lovdata.no">Grunnloven</a></div>
+					</li>
+					<li class="menuItm cookIcon top-level btmIcon">
+						<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/info/personvern">Personvern</a></div>
+					</li>
+					<li class="menuItm linkedinIcon top-level btmIcon">
+						<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="https://www.linkedin.com/company/lovdata/">Linkedin</a></div>
+					</li>
+				</ul>
+			</div>
+		</div>
+		</div>
+	</nav>
+
+<main id="main-content" class="docMain">
+
+
+	<script type="text/javascript">
+		var documentURL = "/dokument/LTI/forskrift/2023-05-26-782";
+	</script>
+
+	<section aria-labelledby="toolHeader">
+		<h1 class="sr-only" id="toolHeader">Verktøylinje</h1>
+		<div class="fixed-header">
+			<div class="dropdown-wrap">
+				<div class="bgcDoc">
+					<p aria-hidden="true">Forskrift om endring i forskrift om gjenvinning og behandling av avfall (avfallsforskriften) kapittel 10</p>
+				</div>
+			</div>
+			<a class="open-meta-list open-meta-list-dropdown"><i class="ss-icon  ss-symbolicons-block">&#xEE00;</i></a>
+			<ul class="meta-list">
+				<li>
+					<a role="button" aria-label="Skriv ut" href="javascript:print()" class="tooltip-parent" data-toggle="tooltip" data-placement="bottom" title="Skriv ut"><i aria-hidden="true" class="ss-icon ss-symbolicons-block">&#x2399;</i></a>
+				</li>
+						<li>
+							<a role="button" tabindex="0" aria-label="Del dokument" class="tooltip-parent share-dokument" data-toggle="tooltip" data-placement="bottom" title="Del dokument" data-id="https://lovdata.no/LTI/forskrift/2023-05-26-782"><i aria-hidden="true" class="ss-icon  ss-symbolicons-block">&#xF601;</i></a>
+						</li>
+			</ul>
+			<ul class="meta-list-dropdown">
+				<li class="mobile-only"><a><i class="ss-icon ss-symbolicons-block">&#x2399;</i>Skriv ut</a></li>
+						<li><a tabindex="0" role="button" class="share-dokument" data-id="https://lovdata.no/LTI/forskrift/2023-05-26-782"><i aria-hidden="true" class="ss-icon  ss-symbolicons-block">&#xF601;</i>Del dokument</a></li>
+			</ul>
+		</div>
+
+	</section>
+
+
+	<div class="outer-main-content specialDoc gazetteBorder ">
+				<div class="docStatusBanner gazette"><p>Opprinnelig kunngjort versjon</p></div>
+				<div class="printDocStatusBanner gazette"><p>Opprinnelig kunngjort versjon</p></div>
+		<div class="lt-inner-main-content main-content" > 
+			<div class="header inner-max-width">
+				<p class="hjemmel small gray"></p>
+			</div>
+
+			<div id="map" class="map"></div>
+
+<div id="maincolOneColumn"><div id="lovdataDocument" class=" commentWidget desktop"><div class="lt-ajour-varsel"><a href="/static/lovtidend/ltavd1/2023/sf-20230526-0782.pdf" target="blank" role="button" class="btn btn-default docView"><img src="/resources/images/blue-document-pdf.png" alt="PDF-ikon" class="freeBtnIcon"/>PDF-versjon</a><a href="/static/lovtidend/ltavd1/2023/sf-20230526-0782.pdf.asc" target="blank" role="button" class="btn btn-default docView"><img src="/resources/images/lock.png" alt="Hengelås-ikon" class="freeBtnIcon"/>Signatur</a><a href="/xml/LTI/sf-20230526-0782.xml" target="blank" role="button" class="btn btn-default docView"><img src="/resources/images/blue-document-node.png" alt="Dokument-ikon" class="freeBtnIcon"/>XML-versjon</a></div><div class=" metaWrapper" id="documentMeta"><table style="width:100%" class="metaTitle"><tr><td class="metaTitleEmblem mediumIcons lightgray"><img width="40" style="background-size: 100%" src="/resources/images/document/lovtidend-skjold.png" alt="Norsk Lovtidend logo"/></td><td class="metaTitleText"><h1 aria-labelledby="docStatus">Forskrift om endring i forskrift om gjenvinning og behandling av avfall (avfallsforskriften) kapittel 10</h1></td></tr></table><table class=" meta" style="width:100%"><tbody><tr class="odd"><th class=" metafieldLabel">Dato</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_dato">FOR-2023-05-26-782</td></tr><tr class="even"><th class=" metafieldLabel">Departement</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_departement">Klima- og miljødepartementet</td></tr><tr class="odd"><th class=" metafieldLabel">Ikrafttredelse</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_ikraft">26.05.2023</td></tr><tr class="even"><th class=" metafieldLabel">Endrer</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_endrer"><a data-id="forskrift/2004-06-01-930" class=" reference" href="/forskrift/2004-06-01-930">FOR-2004-06-01-930</a></td></tr><tr class="odd"><th class=" metafieldLabel">Hjemmel</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_hjemmel"><a data-id="lov/1981-03-13-6/§9" class=" reference" href="/lov/1981-03-13-6/%C2%A79">LOV-1981-03-13-6-§9</a>, <a data-id="forskrift/1983-07-08-1245" class=" reference" href="/forskrift/1983-07-08-1245">FOR-1983-07-08-1245</a>, <a data-id="forskrift/1993-06-11-785" class=" reference" href="/forskrift/1993-06-11-785">FOR-1993-06-11-785</a></td></tr><tr class="even"><th class=" metafieldLabel">Kunngjort</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_kunngjort">05.06.2023   kl. 14.50</td></tr><tr class="odd"><th class=" metafieldLabel">Journalnr</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_journalfoert">2023-0538</td></tr><tr class="even"><th class=" metafieldLabel">Korttittel</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_korttittel">Endr. i avfallsforskriften</td></tr></tbody></table></div><div class="metaBottom"></div><hr class="red"/><div id="documentBody"><p data-uid="0" class="morTag_mf small no-text-indent marg"><strong class=" ">Hjemmel:</strong> Fastsatt av Klima og miljødepartementet 26. mai 2023 med hjemmel i <a data-id="lov/1981-03-13-6/§9" class=" reference" href="/lov/1981-03-13-6/%C2%A79">lov 13. mars 1981 nr. 6 om vern mot forurensninger og om avfall (forurensningsloven) § 9</a>, jf. <a data-id="forskrift/1983-07-08-1245" class=" reference" href="/forskrift/1983-07-08-1245">delegeringsvedtak 8. juli 1983 nr. 1245</a> og <a data-id="forskrift/1993-06-11-785" class=" reference" href="/forskrift/1993-06-11-785">delegeringsvedtak 11. juni 1993 nr. 785</a>.<br/><strong class=" ">EØS-henvisninger:</strong> <a data-id="avtale/avt-1992-05-02-1-v20" class=" reference" href="/avtale/avt-1992-05-02-1-v20">EØS-avtalen vedlegg XX</a> nr. 1f beslutning <a data-id="eu/32019d2010" class=" reference" href="/eu/32019d2010">(EU) 2019/2010</a>.</p><a class="namedAnchor" name="kapI"></a><a class="namedAnchor" name="kapi"></a><div data-level="1" data-id="KAPITTEL_1" data-refID="kapI" class="morTag_bz center kapittel" id="KAPITTEL_1"><h2 class="  ">I</h2><p data-uid="0" class="morTag_am no-text-indent avsnitt">I <a data-id="forskrift/2004-06-01-930/kap10" class=" reference" href="/forskrift/2004-06-01-930/kap10">forskrift 1. juni 2004 nr. 930 om gjenvinning og behandling av avfall (avfallsforskriften) kapittel 10</a> gjøres følgende endringer:<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2004-06-01-930/§10-2" class=" reference" href="/forskrift/2004-06-01-930/%C2%A710-2">§ 10-2</a> første ledd skal lyde:</p><p data-uid="0" class="morTag_a avsnitt">Bestemmelsene i dette kapitlet gjelder for anlegg som forbrenner avfall, både avfallsforbrenningsanlegg og samforbrenningsanlegg. Andre termiske behandlingsprosesser enn forbrenning, slik som pyrolyse, gassifisering eller plasmaprosesser, er ikke omfattet av dette kapitlet dersom gassene som oppstår renses før oksidering slik at de opphører å være avfall og de ikke kan forårsake høyere utslipp enn ved forbrenning av naturgass.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt">I <a data-id="forskrift/2004-06-01-930/§10-2" class=" reference" href="/forskrift/2004-06-01-930/%C2%A710-2">§ 10-2</a> skal nytt fjerde ledd lyde:</p><p data-uid="0" class="morTag_a avsnitt">For samforbrenningsanlegg som varmebehandler ubehandlet, blandet husholdningsavfall og husholdningsliknende avfall fra handel, industri og institusjoner gjelder kravene til avfallsforbrenningsanlegg i dette kapitlets del II–IX. Første punktum gjelder ikke for avfallsfraksjoner oppført i <a data-id="forskrift/2004-06-01-930/kap11" class=" reference" href="/forskrift/2004-06-01-930/kap11">kapittel 11</a> om farlig avfall vedlegg 1 underkapittel 20-01 dersom disse samles inn separat fra avfallsbesitter, og avfallsfraksjoner oppført i underkapittel 20-02.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt">I <a data-id="forskrift/2004-06-01-930/§10-2" class=" reference" href="/forskrift/2004-06-01-930/%C2%A710-2">§ 10-2</a> skal nytt femte ledd lyde:</p><p data-uid="0" class="morTag_a avsnitt">Dersom andre prosesser enn oksidering brukes til varmebehandling av avfall, som pyrolyse, gassifisering eller plasmabehandling, skal avfallsforbrenningsanlegget eller samforbrenningsanlegget omfatte både varmebehandlingsprosessen og den påfølgende forbrenningsprosessen.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2004-06-01-930/§10-2" class=" reference" href="/forskrift/2004-06-01-930/%C2%A710-2">§ 10-2</a> fjerde ledd blir nytt sjette ledd.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2004-06-01-930/§10-3" class=" reference" href="/forskrift/2004-06-01-930/%C2%A710-3">§ 10-3</a> bokstav a skal lyde:</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">a.</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><em class=" ">avfall:</em> løsøregjenstander og stoffer som i henhold til <a data-id="lov/1981-03-13-6/§27" class=" reference" href="/lov/1981-03-13-6/%C2%A727">forurensningsloven § 27</a> skal regnes som avfall<span class="break">&nbsp;</span></td></tr></table><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2004-06-01-930/§10-3" class=" reference" href="/forskrift/2004-06-01-930/%C2%A710-3">§ 10-3</a> bokstav b skal lyde:</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">b.</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><em class=" ">farlig avfall:</em> avfall som etter denne forskrifts <a data-id="forskrift/2004-06-01-930/§11-2" class=" reference" href="/forskrift/2004-06-01-930/%C2%A711-2">§ 11-2</a> skal klassifiseres som farlig<span class="break">&nbsp;</span></td></tr></table><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2004-06-01-930/§10-3" class=" reference" href="/forskrift/2004-06-01-930/%C2%A710-3">§ 10-3</a> bokstav c skal lyde:</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">c.</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><em class=" ">smittefarlig avfall:</em> avfall fra medisinsk behandling eller veterinærbehandling og/eller tilhørende forskning som inneholder levedyktige mikroorganismer eller deres toksiner som er kjent for eller er antatt å kunne forårsake sykdom på mennesker eller andre levende organismer<span class="break">&nbsp;</span></td></tr></table><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2004-06-01-930/§10-3" class=" reference" href="/forskrift/2004-06-01-930/%C2%A710-3">§ 10-3</a> bokstav d skal lyde:</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">d.</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><em class=" ">husholdningsliknende avfall:</em> næringsavfall, jf. <a data-id="lov/1981-03-13-6/§27a" class=" reference" href="/lov/1981-03-13-6/%C2%A727a">forurensningsloven § 27a</a> andre ledd, som i art og sammensetning ligner på husholdningsavfall jf. <a data-id="lov/1981-03-13-6/§27a" class=" reference" href="/lov/1981-03-13-6/%C2%A727a">forurensingsloven § 27a</a> første ledd<span class="break">&nbsp;</span></td></tr></table><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2004-06-01-930/§10-3" class=" reference" href="/forskrift/2004-06-01-930/%C2%A710-3">§ 10-3</a> bokstav e skal lyde:</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">e.</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><em class=" ">avfallsforbrenningsanlegg:</em> enhver teknisk enhet samt utstyr som har til hovedformål å varmebehandle avfall, med eller uten utnyttelse av generert termisk energi, gjennom forbrenning ved oksidering eller ved andre termiske behandlingsprosesser slik som pyrolyse, gassifisering eller plasmaprosesser dersom gassene som dannes ved behandlingen deretter oksideres<span class="break">&nbsp;</span></td></tr></table><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2004-06-01-930/§10-3" class=" reference" href="/forskrift/2004-06-01-930/%C2%A710-3">§ 10-3</a> bokstav f skal lyde:</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">f.</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><em class=" ">samforbrenningsanlegg:</em> enhver teknisk enhet samt utstyr som har til hovedformål å produsere energi eller å framstille eller bearbeide produkter, og som i tillegg varmebehandler avfall gjennom forbrenning ved oksidering eller ved andre termiske behandlingsprosesser slik som pyrolyse, gassifisering eller plasmaprosesser dersom gassene som dannes ved behandlingen deretter oksideres<span class="break">&nbsp;</span></td></tr></table><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2004-06-01-930/§10-3" class=" reference" href="/forskrift/2004-06-01-930/%C2%A710-3">§ 10-3</a> bokstav g skal lyde:</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">g.</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><em class=" ">forbrenningsanlegg:</em> fellesbetegnelse for avfallsforbrenningsanlegg og samforbrenningsanlegg<span class="break">&nbsp;</span></td></tr></table><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2004-06-01-930/§10-3" class=" reference" href="/forskrift/2004-06-01-930/%C2%A710-3">§ 10-3</a> bokstav h skal lyde:</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">h.</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><em class=" ">ordinær drift:</em> enhver driftsprosess ved et forbrenningsanlegg, inkludert innkjøring av anlegget, der forbrenning av avfall inngår. Et nytt anlegg anses satt i ordinær drift fra tidspunktet for første forbrenning av avfall<span class="break">&nbsp;</span></td></tr></table><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2004-06-01-930/§10-3" class=" reference" href="/forskrift/2004-06-01-930/%C2%A710-3">§ 10-3</a> bokstav i skal lyde:</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">i.</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><em class=" ">eksisterende avfallsforbrenningsanlegg:</em> anlegg som har tillatelse til å forbrenne avfall og settes i ordinær drift innen 1. januar 2003 samt anlegg som har tillatelse til å forbrenne avfall som er utstedt før 1. januar 2003 og settes i ordinær drift innen 1. januar 2004<span class="break">&nbsp;</span></td></tr></table><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2004-06-01-930/§10-3" class=" reference" href="/forskrift/2004-06-01-930/%C2%A710-3">§ 10-3</a> bokstav j skal lyde:</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">j.</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><em class=" ">nominell kapasitet:</em> summen av den termiske forbrenningskapasiteten for ovnene et forbrenningsanlegg består av, regnet som varig innfyrt effekt. Nominell kapasitet uttrykkes som mengde avfall som maksimalt kan forbrennes per tidsenhet, relatert til effektiv (våt) brennverdi for avfallet<span class="break">&nbsp;</span></td></tr></table><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2004-06-01-930/§10-3" class=" reference" href="/forskrift/2004-06-01-930/%C2%A710-3">§ 10-3</a> bokstav k skal lyde:</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">k.</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><em class=" ">utslippsgrenser:</em> mengden utslipp, uttrykt ved bestemte konsentrasjoner, som ikke må overskrides i løpet av ett eller flere angitte tidsrom<span class="break">&nbsp;</span></td></tr></table><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2004-06-01-930/§10-3" class=" reference" href="/forskrift/2004-06-01-930/%C2%A710-3">§ 10-3</a> bokstav l skal lyde:</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">l.</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><em class=" ">dioksiner:</em> alle polyklorerte dibenzo-p-dioksiner og dibenzofuraner som angitt i vedlegg I til dette kapitlet<span class="break">&nbsp;</span></td></tr></table><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2004-06-01-930/§10-3" class=" reference" href="/forskrift/2004-06-01-930/%C2%A710-3">§ 10-3</a> bokstav m skal lyde:</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">m.</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><em class=" ">driftsansvarlig:</em> den fysiske eller juridiske person som er ansvarlig for et forbrenningsanlegg<span class="break">&nbsp;</span></td></tr></table><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2004-06-01-930/§10-3" class=" reference" href="/forskrift/2004-06-01-930/%C2%A710-3">§ 10-3</a> bokstav n skal lyde:</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">n.</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><em class=" ">forbrenningsrester:</em> ethvert flytende eller fast materiale som genereres av driften av et forbrenningsanlegg og som er definert som avfall, inkludert slagg og bunnaske, flygeaske og kjelstøv, faste reaksjonsprodukter fra røykgassrensing, slam fra behandling av avløpsvann fra røykgassrensing, brukte katalysatorer og brukt aktivt kull<span class="break">&nbsp;</span></td></tr></table><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2004-06-01-930/§10-3" class=" reference" href="/forskrift/2004-06-01-930/%C2%A710-3">§ 10-3</a> bokstav o skal lyde:</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">o.</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><em class=" ">forurensningsmyndigheten:</em> Miljødirektoratet, statsforvalteren eller den Klima- og miljødepartementet bemyndiger.<span class="break">&nbsp;</span></td></tr></table><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2004-06-01-930/§10-3" class=" reference" href="/forskrift/2004-06-01-930/%C2%A710-3">§ 10-3</a> bokstav p oppheves.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2004-06-01-930/§10-21" class=" reference" href="/forskrift/2004-06-01-930/%C2%A710-21">§ 10-21</a> nytt femte ledd skal lyde:</p><p data-uid="0" class="morTag_a avsnitt">For anlegg omfattet av del X gjelder i tillegg målekravene i § 10-38.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2004-06-01-930/§10-23" class=" reference" href="/forskrift/2004-06-01-930/%C2%A710-23">§ 10-23</a> første ledd skal lyde:</p><p data-uid="0" class="morTag_a avsnitt">Utslippsgrensene til luft i <a data-id="forskrift/2004-06-01-930/§10-15" class=" reference" href="/forskrift/2004-06-01-930/%C2%A710-15">§ 10-15</a> anses som overholdt dersom</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">a.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">ingen av døgnmiddelverdiene for totalt støv, TOC, HCl, HF, SO<sub class=" sub">2</sub> og NO<sub class=" sub">x</sub> overskrider utslippsgrensene i vedlegg V til dette kapitlet bokstav a eller i vedlegg II til dette kapitlet,</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">b.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">enten 100&nbsp;% eller minst 97&nbsp;% av halvtimesmiddelverdiene for totalt støv, TOC, HCl, HF, SO<sub class=" sub">2</sub> og NO<sub class=" sub">x</sub>, over en løpende ettårsperiode, ikke overskrider de respektive utslippsgrensene i vedlegg V til dette kapitlet bokstav b kolonne A og B,</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">c.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">minst 97&nbsp;% av døgnmiddelverdiene for CO, over en løpende ettårsperiode, ikke overskrider utslippsgrensen i vedlegg V til dette kapitlet bokstav d første strekpunkt,</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">d.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">ingen av middelverdiene for CO overskrider utslippsgrensene i vedlegg V til dette kapitlet bokstav d andre strekpunkt eller i vedlegg II til dette kapitlet, og</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">e.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">ingen av middelverdiene for tungmetaller og dioksiner overskrider utslippsgrensene i vedlegg V til dette kapitlet bokstav c eller i vedlegg II til dette kapitlet.<span class="break">&nbsp;</span></td></tr></table><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2004-06-01-930/§10-24" class=" reference" href="/forskrift/2004-06-01-930/%C2%A710-24">§ 10-24</a> nytt tredje ledd skal lyde:</p><p data-uid="0" class="morTag_a avsnitt">For anlegg omfattet av del X gjelder i tillegg målekravene i § 10-39.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2004-06-01-930/§10-26" class=" reference" href="/forskrift/2004-06-01-930/%C2%A710-26">§ 10-26</a> skal lyde:</p><p data-uid="0" class="morTag_a avsnitt">Utslippsgrensene til vann i <a data-id="forskrift/2004-06-01-930/§10-17" class=" reference" href="/forskrift/2004-06-01-930/%C2%A710-17">§ 10-17</a> anses som overholdt dersom</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">a.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">100&nbsp;% og minst 95&nbsp;% av de daglige målingene av total mengde suspendert stoff, over en løpende ettårsperiode, ikke overskrider de respektive utslippsgrensene i vedlegg IV til dette kapitlet kolonne A og B,</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">b.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">maksimalt én av målingene av tungmetaller, over en løpende ettårsperiode, overskrider utslippsgrensene i vedlegg IV til dette kapitlet, eller hvis forurensningsmyndigheten har satt krav om mer enn 20 målinger per år, maksimalt 5&nbsp;% av målingene, over en løpende ettårsperiode, overskrider utslippsgrensene i vedlegg IV til dette kapitlet, og ingen av målingene, uansett antall målinger per år, er mer enn to ganger så høye som utslippsgrensene i vedlegg IV til dette kapitlet, og</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">c.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">ingen av målingene av dioksiner overskrider utslippsgrensen i vedlegg IV til dette kapitlet.<span class="break">&nbsp;</span></td></tr></table><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2004-06-01-930/§10-29" class=" reference" href="/forskrift/2004-06-01-930/%C2%A710-29">§ 10-29</a> første ledd skal lyde:</p><p data-uid="0" class="morTag_a avsnitt">Driftsansvarlig for et forbrenningsanlegg skal, så langt det er mulig, hindre at det oppstår unormale driftsforhold som forårsaker at fastsatte utslippsgrenser overskrides. Dersom utslippsgrensene i <a data-id="forskrift/2004-06-01-930/§10-15" class=" reference" href="/forskrift/2004-06-01-930/%C2%A710-15">§ 10-15</a> og <a data-id="forskrift/2004-06-01-930/§10-17" class=" reference" href="/forskrift/2004-06-01-930/%C2%A710-17">§ 10-17</a> likevel overskrides som følge av teknisk uunngåelige forstyrrelser eller svikt i renseanlegg eller måleutstyr, skal forbrenning av avfall ikke fortsette uavbrutt i mer enn 4 timer. Den samlede driftstid under slike forhold skal være mindre enn 60 timer over en løpende ettårsperiode.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt">Ny del X skal lyde:</p><div data-level="2" data-id="KAPITTEL_1-1" class="morTag_xo display-only kapittel" id="KAPITTEL_1-1"><h3 class="  ">X. Særlige krav til bestemte forbrenningsanlegg</h3><a class="documentPart_scrollMargin" name="§10-34"></a><a name="PARAGRAF_10-34"></a><div data-id="PARAGRAF_10-34" class="morTag_xp display-only paragraf" id="PARAGRAF_10-34"><h4 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 10-34.</span><span class=" paragrafTittel "><em class=" ">Hvilke anlegg som omfattes av kravene i del X</em></span></span></h4><p data-uid="0" class="morTag_a avsnitt">Kravene i del X gjelder for:</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">1.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Sluttbehandling eller gjenvinning av avfall i avfallsforbrenningsanlegg,</td></tr></table><table data-level="2" class="morTag_nn leftMargin_2 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="2" class="morTag_nn leftMargin_2 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent10">a.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">for ordinært avfall med en kapasitet på mer enn 3 tonn per time,</td></tr></table><table data-level="2" class="morTag_nn leftMargin_2 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="2" class="morTag_nn leftMargin_2 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent10">b.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">for farlig avfall med en kapasitet på mer enn 10 tonn per dag.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">2.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Sluttbehandling eller gjenvinning av avfall i samforbrenningsanlegg:</td></tr></table><table data-level="2" class="morTag_nn leftMargin_2 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="2" class="morTag_nn leftMargin_2 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent10">a.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">for ordinært avfall med en kapasitet på mer enn 3 tonn per time,</td></tr></table><table data-level="2" class="morTag_nn leftMargin_2 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="2" class="morTag_nn leftMargin_2 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent10">b.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">for farlig avfall med en kapasitet på mer enn 10 tonn per dag,</td></tr></table><p data-level="1" data-uid="0" class="morTag_nm no-text-indent leftMargin_1 avsnitt">hvis hovedformål ikke er produksjon av materielle produkter, og hvor minst en av følgende betingelser er oppfylt:</p><table data-level="2" class="morTag_nn leftMargin_2 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="2" class="morTag_nn leftMargin_2 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent10">i.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">anlegget brenner kun avfall, men ikke avfall som nevnt i <a data-id="forskrift/2004-06-01-930/§10-2" class=" reference" href="/forskrift/2004-06-01-930/%C2%A710-2">§ 10-2</a> annet ledd a–d</td></tr></table><table data-level="2" class="morTag_nn leftMargin_2 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="2" class="morTag_nn leftMargin_2 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent10">ii.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">mer enn 40&nbsp;% av den resulterende varmeavgivelse kommer fra farlig avfall</td></tr></table><table data-level="2" class="morTag_nn leftMargin_2 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="2" class="morTag_nn leftMargin_2 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent10">iii.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">blandet husholdningsavfall eller husholdningsliknende avfall varmebehandles.</td></tr></table><p data-uid="0" class="morTag_a avsnitt">Kravene i del X gjelder i tillegg til øvrige krav i <a data-id="forskrift/2004-06-01-930/kap10" class=" reference" href="/forskrift/2004-06-01-930/kap10">kapittel 10</a>.</p></div><a class="documentPart_scrollMargin" name="§10-35"></a><a name="PARAGRAF_10-35"></a><div data-id="PARAGRAF_10-35" class="morTag_xp display-only paragraf" id="PARAGRAF_10-35"><h4 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 10-35.</span><span class=" paragrafTittel "><em class=" ">Utslippsgrenser for utslipp til luft</em></span></span></h4><p data-uid="0" class="morTag_a avsnitt">Anlegget skal overholde utslippsgrensene for utslipp til luft angitt i vedlegg XII. Anlegget skal likevel begrense utslippene sine mest mulig, også dersom utslippene er innenfor de fastsatte utslippsgrensene.</p><p data-uid="0" class="morTag_a avsnitt">Utslippsgrensene angitt i vedlegg XII gjelder under normale driftsforhold. Som normale driftsforhold regnes ikke opp- og nedkjøring, lekkasjer, funksjonsfeil på anlegget, nødvendig vedlikehold, plutselig driftsstans og lignende, forutsatt at pliktene til å redusere forurensning så langt som mulig, forebyggende vedlikehold og tiltaksplikt er overholdt.</p><p data-uid="0" class="morTag_a avsnitt">Utslippsgrensene angitt i vedlegg XII gjelder i tillegg til utslippsgrensene i <a data-id="forskrift/2004-06-01-930/§10-15" class=" reference" href="/forskrift/2004-06-01-930/%C2%A710-15">§ 10-15</a>.</p></div><a class="documentPart_scrollMargin" name="§10-36"></a><a name="PARAGRAF_10-36"></a><div data-id="PARAGRAF_10-36" class="morTag_xp display-only paragraf" id="PARAGRAF_10-36"><h4 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 10-36.</span><span class=" paragrafTittel "><em class=" ">Utslippsgrenser for utslipp til vann fra rensing av røykgass</em></span></span></h4><p data-uid="0" class="morTag_a avsnitt">Anlegget skal overholde utslippsgrensene for utslipp til vann angitt i vedlegg XIII. Anlegget skal likevel begrense utslippene sine mest mulig, også dersom utslippene er innenfor de fastsatte utslippsgrensene.</p><p data-uid="0" class="morTag_a avsnitt">Utslippsgrensene angitt i vedlegg XIII gjelder under normale driftsforhold. Som normale driftsforhold regnes ikke opp- og nedkjøring, lekkasjer, funksjonsfeil på anlegget, nødvendig vedlikehold, plutselig driftsstans og lignende, forutsatt at pliktene til å redusere forurensning så langt som mulig, forebyggende vedlikehold og tiltaksplikt er overholdt.</p><p data-uid="0" class="morTag_a avsnitt">Utslippsgrensene angitt i vedlegg XIII gjelder i tillegg til utslippsgrensene i <a data-id="forskrift/2004-06-01-930/§10-17" class=" reference" href="/forskrift/2004-06-01-930/%C2%A710-17">§ 10-17</a>.</p></div><a class="documentPart_scrollMargin" name="§10-37"></a><a name="PARAGRAF_10-37"></a><div data-id="PARAGRAF_10-37" class="morTag_xp display-only paragraf" id="PARAGRAF_10-37"><h4 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 10-37.</span><span class=" paragrafTittel "><em class=" ">Unntak fra utslippsgrenser</em></span></span></h4><p data-uid="0" class="morTag_a avsnitt">Forurensningsmyndigheten kan gjøre unntak fra utslippsgrensene angitt i § 10-35 og § 10-36, etter <a data-id="forskrift/2004-06-01-931/§36-15" class=" reference" href="/forskrift/2004-06-01-931/%C2%A736-15">forurensningsforskriften § 36-15</a> fjerde ledd.</p></div><a class="documentPart_scrollMargin" name="§10-38"></a><a name="PARAGRAF_10-38"></a><div data-id="PARAGRAF_10-38" class="morTag_xp display-only paragraf" id="PARAGRAF_10-38"><h4 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 10-38.</span><span class=" paragrafTittel "><em class=" ">Målinger av utslipp til luft</em></span></span></h4><p data-uid="0" class="morTag_a avsnitt">Det skal utføres følgende målinger av utslipp til luft:</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">a.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">kontinuerlige målinger av totalt støv, totalt flyktig organisk karbon (TOC), hydrogenklorid (HCl), hydrogenfluorid (HF), svoveldioksid (SO<sub class=" sub">2</sub>), nitrogenoksider (NO<sub class=" sub">x</sub>), karbonmonoksid (CO) og kvikksølv (Hg)</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">b.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">kontinuerlig måling av NH<sub class=" sub">3</sub> når det brukes selektiv ikke-katalytisk reduksjon (SNCR) og/eller selektiv katalytisk reduksjon (SCR)</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">c.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">minst én måling hver sjette måned av metaller og metalloider som det er angitt utslippsgrenser for i vedlegg XII, unntatt kvikksølv (Hg)</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">d.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">minst én korttidsprøvetaking av polyklorerte dibenzo-p-dioksiner og -furaner (PCDD/F) og dioksinlignende polyklorerte bifenyler (dioksinlignende PCB) hver sjette måned</td></tr></table><p data-level="1" data-uid="0" class="morTag_na leftMargin_1 avsnitt">Korttidsprøvetaking av dioksinlignende PCB er ikke nødvendig hvis utslippene er vist å være mindre enn 0,01 ng WHO-TEQ/Nm​<sup class=" sup">3</sup></p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">e.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">minst én langtidsprøvetaking av PCDD/F og dioksinlignende PCB hver måned. Dette gjelder ikke hvis utslippsnivåene er vist å være stabile.</td></tr></table><p data-level="1" data-uid="0" class="morTag_na leftMargin_1 avsnitt">Langtidsprøvetaking av dioksinlignende PCB er ikke nødvendig hvis utslippene er vist å være mindre enn 0,01 ng WHO-TEQ/Nm​<sup class=" sup">3</sup></p><p data-uid="0" class="morTag_a avsnitt">For periodisk måling gjelder ikke målefrekvensen hvis det eneste formålet med anleggets drift er å gjennomføre måling.</p><p data-uid="0" class="morTag_a avsnitt">Målingene skal utføres i henhold til kravene til målemetoder og måleutstyr i vedlegg III til dette kapitlet.</p><p data-uid="0" class="morTag_a avsnitt">Forurensningsmyndigheten kan gjøre unntak fra og fastsette andre krav til målinger.</p></div><a class="documentPart_scrollMargin" name="§10-39"></a><a name="PARAGRAF_10-39"></a><div data-id="PARAGRAF_10-39" class="morTag_xp display-only paragraf" id="PARAGRAF_10-39"><h4 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 10-39.</span><span class=" paragrafTittel "><em class=" ">Målinger av utslipp til vann</em></span></span></h4><p data-uid="0" class="morTag_a avsnitt">Det skal utføres følgende målinger av utslipp til vann fra rensing av røykgass:</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">a.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">daglige målinger av total mengde suspendert stoff (TSS)</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">b.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">målinger minst hver måned av totalt organisk karbon (TOC)</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">c.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">målinger minst hver måned av metaller og metalloider som det er angitt utslippsgrenser for i vedlegg XIII</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">d.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">målinger minst hver måned av polyklorerte dibenzo-p-dioksiner og -furaner (PCDD/F) Dersom det er påvist at utslippene er stabile, kan PCDD/F i stedet måles minst en gang hver sjette måned.</td></tr></table><p data-uid="0" class="morTag_a avsnitt">Målingene skal utføres i henhold til kravene til målemetoder og måleutstyr i vedlegg III til dette kapitlet.</p><p data-uid="0" class="morTag_a avsnitt">Forurensningsmyndigheten kan gjøre unntak fra og fastsette andre krav til målinger.</p></div><a class="documentPart_scrollMargin" name="§10-40"></a><a name="PARAGRAF_10-40"></a><div data-id="PARAGRAF_10-40" class="morTag_xp display-only paragraf" id="PARAGRAF_10-40"><h4 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 10-40.</span><span class=" paragrafTittel "><em class=" ">Overgangsbestemmelse</em></span></span></h4><p data-uid="0" class="morTag_a avsnitt">Kravene i del X gjelder for alle anlegg som er omfattet av del X fra 3. desember 2023.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2004-06-01-930/kap10" class=" reference" href="/forskrift/2004-06-01-930/kap10">Kapittel 10</a> nytt vedlegg XII skal lyde:</p></div></div><div data-level="2" data-id="KAPITTEL_1-2" class="morTag_xo display-only kapittel" id="KAPITTEL_1-2"><h3 class="  "><strong class=" ">Vedlegg XII. Utslippsgrenser for utslipp til luft fra anlegg omfattet av del X </strong></h3><p data-uid="0" class="morTag_a avsnitt">Alle utslippsgrenseverdier viser til konsentrasjoner under følgende standardbetingelser: tørr gass ved en temperatur på 273,15 K og et trykk på 101,3 kPa, uttrykt i mg/Nm​<sup class=" sup">3</sup>, μg/Nm​<sup class=" sup">3</sup>, ng I-TEQ/Nm​<sup class=" sup">3</sup> eller ng WHO-TEQ/Nm​<sup class=" sup">3</sup>. Standardisert O<sub class=" sub">2</sub>-innhold er 11 volumprosent (tørr gass).</p><p data-uid="0" class="morTag_a avsnitt">For midlingstider gjelder følgende definisjoner:</p><div class="lovdataDocumentTable  margin_1 border_1  body_margin_1 body_border_1 font_  tabell"><table class="lovdataDocumentTable  margin_1 border_1  body_margin_1 body_border_1 font_  morTableWidthPercent95"><colgroup><col class="morTableWidthPercent12" span="1"/><col class="morTableWidthPercent28" span="1"/><col class="morTableWidthPercent36" span="1"/></colgroup><thead><tr><th class="  morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Type måling</em></th><th class="  morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Midlingsperiode</em></th><th class="  morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Definisjon</em></th></tr></thead><tbody><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">Kontinuerlig</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Halvtimesmiddelverdi</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Middelverdi over en periode på 30 minutter</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">Kontinuerlig</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Døgnmiddelverdi</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Middelverdi over en periode på et døgn basert på gyldige halvtimesmiddelverdier</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">Periodisk</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Gjennomsnitt i prøvetakingsperioden</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Middelverdi av tre påfølgende målinger på minst 30 minutter hver<sup class=" fotnoteref"><a href="#fotnote_1" class="supAnchor fotnoteref" id="fotnoteref_1">​1</a></sup><br/><br/>  For PCDD/F og dioksinlignende PCBer benyttes en prøvetakingsperiode på 6–8 timer ved korttidsprøvetaking</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">Periodisk</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Langtidsprøvetaking</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Verdi over en prøvetakingsperiode på 2–4 uker</td></tr></tbody></table></div><table class="textList fotnote avsnitt liste" style="width:100%"><tr><td data-id="fotnote_1" class="morTag_fn fotnoteNummer"><span class="namedAnchor" data-id="fotnoteNummer_1"></span><a href="#fotnoteref_1" id="fotnote_1">1</a></td><td class="fotnote" data-id="fotnoteContent_1"><span class="namedAnchor" data-id="fotnoteContent_1"></span>For parametere hvor prøvetaking/måling på 30 minutter og/eller en middelverdi av tre påfølgende målinger er uegnet på grunn av begrensninger i forbindelse med prøvetaking eller analyse, kan en mer passende prosedyre benyttes.</td></tr></table><p data-uid="0" class="morTag_a avsnitt">Når avfall samforbrennes med andre brensler, gjelder utslippsgrensene for utslipp til luft for hele den produserte røykgassmengde.</p><p data-uid="0" class="morTag_a avsnitt">Med kanaliserte utslipp menes utslipp av forurensende stoffer til miljøet gjennom alle typer kanaler, rør, skorsteiner, avtrekk mv.</p><p data-uid="0" class="morTag_am no-text-indent avsnitt"></p><div class="lovdataDocumentTable  margin_1 border_1  body_margin_1 body_border_1 font_  tabell"><table class="lovdataDocumentTable  margin_1 border_1  body_margin_1 body_border_1 font_  morTableWidthPercent95"><caption><em class=" ">Tabell 1. Utslippsgrenser for kanaliserte utslipp, for anlegg som har fått tillatelse første gang, eller er fullstendig skiftet ut, etter 3. desember 2019</em></caption><colgroup><col class="morTableWidthPercent26" span="1"/><col class="morTableWidthPercent15" span="2"/><col class="morTableWidthPercent20" span="1"/></colgroup><thead><tr><th class="  morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Utslippsparameter</em></th><th class="  morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Utslippsgrense</em></th><th class="  morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Enhet</em></th><th class="  morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Midlingstid</em></th></tr></thead><tbody><tr><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">Totalt støv</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">&lt; 2–5</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">mg/Nm​<sup class=" sup">3</sup></td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">døgnmiddelverdi</td></tr><tr><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">Summen av kadmium (Cd), thallium (Tl) og deres forbindelser, uttrykt som Cd+Tl.</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">0,005–0,02</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">mg/Nm​<sup class=" sup">3</sup></td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">gjennomsnitt i prøvetakingsperioden</td></tr><tr><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">Summen av antimon, arsen, bly, krom, kobolt, kobber, mangan, nikkel, vanadium og deres forbindelser, uttrykt som Sb+As+Pb+Cr+Co+Cu+Mn+Ni+V.</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">0,01–0,3</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">mg/Nm​<sup class=" sup">3</sup></td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">gjennomsnitt i prøvetakingsperioden</td></tr><tr><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">Hydrogenklorid (HCl)</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">&lt; 2–6</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">mg/Nm​<sup class=" sup">3</sup></td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">døgnmiddelverdi</td></tr><tr><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">Hydrogenfluorid (HF)</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">&lt; 1</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">mg/Nm​<sup class=" sup">3</sup></td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">døgnmiddelverdi</td></tr><tr><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">Svoveldioksid (SO<sub class=" sub">2</sub>)</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">5–30</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">mg/Nm​<sup class=" sup">3</sup></td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">døgnmiddelverdi</td></tr><tr><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">Summen av nitrogenmonoksid (NO) og nitrogendioksid (NO<sub class=" sub">2</sub>), uttrykt som NO<sub class=" sub">2</sub></td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">50–120</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">mg/Nm​<sup class=" sup">3</sup></td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">døgnmiddelverdi</td></tr><tr><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">Karbonmonoksid (CO)</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">10–50</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">mg/Nm​<sup class=" sup">3</sup></td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">døgnmiddelverdi</td></tr><tr><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">Ammoniakk (NH<sub class=" sub">3</sub>) fra bruk av selektiv ikke-katalytisk reduksjon SNCR og/eller selektiv katalytisk reduksjon SCR</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">2–10</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">mg/Nm​<sup class=" sup">3</sup></td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">døgnmiddelverdi</td></tr><tr><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">Totalt flyktig organisk karbon, uttrykt som C (TOC)</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">&lt; 3–10</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">mg/Nm​<sup class=" sup">3</sup></td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">døgnmiddelverdi</td></tr><tr><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">Polyklorerte dibenzo-p-dioksiner og -furaner (PCDD/F)<sup class=" fotnoteref"><a href="#fotnote_2" class="supAnchor fotnoteref" id="fotnoteref_2">​1</a></sup></td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">&lt; 0,01–0,04</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">ng I-TEQ/Nm​<sup class=" sup">3</sup></td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">gjennomsnitt i prøvetakingsperioden</td></tr><tr><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">Polyklorerte dibenzo-p-dioksiner og -furaner (PCDD/F)<sup class=" fotnoteref"><a href="#fotnote_2" class="supAnchor fotnoteref">​1</a></sup></td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">&lt; 0,01–0,06</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">ng I-TEQ/Nm​<sup class=" sup">3</sup></td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">langtidsprøvetaking<sup class=" fotnoteref"><a href="#fotnote_3" class="supAnchor fotnoteref" id="fotnoteref_3">​2</a></sup></td></tr><tr><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">PCDD/F + dioksinlignende polyklorerte bifenyler (dioksinlignende PCB)<sup class=" fotnoteref"><a href="#fotnote_2" class="supAnchor fotnoteref">​1</a></sup></td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">&lt; 0,01–0,06</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">ng WHO-TEQ/Nm​<sup class=" sup">3</sup></td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">gjennomsnitt i prøvetakingsperioden</td></tr><tr><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">PCDD/F + dioksinlignende polyklorerte bifenyler (dioksinlignende PCB)<sup class=" fotnoteref"><a href="#fotnote_2" class="supAnchor fotnoteref">​1</a></sup></td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">&lt; 0,01–0,08</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">ng WHO-TEQ/Nm​<sup class=" sup">3</sup></td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">langtidsprøvetaking<sup class=" fotnoteref"><a href="#fotnote_3" class="supAnchor fotnoteref">​2</a></sup></td></tr><tr><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">Summen av kvikksølv (Hg) og kvikksølvforbindelser, uttrykt som Hg</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">&lt; 5–20</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">µg/Nm​<sup class=" sup">3</sup></td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">døgnmiddelverdi</td></tr></tbody></table></div><table class="textList fotnote avsnitt liste" style="width:100%"><tr><td data-id="fotnote_1" class="morTag_fn fotnoteNummer"><span class="namedAnchor" data-id="fotnoteNummer_2"></span><a href="#fotnoteref_2" id="fotnote_2">1</a></td><td class="fotnote" data-id="fotnoteContent_2"><span class="namedAnchor" data-id="fotnoteContent_2"></span>Hvis utslippet av dioksinlignende PCB er påvist til under 0,01 ng WHO-TEQ/Nm​<sup class=" sup">3</sup> skal utslippsgrenseverdiene for PCDD/F brukes. Dersom utslippet av dioksinlignende PCB ikke er påvist å være under 0,01 ng WHO-TEQ/Nm​<sup class=" sup">3</sup> skal utslippsgrenseverdiene for PCDD/F + dioksinlignende PCB brukes.</td></tr><tr><td data-id="fotnote_2" class="morTag_fn fotnoteNummer"><span class="namedAnchor" data-id="fotnoteNummer_3"></span><a href="#fotnoteref_3" id="fotnote_3">2</a></td><td class="fotnote" data-id="fotnoteContent_3"><span class="namedAnchor" data-id="fotnoteContent_3"></span>Utslippsgrenseverdien gjelder ikke hvis det er påvist at utslippsnivåene er stabile.</td></tr></table><p data-uid="0" class="morTag_am no-text-indent avsnitt"></p><div class="lovdataDocumentTable  margin_1 border_1  body_margin_1 body_border_1 font_  tabell"><table class="lovdataDocumentTable  margin_1 border_1  body_margin_1 body_border_1 font_  morTableWidthPercent95"><caption><em class=" ">Tabell 2. Utslippsgrenser for kanaliserte utslipp for anlegg som har fått tillatelse første gang før 4. desember 2019, og som ikke er fullstendig skiftet ut etter 3. desember 2019</em></caption><colgroup><col class="morTableWidthPercent26" span="1"/><col class="morTableWidthPercent15" span="2"/><col class="morTableWidthPercent20" span="1"/></colgroup><thead><tr><th class="  morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Utslippsparameter</em></th><th class="  morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Utslippsgrense</em></th><th class="  morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Enhet</em></th><th class="  morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Midlingstid</em></th></tr></thead><tbody><tr><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">Totalt støv</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">&lt; 2–5<sup class=" fotnoteref"><a href="#fotnote_4" class="supAnchor fotnoteref" id="fotnoteref_4">​1</a></sup></td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">mg/Nm​<sup class=" sup">3</sup></td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">døgnmiddelverdi</td></tr><tr><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">Summen av kadmium (Cd), thallium (Tl) og deres forbindelser, uttrykt som Cd+Tl.</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">0,005–0,02</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">mg/Nm​<sup class=" sup">3</sup></td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">gjennomsnitt i prøvetakingsperioden</td></tr><tr><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">Summen av antimon, arsen, bly, krom, kobolt, kobber, mangan, nikkel, vanadium og deres forbindelser, uttrykt som Sb+As+Pb+Cr+Co+Cu+Mn+Ni+V.</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">0,01–0,3</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">mg/Nm​<sup class=" sup">3</sup></td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">gjennomsnitt i prøvetakingsperioden</td></tr><tr><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">Hydrogenklorid (HCl)</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">&lt; 2–8</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">mg/Nm​<sup class=" sup">3</sup></td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">døgnmiddelverdi</td></tr><tr><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">Hydrogenfluorid (HF)</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">&lt; 1</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">mg/Nm​<sup class=" sup">3</sup></td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">døgnmiddelverdi</td></tr><tr><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">Svoveldioksid (SO<sub class=" sub">2</sub>)</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">5–40</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">mg/Nm​<sup class=" sup">3</sup></td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">døgnmiddelverdi</td></tr><tr><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">Summen av nitrogenmonoksid (NO) og nitrogendioksid (NO<sub class=" sub">2</sub>), uttrykt som NO<sub class=" sub">2</sub></td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">50–150<sup class=" fotnoteref"><a href="#fotnote_5" class="supAnchor fotnoteref" id="fotnoteref_5">​2</a></sup></td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">mg/Nm​<sup class=" sup">3</sup></td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">døgnmiddelverdi</td></tr><tr><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">Karbonmonoksid (CO)</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">10–50</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">mg/Nm​<sup class=" sup">3</sup></td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">døgnmiddelverdi</td></tr><tr><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">Ammoniakk (NH<sub class=" sub">3</sub>) fra bruk av selektiv ikke-katalytisk reduksjon SNCR og/eller selektiv katalytisk reduksjon SCR</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">2–10<sup class=" fotnoteref"><a href="#fotnote_6" class="supAnchor fotnoteref" id="fotnoteref_6">​3</a></sup></td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">mg/Nm​<sup class=" sup">3</sup></td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">døgnmiddelverdi</td></tr><tr><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">Totale flyktige organisk karbon, uttrykt som C (TOC)</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">&lt; 3–10</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">mg/Nm​<sup class=" sup">3</sup></td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">Døgnmiddelverdi</td></tr><tr><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">Polyklorerte dibenzo-p-dioksiner og -furaner (PCDD/F)<sup class=" fotnoteref"><a href="#fotnote_7" class="supAnchor fotnoteref" id="fotnoteref_7">​4</a></sup></td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">&lt; 0,01–0,06</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">ng I-TEQ/Nm​<sup class=" sup">3</sup></td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">gjennomsnitt i prøvetakingsperioden</td></tr><tr><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">Polyklorerte dibenzo-p-dioksiner og -furaner (PCDD/F)<sup class=" fotnoteref"><a href="#fotnote_7" class="supAnchor fotnoteref">​4</a></sup></td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">&lt; 0,01–0,08</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">ng I-TEQ/Nm​<sup class=" sup">3</sup></td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">langtidsprøvetaking<sup class=" fotnoteref"><a href="#fotnote_8" class="supAnchor fotnoteref" id="fotnoteref_8">​5</a></sup></td></tr><tr><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">PCDD/F + dioksinlignende polyklorerte bifenyler (dioksinlignende PCB)<sup class=" fotnoteref"><a href="#fotnote_7" class="supAnchor fotnoteref">​4</a></sup></td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">&lt; 0,01–0,08</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">ng WHO-TEQ/Nm​<sup class=" sup">3</sup></td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">gjennomsnitt i prøvetakingsperioden</td></tr><tr><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">PCDD/F + dioksinlignende polyklorerte bifenyler (dioksinlignende PCB)<sup class=" fotnoteref"><a href="#fotnote_7" class="supAnchor fotnoteref">​4</a></sup></td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">&lt; 0,01–0,1</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">ng WHO-TEQ/Nm​<sup class=" sup">3</sup></td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">langtidsprøvetaking<sup class=" fotnoteref"><a href="#fotnote_8" class="supAnchor fotnoteref">​5</a></sup></td></tr><tr><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">Summen av kvikksølv (Hg) og kvikksølvforbindelser, uttrykt som Hg</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">&lt; 5–20</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">µg/Nm​<sup class=" sup">3</sup></td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">døgnmiddelverdi</td></tr></tbody></table></div><table class="textList fotnote avsnitt liste" style="width:100%"><tr><td data-id="fotnote_1" class="morTag_fn fotnoteNummer"><span class="namedAnchor" data-id="fotnoteNummer_4"></span><a href="#fotnoteref_4" id="fotnote_4">1</a></td><td class="fotnote" data-id="fotnoteContent_4"><span class="namedAnchor" data-id="fotnoteContent_4"></span>For anlegg for forbrenning av farlig avfall, og der et posefilter ikke kan brukes, er den øvre grensen i intervallet 7 mg/Nm​<sup class=" sup">3</sup>.</td></tr><tr><td data-id="fotnote_2" class="morTag_fn fotnoteNummer"><span class="namedAnchor" data-id="fotnoteNummer_5"></span><a href="#fotnoteref_5" id="fotnote_5">2</a></td><td class="fotnote" data-id="fotnoteContent_5"><span class="namedAnchor" data-id="fotnoteContent_5"></span>Den øvre grense av intervallet er 180 mg/Nm​<sup class=" sup">3</sup> dersom SCR ikke er aktuelt.</td></tr><tr><td data-id="fotnote_3" class="morTag_fn fotnoteNummer"><span class="namedAnchor" data-id="fotnoteNummer_6"></span><a href="#fotnoteref_6" id="fotnote_6">3</a></td><td class="fotnote" data-id="fotnoteContent_6"><span class="namedAnchor" data-id="fotnoteContent_6"></span>Den øvre grense av intervallet er 15 mg/Nm​<sup class=" sup">3</sup> for anlegg som er utstyrt med SNCR uten våte reduksjonsteknikker.</td></tr><tr><td data-id="fotnote_4" class="morTag_fn fotnoteNummer"><span class="namedAnchor" data-id="fotnoteNummer_7"></span><a href="#fotnoteref_7" id="fotnote_7">4</a></td><td class="fotnote" data-id="fotnoteContent_7"><span class="namedAnchor" data-id="fotnoteContent_7"></span>Hvis utslippet av dioksinlignende PCB er påvist til under 0,01 ng WHO-TEQ/Nm​<sup class=" sup">3</sup> skal utslippsgrenseverdiene for PCDD/F brukes. Dersom utslippet av dioksinlignende PCB ikke er påvist å være under 0,01 ng WHO-TEQ/Nm​<sup class=" sup">3</sup> skal utslippsgrenseverdiene for PCDD/F + dioksinlignende PCB brukes.</td></tr><tr><td data-id="fotnote_5" class="morTag_fn fotnoteNummer"><span class="namedAnchor" data-id="fotnoteNummer_8"></span><a href="#fotnoteref_8" id="fotnote_8">5</a></td><td class="fotnote" data-id="fotnoteContent_8"><span class="namedAnchor" data-id="fotnoteContent_8"></span>Utslippsgrenseverdien gjelder ikke hvis det er påvist at utslippsnivåene er stabile.</td></tr></table><span class="break">&nbsp;</span><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2004-06-01-930/kap10" class=" reference" href="/forskrift/2004-06-01-930/kap10">Kapittel 10</a> nytt vedlegg XIII skal lyde:</p></div><div data-level="2" data-id="KAPITTEL_1-3" class="morTag_xo display-only kapittel" id="KAPITTEL_1-3"><h3 class="  ">Vedlegg XIII Utslippsgrenser for utslipp til vann fra anlegg omfattet av del X</h3><p data-uid="0" class="morTag_a avsnitt">Utslippsgrenseverdiene for utslipp til vann viser til konsentrasjoner uttrykt i mg/l eller ng I-TEQ/l.</p><p data-uid="0" class="morTag_a avsnitt">Utslippsgrenseverdiene refererer til døgnmiddelverdier, dvs. 24-timers gjennomstrømningsproporsjonale samleprøver. Tidsproporsjonale samleprøver kan brukes dersom det påvises tilstrekkelig gjennomstrømningsstabilitet. For TSS kan daglige 24-timers gjennomstrømningsproporsjonale samleprøver erstattes av daglig stikkprøvemåling.</p><p data-uid="0" class="morTag_a avsnitt">Utslippsgrenseverdier for utslipp til vann gjelder på det punktet der utslippene forlater anlegget. Der avløpsvann renses i et renseanlegg som også behandler avløpsvann fra andre kilder, kan rensingen som skjer i dette renseanlegget tas i betraktning ved vurdering av om utslippsgrensene for TOC og TSS overholdes, dersom dette ikke medfører en høyere forurensningsbelastning på miljøet. Dette må dokumenteres.</p><p data-uid="0" class="morTag_am no-text-indent avsnitt"></p><div class="lovdataDocumentTable  margin_1 border_1  body_margin_1 body_border_1 font_  tabell"><table class="lovdataDocumentTable  margin_1 border_1  body_margin_1 body_border_1 font_  morTableWidthPercent95"><caption><em class=" ">Tabell 1. Utslippsgrenseverdier for utslipp til vann fra rensing av røykgass</em></caption><colgroup><col class="morTableWidthPercent40" span="1"/><col class="morTableWidthPercent28" span="1"/><col class="morTableWidthPercent8" span="1"/></colgroup><thead><tr><th class="  morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Utslippsparameter</em></th><th class="  morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Utslippsgrense</em></th><th class="  morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Enhet</em></th></tr></thead><tbody><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">Total mengde suspendert stoff (TSS)</td><td class="  morTableVerticalAlignTop morTableAlignLeft">10–30</td><td class="  morTableVerticalAlignTop morTableAlignLeft">mg/l</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">Totalt organisk karbon, uttrykt som C (TOC)</td><td class="  morTableVerticalAlignTop morTableAlignLeft">15–40</td><td class="  morTableVerticalAlignTop morTableAlignLeft">mg/l</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">Arsen og arsenforbindelser, uttrykt som As</td><td class="  morTableVerticalAlignTop morTableAlignLeft">0,01–0,05</td><td class="  morTableVerticalAlignTop morTableAlignLeft">mg/l</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">Kadmium og kadmiumforbindelser, uttrykt som Cd</td><td class="  morTableVerticalAlignTop morTableAlignLeft">0,005–0,03</td><td class="  morTableVerticalAlignTop morTableAlignLeft">mg/l</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">Krom og kromforbindelser, uttrykt som Cr</td><td class="  morTableVerticalAlignTop morTableAlignLeft">0,01–0,1</td><td class="  morTableVerticalAlignTop morTableAlignLeft">mg/l</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">Kobber og kobberforbindelser, uttrykt som Cu</td><td class="  morTableVerticalAlignTop morTableAlignLeft">0,03–0,15</td><td class="  morTableVerticalAlignTop morTableAlignLeft">mg/l</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">Kvikksølv og kvikksølvforbindelser, uttrykt som Hg</td><td class="  morTableVerticalAlignTop morTableAlignLeft">0,001–0,01</td><td class="  morTableVerticalAlignTop morTableAlignLeft">mg/l</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">Nikkel og nikkelforbindelser, uttrykt som Ni</td><td class="  morTableVerticalAlignTop morTableAlignLeft">0,03–0,15</td><td class="  morTableVerticalAlignTop morTableAlignLeft">mg/l</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">Bly og blyforbindelser, uttrykt som Pb</td><td class="  morTableVerticalAlignTop morTableAlignLeft">0,02–0,06</td><td class="  morTableVerticalAlignTop morTableAlignLeft">mg/l</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">Antimon og antimonforbindelser, uttrykt som Sb</td><td class="  morTableVerticalAlignTop morTableAlignLeft">0,02–0,9</td><td class="  morTableVerticalAlignTop morTableAlignLeft">mg/l</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">Thallium og thalliumforbindelser, uttrykt som Tl</td><td class="  morTableVerticalAlignTop morTableAlignLeft">0,005–0,03</td><td class="  morTableVerticalAlignTop morTableAlignLeft">mg/l</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">Sink og sinkforbindelser, uttrykt som Zn</td><td class="  morTableVerticalAlignTop morTableAlignLeft">0,01–0,5</td><td class="  morTableVerticalAlignTop morTableAlignLeft">mg/l</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">Polyklorerte dibenzo-p-dioksiner og -furaner (PCCD/F)</td><td class="  morTableVerticalAlignTop morTableAlignLeft">0,01–0,05</td><td class="  morTableVerticalAlignTop morTableAlignLeft">ng I-TEQ/l</td></tr></tbody></table></div></div></div><a class="namedAnchor" name="kapII"></a><a class="namedAnchor" name="kapii"></a><div data-level="1" data-id="KAPITTEL_2" data-refID="kapII" class="morTag_bz center kapittel" id="KAPITTEL_2"><h2 class="  ">II</h2><p data-uid="0" class="morTag_a avsnitt">Endringene trer i kraft straks.</p></div></div></div></div>
+		</div>
+	</div>
+	<ul class="pager">
+
+		<li class="previous">
+        
+		</li>
+				<li class="complete">
+
+				</li>
+		<li class="next ">
+
+		</li>
+	</ul>
+
+
+	</div> <!-- / Wrapper-->
+
+	<div class="modal fade" id="deleModal" tabindex="-1" role="dialog" aria-labelledby="del" aria-hidden="true">
+		<div class="modal-dialog">
+			<div class="modal-content">
+				<div class="modal-header">
+					<button type="button" class="close" data-dismiss="modal" aria-hidden="true">&times;</button>
+					<p id="del" class="modal-title">Del dokument</p>
+				</div>
+						<div class="modal-body">
+							<input id="urlTextInput" aria-label="Lenken som fører til denne siden" class="form-control dele-url" value="https://lovdata.no/LTI/forskrift/2023-05-26-782" autoselect/>
+							<a class="btn btn-primary btn-block URL" tabindex="0" role="button">Kopier URL</a>
+							<a class="btn btn-primary btn-block twitter" href="" target="_blank" role="button">Del på X</a>
+							<a class="btn btn-primary btn-block facebook" href="" target="_blank" role="button">Del på Facebook</a>
+							<a class="btn btn-primary btn-block linkedin" href="" target="_blank" role="button">Del på LinkedIn</a>
+							<a class="btn btn-primary btn-block email" href="" role="button">Del på e-post</a>
+						</div>
+			</div>
+			<!-- /.modal-content -->
+		</div>
+		<!-- /.modal-dialog -->
+	</div><!-- /.modal -->
+
+</main>
+
+	<script type="text/javascript">
+		$('.btn.btn-primary.btn-block.URL').click(function () {
+			$(".btn.btn-primary.btn-block.URL").select();
+			// Copy text to clipboard
+			document.execCommand('copy');
+		});
+		$(document).ready(function () {
+			var isSafari = /Safari/.test(navigator.userAgent) && /Apple Computer/.test(navigator.vendor);
+			if (navigator.userAgent.match(/(iPhone|iPod|iPad)/i) || isSafari) { // iOS + Safari does not like to have this decoded
+			} else if (location.hash != '' && decodeURIComponent(location.hash) != location.hash) {
+				location.hash = decodeURIComponent(location.hash);
+			} else if (window.location.hash == '') {
+			}
+		});
+	</script>
+
+
+
+<aside role="region" aria-labelledby="faq" class="help closed hidden-xs">
+	<h1 class="sr-only" id="faq">Brukerveiledning</h1>
+	<div class="open-help">
+		<button aria-label="Åpne informasjon om brukerveiledning" aria-expanded="false">
+			<span aria-hidden="true" class="toggle-open ss-icon ss-symbolicons-block">&#x2753;</span>
+			<span aria-hidden="true" class="toggle-close ss-icon ss-symbolicons-block">&#x2421;</span>
+		</button>
+		<noscript>
+			<a aria-label="Gå til hjelpeside" class="open-help-noscript" href="/info/faq"></a>
+		</noscript>
+	</div>
+	<div class="help-container hiddenSidePanel" aria-hidden="true">
+		<h2>Trenger du brukerveiledning?</h2>
+		<p><a class="infolink" href="/info/faq">Få svar på ofte stilte spørsmål her (FAQ)</a></p>
+		<p>Lovdata kan dessverre ikke svare på spørsmål angående juridiske problemer. Lovdata kan heller ikke bidra med å tolke regelverket eller finne frem til rettsregler som passer i et bestemt tilfelle. Kontakt den offentlige etaten spørsmålet gjelder, eventuelt advokat eller rettshjelper hvis du har behov for slik bistand.</p>
+
+		<h2>Fant du ikke det du lette etter?</h2>
+		<p>Send en e-post til <a class="infolink" href="mailto:support@lovdata.no">support@lovdata.no</a></p>
+	</div>
+</aside>
+<footer class="footer">
+	<a href="/info/personvern#cookies" class="cookieInfo" aria-hidden="true"><i class="ss-icon ss-symbolicons-line">&#x1F36A;</i><span class="cookie-label">Om informasjonskapsler</span></a>
+	<ul class="footer-nav">
+		<li><a lang="en" href="/info/information_in_english">Information in English</a></li>
+		<li class="ld-hidden-xs"><p tabindex="0" class="popover-parent" data-placement="top" data-toggle="popover" data-trigger="focus hover" title="" data-content="Hold inne Ctrl-tasten (Cmd-tasten på Mac). Trykk samtidig på + for å forstørre eller - for å forminske.">Juster tekststørrelse<span class="sr-only">Hold inne Ctrl-tasten (Cmd-tasten på Mac). Trykk samtidig på + for å forstørre eller - for å forminske.</span></p></li>
+		<li class="visible-xs"><a href="/info/faq">Hjelp</a></li>
+		<li><a href="/info/kontakt">Kontakt</a></li>
+		<li><a href="/info/brukeravtale">Brukeravtale</a></li>
+	</ul>
+</footer>
+
+	</body>
+</html>
+

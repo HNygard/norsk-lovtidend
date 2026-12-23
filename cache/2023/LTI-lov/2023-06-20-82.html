@@ -1,0 +1,472 @@
+
+<!DOCTYPE html
+>
+<html lang="no" class="no-js">
+
+<head>
+	
+	<!-- Le styles --><link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Caveat">
+	<!-- Modaal -->
+	<link rel="stylesheet" href="/resources/css/modaal.min.css"><!--[if lt IE 9]><![endif]--><!-- Le scripts --><script>
+			var dev = false;
+		</script>
+		<!-- Plausible -->
+		<script defer data-domain="lovdata.no" src="https://plausible.io/js/plausible.js"></script>
+		<!-- End Plausible --><!-- Modaal --><link rel="icon" href="/resources/img/logo/new/lovdata-logosymbol-stortingsrod.svg" type="image/svg+xml" sizes="16x16 32x32 48x48 64x64">
+	<link rel="apple-touch-icon-precomposed" href="/resources/img/logo/new/lovdata-logosymbol-stortingsrod.svg" type="image/svg+xml" sizes="152x152">
+	<link rel="apple-touch-icon" href="/resources/img/logo/new/lovdata-logosymbol-stortingsrod.svg" type="image/svg+xml" sizes="152x152">
+
+	<meta charset="utf-8">
+	<title>Lov om endringar i taubaneloven og tivoliloven (undersøking av ulykker og hendingar) - Lovdata</title>
+	<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5">
+	<meta name="google-site-verification" content="ENJVlOsNC5zBiaC_PChgiRbBrUBjN6P-Owo6nwS9--Q"/>
+	<meta name="application-name" content="Lovdata"/>
+	<meta property="fb:admins" content="711945576, 714678011"/>
+		<meta name="robots" content="noodp">
+		<meta name="description" content="Endringslov til taubaneloven og tivoliloven">
+		<meta name="twitter:card" content="summary"/>
+		<meta name="twitter:description" content="Endringslov til taubaneloven og tivoliloven">
+		<meta name="twitter:site" content="@lovdata"/>
+		<meta name="twitter:title" content="Lov om endringar i taubaneloven og tivoliloven (undersøking av ulykker og hendingar)"/>
+</head>
+
+	<body class="template-document">
+
+	<div aria-hidden="true" class="print-logo">
+		<img src="/resources/img/logo/new/lovdata-logo-primaer.svg" alt="Lovdata-logo"/>
+	</div>
+
+	<div id="skiplinks">
+		<a href="#main-content">Til hovedinnhold</a>
+	</div>
+
+<header>
+	<div class="ld-navbar" id="ld-navbar">
+
+		<a class="logo" href="/" aria-label="Til forsiden"></a>
+
+				<button class="open-search" aria-label="Åpne søk">
+			<i class="ss-icon ss-symbolicons-block" aria-hidden="true">&#x1F50D;</i>
+		</button>
+
+		<div class="middleContainer">
+			<a tabindex="0" role="button" aria-label="Åpne/lukk meny" class="menu_toggler" aria-expanded="false">
+				<span></span>
+			</a>
+
+			<form class="mainSearch" role="search" id="sok" action="/sok" METHOD="get">
+
+
+				<script>
+					document.addEventListener("DOMContentLoaded", function () {
+						const searchInput = document.getElementById("globSearch");
+						const form = document.querySelector("form");
+
+						form.addEventListener("submit", function () {
+							searchInput.classList.add("loading");
+						});
+
+						searchInput.addEventListener('keydown', event => { //Turn textarea into input.
+							if (event.code === 'Enter') {
+								event.preventDefault();
+								form.submit();
+								searchInput.classList.add("loading");
+							}
+						});
+					});
+
+					var searchInDocumentPlaceholder = '';
+					var searchInDocument = '';
+
+					// JavaScript function to monitor input and apply changes
+					document.addEventListener("DOMContentLoaded", function () {
+						const searchInput = document.getElementById("globSearch");
+						const form = document.getElementById("sok");
+						const wordCounter = document.getElementById("word-counter");
+						const freeSearchHelpText = document.getElementById("freesearch-help-text");
+						const bottomInfo = document.getElementById("search-bottom-info");
+
+						searchInput.placeholder = 'Søk med opp til fem søkeord eller skriv lengre for å gjøre et frisøk'
+
+						// Handle changes to the form class and action
+						searchInput.addEventListener("input", function () {
+							var startsWithQuote = (searchInput.value.startsWith("\"") || searchInput.value.startsWith("\'") || searchInput.value.startsWith("«"));
+							var blankSpaceCount = (searchInput.value.match(/ ./g) || []).length;
+							if (blankSpaceCount !== 0) {
+								blankSpaceCount += 1;
+							}
+
+							if (blankSpaceCount > 5 && !startsWithQuote) {
+								wordCounter.style.visibility = "visible"
+								searchInput.classList.add("expanded");
+
+								// Change the form action to "/frisok"
+								form.setAttribute("action", "/frisok");
+								form.setAttribute("method", "POST");
+								wordCounter.innerHTML = searchInput.value.length + "/500";
+								freeSearchHelpText.innerHTML = 'Nå gjør du et frisøk. Du kan stille et spørsmål, forklare en situasjon eller beskrive hva du leter etter.'
+								searchInput.classList.add("frisok-icon")
+							} else {
+								if (blankSpaceCount === 0) {
+									bottomInfo.style.display = "none"
+								} else {
+									bottomInfo.style.display = "flex"
+									wordCounter.innerHTML = blankSpaceCount + "/5";
+									freeSearchHelpText.innerHTML = 'Bruk mer enn fem søkeord for å gjøre et frisøk.'
+								}
+
+								searchInput.classList.remove("expanded");
+								searchInput.classList.remove("frisok-icon")
+
+								form.setAttribute("action", "/sok"); // Set the form action back to "/sok"
+								form.setAttribute("method", "GET");
+							}
+						});
+
+						const updateHeightOfSearchBox = () => {
+							var expandedSearchField = 0
+							searchInput.style.height = 'auto';
+							const newHeightOfInput = expandedSearchField + searchInput.scrollHeight;
+							searchInput.style.height = newHeightOfInput + 'px';
+						};
+						searchInput.addEventListener('input', updateHeightOfSearchBox);
+					});
+				</script>
+
+				<div class="search">
+					<label class="sr-only" for="globSearch">Søketekst</label>
+					<span class="search-box-container">
+						<div class="search-box-container-absolute">
+							<textarea class="search-input" type="text" id="globSearch" name="q"
+							
+							placeholder="Søk med opp til fem søkeord eller skriv lengre for å gjøre et frisøk"></textarea>
+							<div class="search-bottom-info" id="search-bottom-info">
+								<div class="freesearch-help-text" id="freesearch-help-text"></div>
+								<div class="word-counter" id="word-counter" title="Dersom du bruker mer enn fem søkeord vil du utføre et frisøk"></div>
+							</div>
+						</div>
+					</span>
+					<input type="submit" class="submit" value="Søk">
+					<div class="close-mobile-search">Avbryt</div>
+				</div>
+			</form>
+		</div>
+		<a class="pro-login" href="/pro&#x2f;LTI&#x2f;lov&#x2f;2023-06-20-82" title="Logg inn"><span>Logg inn</span><i class="ss-icon ss-symbolicons-block">&#x1F512;</i></a>
+	</div>
+</header>
+	<nav aria-labelledby="menuHeader">
+		<h1 class="sr-only" id="menuHeader">Hovedmeny</h1>
+		<!-- Menu content -->
+		<div class="leftPanel">
+		<div class="left-menu" aria-hidden="true">
+			<div class="menu-item-container hidden">
+				<ul class="top-level-menu">
+					<li class="resIcon top-level">
+						<div class="gmi-container leftIcon">
+							<button class="gliding-menu-item menuTgl" aria-expanded="false">Rettskilder</button>
+						</div>
+						<ul class="second-level-menu hiddenSubMenu" aria-hidden="true">
+							<li class="lovIcon second-level-icon resources">
+								<div class="gmi-container leftIcon">
+									<a class="gliding-menu-item" href="/register/lover">Lover</a>
+								</div>
+							</li>
+							<li class="sntForIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/forskrifter">Sentrale forskrifter mv.</a></div>
+							</li>
+							<li class="lokForIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/lokaleForskrifter">Lokale forskrifter</a></div>
+							</li>
+							<li class="ltIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/lovtidend">Norsk Lovtidend</a></div>
+							</li>
+							<li class="storVedIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/stortingsvedtak">Stortingsvedtak</a></div>
+							</li>
+							<li class="eosIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/eosAvtalen">EØS-avtalen</a></div>
+							</li>
+							<li class="traIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/traktater">Norges traktater</a></div>
+							</li>
+							<li class="decIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/avgjørelser">Rettsavgjørelser</a></div>
+							</li>
+							<li class="trrIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/trygderetten">Trygderettssaker</a></div>
+							</li>
+							<li class="tarIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/tariffavtaler">Tariffavtaler</a></div>
+							</li>
+							<li class="forarbeidIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/husleietvistutvalget">Husleietvistutvalget</a></div>
+							</li>
+							<li class="forarbeidIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/personvernnemnda">Personvernnemnda</a></div>
+							</li>
+							<li class="sphIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/sph">Statens Personalhåndbok</a></div>
+							</li>
+							<li class="lovIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/loverEngelsk">Translated acts</a></div>
+							</li>
+							<li class="sntForIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/forskrifterEngelsk">Translated regulations</a></div>
+							</li>
+							<li class="decIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/avgjørelserEngelsk">Translated decisions</a></div>
+							</li>
+						</ul>
+					</li>
+					<li class="servIcon top-level">
+						<div class="gmi-container leftIcon">
+							<button class="gliding-menu-item menuTgl">Tjenester</button>
+						</div>
+						<ul class="second-level-menu hiddenSubMenu" aria-hidden="true">
+							<li class="proIcon second-level-icon">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="https://pro.lovdata.no">Lovdata Pro</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="https://www.europalov.no">Europalov.no</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/api">API</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/rss">RSS-feed</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/eli">ELI (beta)</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/publikasjoner">E-publikasjoner</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/tjenester/tidsskrift">Tidsskrifter</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="https://hjelp.lovdata.no/article/170-sokeoppdrag-og-utskrifter">Søkeoppdrag</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="http://hjelp.lovdata.no/article/97-kursinformasjon">Kurs</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/eksamen">Eksamen</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/landslov">Landsloven</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/22juli">22. juli-saken</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/advokater">Advokatoversikt</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/lenker">Lenker</a>
+								</div>
+							</li>
+						</ul>
+					</li>
+					<li class="infIcon top-level">
+						<div class="gmi-container leftIcon">
+							<button class="gliding-menu-item menuTgl">Om Lovdata</button>
+						</div>
+						<ul class="second-level-menu hiddenSubMenu" aria-hidden="true">
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/om_lovdata">Generell informasjon</a></div>
+							</li>
+							<li>
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/brukeravtale">Brukeravtale</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/redaktoransvar">Redaktøransvar</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/kontakt">Kontakt oss</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/milopolicy">Miljøpolicy</a></div>
+							</li>
+						</ul>
+					</li>
+				</ul>
+
+				<ul class="top-level-menu">
+					<li class="menuItm grlIcon top-level btmIcon">
+						<div class="gmi-container leftIcon"><a class="gliding-menu-item grl" href="https://grunnloven.lovdata.no">Grunnloven</a></div>
+					</li>
+					<li class="menuItm cookIcon top-level btmIcon">
+						<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/info/personvern">Personvern</a></div>
+					</li>
+					<li class="menuItm linkedinIcon top-level btmIcon">
+						<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="https://www.linkedin.com/company/lovdata/">Linkedin</a></div>
+					</li>
+				</ul>
+			</div>
+		</div>
+		</div>
+	</nav>
+
+<main id="main-content" class="docMain">
+
+
+	<script type="text/javascript">
+		var documentURL = "/dokument/LTI/lov/2023-06-20-82";
+	</script>
+
+	<section aria-labelledby="toolHeader">
+		<h1 class="sr-only" id="toolHeader">Verktøylinje</h1>
+		<div class="fixed-header">
+			<div class="dropdown-wrap">
+				<div class="bgcDoc">
+					<p aria-hidden="true">Lov om endringar i taubaneloven og tivoliloven (undersøking av ulykker og hendingar)</p>
+				</div>
+			</div>
+			<a class="open-meta-list open-meta-list-dropdown"><i class="ss-icon  ss-symbolicons-block">&#xEE00;</i></a>
+			<ul class="meta-list">
+				<li>
+					<a role="button" aria-label="Skriv ut" href="javascript:print()" class="tooltip-parent" data-toggle="tooltip" data-placement="bottom" title="Skriv ut"><i aria-hidden="true" class="ss-icon ss-symbolicons-block">&#x2399;</i></a>
+				</li>
+						<li>
+							<a role="button" tabindex="0" aria-label="Del dokument" class="tooltip-parent share-dokument" data-toggle="tooltip" data-placement="bottom" title="Del dokument" data-id="https://lovdata.no/LTI/lov/2023-06-20-82"><i aria-hidden="true" class="ss-icon  ss-symbolicons-block">&#xF601;</i></a>
+						</li>
+			</ul>
+			<ul class="meta-list-dropdown">
+				<li class="mobile-only"><a><i class="ss-icon ss-symbolicons-block">&#x2399;</i>Skriv ut</a></li>
+						<li><a tabindex="0" role="button" class="share-dokument" data-id="https://lovdata.no/LTI/lov/2023-06-20-82"><i aria-hidden="true" class="ss-icon  ss-symbolicons-block">&#xF601;</i>Del dokument</a></li>
+			</ul>
+		</div>
+
+	</section>
+
+
+	<div class="outer-main-content specialDoc gazetteBorder ">
+				<div class="docStatusBanner gazette"><p>Opprinnelig kunngjort versjon</p></div>
+				<div class="printDocStatusBanner gazette"><p>Opprinnelig kunngjort versjon</p></div>
+		<div class="lt-inner-main-content main-content" > 
+			<div class="header inner-max-width">
+				<p class="hjemmel small gray"></p>
+			</div>
+
+			<div id="map" class="map"></div>
+
+<div id="maincolOneColumn"><div id="lovdataDocument" class=" commentWidget desktop"><div class="lt-ajour-varsel"><a href="/static/lovtidend/ltavd1/2023/nl-20230620-082.pdf" target="blank" role="button" class="btn btn-default docView"><img src="/resources/images/blue-document-pdf.png" alt="PDF-ikon" class="freeBtnIcon"/>PDF-versjon</a><a href="/static/lovtidend/ltavd1/2023/nl-20230620-082.pdf.asc" target="blank" role="button" class="btn btn-default docView"><img src="/resources/images/lock.png" alt="Hengelås-ikon" class="freeBtnIcon"/>Signatur</a><a href="/xml/LTI/nl-20230620-082.xml" target="blank" role="button" class="btn btn-default docView"><img src="/resources/images/blue-document-node.png" alt="Dokument-ikon" class="freeBtnIcon"/>XML-versjon</a></div><div class=" metaWrapper" id="documentMeta"><table style="width:100%" class="metaTitle"><tr><td class="metaTitleEmblem mediumIcons lightgray"><img width="40" style="background-size: 100%" src="/resources/images/document/lovtidend-skjold.png" alt="Norsk Lovtidend logo"/></td><td class="metaTitleText"><h1 aria-labelledby="docStatus">Lov om endringar i taubaneloven og tivoliloven (undersøking av ulykker og hendingar)</h1></td></tr></table><table class=" meta" style="width:100%"><tbody><tr class="odd"><th class=" metafieldLabel">Dato</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_dato">LOV-2023-06-20-82</td></tr><tr class="even"><th class=" metafieldLabel">Departement</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_departement">Samferdselsdepartementet</td></tr><tr class="odd"><th class=" metafieldLabel">Ikrafttredelse</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_ikraft">Kongen fastset</td></tr><tr class="even"><th class=" metafieldLabel">Endrer</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_endrer"><a data-id="lov/2017-05-22-30" class=" reference" href="/lov/2017-05-22-30">LOV-2017-05-22-30</a>, <a data-id="lov/2017-05-22-29" class=" reference" href="/lov/2017-05-22-29">LOV-2017-05-22-29</a></td></tr><tr class="odd"><th class=" metafieldLabel">Kunngjort</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_kunngjort">20.06.2023   kl. 12.25</td></tr><tr class="even"><th class=" metafieldLabel">Journalnr</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_journalfoert">2023-0615</td></tr><tr class="odd"><th class=" metafieldLabel">Korttittel</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_korttittel">Endringslov til taubaneloven og tivoliloven</td></tr></tbody></table></div><div class="metaBottom"></div><hr class="red"/><div id="documentBody"><p data-uid="0" class="morTag_mf small no-text-indent marg"><a data-id="forarbeid/prop-74-l-202223" class=" reference" href="/forarbeid/prop-74-l-202223">Prop.74 L (2022–2023)</a>, <a data-id="forarbeid/inns-416-l-202223" class=" reference" href="/forarbeid/inns-416-l-202223">Innst.416 L (2022–2023)</a>, <a data-id="forarbeid/lovvedtak-100-202223" class=" reference" href="/forarbeid/lovvedtak-100-202223">Lovvedtak 100 (2022–2023)</a>. Stortingets første og andre gongs behandling hv. 8. og 12. juni 2023. Fremja av Samferdselsdepartementet.</p><p data-uid="0" class="morTag_amf small no-text-indent avsnitt">Endringar i følgjande lover:</p><table data-level="1" class="morTag_nf small leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_nf small leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">1</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><a data-id="lov/2017-05-22-29" class=" reference" href="/lov/2017-05-22-29">Lov 22. mai 2017 nr. 29 om taubaner (taubaneloven)</a>.</td></tr></table><table data-level="1" class="morTag_nf small leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_nf small leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">2</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><a data-id="lov/2017-05-22-30" class=" reference" href="/lov/2017-05-22-30">Lov 22. mai 2017 nr. 30 om fornøyelsesinnretninger (tivoliloven)</a>.</td></tr></table><a class="namedAnchor" name="kapI"></a><a class="namedAnchor" name="kapi"></a><div data-level="1" data-id="KAPITTEL_1" data-refID="kapI" class="morTag_bz center kapittel" id="KAPITTEL_1"><h2 class="  ">I</h2><div classid="" container="true" class="morTag_dokumentendring" data-document="lov/2017-05-22-29"><p data-uid="0" class="morTag_am no-text-indent avsnitt">I <a data-id="lov/2017-05-22-29" class=" reference" href="/lov/2017-05-22-29">lov 22. mai 2017 nr. 29 om taubaner</a> vert det gjort følgjande endringar:</p><div classid="" container="true" class="morTag_endring" data-add-new-part="lov/2017-05-22-29/§1/ledd/1/setning/2"><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/2017-05-22-29/§1" class=" reference" href="/lov/2017-05-22-29/%C2%A71">§ 1</a> nytt andre punktum skal lyde:</p><p data-uid="0" class="morTag_a avsnitt">Loven skal legge til rette for en stadig forbedring av sikkerheten og forebygging av taubaneulykker gjennom systematisk, risikobasert sikkerhetsarbeid, herunder undersøkelser av taubaneulykker og taubanehendelser.</p></div><div classid="" container="true" class="morTag_endring" data-add-new-part="lov/2017-05-22-29/§4/ledd/2/bokstav/n"><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/2017-05-22-29/§4" class=" reference" href="/lov/2017-05-22-29/%C2%A74">§ 4</a> andre ledd ny bokstav n skal lyde:</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">n)</td><td class=" morTableVerticalAlignTop morTableAlignLeft">undersøkelsesmyndighetens oppgaver og kompetanse, inkludert varsling og rapportering til og fra undersøkelsesmyndigheten, og om samarbeid og utveksling av opplysninger med andre land og internasjonale organisasjoner i den grad det følger av internasjonale avtaler som Norge har inngått.</td></tr></table></div><div classid="" container="true" class="morTag_endring" data-change-part="lov/2017-05-22-29/§9"><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/2017-05-22-29/§9" class=" reference" href="/lov/2017-05-22-29/%C2%A79">§ 9</a> skal lyde:</p><a class="documentPart_scrollMargin" name="§9"></a><a name="PARAGRAF_9"></a><div data-id="PARAGRAF_9" class="morTag_xp display-only paragraf" id="PARAGRAF_9"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 9.</span><span class=" paragrafTittel "><em class=" ">Varslingsplikt</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Taubanevirksomheten skal straks varsle politiet og undersøkelsesmyndigheten om taubaneulykke eller alvorlig taubanehendelse.</p><p data-uid="0" class="morTag_a avsnitt">Undersøkelsesmyndigheten skal varsle tilsynsmyndigheten om taubaneulykke eller alvorlig taubanehendelse.</p></div></div><div classid="" container="true" class="morTag_endring" data-change-part="lov/2017-05-22-29/§10"><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/2017-05-22-29/§10" class=" reference" href="/lov/2017-05-22-29/%C2%A710">§ 10</a> skal lyde:</p><a class="documentPart_scrollMargin" name="§10"></a><a name="PARAGRAF_10"></a><div data-id="PARAGRAF_10" class="morTag_xp display-only paragraf" id="PARAGRAF_10"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 10.</span><span class=" paragrafTittel "><em class=" ">Rapporteringsplikt</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Taubanevirksomheten skal rapportere opplysninger om taubaneulykker, alvorlige taubanehendelser og taubanehendelser til tilsynsmyndigheten og undersøkelsesmyndigheten.</p><p data-uid="0" class="morTag_a avsnitt">Taubaneulykker og alvorlige taubanehendelser skal rapporteres skriftlig til tilsynsmyndigheten og undersøkelsesmyndigheten så snart som mulig og senest innen 72 timer. Rapportering skal skje på skjema fastsatt av tilsynsmyndigheten og undersøkelsesmyndigheten i fellesskap.</p><p data-uid="0" class="morTag_a avsnitt">Taubanehendelser skal rapporteres til tilsynsmyndigheten innen åtte dager. Rapportering skal skje på skjema fastsatt av tilsynsmyndigheten.</p><p data-uid="0" class="morTag_a avsnitt">Rapportering kan skje elektronisk.</p></div></div><div classid="" container="true" class="morTag_endring" data-change-part="lov/2017-05-22-29/§11/ledd/2/setning/1"><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/2017-05-22-29/§11" class=" reference" href="/lov/2017-05-22-29/%C2%A711">§ 11</a> andre ledd første punktum skal lyde:</p><p data-uid="0" class="morTag_a avsnitt">Personer som nevnt i første ledd har i tillegg taushetsplikt om alle opplysninger som er innrapportert etter <a data-id="lov/2017-05-22-29/§10" class=" reference" href="/lov/2017-05-22-29/%C2%A710">§ 10</a>, og om opplysninger som er fremkommet under forklaring for undersøkelsesmyndigheten etter § 23 f og § 23 k så langt det passer.</p></div><div classid="" container="true" class="morTag_endring" data-add-new-part="lov/2017-05-22-29/§11a"><p data-uid="0" class="morTag_am no-text-indent avsnitt">I <a data-id="lov/2017-05-22-29/kap3" class=" reference" href="/lov/2017-05-22-29/kap3">kapittel 3</a> skal ny § 11 a lyde:</p><a class="documentPart_scrollMargin" name="§11a"></a><a name="PARAGRAF_11a"></a><div data-id="PARAGRAF_11a" class="morTag_xp display-only paragraf" id="PARAGRAF_11a"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 11 a.</span><span class=" paragrafTittel "><em class=" ">Taushetsplikt for virksomhetens personell</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Enhver som utfører tjeneste eller arbeid for den som driver taubanevirksomhet, har taushetsplikt som nevnt i <a data-id="lov/1967-02-10/§13" class=" reference" href="/lov/1967-02-10/%C2%A713">forvaltningsloven §§ 13</a> flg. om det de får kjennskap til i forbindelse med undersøkelser og rapportering av ulykker og hendelser etter loven her.</p><p data-uid="0" class="morTag_a avsnitt">Personer som nevnt i første ledd har i tillegg taushetsplikt om alle opplysninger som er innrapportert etter <a data-id="lov/2017-05-22-29/§10" class=" reference" href="/lov/2017-05-22-29/%C2%A710">§ 10</a>, og om opplysninger som er fremkommet under forklaring for undersøkelsesmyndigheten etter § 23 f og § 23 k. Dette gjelder ikke dersom tungtveiende offentlige hensyn tilsier at opplysningene bør kunne gis videre, eller opplysningene er nødvendige for å forklare årsaken til en taubaneulykke eller taubanehendelse.</p><p data-uid="0" class="morTag_a avsnitt">Taushetsplikt som nevnt i annet ledd er ikke til hinder for at opplysningene bringes videre i den grad den som har krav på taushet samtykker, forutsatt at opplysningene har statistisk form eller de er alminnelig tilgjengelig andre steder.</p></div></div><div classid="" container="true" class="morTag_endring" data-add-new-part="lov/2017-05-22-29/kap5A lov/2017-05-22-29/§23a lov/2017-05-22-29/§23b lov/2017-05-22-29/§23c lov/2017-05-22-29/§23d lov/2017-05-22-29/§23e lov/2017-05-22-29/§23f lov/2017-05-22-29/§23g lov/2017-05-22-29/§23h lov/2017-05-22-29/§23i lov/2017-05-22-29/§23j lov/2017-05-22-29/§23k lov/2017-05-22-29/§23l lov/2017-05-22-29/§23m lov/2017-05-22-29/§23n lov/2017-05-22-29/§23o lov/2017-05-22-29/§23p"><p data-uid="0" class="morTag_am no-text-indent avsnitt">Nytt kapittel 5 A skal lyde:</p><div data-level="1" data-id="KAPITTEL_1-1" class="morTag_xb display-only kapittel" id="KAPITTEL_1-1"><h2 class="  ">Kapittel 5 A. Om undersøkelsesmyndigheten</h2><a class="documentPart_scrollMargin" name="§23a"></a><a name="PARAGRAF_23a"></a><div data-id="PARAGRAF_23a" class="morTag_xp display-only paragraf" id="PARAGRAF_23a"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 23 a.</span><span class=" paragrafTittel "><em class=" ">Undersøkelsesmyndighetens oppgaver og uavhengighet</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Departementet fastsetter hvilket organ som skal være undersøkelsesmyndighet etter denne loven.</p><p data-uid="0" class="morTag_a avsnitt">Undersøkelsesmyndigheten skal klarlegge hendelsesforløp og årsaksfaktorer, utrede forhold av betydning for å forebygge taubaneulykker og avgi undersøkelsesrapport som nevnt i § 23 m.</p><p data-uid="0" class="morTag_a avsnitt">Undersøkelsesmyndigheten skal ikke ta stilling til sivilrettslig eller strafferettslig skyld og ansvar. Undersøkelsen skal foregå uavhengig av annen etterforskning eller undersøkelse som helt eller delvis har slikt formål.</p><p data-uid="0" class="morTag_a avsnitt">Undersøkelsesmyndigheten skal hvert år offentliggjøre en rapport om de undersøkelser som er gjennomført året før, inkludert sikkerhetstilrådinger og tiltak som er truffet i samsvar med disse.</p></div><a class="documentPart_scrollMargin" name="§23b"></a><a name="PARAGRAF_23b"></a><div data-id="PARAGRAF_23b" class="morTag_xp display-only paragraf" id="PARAGRAF_23b"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 23 b.</span><span class=" paragrafTittel "><em class=" ">Tilsynsmyndighetens oppgaver</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Tilsynsmyndigheten skal vurdere rapportene som undersøkelsesmyndigheten avgir, for å kunne identifisere og iverksette tiltak som kan bedre taubanesikkerheten.</p><p data-uid="0" class="morTag_a avsnitt">Tilsynsmyndigheten kan gi pålegg om oppfølging av sikkerhetstilrådinger til den som driver taubanevirksomhet etter loven her.</p></div><a class="documentPart_scrollMargin" name="§23c"></a><a name="PARAGRAF_23c"></a><div data-id="PARAGRAF_23c" class="morTag_xp display-only paragraf" id="PARAGRAF_23c"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 23 c.</span><span class=" paragrafTittel "><em class=" ">Undersøkelse av taubaneulykker og alvorlige taubanehendelser</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Undersøkelsesmyndigheten undersøker taubaneulykker og alvorlige taubanehendelser.</p></div><a class="documentPart_scrollMargin" name="§23d"></a><a name="PARAGRAF_23d"></a><div data-id="PARAGRAF_23d" class="morTag_xp display-only paragraf" id="PARAGRAF_23d"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 23 d.</span><span class=" paragrafTittel "><em class=" ">Iverksetting av undersøkelse og undersøkelsens omfang</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Når undersøkelsesmyndigheten har mottatt varsel om en taubaneulykke eller alvorlig taubanehendelse etter <a data-id="lov/2017-05-22-29/§9" class=" reference" href="/lov/2017-05-22-29/%C2%A79">§ 9</a>, skal den straks avgjøre om det er behov for å iverksette umiddelbar undersøkelse. Når undersøkelsesmyndigheten mottar rapport etter <a data-id="lov/2017-05-22-29/§10" class=" reference" href="/lov/2017-05-22-29/%C2%A710">§ 10</a>, skal den uten ugrunnet opphold avgjøre om og når det skal iverksettes undersøkelse.</p><p data-uid="0" class="morTag_a avsnitt">Undersøkelsesmyndigheten avgjør selv omfanget av undersøkelsen og hvordan den skal gjennomføres. Ved avgjørelsen skal undersøkelsesmyndigheten blant annet ta hensyn til hvilken lærdom undersøkelsen forventes å gi med sikte på å forbedre sikkerheten, ulykkens eller hendelsens alvorlighetsgrad, dens innvirkning på taubanesikkerheten generelt og om den inngår i en serie av ulykker eller hendelser.</p><p data-uid="0" class="morTag_a avsnitt">Undersøkelsesmyndigheten kan uten hensyn til tidligere avgjørelser beslutte å undersøke forhold ved én eller flere taubaneulykker eller taubanehendelser.</p></div><a class="documentPart_scrollMargin" name="§23e"></a><a name="PARAGRAF_23e"></a><div data-id="PARAGRAF_23e" class="morTag_xp display-only paragraf" id="PARAGRAF_23e"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 23 e.</span><span class=" paragrafTittel "><em class=" ">Forbud mot å fjerne gjenstander mv. samt behov for å gjenopprette drift</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Ingen må fjerne eller røre gjenstander eller spor fra en taubaneulykke uten samtykke fra undersøkelsesmyndigheten og politiet, med mindre det er nødvendig for å redde eller avverge fare for liv eller eiendom eller for å hindre at noe som kan ha betydning for undersøkelsen, ødelegges eller forsvinner.</p><p data-uid="0" class="morTag_a avsnitt">Undersøkelsesmyndigheten skal avslutte sine undersøkelser på ulykkesstedet så snart som mulig slik at taubanevirksomheten kan bli i stand til å gjenopprette driften.</p></div><a class="documentPart_scrollMargin" name="§23f"></a><a name="PARAGRAF_23f"></a><div data-id="PARAGRAF_23f" class="morTag_xp display-only paragraf" id="PARAGRAF_23f"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 23 f.</span><span class=" paragrafTittel "><em class=" ">Forklaringsplikt til undersøkelsesmyndigheten mv.</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Enhver plikter på forlangende, og uten hensyn til taushetsplikt, å gi undersøkelsesmyndigheten de opplysninger han eller hun sitter inne med om forhold som kan være av betydning for undersøkelsen. Enhver som forklarer seg, har rett til å la seg bistå av advokat eller annen person under forklaringen.</p></div><a class="documentPart_scrollMargin" name="§23g"></a><a name="PARAGRAF_23g"></a><div data-id="PARAGRAF_23g" class="morTag_xp display-only paragraf" id="PARAGRAF_23g"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 23 g.</span><span class=" paragrafTittel "><em class=" ">Tiltak for å fremskaffe opplysninger</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Undersøkelsesmyndigheten har rett til å benytte privat grunn og kan kreve å få undersøke og ta i besittelse relevante gjenstander, dokumenter og andre ting i den utstrekning den trenger det for å kunne utøve sitt verv. Herunder skal undersøkelsesmyndigheten ha rett til</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">1.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">å kreve en fullstendig obduksjon av de omkomne og til å få umiddelbar adgang til resultatene av slike undersøkelser eller tester som er tatt, og</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">2.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">å kreve legeundersøkelse av alle personer involvert i ulykken eller hendelsen, eller be om at det utføres tester på prøver som er tatt av slike personer, og ha umiddelbar tilgang til resultatet av slike undersøkelser eller tester.</td></tr></table><p data-uid="0" class="morTag_a avsnitt">Om nødvendig kan undersøkelsesmyndigheten kreve bistand fra politiet.</p></div><a class="documentPart_scrollMargin" name="§23h"></a><a name="PARAGRAF_23h"></a><div data-id="PARAGRAF_23h" class="morTag_xp display-only paragraf" id="PARAGRAF_23h"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 23 h.</span><span class=" paragrafTittel "><em class=" ">Bevissikring</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Undersøkelsesmyndigheten kan kreve bevissikring utenfor rettssak etter reglene i <a data-id="lov/2005-06-17-90/§28-3" class=" reference" href="/lov/2005-06-17-90/%C2%A728-3">tvisteloven § 28-3</a> tredje ledd og <a data-id="lov/2005-06-17-90/§28-4" class=" reference" href="/lov/2005-06-17-90/%C2%A728-4">§ 28-4</a>. Krav om bevissikring fremmes for den tingrett hvor de som skal avhøres, bor eller oppholder seg eller realbevis skal undersøkes.</p></div><a class="documentPart_scrollMargin" name="§23i"></a><a name="PARAGRAF_23i"></a><div data-id="PARAGRAF_23i" class="morTag_xp display-only paragraf" id="PARAGRAF_23i"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 23 i.</span><span class=" paragrafTittel "><em class=" ">Rettigheter for dem saken angår</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Når undersøkelsesmyndigheten iverksetter undersøkelse, skal den så vidt mulig underrette den som driver den aktuelle taubanevirksomheten, ofrene og deres familie, eiere av skadede ting, produsenter, berørte beredskapstjenester, representanter for personalet og for brukerne, samt andre som saken angår, om dette. Slik underretning skal gis så snart som mulig, og skal opplyse om rettighetene etter annet ledd i paragrafen her og etter § 23 n første ledd.</p><p data-uid="0" class="morTag_a avsnitt">Innen undersøkelsene avsluttes, skal de som er nevnt i første ledd, gis adgang til å gi opplysninger og fremme sine synspunkter om taubaneulykken eller taubanehendelsen og dens årsaksfaktorer. De skal også underrettes jevnlig om fremdriften av undersøkelsen og gis adgang til å fremme sine synspunkter på undersøkelsen i den grad det er praktisk mulig. Videre bør de også gis adgang til å være til stede under undersøkelsen og ha rett til å gjøre seg kjent med dokumentene, i den utstrekning undersøkelsesmyndigheten finner at dette kan skje uten hinder for undersøkelsen. Tredje punktum gjelder med de begrensninger som følger av taushetsplikten etter § 23 k.</p></div><a class="documentPart_scrollMargin" name="§23j"></a><a name="PARAGRAF_23j"></a><div data-id="PARAGRAF_23j" class="morTag_xp display-only paragraf" id="PARAGRAF_23j"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 23 j.</span><span class=" paragrafTittel "><em class=" ">Bruk av data fra overvåkings- og registreringssystemer</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Undersøkelsesmyndigheten skal ha tilgang til alle data fra overvåkings- og registreringssystemer virksomheten har i forbindelse med driften, men har ikke anledning til å utlevere slikt materiale til andre. Opplysninger fra overvåkings- og registreringssystemer kan likevel utleveres til bruk som bevis i en straffesak eller sivil sak for domstolene etter rettens kjennelse. Retten kan bare godkjenne utlevering etter annet punktum dersom behovet for utlevering i den konkrete saken veier tyngre enn faren for at man ved slik utlevering vanskeliggjør undersøkelsesmyndighetens arbeid med den aktuelle saken eller fremtidige nasjonale eller internasjonale undersøkelser.</p></div><a class="documentPart_scrollMargin" name="§23k"></a><a name="PARAGRAF_23k"></a><div data-id="PARAGRAF_23k" class="morTag_xp display-only paragraf" id="PARAGRAF_23k"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 23 k.</span><span class=" paragrafTittel "><em class=" ">Undersøkelsesmyndighetens taushetsplikt</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Enhver som utfører tjeneste eller arbeid for undersøkelsesmyndigheten har taushetsplikt etter <a data-id="lov/1967-02-10" class=" reference" href="/lov/1967-02-10">forvaltningsloven</a>.</p><p data-uid="0" class="morTag_a avsnitt">Personer som nevnt i første ledd har også taushetsplikt for alle opplysninger undersøkelsesmyndigheten mottar, får utarbeidet eller selv utarbeider som ledd i undersøkelse av en taubaneulykke eller alvorlig taubanehendelse.</p><p data-uid="0" class="morTag_a avsnitt">Taushetsplikten etter første og annet ledd er likevel ikke til hinder for</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">1.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">at opplysninger gjengis i en undersøkelsesrapport som nevnt i § 23 m dersom det er nødvendig for å gi en tilstrekkelig redegjørelse for årsakene til en taubaneulykke eller en alvorlig taubanehendelse med det formålet og innenfor de rammene som følger av § 23 a annet og tredje ledd. Rapporten skal ikke gjengi</td></tr></table><table data-level="2" class="morTag_nn leftMargin_2 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="2" class="morTag_nn leftMargin_2 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent10">a.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">opplysninger som avslører identiteten til personer som har avgitt forklaring etter § 23 f,</td></tr></table><table data-level="2" class="morTag_nn leftMargin_2 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="2" class="morTag_nn leftMargin_2 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent10">b.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">opplysninger av særlig følsom eller privat art, herunder detaljerte opplysninger om en persons helse,</td></tr></table><table data-level="2" class="morTag_nn leftMargin_2 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="2" class="morTag_nn leftMargin_2 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent10">c.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">opplysninger som innebærer å ta stilling til noens strafferettslige eller sivilrettslige skyld eller ansvar, eller</td></tr></table><table data-level="2" class="morTag_nn leftMargin_2 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="2" class="morTag_nn leftMargin_2 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent10">d.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">opplysninger som innebærer å ta stilling til om en person tilfredsstiller regelbestemte krav til å inneha en tillatelse som er relevant for undersøkelsen.</td></tr></table><p data-level="1" data-uid="0" class="morTag_na leftMargin_1 avsnitt">Unntakene i bokstav b til d gjelder selv om personen er anonymisert.</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">2.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">at opplysninger gis til tilsynsmyndigheten fordi det ellers vil være en vesentlig og nærliggende risiko for tap av liv eller skade på person som følge av at personell med oppgaver som kan påvirke sikkerheten på taubanen, har opptrådt på en måte som tilsier at vedkommende er klart uskikket til å inneha oppgaven</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">3.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">at opplysninger gjøres kjent for dem som de direkte gjelder, eller for andre i den utstrekning undersøkelsesmyndigheten selv og andre som har krav på taushet samtykker</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">4.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">at opplysningene deles med andre som arbeider for undersøkelsesmyndigheten med den aktuelle undersøkelsen</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">5.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">at opplysningene bringes videre i statistisk form</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">6.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">at opplysningene bringes videre når ingen berettiget interesse tilsier at de holdes hemmelig, for eksempel når de er alminnelig kjent eller alminnelig tilgjengelig andre steder</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">7.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">at opplysninger gis videre til utenlandsk og internasjonal myndighet og organisasjon når dette følger av internasjonale avtaler Norge har inngått.</td></tr></table><p data-uid="0" class="morTag_a avsnitt">Taushetsplikten etter første og annet ledd er heller ikke til hinder for at det offentliggjøres opplysninger i dokumenter som undersøkelsesmyndigheten ikke selv har utarbeidet eller fått utarbeidet. Dette gjelder likevel ikke opplysninger som nevnt i tredje ledd nr. 1 bokstav a til d, opplysninger som er taushetspliktige etter <a data-id="lov/1967-02-10/§13" class=" reference" href="/lov/1967-02-10/%C2%A713">forvaltningsloven § 13</a>, og opplysninger som i utgangspunktet er omfattet av en strengere taushetspliktbestemmelse i særlov enn den som følger av tredje ledd nr. 1 bokstav a til d, eller <a data-id="lov/1967-02-10/§13" class=" reference" href="/lov/1967-02-10/%C2%A713">forvaltningsloven § 13</a>. Opplysningene kan heller ikke offentliggjøres etter første punktum dersom undersøkelsesmyndigheten mener at offentliggjøring kan bli brukt av andre til å vurdere sivilrettslig eller strafferettslig skyld eller ansvar eller dersom undersøkelsesmyndigheten har fått tilgang til dokumentet i tilknytning til forklaring som nevnt i § 23 f, og undersøkelsesmyndigheten anser opplysninger i dokumentet som en del av forklaringen.</p></div><a class="documentPart_scrollMargin" name="§23l"></a><a name="PARAGRAF_23l"></a><div data-id="PARAGRAF_23l" class="morTag_xp display-only paragraf" id="PARAGRAF_23l"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 23 l.</span><span class=" paragrafTittel "><em class=" ">Informasjon til tilsynsmyndigheten</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Undersøkelsesmyndigheten skal fortløpende holde tilsynsmyndigheten underrettet om forhold som avdekkes i løpet av undersøkelsen, og sine egne foreløpige vurderinger av disse, i den grad dette anses nødvendig for taubanesikkerheten.</p></div><a class="documentPart_scrollMargin" name="§23m"></a><a name="PARAGRAF_23m"></a><div data-id="PARAGRAF_23m" class="morTag_xp display-only paragraf" id="PARAGRAF_23m"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 23 m.</span><span class=" paragrafTittel "><em class=" ">Undersøkelsesrapport</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Når undersøkelsesmyndigheten har undersøkt en taubaneulykke eller alvorlige taubanehendelser, skal den utarbeide en rapport som redegjør for hendelsesforløpet og inneholder undersøkelsesmyndighetens uttalelse om årsaksforholdene. Rapporten skal opplyse om formålet med undersøkelsen, jf. § 23 a. Rapporten skal også så langt det er formålstjenlig, inneholde undersøkelsesmyndighetens eventuelle tilrådinger om tiltak som bør treffes eller vurderes for å hindre lignende ulykker eller alvorlige hendelser i fremtiden.</p><p data-uid="0" class="morTag_a avsnitt">Rapporten skal ikke inneholde referanser til enkeltpersoners navn eller adresse. Undersøkelsesmyndighetens avgjørelse etter denne paragrafen kan ikke påklages.</p></div><a class="documentPart_scrollMargin" name="§23n"></a><a name="PARAGRAF_23n"></a><div data-id="PARAGRAF_23n" class="morTag_xp display-only paragraf" id="PARAGRAF_23n"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 23 n.</span><span class=" paragrafTittel "><em class=" ">Behandling av utkast til undersøkelsesrapport</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Før undersøkelsesmyndigheten sluttbehandler rapporten, skal et utkast til rapport etter anmodning forelegges for personer som nevnt i <a data-id="lov/2017-05-22-29/§23" class=" reference" href="/lov/2017-05-22-29/%C2%A723">§ 23</a> i første ledd, med en rimelig frist for vedkommende til å gi uttalelse, med mindre særlige forhold tilsier at dette ikke gjøres. Tilsynsmyndigheten skal forelegges utkastet til rapport, med rimelig frist til å uttale seg. Plikten til foreleggelse etter første punktum gjelder bare de delene av utkastet til rapport som vedkommende på grunn av sin tilknytning til saken eller undersøkelsen har særlige forutsetninger for å uttale seg om.</p><p data-uid="0" class="morTag_a avsnitt">Undersøkelsesmyndighetens avgjørelse etter denne paragrafen kan ikke påklages.</p></div><a class="documentPart_scrollMargin" name="§23o"></a><a name="PARAGRAF_23o"></a><div data-id="PARAGRAF_23o" class="morTag_xp display-only paragraf" id="PARAGRAF_23o"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 23 o.</span><span class=" paragrafTittel "><em class=" ">Unntatt dokumentoffentlighet for utkast til undersøkelsesrapport</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Undersøkelsesmyndighetens utkast til rapport er ikke offentlig etter <a data-id="lov/2006-05-19-16" class=" reference" href="/lov/2006-05-19-16">offentleglova</a>.</p></div><a class="documentPart_scrollMargin" name="§23p"></a><a name="PARAGRAF_23p"></a><div data-id="PARAGRAF_23p" class="morTag_xp display-only paragraf" id="PARAGRAF_23p"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 23 p.</span><span class=" paragrafTittel "><em class=" ">Forbud mot bruk som bevis i straffesak</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Opplysninger undersøkelsesmyndigheten mottar etter <a data-id="lov/2017-05-22-29/§10" class=" reference" href="/lov/2017-05-22-29/%C2%A710">§§ 10</a> og 23 f kan ikke brukes som bevis i en senere straffesak mot den som har gitt opplysningene. Det samme gjelder alle opplysninger som er mottatt med hjemmel i <a data-id="lov/2003-07-04-83/§2-9" class=" reference" href="/lov/2003-07-04-83/%C2%A72-9">lov om elektronisk kommunikasjon § 2-9</a>.</p></div></div></div><div classid="" container="true" class="morTag_endring" data-change-part="lov/2017-05-22-29/§28/ledd/2"><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/2017-05-22-29/§28" class=" reference" href="/lov/2017-05-22-29/%C2%A728">§ 28</a> andre ledd skal lyde:</p><p data-uid="0" class="morTag_a avsnitt">Ved ekspropriasjon av nødvendig grunn og rettigheter for anleggelse av taubane gjelder reglene i <a data-id="lov/1959-10-23-3" class=" reference" href="/lov/1959-10-23-3">lov 23. oktober 1959 nr. 3 om oreigning av fast eiendom</a> og <a data-id="lov/1984-04-06-17" class=" reference" href="/lov/1984-04-06-17">lov 6. april 1984 nr. 17 om vederlag ved oreigning av fast eiendom</a>.</p></div><div classid="" container="true" class="morTag_endring" data-add-new-part="lov/2017-05-22-29/§29"><p data-uid="0" class="morTag_am no-text-indent avsnitt">I <a data-id="lov/2017-05-22-29/kap6" class=" reference" href="/lov/2017-05-22-29/kap6">kapittel 6</a> skal ny <a data-id="lov/2017-05-22-29/§29" class=" reference" href="/lov/2017-05-22-29/%C2%A729">§ 29</a> lyde:</p><a class="documentPart_scrollMargin" name="§29"></a><a name="PARAGRAF_29"></a><div data-id="PARAGRAF_29" class="morTag_xp display-only paragraf" id="PARAGRAF_29"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 29.</span><span class=" paragrafTittel "><em class=" ">Forbud mot sanksjoner fra arbeidsgiver</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">En arbeidstaker som avgir rapport etter <a data-id="lov/2017-05-22-29/§10" class=" reference" href="/lov/2017-05-22-29/%C2%A710">§ 10</a> eller forklaring etter § 23 f, skal ikke som følge av dette utsettes for noen form for sanksjoner fra arbeidsgiverens side. Første punktum gjelder ikke tiltak som arbeidsgiveren iverksetter med hovedformål å forbedre arbeidstakerens kvalifikasjoner.</p><p data-uid="0" class="morTag_a avsnitt">Første ledd gjelder ikke dersom de mottatte opplysningene viser at arbeidstakeren ikke oppfyller helsemessige krav til å inneha sin stilling, eller at arbeidstakeren selv har opptrådt grovt uaktsomt i forbindelse med den rapporterte ulykken eller hendelsen. Første ledd gjelder heller ikke omstendigheter knyttet til arbeidstakeren eller dennes handlinger og unnlatelser som er blitt kjent på annen måte enn gjennom arbeidstakerens rapportering eller forklaring som nevnt i første ledd.</p></div></div><div classid="" container="true" class="morTag_endring" data-change-part="lov/2017-05-22-29/§29 lov/2017-05-22-29/§30 lov/2017-05-22-29/§31"><p data-uid="0" class="morTag_am no-text-indent avsnitt">Noverande <a data-id="lov/2017-05-22-29/§29" class=" reference" href="/lov/2017-05-22-29/%C2%A729">§§ 29</a>, <a data-id="lov/2017-05-22-29/§30" class=" reference" href="/lov/2017-05-22-29/%C2%A730">30</a> og <a data-id="lov/2017-05-22-29/§31" class=" reference" href="/lov/2017-05-22-29/%C2%A731">31</a> blir <a data-id="lov/2017-05-22-29/§30" class=" reference" href="/lov/2017-05-22-29/%C2%A730">§§ 30</a>, <a data-id="lov/2017-05-22-29/§31" class=" reference" href="/lov/2017-05-22-29/%C2%A731">31</a> og ny 32.</p></div></div></div><a class="namedAnchor" name="kapII"></a><a class="namedAnchor" name="kapii"></a><div data-level="1" data-id="KAPITTEL_2" data-refID="kapII" class="morTag_bz center kapittel" id="KAPITTEL_2"><h2 class="  ">II</h2><div classid="" container="true" class="morTag_dokumentendring" data-document="lov/2017-05-22-30"><p data-uid="0" class="morTag_am no-text-indent avsnitt">I <a data-id="lov/2017-05-22-30" class=" reference" href="/lov/2017-05-22-30">lov 22. mai 2017 nr. 30 om fornøyelsesinnretninger</a> vert det gjort følgjande endringar:</p><div classid="" container="true" class="morTag_endring" data-add-new-part="lov/2017-05-22-30/§1/ledd/1/setning/2"><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/2017-05-22-30/§1" class=" reference" href="/lov/2017-05-22-30/%C2%A71">§ 1</a> nytt andre punktum skal lyde:</p><p data-uid="0" class="morTag_a avsnitt">Loven skal legge til rette for en stadig forbedring av sikkerheten og forebygging av ulykker gjennom systematisk, risikobasert sikkerhetsarbeid, herunder undersøkelser av ulykker og hendelser.</p></div><div classid="" container="true" class="morTag_endring" data-add-new-part="lov/2017-05-22-30/§4/ledd/2/bokstav/l lov/2017-05-22-30/§4/ledd/2/bokstav/m"><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/2017-05-22-30/§4" class=" reference" href="/lov/2017-05-22-30/%C2%A74">§ 4</a> andre ledd bokstav l og ny bokstav m skal lyde:</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">l.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">hvem som omfattes av forbudet mot ruspåvirkning og av påbudet om pliktmessig avhold, samt om testing av ruspåvirkning</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">m.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">undersøkelsesmyndighetens oppgaver og kompetanse, inkludert varsling og rapportering til og fra undersøkelsesmyndigheten, og om samarbeid og utveksling av opplysninger med andre land og internasjonale organisasjoner i den grad det følger av internasjonale avtaler som Norge har inngått.</td></tr></table></div><div classid="" container="true" class="morTag_endring" data-change-part="lov/2017-05-22-30/§9"><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/2017-05-22-30/§9" class=" reference" href="/lov/2017-05-22-30/%C2%A79">§ 9</a> skal lyde:</p><a class="documentPart_scrollMargin" name="§9_1"></a><a name="PARAGRAF_9_1"></a><div data-id="PARAGRAF_9_1" class="morTag_xp display-only paragraf" id="PARAGRAF_9_1"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 9.</span><span class=" paragrafTittel "><em class=" ">Varslingsplikt</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Virksomheten skal straks varsle politiet og undersøkelsesmyndigheten om ulykke eller alvorlig hendelse.</p><p data-uid="0" class="morTag_a avsnitt">Undersøkelsesmyndigheten skal varsle tilsynsmyndigheten om ulykke eller alvorlig hendelse.</p></div></div><div classid="" container="true" class="morTag_endring" data-change-part="lov/2017-05-22-30/§10"><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/2017-05-22-30/§10" class=" reference" href="/lov/2017-05-22-30/%C2%A710">§ 10</a> skal lyde:</p><a class="documentPart_scrollMargin" name="§10_1"></a><a name="PARAGRAF_10_1"></a><div data-id="PARAGRAF_10_1" class="morTag_xp display-only paragraf" id="PARAGRAF_10_1"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 10.</span><span class=" paragrafTittel "><em class=" ">Rapporteringsplikt</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Virksomheten skal rapportere opplysninger om ulykker, alvorlige hendelser og hendelser til tilsynsmyndigheten og undersøkelsesmyndigheten.</p><p data-uid="0" class="morTag_a avsnitt">Ulykker og alvorlige hendelser skal rapporteres skriftlig til tilsynsmyndigheten og undersøkelsesmyndigheten så snart som mulig og senest innen 72 timer. Rapportering skal skje på skjema fastsatt av tilsynsmyndigheten og undersøkelsesmyndigheten i fellesskap.</p><p data-uid="0" class="morTag_a avsnitt">Hendelser skal rapporteres til tilsynsmyndigheten innen åtte dager. Rapportering skal skje på skjema fastsatt av tilsynsmyndigheten.</p><p data-uid="0" class="morTag_a avsnitt">Rapportering kan skje elektronisk.</p></div></div><div classid="" container="true" class="morTag_endring" data-change-part="lov/2017-05-22-30/§11/ledd/2/setning/1"><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/2017-05-22-30/§11" class=" reference" href="/lov/2017-05-22-30/%C2%A711">§ 11</a> annet ledd første punktum skal lyde:</p><p data-uid="0" class="morTag_a avsnitt">Personer som nevnt i første ledd har i tillegg taushetsplikt om alle opplysninger som er innrapportert etter <a data-id="lov/2017-05-22-30/§10" class=" reference" href="/lov/2017-05-22-30/%C2%A710">§ 10</a>, og om opplysninger som er fremkommet under forklaring for undersøkelsesmyndigheten etter §23 f og § 23 k så langt det passer.</p></div><div classid="" container="true" class="morTag_endring" data-add-new-part="lov/2017-05-22-30/§11a"><p data-uid="0" class="morTag_am no-text-indent avsnitt">I <a data-id="lov/2017-05-22-30/kap3" class=" reference" href="/lov/2017-05-22-30/kap3">kapittel 3</a> skal ny § 11 a lyde:</p><a class="documentPart_scrollMargin" name="§11a_1"></a><a name="PARAGRAF_11a_1"></a><div data-id="PARAGRAF_11a_1" class="morTag_xp display-only paragraf" id="PARAGRAF_11a_1"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 11 a.</span><span class=" paragrafTittel "><em class=" ">Taushetsplikt for virksomhetens personell</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Enhver som utfører tjeneste eller arbeid for den som driver virksomhet etter loven her, har taushetsplikt som nevnt i <a data-id="lov/1967-02-10/§13" class=" reference" href="/lov/1967-02-10/%C2%A713">forvaltningsloven §§ 13</a> flg. om det de får kjennskap til i forbindelse med undersøkelser og rapportering av ulykker og hendelser etter loven her.</p><p data-uid="0" class="morTag_a avsnitt">Personer som nevnt i første ledd har i tillegg taushetsplikt om alle opplysninger som er innrapportert etter <a data-id="lov/2017-05-22-30/§10" class=" reference" href="/lov/2017-05-22-30/%C2%A710">§ 10</a>, og om opplysninger som er fremkommet under forklaring for undersøkelsesmyndigheten etter § 23 f og § 23 k. Dette gjelder ikke dersom tungtveiende offentlige hensyn tilsier at opplysningene bør kunne gis videre, eller opplysningene er nødvendige for å forklare årsaken til en ulykke eller hendelse.</p><p data-uid="0" class="morTag_a avsnitt">Taushetsplikt som nevnt i annet ledd er ikke til hinder for at opplysningene bringes videre i den grad den som har krav på taushet samtykker, forutsatt at opplysningene har statistisk form eller de er alminnelig tilgjengelig andre steder.</p></div></div><div classid="" container="true" class="morTag_endring" data-add-new-part="lov/2017-05-22-30/kap5A lov/2017-05-22-30/§23a lov/2017-05-22-30/§23b lov/2017-05-22-30/§23c lov/2017-05-22-30/§23d lov/2017-05-22-30/§23e lov/2017-05-22-30/§23f lov/2017-05-22-30/§23g lov/2017-05-22-30/§23h lov/2017-05-22-30/§23i lov/2017-05-22-30/§23j lov/2017-05-22-30/§23k lov/2017-05-22-30/§23l lov/2017-05-22-30/§23m lov/2017-05-22-30/§23n lov/2017-05-22-30/§23o lov/2017-05-22-30/§23p"><p data-uid="0" class="morTag_am no-text-indent avsnitt">Nytt kapittel 5 A skal lyde:</p><div data-level="1" data-id="KAPITTEL_2-1" class="morTag_xb display-only kapittel" id="KAPITTEL_2-1"><h2 class="  ">Kapittel 5 A Om undersøkelsesmyndigheten</h2><a class="documentPart_scrollMargin" name="§23a_1"></a><a name="PARAGRAF_23a_1"></a><div data-id="PARAGRAF_23a_1" class="morTag_xp display-only paragraf" id="PARAGRAF_23a_1"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 23 a.</span><span class=" paragrafTittel "><em class=" ">Undersøkelsesmyndighetens oppgaver og uavhengighet</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Departementet fastsetter hvilket organ som skal være undersøkelsesmyndighet etter denne loven.</p><p data-uid="0" class="morTag_a avsnitt">Undersøkelsesmyndigheten skal klarlegge hendelsesforløp og årsaksfaktorer, utrede forhold av betydning for å forebygge ulykker og avgi undersøkelsesrapport som nevnt i § 23 m.</p><p data-uid="0" class="morTag_a avsnitt">Undersøkelsesmyndigheten skal ikke ta stilling til sivilrettslig eller strafferettslig skyld og ansvar. Undersøkelsen skal foregå uavhengig av annen etterforskning eller undersøkelse som helt eller delvis har slikt formål.</p><p data-uid="0" class="morTag_a avsnitt">Undersøkelsesmyndigheten skal hvert år offentliggjøre en rapport om de undersøkelser som er gjennomført året før, inkludert sikkerhetstilrådinger og tiltak som er truffet i samsvar med disse.</p></div><a class="documentPart_scrollMargin" name="§23b_1"></a><a name="PARAGRAF_23b_1"></a><div data-id="PARAGRAF_23b_1" class="morTag_xp display-only paragraf" id="PARAGRAF_23b_1"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 23 b.</span><span class=" paragrafTittel "><em class=" ">Tilsynsmyndighetens oppgaver</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Tilsynsmyndigheten skal vurdere rapportene som undersøkelsesmyndigheten avgir, for å kunne identifisere og iverksette tiltak som kan bedre sikkerheten for fornøyelsesinnretninger.</p><p data-uid="0" class="morTag_a avsnitt">Tilsynsmyndigheten kan gi pålegg om oppfølging av sikkerhetstilrådinger til den som driver virksomhet etter loven her.</p></div><a class="documentPart_scrollMargin" name="§23c_1"></a><a name="PARAGRAF_23c_1"></a><div data-id="PARAGRAF_23c_1" class="morTag_xp display-only paragraf" id="PARAGRAF_23c_1"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 23 c.</span><span class=" paragrafTittel "><em class=" ">Undersøkelse av ulykker og alvorlige hendelser</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Undersøkelsesmyndigheten undersøker ulykker og alvorlige hendelser.</p></div><a class="documentPart_scrollMargin" name="§23d_1"></a><a name="PARAGRAF_23d_1"></a><div data-id="PARAGRAF_23d_1" class="morTag_xp display-only paragraf" id="PARAGRAF_23d_1"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 23 d.</span><span class=" paragrafTittel "><em class=" ">Iverksetting av undersøkelse og undersøkelsens omfang</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Når undersøkelsesmyndigheten har mottatt varsel om en ulykke eller alvorlig hendelse etter § 9, skal den straks avgjøre om det er behov for å iverksette umiddelbar undersøkelse. Når undersøkelsesmyndigheten mottar rapport etter § 10, skal den uten ugrunnet opphold avgjøre om og når det skal iverksettes undersøkelse.</p><p data-uid="0" class="morTag_a avsnitt">Undersøkelsesmyndigheten avgjør selv omfanget av undersøkelsen og hvordan den skal gjennomføres. Ved avgjørelsen skal undersøkelsesmyndigheten blant annet ta hensyn til hvilken lærdom undersøkelsen forventes å gi med sikte på å forbedre sikkerheten, ulykkens eller hendelsens alvorlighetsgrad, dens innvirkning på sikkerheten generelt og om den inngår i en serie av ulykker eller hendelser.</p><p data-uid="0" class="morTag_a avsnitt">Undersøkelsesmyndigheten kan uten hensyn til tidligere avgjørelser beslutte å undersøke forhold ved én eller flere ulykker eller hendelser.</p></div><a class="documentPart_scrollMargin" name="§23e_1"></a><a name="PARAGRAF_23e_1"></a><div data-id="PARAGRAF_23e_1" class="morTag_xp display-only paragraf" id="PARAGRAF_23e_1"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 23 e.</span><span class=" paragrafTittel "><em class=" ">Forbud mot å fjerne gjenstander mv. samt behov for å gjenopprette drift</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Ingen må fjerne eller røre gjenstander eller spor fra ulykken uten samtykke fra undersøkelsesmyndigheten og politiet, med mindre det er nødvendig for å redde eller avverge fare for liv eller eiendom eller for å hindre at noe som kan ha betydning for undersøkelsen, ødelegges eller forsvinner.</p><p data-uid="0" class="morTag_a avsnitt">Undersøkelsesmyndigheten skal avslutte sine undersøkelser på ulykkesstedet så snart som mulig slik at virksomheten kan bli i stand til å gjenopprette driften.</p></div><a class="documentPart_scrollMargin" name="§23f_1"></a><a name="PARAGRAF_23f_1"></a><div data-id="PARAGRAF_23f_1" class="morTag_xp display-only paragraf" id="PARAGRAF_23f_1"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 23 f.</span><span class=" paragrafTittel "><em class=" ">Forklaringsplikt til undersøkelsesmyndigheten mv.</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Enhver plikter på forlangende, og uten hensyn til taushetsplikt, å gi undersøkelsesmyndigheten de opplysninger han eller hun sitter inne med om forhold som kan være av betydning for undersøkelsen. Enhver som forklarer seg, har rett til å la seg bistå av advokat eller annen person under forklaringen.</p></div><a class="documentPart_scrollMargin" name="§23g_1"></a><a name="PARAGRAF_23g_1"></a><div data-id="PARAGRAF_23g_1" class="morTag_xp display-only paragraf" id="PARAGRAF_23g_1"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 23 g.</span><span class=" paragrafTittel "><em class=" ">Tiltak for å fremskaffe opplysninger</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Undersøkelsesmyndigheten har rett til å benytte privat grunn og kan kreve å få undersøke og ta i besittelse relevante gjenstander, dokumenter og andre ting i den utstrekning den trenger det for å kunne utøve sitt verv. Herunder skal undersøkelsesmyndigheten ha rett til</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">1.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">å kreve en fullstendig obduksjon av de omkomne og til å få umiddelbar adgang til resultatene av slike undersøkelser eller tester av prøver som er tatt, og</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">2.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">å kreve legeundersøkelse av alle personer involvert i ulykken eller hendelsen, eller be om at det utføres tester på prøver som er tatt av slike personer, og ha umiddelbar tilgang til resultatet av slike undersøkelser eller tester.</td></tr></table><p data-uid="0" class="morTag_a avsnitt">Om nødvendig kan undersøkelsesmyndigheten kreve bistand fra politiet.</p></div><a class="documentPart_scrollMargin" name="§23h_1"></a><a name="PARAGRAF_23h_1"></a><div data-id="PARAGRAF_23h_1" class="morTag_xp display-only paragraf" id="PARAGRAF_23h_1"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 23 h.</span><span class=" paragrafTittel "><em class=" ">Bevissikring</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Undersøkelsesmyndigheten kan kreve bevissikring utenfor rettssak etter reglene i <a data-id="lov/2005-06-17-90/§28-3" class=" reference" href="/lov/2005-06-17-90/%C2%A728-3">tvisteloven § 28-3</a> tredje ledd og <a data-id="lov/2005-06-17-90/§28-4" class=" reference" href="/lov/2005-06-17-90/%C2%A728-4">§ 28-4</a>. Krav om bevissikring fremmes for den tingrett hvor de som skal avhøres, bor eller oppholder seg eller realbevis skal undersøkes.</p></div><a class="documentPart_scrollMargin" name="§23i_1"></a><a name="PARAGRAF_23i_1"></a><div data-id="PARAGRAF_23i_1" class="morTag_xp display-only paragraf" id="PARAGRAF_23i_1"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 23 i.</span><span class=" paragrafTittel "><em class=" ">Rettigheter for dem saken angår</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Når undersøkelsesmyndigheten iverksetter undersøkelse, skal den så vidt mulig underrette den som driver den aktuelle virksomheten, ofrene og deres familie, eiere av skadede ting, produsenter, berørte beredskapstjenester, representanter for personalet og for brukerne, samt andre som saken angår, om dette. Slik underretning skal gis så snart som mulig, og skal opplyse om rettighetene etter annet ledd i paragrafen her og etter § 23 n første ledd.</p><p data-uid="0" class="morTag_a avsnitt">Innen undersøkelsene avsluttes, skal de som er nevnt i første ledd, gis adgang til å gi opplysninger og fremme sine synspunkter om ulykken eller hendelsen og dens årsaksfaktorer. De skal også underrettes jevnlig om fremdriften av undersøkelsen og gis adgang til å fremme sine synspunkter på undersøkelsen i den grad det er praktisk mulig. Videre bør de også gis adgang til å være til stede under undersøkelsen og ha rett til å gjøre seg kjent med dokumentene, i den utstrekning undersøkelsesmyndigheten finner at dette kan skje uten hinder for undersøkelsen. Tredje punktum gjelder med de begrensninger som følger av taushetsplikten etter § 23 k.</p></div><a class="documentPart_scrollMargin" name="§23j_1"></a><a name="PARAGRAF_23j_1"></a><div data-id="PARAGRAF_23j_1" class="morTag_xp display-only paragraf" id="PARAGRAF_23j_1"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 23 j.</span><span class=" paragrafTittel "><em class=" ">Bruk av data fra overvåkings- og registreringssystemer</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Undersøkelsesmyndigheten skal ha tilgang til alle data fra overvåkings- og registreringssystemer virksomheten har i forbindelse med driften, men har ikke anledning til å utlevere slikt materiale til andre. Opplysninger fra overvåkings- og registreringssystemer kan likevel utleveres til bruk som bevis i en straffesak eller sivil sak for domstolene etter rettens kjennelse. Retten kan bare godkjenne utlevering etter annet punktum dersom behovet for utlevering i den konkrete saken veier tyngre enn faren for at man ved slik utlevering vanskeliggjør undersøkelsesmyndighetens arbeid med den aktuelle saken eller fremtidige nasjonale eller internasjonale undersøkelser.</p></div><a class="documentPart_scrollMargin" name="§23k_1"></a><a name="PARAGRAF_23k_1"></a><div data-id="PARAGRAF_23k_1" class="morTag_xp display-only paragraf" id="PARAGRAF_23k_1"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 23 k.</span><span class=" paragrafTittel "><em class=" ">Undersøkelsesmyndighetens taushetsplikt</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Enhver som utfører tjeneste eller arbeid for undersøkelsesmyndigheten har taushetsplikt etter <a data-id="lov/1967-02-10" class=" reference" href="/lov/1967-02-10">forvaltningsloven</a>.</p><p data-uid="0" class="morTag_a avsnitt">Personer som nevnt i første ledd har også taushetsplikt for alle opplysninger undersøkelsesmyndigheten mottar, får utarbeidet eller selv utarbeider som ledd i undersøkelse av en ulykke eller alvorlig hendelse.</p><p data-uid="0" class="morTag_a avsnitt">Taushetsplikten etter første og annet ledd er likevel ikke til hinder for</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">1.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">at opplysninger gjengis i en undersøkelsesrapport som nevnt i § 23 m dersom det er nødvendig for å gi en tilstrekkelig redegjørelse for årsakene til en ulykke eller en alvorlig hendelse med det formålet og innenfor de rammene som følger av § 23 a annet og tredje ledd. Rapporten skal ikke gjengi</td></tr></table><table data-level="2" class="morTag_nn leftMargin_2 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="2" class="morTag_nn leftMargin_2 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent10">a.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">opplysninger som avslører identiteten til personer som har avgitt forklaring etter § 23 f,</td></tr></table><table data-level="2" class="morTag_nn leftMargin_2 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="2" class="morTag_nn leftMargin_2 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent10">b.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">opplysninger av særlig følsom eller privat art, herunder detaljerte opplysninger om en persons helse,</td></tr></table><table data-level="2" class="morTag_nn leftMargin_2 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="2" class="morTag_nn leftMargin_2 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent10">c.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">opplysninger som innebærer å ta stilling til noens strafferettslige eller sivilrettslige skyld eller ansvar, eller</td></tr></table><table data-level="2" class="morTag_nn leftMargin_2 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="2" class="morTag_nn leftMargin_2 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent10">d.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">opplysninger som innebærer å ta stilling til om en person tilfredsstiller regelbestemte krav til å inneha en tillatelse som er relevant for undersøkelsen.</td></tr></table><p data-level="1" data-uid="0" class="morTag_na leftMargin_1 avsnitt">Unntakene i bokstav b til d gjelder selv om personen er anonymisert.</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">2.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">at opplysninger gis til tilsynsmyndigheten fordi det ellers vil være en vesentlig og nærliggende risiko for tap av liv eller skade på person som følge av at personell med oppgaver som kan påvirke sikkerheten for fornøyelsesinnretningen, har opptrådt på en måte som tilsier at vedkommende er klart uskikket til å inneha oppgaven</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">3.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">at opplysninger gjøres kjent for dem som de direkte gjelder, eller for andre i den utstrekning undersøkelsesmyndigheten selv og andre som har krav på taushet samtykker</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">4.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">at opplysningene deles med andre som arbeider for undersøkelsesmyndigheten med den aktuelle undersøkelsen</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">5.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">at opplysningene bringes videre i statistisk form</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">6.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">at opplysningene bringes videre når ingen berettiget interesse tilsier at de holdes hemmelig, for eksempel når de er alminnelig kjent eller alminnelig tilgjengelig andre steder</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">7.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">at opplysninger gis videre til utenlandsk og internasjonal myndighet og organisasjon når dette følger av internasjonale avtaler Norge har inngått.</td></tr></table><p data-uid="0" class="morTag_a avsnitt">Taushetsplikten etter første og annet ledd er heller ikke til hinder for at det offentliggjøres opplysninger i dokumenter som undersøkelsesmyndigheten ikke selv har utarbeidet eller fått utarbeidet. Dette gjelder likevel ikke opplysninger som nevnt i tredje ledd nr. 1 bokstav a til d, opplysninger som er taushetspliktige etter <a data-id="lov/1967-02-10/§13" class=" reference" href="/lov/1967-02-10/%C2%A713">forvaltningsloven § 13</a>, og opplysninger som i utgangspunktet er omfattet av en strengere taushetspliktbestemmelse i særlov enn den som følger av tredje ledd nr. 1 bokstav a til d, eller <a data-id="lov/1967-02-10/§13" class=" reference" href="/lov/1967-02-10/%C2%A713">forvaltningsloven § 13</a>. Opplysningene kan heller ikke offentliggjøres etter første punktum dersom undersøkelsesmyndigheten mener at offentliggjøring kan bli brukt av andre til å vurdere sivilrettslig eller strafferettslig skyld eller ansvar eller dersom undersøkelsesmyndigheten har fått tilgang til dokumentet i tilknytning til forklaring som nevnt i § 23 f, og undersøkelsesmyndigheten anser opplysninger i dokumentet som en del av forklaringen.</p></div><a class="documentPart_scrollMargin" name="§23l_1"></a><a name="PARAGRAF_23l_1"></a><div data-id="PARAGRAF_23l_1" class="morTag_xp display-only paragraf" id="PARAGRAF_23l_1"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 23 l.</span><span class=" paragrafTittel "><em class=" ">Informasjon til tilsynsmyndigheten</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Undersøkelsesmyndigheten skal fortløpende holde tilsynsmyndigheten underrettet om forhold som avdekkes i løpet av undersøkelsen, og sine egne foreløpige vurderinger av disse, i den grad dette anses nødvendig for sikkerheten for fornøyelsesinnretningen.</p></div><a class="documentPart_scrollMargin" name="§23m_1"></a><a name="PARAGRAF_23m_1"></a><div data-id="PARAGRAF_23m_1" class="morTag_xp display-only paragraf" id="PARAGRAF_23m_1"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 23 m.</span><span class=" paragrafTittel "><em class=" ">Undersøkelsesrapport</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Når undersøkelsesmyndigheten har undersøkt en ulykke eller alvorlige hendelser, skal den utarbeide en rapport som redegjør for hendelsesforløpet og inneholder undersøkelsesmyndighetens uttalelse om årsaksforholdene. Rapporten skal opplyse om formålet med undersøkelsen, jf. § 23 a. Rapporten skal også så langt det er formålstjenlig, inneholde undersøkelsesmyndighetens eventuelle tilrådinger om tiltak som bør treffes eller vurderes for å hindre lignende ulykker eller alvorlige hendelser i fremtiden.</p><p data-uid="0" class="morTag_a avsnitt">Rapporten skal ikke inneholde referanser til enkeltpersoners navn eller adresse. Undersøkelsesmyndighetens avgjørelse etter denne paragrafen kan ikke påklages.</p></div><a class="documentPart_scrollMargin" name="§23n_1"></a><a name="PARAGRAF_23n_1"></a><div data-id="PARAGRAF_23n_1" class="morTag_xp display-only paragraf" id="PARAGRAF_23n_1"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 23 n.</span><span class=" paragrafTittel "><em class=" ">Behandling av utkast til undersøkelsesrapport</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Før undersøkelsesmyndigheten sluttbehandler rapporten, skal et utkast til rapport etter anmodning forelegges for personer som nevnt i <a data-id="lov/2017-05-22-30/§23" class=" reference" href="/lov/2017-05-22-30/%C2%A723">§ 23</a> i første ledd, med en rimelig frist for vedkommende til å gi uttalelse, med mindre særlige forhold tilsier at dette ikke gjøres. Tilsynsmyndigheten skal forelegges utkastet til rapport, med rimelig frist til å uttale seg. Plikten til foreleggelse etter første punktum gjelder bare de delene av utkastet til rapport som vedkommende på grunn av sin tilknytning til saken eller undersøkelsen har særlige forutsetninger for å uttale seg om.</p><p data-uid="0" class="morTag_a avsnitt">Undersøkelsesmyndighetens avgjørelse etter denne paragrafen kan ikke påklages.</p></div><a class="documentPart_scrollMargin" name="§23o_1"></a><a name="PARAGRAF_23o_1"></a><div data-id="PARAGRAF_23o_1" class="morTag_xp display-only paragraf" id="PARAGRAF_23o_1"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 23 o.</span><span class=" paragrafTittel "><em class=" ">Unntatt dokumentoffentlighet for utkast til undersøkelsesrapport</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Undersøkelsesmyndighetens utkast til rapport er ikke offentlig etter <a data-id="lov/2006-05-19-16" class=" reference" href="/lov/2006-05-19-16">offentleglova</a>.</p></div><a class="documentPart_scrollMargin" name="§23p_1"></a><a name="PARAGRAF_23p_1"></a><div data-id="PARAGRAF_23p_1" class="morTag_xp display-only paragraf" id="PARAGRAF_23p_1"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 23 p.</span><span class=" paragrafTittel "><em class=" ">Forbud mot bruk som bevis i straffesak</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Opplysninger undersøkelsesmyndigheten mottar etter <a data-id="lov/2017-05-22-30/§10" class=" reference" href="/lov/2017-05-22-30/%C2%A710">§§ 10</a> og 23 f kan ikke brukes som bevis i en senere straffesak mot den som har gitt opplysningene. Det samme gjelder alle opplysninger som er mottatt med hjemmel i <a data-id="lov/2003-07-04-83/§2-9" class=" reference" href="/lov/2003-07-04-83/%C2%A72-9">lov om elektronisk kommunikasjon § 2-9</a>.</p></div></div></div><div classid="" container="true" class="morTag_endring" data-add-new-part="lov/2017-05-22-30/§25"><p data-uid="0" class="morTag_am no-text-indent avsnitt">I <a data-id="lov/2017-05-22-30/kap6" class=" reference" href="/lov/2017-05-22-30/kap6">kapittel 6</a> skal ny <a data-id="lov/2017-05-22-30/§25" class=" reference" href="/lov/2017-05-22-30/%C2%A725">§ 25</a> lyde:</p><a class="documentPart_scrollMargin" name="§25"></a><a name="PARAGRAF_25"></a><div data-id="PARAGRAF_25" class="morTag_xp display-only paragraf" id="PARAGRAF_25"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 25.</span><span class=" paragrafTittel "><em class=" ">Forbud mot sanksjoner fra arbeidsgiver</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">En arbeidstaker som avgir rapport etter <a data-id="lov/2017-05-22-30/§10" class=" reference" href="/lov/2017-05-22-30/%C2%A710">§ 10</a> eller forklaring etter § 23 f, skal ikke som følge av dette utsettes for noen form for sanksjoner fra arbeidsgiverens side. Første punktum gjelder ikke tiltak som arbeidsgiveren iverksetter med hovedformål å forbedre arbeidstakerens kvalifikasjoner.</p><p data-uid="0" class="morTag_a avsnitt">Første ledd gjelder ikke dersom de mottatte opplysningene viser at arbeidstakeren ikke oppfyller helsemessige krav til å inneha sin stilling, eller at arbeidstakeren selv har opptrådt grovt uaktsomt i forbindelse med den rapporterte ulykken eller hendelsen. Første ledd gjelder heller ikke omstendigheter knyttet til arbeidstakeren eller dennes handlinger og unnlatelser som er blitt kjent på annen måte enn gjennom arbeidstakerens rapportering eller forklaring som nevnt i første ledd.</p></div></div><div classid="" container="true" class="morTag_endring" data-change-part="lov/2017-05-22-30/§25 lov/2017-05-22-30/§26 lov/2017-05-22-30/§27"><p data-uid="0" class="morTag_am no-text-indent avsnitt">Noverande <a data-id="lov/2017-05-22-30/§25" class=" reference" href="/lov/2017-05-22-30/%C2%A725">§§ 25</a>, <a data-id="lov/2017-05-22-30/§26" class=" reference" href="/lov/2017-05-22-30/%C2%A726">26</a> og <a data-id="lov/2017-05-22-30/§27" class=" reference" href="/lov/2017-05-22-30/%C2%A727">27</a> blir <a data-id="lov/2017-05-22-30/§26" class=" reference" href="/lov/2017-05-22-30/%C2%A726">§§ 26</a>, <a data-id="lov/2017-05-22-30/§27" class=" reference" href="/lov/2017-05-22-30/%C2%A727">27</a> og ny § 28.</p></div></div></div><a class="namedAnchor" name="kapIII"></a><a class="namedAnchor" name="kapiii"></a><div data-level="1" data-id="KAPITTEL_3" data-refID="kapIII" class="morTag_bz center kapittel" id="KAPITTEL_3"><h2 class="  ">III</h2><p data-uid="0" class="morTag_a avsnitt">Lova tek til å gjelde frå den tida Kongen fastset. Kongen kan setje i verk dei enskilde føresegnene til ulik tid.</p></div></div></div></div>
+		</div>
+	</div>
+	<ul class="pager">
+
+		<li class="previous">
+        
+		</li>
+				<li class="complete">
+
+				</li>
+		<li class="next ">
+
+		</li>
+	</ul>
+
+
+	</div> <!-- / Wrapper-->
+
+	<div class="modal fade" id="deleModal" tabindex="-1" role="dialog" aria-labelledby="del" aria-hidden="true">
+		<div class="modal-dialog">
+			<div class="modal-content">
+				<div class="modal-header">
+					<button type="button" class="close" data-dismiss="modal" aria-hidden="true">&times;</button>
+					<p id="del" class="modal-title">Del dokument</p>
+				</div>
+						<div class="modal-body">
+							<input id="urlTextInput" aria-label="Lenken som fører til denne siden" class="form-control dele-url" value="https://lovdata.no/LTI/lov/2023-06-20-82" autoselect/>
+							<a class="btn btn-primary btn-block URL" tabindex="0" role="button">Kopier URL</a>
+							<a class="btn btn-primary btn-block twitter" href="" target="_blank" role="button">Del på X</a>
+							<a class="btn btn-primary btn-block facebook" href="" target="_blank" role="button">Del på Facebook</a>
+							<a class="btn btn-primary btn-block linkedin" href="" target="_blank" role="button">Del på LinkedIn</a>
+							<a class="btn btn-primary btn-block email" href="" role="button">Del på e-post</a>
+						</div>
+			</div>
+			<!-- /.modal-content -->
+		</div>
+		<!-- /.modal-dialog -->
+	</div><!-- /.modal -->
+
+</main>
+
+	<script type="text/javascript">
+		$('.btn.btn-primary.btn-block.URL').click(function () {
+			$(".btn.btn-primary.btn-block.URL").select();
+			// Copy text to clipboard
+			document.execCommand('copy');
+		});
+		$(document).ready(function () {
+			var isSafari = /Safari/.test(navigator.userAgent) && /Apple Computer/.test(navigator.vendor);
+			if (navigator.userAgent.match(/(iPhone|iPod|iPad)/i) || isSafari) { // iOS + Safari does not like to have this decoded
+			} else if (location.hash != '' && decodeURIComponent(location.hash) != location.hash) {
+				location.hash = decodeURIComponent(location.hash);
+			} else if (window.location.hash == '') {
+			}
+		});
+	</script>
+
+
+
+<aside role="region" aria-labelledby="faq" class="help closed hidden-xs">
+	<h1 class="sr-only" id="faq">Brukerveiledning</h1>
+	<div class="open-help">
+		<button aria-label="Åpne informasjon om brukerveiledning" aria-expanded="false">
+			<span aria-hidden="true" class="toggle-open ss-icon ss-symbolicons-block">&#x2753;</span>
+			<span aria-hidden="true" class="toggle-close ss-icon ss-symbolicons-block">&#x2421;</span>
+		</button>
+		<noscript>
+			<a aria-label="Gå til hjelpeside" class="open-help-noscript" href="/info/faq"></a>
+		</noscript>
+	</div>
+	<div class="help-container hiddenSidePanel" aria-hidden="true">
+		<h2>Trenger du brukerveiledning?</h2>
+		<p><a class="infolink" href="/info/faq">Få svar på ofte stilte spørsmål her (FAQ)</a></p>
+		<p>Lovdata kan dessverre ikke svare på spørsmål angående juridiske problemer. Lovdata kan heller ikke bidra med å tolke regelverket eller finne frem til rettsregler som passer i et bestemt tilfelle. Kontakt den offentlige etaten spørsmålet gjelder, eventuelt advokat eller rettshjelper hvis du har behov for slik bistand.</p>
+
+		<h2>Fant du ikke det du lette etter?</h2>
+		<p>Send en e-post til <a class="infolink" href="mailto:support@lovdata.no">support@lovdata.no</a></p>
+	</div>
+</aside>
+<footer class="footer">
+	<a href="/info/personvern#cookies" class="cookieInfo" aria-hidden="true"><i class="ss-icon ss-symbolicons-line">&#x1F36A;</i><span class="cookie-label">Om informasjonskapsler</span></a>
+	<ul class="footer-nav">
+		<li><a lang="en" href="/info/information_in_english">Information in English</a></li>
+		<li class="ld-hidden-xs"><p tabindex="0" class="popover-parent" data-placement="top" data-toggle="popover" data-trigger="focus hover" title="" data-content="Hold inne Ctrl-tasten (Cmd-tasten på Mac). Trykk samtidig på + for å forstørre eller - for å forminske.">Juster tekststørrelse<span class="sr-only">Hold inne Ctrl-tasten (Cmd-tasten på Mac). Trykk samtidig på + for å forstørre eller - for å forminske.</span></p></li>
+		<li class="visible-xs"><a href="/info/faq">Hjelp</a></li>
+		<li><a href="/info/kontakt">Kontakt</a></li>
+		<li><a href="/info/brukeravtale">Brukeravtale</a></li>
+	</ul>
+</footer>
+
+	</body>
+</html>
+

@@ -1,0 +1,472 @@
+
+<!DOCTYPE html
+>
+<html lang="no" class="no-js">
+
+<head>
+	
+	<!-- Le styles --><link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Caveat">
+	<!-- Modaal -->
+	<link rel="stylesheet" href="/resources/css/modaal.min.css"><!--[if lt IE 9]><![endif]--><!-- Le scripts --><script>
+			var dev = false;
+		</script>
+		<!-- Plausible -->
+		<script defer data-domain="lovdata.no" src="https://plausible.io/js/plausible.js"></script>
+		<!-- End Plausible --><!-- Modaal --><link rel="icon" href="/resources/img/logo/new/lovdata-logosymbol-stortingsrod.svg" type="image/svg+xml" sizes="16x16 32x32 48x48 64x64">
+	<link rel="apple-touch-icon-precomposed" href="/resources/img/logo/new/lovdata-logosymbol-stortingsrod.svg" type="image/svg+xml" sizes="152x152">
+	<link rel="apple-touch-icon" href="/resources/img/logo/new/lovdata-logosymbol-stortingsrod.svg" type="image/svg+xml" sizes="152x152">
+
+	<meta charset="utf-8">
+	<title>Forskrift om endring i forskrift om vilkårsparkering for allmennheten og håndheving av private parkeringsreguleringer (parkeringsforskriften) - Lovdata</title>
+	<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5">
+	<meta name="google-site-verification" content="ENJVlOsNC5zBiaC_PChgiRbBrUBjN6P-Owo6nwS9--Q"/>
+	<meta name="application-name" content="Lovdata"/>
+	<meta property="fb:admins" content="711945576, 714678011"/>
+		<meta name="robots" content="noodp">
+		<meta name="description" content="Endr. i parkeringsforskriften">
+		<meta name="twitter:card" content="summary"/>
+		<meta name="twitter:description" content="Endr. i parkeringsforskriften">
+		<meta name="twitter:site" content="@lovdata"/>
+		<meta name="twitter:title" content="Forskrift om endring i forskrift om vilkårsparkering for allmennheten og håndheving av private parkeringsreguleringer (parkeringsforskriften)"/>
+</head>
+
+	<body class="template-document">
+
+	<div aria-hidden="true" class="print-logo">
+		<img src="/resources/img/logo/new/lovdata-logo-primaer.svg" alt="Lovdata-logo"/>
+	</div>
+
+	<div id="skiplinks">
+		<a href="#main-content">Til hovedinnhold</a>
+	</div>
+
+<header>
+	<div class="ld-navbar" id="ld-navbar">
+
+		<a class="logo" href="/" aria-label="Til forsiden"></a>
+
+				<button class="open-search" aria-label="Åpne søk">
+			<i class="ss-icon ss-symbolicons-block" aria-hidden="true">&#x1F50D;</i>
+		</button>
+
+		<div class="middleContainer">
+			<a tabindex="0" role="button" aria-label="Åpne/lukk meny" class="menu_toggler" aria-expanded="false">
+				<span></span>
+			</a>
+
+			<form class="mainSearch" role="search" id="sok" action="/sok" METHOD="get">
+
+
+				<script>
+					document.addEventListener("DOMContentLoaded", function () {
+						const searchInput = document.getElementById("globSearch");
+						const form = document.querySelector("form");
+
+						form.addEventListener("submit", function () {
+							searchInput.classList.add("loading");
+						});
+
+						searchInput.addEventListener('keydown', event => { //Turn textarea into input.
+							if (event.code === 'Enter') {
+								event.preventDefault();
+								form.submit();
+								searchInput.classList.add("loading");
+							}
+						});
+					});
+
+					var searchInDocumentPlaceholder = '';
+					var searchInDocument = '';
+
+					// JavaScript function to monitor input and apply changes
+					document.addEventListener("DOMContentLoaded", function () {
+						const searchInput = document.getElementById("globSearch");
+						const form = document.getElementById("sok");
+						const wordCounter = document.getElementById("word-counter");
+						const freeSearchHelpText = document.getElementById("freesearch-help-text");
+						const bottomInfo = document.getElementById("search-bottom-info");
+
+						searchInput.placeholder = 'Søk med opp til fem søkeord eller skriv lengre for å gjøre et frisøk'
+
+						// Handle changes to the form class and action
+						searchInput.addEventListener("input", function () {
+							var startsWithQuote = (searchInput.value.startsWith("\"") || searchInput.value.startsWith("\'") || searchInput.value.startsWith("«"));
+							var blankSpaceCount = (searchInput.value.match(/ ./g) || []).length;
+							if (blankSpaceCount !== 0) {
+								blankSpaceCount += 1;
+							}
+
+							if (blankSpaceCount > 5 && !startsWithQuote) {
+								wordCounter.style.visibility = "visible"
+								searchInput.classList.add("expanded");
+
+								// Change the form action to "/frisok"
+								form.setAttribute("action", "/frisok");
+								form.setAttribute("method", "POST");
+								wordCounter.innerHTML = searchInput.value.length + "/500";
+								freeSearchHelpText.innerHTML = 'Nå gjør du et frisøk. Du kan stille et spørsmål, forklare en situasjon eller beskrive hva du leter etter.'
+								searchInput.classList.add("frisok-icon")
+							} else {
+								if (blankSpaceCount === 0) {
+									bottomInfo.style.display = "none"
+								} else {
+									bottomInfo.style.display = "flex"
+									wordCounter.innerHTML = blankSpaceCount + "/5";
+									freeSearchHelpText.innerHTML = 'Bruk mer enn fem søkeord for å gjøre et frisøk.'
+								}
+
+								searchInput.classList.remove("expanded");
+								searchInput.classList.remove("frisok-icon")
+
+								form.setAttribute("action", "/sok"); // Set the form action back to "/sok"
+								form.setAttribute("method", "GET");
+							}
+						});
+
+						const updateHeightOfSearchBox = () => {
+							var expandedSearchField = 0
+							searchInput.style.height = 'auto';
+							const newHeightOfInput = expandedSearchField + searchInput.scrollHeight;
+							searchInput.style.height = newHeightOfInput + 'px';
+						};
+						searchInput.addEventListener('input', updateHeightOfSearchBox);
+					});
+				</script>
+
+				<div class="search">
+					<label class="sr-only" for="globSearch">Søketekst</label>
+					<span class="search-box-container">
+						<div class="search-box-container-absolute">
+							<textarea class="search-input" type="text" id="globSearch" name="q"
+							
+							placeholder="Søk med opp til fem søkeord eller skriv lengre for å gjøre et frisøk"></textarea>
+							<div class="search-bottom-info" id="search-bottom-info">
+								<div class="freesearch-help-text" id="freesearch-help-text"></div>
+								<div class="word-counter" id="word-counter" title="Dersom du bruker mer enn fem søkeord vil du utføre et frisøk"></div>
+							</div>
+						</div>
+					</span>
+					<input type="submit" class="submit" value="Søk">
+					<div class="close-mobile-search">Avbryt</div>
+				</div>
+			</form>
+		</div>
+		<a class="pro-login" href="/pro&#x2f;LTI&#x2f;forskrift&#x2f;2023-11-24-1950" title="Logg inn"><span>Logg inn</span><i class="ss-icon ss-symbolicons-block">&#x1F512;</i></a>
+	</div>
+</header>
+	<nav aria-labelledby="menuHeader">
+		<h1 class="sr-only" id="menuHeader">Hovedmeny</h1>
+		<!-- Menu content -->
+		<div class="leftPanel">
+		<div class="left-menu" aria-hidden="true">
+			<div class="menu-item-container hidden">
+				<ul class="top-level-menu">
+					<li class="resIcon top-level">
+						<div class="gmi-container leftIcon">
+							<button class="gliding-menu-item menuTgl" aria-expanded="false">Rettskilder</button>
+						</div>
+						<ul class="second-level-menu hiddenSubMenu" aria-hidden="true">
+							<li class="lovIcon second-level-icon resources">
+								<div class="gmi-container leftIcon">
+									<a class="gliding-menu-item" href="/register/lover">Lover</a>
+								</div>
+							</li>
+							<li class="sntForIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/forskrifter">Sentrale forskrifter mv.</a></div>
+							</li>
+							<li class="lokForIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/lokaleForskrifter">Lokale forskrifter</a></div>
+							</li>
+							<li class="ltIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/lovtidend">Norsk Lovtidend</a></div>
+							</li>
+							<li class="storVedIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/stortingsvedtak">Stortingsvedtak</a></div>
+							</li>
+							<li class="eosIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/eosAvtalen">EØS-avtalen</a></div>
+							</li>
+							<li class="traIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/traktater">Norges traktater</a></div>
+							</li>
+							<li class="decIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/avgjørelser">Rettsavgjørelser</a></div>
+							</li>
+							<li class="trrIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/trygderetten">Trygderettssaker</a></div>
+							</li>
+							<li class="tarIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/tariffavtaler">Tariffavtaler</a></div>
+							</li>
+							<li class="forarbeidIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/husleietvistutvalget">Husleietvistutvalget</a></div>
+							</li>
+							<li class="forarbeidIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/personvernnemnda">Personvernnemnda</a></div>
+							</li>
+							<li class="sphIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/sph">Statens Personalhåndbok</a></div>
+							</li>
+							<li class="lovIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/loverEngelsk">Translated acts</a></div>
+							</li>
+							<li class="sntForIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/forskrifterEngelsk">Translated regulations</a></div>
+							</li>
+							<li class="decIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/avgjørelserEngelsk">Translated decisions</a></div>
+							</li>
+						</ul>
+					</li>
+					<li class="servIcon top-level">
+						<div class="gmi-container leftIcon">
+							<button class="gliding-menu-item menuTgl">Tjenester</button>
+						</div>
+						<ul class="second-level-menu hiddenSubMenu" aria-hidden="true">
+							<li class="proIcon second-level-icon">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="https://pro.lovdata.no">Lovdata Pro</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="https://www.europalov.no">Europalov.no</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/api">API</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/rss">RSS-feed</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/eli">ELI (beta)</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/publikasjoner">E-publikasjoner</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/tjenester/tidsskrift">Tidsskrifter</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="https://hjelp.lovdata.no/article/170-sokeoppdrag-og-utskrifter">Søkeoppdrag</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="http://hjelp.lovdata.no/article/97-kursinformasjon">Kurs</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/eksamen">Eksamen</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/landslov">Landsloven</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/22juli">22. juli-saken</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/advokater">Advokatoversikt</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/lenker">Lenker</a>
+								</div>
+							</li>
+						</ul>
+					</li>
+					<li class="infIcon top-level">
+						<div class="gmi-container leftIcon">
+							<button class="gliding-menu-item menuTgl">Om Lovdata</button>
+						</div>
+						<ul class="second-level-menu hiddenSubMenu" aria-hidden="true">
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/om_lovdata">Generell informasjon</a></div>
+							</li>
+							<li>
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/brukeravtale">Brukeravtale</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/redaktoransvar">Redaktøransvar</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/kontakt">Kontakt oss</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/milopolicy">Miljøpolicy</a></div>
+							</li>
+						</ul>
+					</li>
+				</ul>
+
+				<ul class="top-level-menu">
+					<li class="menuItm grlIcon top-level btmIcon">
+						<div class="gmi-container leftIcon"><a class="gliding-menu-item grl" href="https://grunnloven.lovdata.no">Grunnloven</a></div>
+					</li>
+					<li class="menuItm cookIcon top-level btmIcon">
+						<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/info/personvern">Personvern</a></div>
+					</li>
+					<li class="menuItm linkedinIcon top-level btmIcon">
+						<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="https://www.linkedin.com/company/lovdata/">Linkedin</a></div>
+					</li>
+				</ul>
+			</div>
+		</div>
+		</div>
+	</nav>
+
+<main id="main-content" class="docMain">
+
+
+	<script type="text/javascript">
+		var documentURL = "/dokument/LTI/forskrift/2023-11-24-1950";
+	</script>
+
+	<section aria-labelledby="toolHeader">
+		<h1 class="sr-only" id="toolHeader">Verktøylinje</h1>
+		<div class="fixed-header">
+			<div class="dropdown-wrap">
+				<div class="bgcDoc">
+					<p aria-hidden="true">Forskrift om endring i forskrift om vilkårsparkering for allmennheten og håndheving av private parkeringsreguleringer (parkeringsforskriften)</p>
+				</div>
+			</div>
+			<a class="open-meta-list open-meta-list-dropdown"><i class="ss-icon  ss-symbolicons-block">&#xEE00;</i></a>
+			<ul class="meta-list">
+				<li>
+					<a role="button" aria-label="Skriv ut" href="javascript:print()" class="tooltip-parent" data-toggle="tooltip" data-placement="bottom" title="Skriv ut"><i aria-hidden="true" class="ss-icon ss-symbolicons-block">&#x2399;</i></a>
+				</li>
+						<li>
+							<a role="button" tabindex="0" aria-label="Del dokument" class="tooltip-parent share-dokument" data-toggle="tooltip" data-placement="bottom" title="Del dokument" data-id="https://lovdata.no/LTI/forskrift/2023-11-24-1950"><i aria-hidden="true" class="ss-icon  ss-symbolicons-block">&#xF601;</i></a>
+						</li>
+			</ul>
+			<ul class="meta-list-dropdown">
+				<li class="mobile-only"><a><i class="ss-icon ss-symbolicons-block">&#x2399;</i>Skriv ut</a></li>
+						<li><a tabindex="0" role="button" class="share-dokument" data-id="https://lovdata.no/LTI/forskrift/2023-11-24-1950"><i aria-hidden="true" class="ss-icon  ss-symbolicons-block">&#xF601;</i>Del dokument</a></li>
+			</ul>
+		</div>
+
+	</section>
+
+
+	<div class="outer-main-content specialDoc gazetteBorder ">
+				<div class="docStatusBanner gazette"><p>Opprinnelig kunngjort versjon</p></div>
+				<div class="printDocStatusBanner gazette"><p>Opprinnelig kunngjort versjon</p></div>
+		<div class="lt-inner-main-content main-content" > 
+			<div class="header inner-max-width">
+				<p class="hjemmel small gray"></p>
+			</div>
+
+			<div id="map" class="map"></div>
+
+<div id="maincolOneColumn"><div id="lovdataDocument" class=" commentWidget desktop"><div class="lt-ajour-varsel"><a href="/static/lovtidend/ltavd1/2023/sf-20231124-1950.pdf" target="blank" role="button" class="btn btn-default docView"><img src="/resources/images/blue-document-pdf.png" alt="PDF-ikon" class="freeBtnIcon"/>PDF-versjon</a><a href="/static/lovtidend/ltavd1/2023/sf-20231124-1950.pdf.asc" target="blank" role="button" class="btn btn-default docView"><img src="/resources/images/lock.png" alt="Hengelås-ikon" class="freeBtnIcon"/>Signatur</a><a href="/xml/LTI/sf-20231124-1950.xml" target="blank" role="button" class="btn btn-default docView"><img src="/resources/images/blue-document-node.png" alt="Dokument-ikon" class="freeBtnIcon"/>XML-versjon</a></div><div class=" metaWrapper" id="documentMeta"><table style="width:100%" class="metaTitle"><tr><td class="metaTitleEmblem mediumIcons lightgray"><img width="40" style="background-size: 100%" src="/resources/images/document/lovtidend-skjold.png" alt="Norsk Lovtidend logo"/></td><td class="metaTitleText"><h1 aria-labelledby="docStatus">Forskrift om endring i forskrift om vilkårsparkering for allmennheten og håndheving av private parkeringsreguleringer (parkeringsforskriften)</h1></td></tr></table><table class=" meta" style="width:100%"><tbody><tr class="odd"><th class=" metafieldLabel">Dato</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_dato">FOR-2023-11-24-1950</td></tr><tr class="even"><th class=" metafieldLabel">Departement</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_departement">Samferdselsdepartementet</td></tr><tr class="odd"><th class=" metafieldLabel">Ikrafttredelse</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_ikraft">04.12.2023</td></tr><tr class="even"><th class=" metafieldLabel">Endrer</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_endrer"><a data-id="forskrift/2016-03-18-260" class=" reference" href="/forskrift/2016-03-18-260">FOR-2016-03-18-260</a></td></tr><tr class="odd"><th class=" metafieldLabel">Hjemmel</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_hjemmel"><a data-id="lov/1965-06-18-4/§5" class=" reference" href="/lov/1965-06-18-4/%C2%A75">LOV-1965-06-18-4-§5</a>, <a data-id="lov/1965-06-18-4/§8" class=" reference" href="/lov/1965-06-18-4/%C2%A78">LOV-1965-06-18-4-§8</a>, <a data-id="lov/1965-06-18-4/§37" class=" reference" href="/lov/1965-06-18-4/%C2%A737">LOV-1965-06-18-4-§37</a>, <a data-id="lov/1967-02-10/§28" class=" reference" href="/lov/1967-02-10/%C2%A728">LOV-1967-02-10-§28</a>, <a data-id="forskrift/2016-06-10-612" class=" reference" href="/forskrift/2016-06-10-612">FOR-2016-06-10-612</a>, <a data-id="forskrift/1986-03-21-747/§1" class=" reference" href="/forskrift/1986-03-21-747/%C2%A71">FOR-1986-03-21-747-§1</a></td></tr><tr class="even"><th class=" metafieldLabel">Kunngjort</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_kunngjort">05.12.2023   kl. 14.25</td></tr><tr class="odd"><th class=" metafieldLabel">Journalnr</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_journalfoert">2023-1289</td></tr><tr class="even"><th class=" metafieldLabel">Korttittel</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_korttittel">Endr. i parkeringsforskriften</td></tr></tbody></table></div><div class="metaBottom"></div><hr class="red"/><div id="documentBody"><p data-uid="0" class="morTag_mf small no-text-indent marg"><strong class=" ">Hjemmel:</strong> Fastsatt av Vegdirektoratet 24. november 2023 med hjemmel i <a data-id="lov/1965-06-18-4/§5" class=" reference" href="/lov/1965-06-18-4/%C2%A75">lov 18. juni 1965 nr. 4 om vegtrafikk (vegtrafikkloven) § 5</a>, <a data-id="lov/1965-06-18-4/§8" class=" reference" href="/lov/1965-06-18-4/%C2%A78">§ 8</a>, <a data-id="lov/1965-06-18-4/§37" class=" reference" href="/lov/1965-06-18-4/%C2%A737">§ 37</a>, <a data-id="lov/1967-02-10/§28" class=" reference" href="/lov/1967-02-10/%C2%A728">lov 10. februar 1967 om behandlingsmåten i forvaltningssaker (forvaltningsloven) § 28 tredje ledd</a>, <a data-id="forskrift/1986-03-21-747/§1" class=" reference" href="/forskrift/1986-03-21-747/%C2%A71">forskrift 21. mars 1986 nr. 747 om kjørende og gående trafikk (trafikkregler) § 1 første ledd bokstav k</a> og <a data-id="forskrift/2016-06-10-612" class=" reference" href="/forskrift/2016-06-10-612">delegeringsvedtak 10. juni 2016 nr. 612</a>.</p><a class="namedAnchor" name="kapI"></a><a class="namedAnchor" name="kapi"></a><div data-level="1" data-id="KAPITTEL_1" data-refID="kapI" class="morTag_bz center kapittel" id="KAPITTEL_1"><h2 class="  ">I</h2><p data-uid="0" class="morTag_am no-text-indent avsnitt">I <a data-id="forskrift/2016-03-18-260" class=" reference" href="/forskrift/2016-03-18-260">forskrift 18. mars 2016 nr. 260 om vilkårsparkering for allmennheten og håndheving av private parkeringsreguleringer (parkeringsforskriften)</a> gjøres følgende endringer:<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2016-03-18-260/§2" class=" reference" href="/forskrift/2016-03-18-260/%C2%A72">§ 2</a> Definisjoner skal lyde:</p><p data-uid="0" class="morTag_a avsnitt">I denne forskriften forstås med:</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">a.</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Vilkårsparkering:</em> parkering mot betaling, med tidsbegrensning med eller uten dokumentasjonsplikt, på oppstillingsvilkår, med krav om parkeringstillatelse for forflytningshemmede eller på andre vilkår.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">b.</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Parkering:</em> Enhver hensetting av kjøretøy, selv om føreren ikke forlater det. Unntatt er kortest mulig stans for av- eller påstigning eller av- eller pålessing, jf. <a data-id="forskrift/1986-03-21-747/§1" class=" reference" href="/forskrift/1986-03-21-747/%C2%A71">forskrift om kjørende og gående trafikk § 1 bokstav k</a>.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">c.</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Avgiftsbelagt kommunal parkeringsplass:</em> parkeringsplass som driftes og håndheves av en kommune eller heleide kommunale selskaper, hvor det tilbys vilkårsparkering mot betaling. Unntatt er tilfeller der kommunen eller heleid kommunalt selskap har inngått skriftlig avtale om å håndheve for private på et område utenfor den offentlige ferdselsåren hvor det er åpenbart at plassen likevel driftes av private. Statens vegvesen avgjør i tvilstilfelle om en avgiftsbelagt parkeringsplass er kommunal.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">d.</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Håndheving:</em> både ileggelse av kontrollsanksjoner og beslutning om fjerning av kjøretøy jf. <a data-id="forskrift/2016-03-18-260/§38" class=" reference" href="/forskrift/2016-03-18-260/%C2%A738">§ 38</a> og <a data-id="forskrift/2016-03-18-260/§42" class=" reference" href="/forskrift/2016-03-18-260/%C2%A742">§ 42</a>.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">e.</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Ladbar motorvogn:</em> motorvogn som helt eller delvis drives frem av elektrisk motor og som har batterier som kan lades direkte fra strømnettet.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">f.</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Private skilt:</em> skilt som ikke er regulert i <a data-id="forskrift/2005-10-07-1219" class=" reference" href="/forskrift/2005-10-07-1219">skiltforskriften</a> eller denne forskriften med vedlegg.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">g.</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Offentlig ferdselsåre:</em> Ferdselsdelen av offentlig veg, beregnet på trafikk med motorvogn, med integrerte arealer som kantsteinsparkering og lignende.<span class="break">&nbsp;</span></td></tr></table><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2016-03-18-260/§3" class=" reference" href="/forskrift/2016-03-18-260/%C2%A73">§ 3</a> Virkeområde skal lyde:</p><p data-uid="0" class="morTag_a avsnitt">Denne forskriften gjelder for vilkårsparkering av motorvogn eller tilhenger til motorvogn (heretter kun omtalt som «motorvogn») på veg åpen for alminnelig ferdsel. Forskriften gjelder likevel ikke for liten elektrisk motorvogn.</p><p data-uid="0" class="morTag_a avsnitt">Forskriften gjelder ikke for parkering reservert for særskilte grupper på områder som er fysisk avgrenset ved bom, kjetting eller annen måte. Forskriften gjelder heller ikke parkering reservert for særskilte grupper på områder som ikke er fysisk avstengt og det ved privat skilting i samsvar med § 26 fremgår at parkering ikke tilbys allmenheten. Dersom det ilegges kontrollsanksjoner på slike steder gjelder likevel kravene i kapittel 3 (personell), kapittel 8 (sanksjon) og kapittel 9 (klage). Dersom det kun forestås fjerning jf. § 38 eller § 42 gjelder bare kravene i kapittel 8 og 9.</p><p data-uid="0" class="morTag_a avsnitt">Denne forskrift kapittel 3, 8 og 9 gjelder også for håndheving av parkeringsrestriksjoner på og langs privat veg og utenfor veg. Dersom det på stedet kun forestås fjerning gjelder bare kravene i kapittel 8 og 9.</p><p data-uid="0" class="morTag_a avsnitt">Forskriften gjelder ikke midlertidig tilbud om parkering mot betaling der betalingen skjer til en fysisk person og det ikke ilegges sanksjoner. Forskriften gjelder heller ikke for områder med veiledende skilt og oppmerking som ikke håndheves. Statens vegvesen avgjør i tvilstilfelle om vilkårene er oppfylt.</p><p data-uid="0" class="morTag_a avsnitt">Forskriften gjelder både virksomhet som tilbys av private og av forvaltningsorgan, jf. <a data-id="lov/1967-02-10/§1" class=" reference" href="/lov/1967-02-10/%C2%A71">forvaltningsloven § 1</a>.</p><p data-uid="0" class="morTag_a avsnitt">Forskriften gjelder også for politiets håndheving av vilkårsparkering, som ikke er avgiftsparkering, med unntak av kapittel 2 og kapittel 3.</p><p data-uid="0" class="morTag_a avsnitt">Forskriften gjelder ikke i kommuner eller på områder der eneste tilbud om vilkårsparkering er reserverte plasser for forflytningshemmede og hvor kommunen ikke har fått delegert håndhevingsmyndighet. Dersom private håndhever på slike steder gjelder likevel kravene i kapittel 3 (personell), kapittel 8 (sanksjon) og kapittel 9 (klage). Dersom det er politiet som håndhever, gjelder kun kapittel 8 og 9.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2016-03-18-260/§7" class=" reference" href="/forskrift/2016-03-18-260/%C2%A77">§ 7</a> Særskilt om vilkårsparkering på offentlig ferdselsåre tredje ledd skal lyde:</p><p data-uid="0" class="morTag_a avsnitt">Dersom kommunen overlater håndheving av vilkårsparkering på offentlig ferdselsåre til andre kommuner eller heleide kommunale selskaper, skal kommunen sikre at behovet for trafikkstyring ivaretas. Dette innebærer blant annet at kommunen, skilt- og vegmyndigheten skal ha tilstrekkelig rett og plikt til trafikkstyring.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2016-03-18-260/§9" class=" reference" href="/forskrift/2016-03-18-260/%C2%A79">§ 9</a> Krav til opplæring skal lyde:</p><p data-uid="0" class="morTag_a avsnitt">Den som skal utføre kontrolltjeneste med vilkårsparkering må ha gjennomført og bestått godkjent opplæring. Opplæringen skal til sammen ha en varighet på minst 70 skoletimer og bestå av:</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">a.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">en innledende teoretisk del og praksisopplæring i kontrolltjeneste på til sammen minst 30 skoletimer og med avsluttende prøve,</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">b.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">praksisopplæring og oppsummerende teorikurs på minst 30 skoletimer og med avsluttende prøve og</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">c.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">bestått regodkjenningsprøve hvert femte år.</td></tr></table><p data-uid="0" class="morTag_a avsnitt">Opplæringen i første ledd bokstav a) skal inneholde generell teoretisk opplæring i vilkårsparkeringsregler, virksomhetens rutiner, innføring i uniformbruk og opptreden i tjeneste.</p><p data-uid="0" class="morTag_a avsnitt">Opplæringen i første ledd bokstav b) skal inneholde teoretisk opplæring i formålet med parkeringsvirksomheten, forholdet til vaktvirksomhet, helse-, miljø- og sikkerhetsarbeid, uniformbruk, rettslige rammer for regulering av vilkårsparkering og fjerning av motorvogn, bevis, sanksjonering, etikk, kommunikasjon og kundebehandling.</p><p data-uid="0" class="morTag_a avsnitt">Praksisopplæringen i første ledd a) og b) skal skje gjennom praktisk arbeidsutførelse med veileder med tilstrekkelig kompetanse.</p><p data-uid="0" class="morTag_a avsnitt">Etter endt opplæring skal den som skal utføre kontrolltjeneste vise evne til å arbeide i samsvar med lover, forskrifter og avtaler og til å ta gode etiske og skjønnsmessige avgjørelser.</p><p data-uid="0" class="morTag_a avsnitt">Kontrolltjeneste kan utføres uten å ha gjennomført opplæring i første ledd bokstav b), dersom prøve etter første ledd bokstav a) er bestått og virksomheten på annen måte sikrer at utførelsen skjer i samsvar med reglene. Opplæringen må i alle tilfeller være gjennomført og bestått innen ett år etter ansettelse. Statens vegvesen kan i særlige tilfeller forlenge denne perioden med inntil 6 måneder. Kravene gjelder også for vikarer og midlertidig ansatte.</p><p data-uid="0" class="morTag_a avsnitt">Regodkjenningsprøve kan kun avlegges hos virksomhet som ikke har begrensninger i sin godkjenning slik at opplæring kan tilbys alle, ikke bare egne ansatte. Regodkjenningsprøven kan ikke avlegges hos den virksomhet man er ansatt i.</p><p data-uid="0" class="morTag_a avsnitt">Opplæring skal baseres på undervisningsplan og prøveordning, herunder avsluttende prøve og regodkjenningsprøve, godkjent av Statens vegvesen, som også kan fastsette gebyr for slike godkjenninger. Tilrettelagt skriftlig eller muntlig prøve kan tillates der kandidaten har lese- og skrivevansker. Statens vegvesen kan stille nærmere krav til undervisningsplan og gjennomføring av prøve.</p><p data-uid="0" class="morTag_a avsnitt">Opplæringspersonell skal ha tilstrekkelig faglig opplæringskompetanse for å sikre tilfredsstillende kvalitet i opplæringen. Vegdirektoratet kan stille krav til faglig opplæringskompetanse.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2016-03-18-260/§11" class=" reference" href="/forskrift/2016-03-18-260/%C2%A711">§ 11</a> Uniformering skal lyde:</p><p data-uid="0" class="morTag_a avsnitt">Den som utfører kontrolltjeneste med vilkårsparkering, skal bære uniform. Uniformen må ikke kunne forveksles med politiets, forsvarets, tollvesenets eller Statens vegvesens uniformer. Det skal fremgå av uniformen om personen er godkjent kontrollør med vilkårsparkering eller er under opplæring. Uniformen skal være tydelig merket med virksomhetsnavn og ordet «parkeringsvakt», «parkeringsbetjent», «trafikkbetjent», «bybetjent» eller «parkeringskontrollør» på brystet.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2016-03-18-260/§12" class=" reference" href="/forskrift/2016-03-18-260/%C2%A712">§ 12</a> Legitimasjonskort annet ledd, bokstav e) skal lyde:</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">e.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">utløpsdato<span class="break">&nbsp;</span></td></tr></table><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2016-03-18-260/§12" class=" reference" href="/forskrift/2016-03-18-260/%C2%A712">§ 12</a> Legitimasjonskort fjerde ledd skal lyde:</p><p data-uid="0" class="morTag_a avsnitt">Kortet skal ha gyldighet på inntil fem år fra fullført og bestått opplæring eller siste regodkjenning. Ved endringer i opplysningene på kortet skal det utstedes nytt kort.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2016-03-18-260/§14" class=" reference" href="/forskrift/2016-03-18-260/%C2%A714">§ 14</a> Melding – bestemmelsen oppheves.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2016-03-18-260/§16" class=" reference" href="/forskrift/2016-03-18-260/%C2%A716">§ 16</a> Krav til det enkelte parkeringsområde skal lyde:</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">a.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Før virksomheten kan tilby vilkårsparkering regulert med skilt som vist i denne forskrift, skal skiltplan og tilleggsinformasjon for det enkelte parkeringsområde være registrert i sentralt elektronisk register. Dersom dette ikke er gjort, kan det ikke håndheves.</td></tr></table><p data-level="1" data-uid="0" class="morTag_na leftMargin_1 avsnitt">Området skal være skiltet i tråd med skiltplanen. Virksomheten har ansvaret for å utarbeide og registrere slik skiltplan. Skiltplanen skal inneholde kart over parkeringsområdets utforming, vise totalt antall plasser og plassering av skilt og betalingsautomater. Tilleggsinformasjonen skal oppsummere tallmaterialet fra skiltplanen og inneholde en vurdering fra virksomheten i henhold til <a data-id="forskrift/2016-03-18-260/§62" class=" reference" href="/forskrift/2016-03-18-260/%C2%A762">§ 62</a>. Opplysningene skal gis ved utfylling av skjema for tilleggsinformasjon. Vegdirektoratet kan stille nærmere krav til skiltplan.</p><p data-level="1" data-uid="0" class="morTag_na leftMargin_1 avsnitt">Alle endringer i skiltplanen med tilleggsinformasjon skal registreres i sentralt elektronisk register med angivelse av når endringen trer i kraft. Før endringer i skiltplanen er meldt inn i registeret, kan endringene ikke håndheves. Innmeldingskravet gjelder likevel ikke for nødvendige reguleringsendringer på inntil 48 timer og heller ikke for midlertidige endringer som følge av akutte hendelser.</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">b.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Vilkårsparkering vist med skiltforskriftskilt skal følge reglene om skiltvedtak, jf. <a data-id="forskrift/2005-10-07-1219/§28" class=" reference" href="/forskrift/2005-10-07-1219/%C2%A728">skiltforskriften § 28</a>, jf. <a data-id="forskrift/2005-10-07-1219/§36" class=" reference" href="/forskrift/2005-10-07-1219/%C2%A736">§ 36</a>. Vilkårsparkering vist med skiltforskriftskilt kan håndheves når vedtak er fattet og skilt er satt opp og avdekket jf. <a data-id="forskrift/2005-10-07-1219/§2" class=" reference" href="/forskrift/2005-10-07-1219/%C2%A72">skiltforskriften § 2 nr. 1</a>. Virksomhetene skal likevel registrere skiltplan i sentralt elektronisk register slik som omtalt i denne bestemmelsens andre ledd. Kravet om innmelding av skiltplan gjelder også for arbeid på offentlig veg som følger reglene i <a data-id="forskrift/2005-10-07-1219/kap14" class=" reference" href="/forskrift/2005-10-07-1219/kap14">skiltforskriften kap. 14</a>, så lenge arbeidet ikke faller inn under denne bestemmelsens tredje ledd, siste punktum (midlertidige endringer mv). Virksomhetene er ved slik arbeid likevel fritatt fra plikten til fortløpende oppdatering av endringer i skiltplan med tilleggsinformasjon.</td></tr></table><p data-uid="0" class="morTag_a avsnitt">Virksomhetene bærer selv kostnader ved utforming av skiltplan, produksjon og oppsetting av skilt.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2016-03-18-260/§22" class=" reference" href="/forskrift/2016-03-18-260/%C2%A722">§ 22</a> Skilting første ledd skal lyde:</p><p data-uid="0" class="morTag_a avsnitt">Regulering av vilkårsparkering skal gjøres ved bruk av skilt som angitt i <a data-id="forskrift/2016-03-18-260/vedlegg1" class=" reference" href="/forskrift/2016-03-18-260/vedlegg1">vedlegg 1</a>. Skilt som er vist i <a data-id="forskrift/2016-03-18-260/vedlegg1" class=" reference" href="/forskrift/2016-03-18-260/vedlegg1">vedlegg 1</a> er å anse som offentlige skilt.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2016-03-18-260/§24" class=" reference" href="/forskrift/2016-03-18-260/%C2%A724">§ 24</a> Plassering av motorvogn og dokumentasjon på tidsbegrenset parkering første ledd skal lyde:</p><p data-uid="0" class="morTag_a avsnitt">Motorvognen skal plasseres som anvist ved skilt eller oppmerking, og innenfor oppmerket felt der dette finnes. Motorvognen skal parkeres i feltets lengderetning. Elektriske og hydrogendrevne motorvogner kan likevel på offentlig ferdselsåre parkere på tvers av oppmerket felt, dersom alle hjulene er innenfor feltet og overhenget ut fra feltet ikke overstiger 40 cm. På disse vilkår kan flere slike motorvogner parkere i samme felt. Også flere motorsykler eller mopeder kan parkeres i samme felt. Oppmerking har ikke selvstendig parkeringsregulerende betydning og kan kun håndheves i tilknytning til regulering angitt ved skilt.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2016-03-18-260/§24" class=" reference" href="/forskrift/2016-03-18-260/%C2%A724">§ 24</a> Plassering av motorvogn og dokumentasjon på tidsbegrenset parkering tredje ledd skal lyde:</p><p data-uid="0" class="morTag_a avsnitt">Registrering eller trekk av billett for å dokumentere tidsbegrenset parkering skal skje umiddelbart etter parkering. Dersom det er stilt krav om billett fra parkeringsautomat som angir tidspunkt for når gratisparkeringen utløper, skal billetten plasseres godt synlig bak frontruten. Har motorvognen ikke frontrute plasseres kvitteringen på et annet godt synlig sted.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2016-03-18-260/§27" class=" reference" href="/forskrift/2016-03-18-260/%C2%A727">§ 27</a> Parkeringstillatelse skal lyde:</p><p data-uid="0" class="morTag_a avsnitt">Parkering på eller langs offentlig veg skal som utgangspunkt være tilgjengelig for allmennheten. Kommunen kan likevel utstede tillatelse til parkering for bestemte motorvogner og grupper eller for personer med behov for særskilt parkeringsadgang på kommunale vilkårsparkeringsplasser. Skiltmyndigheten avgjør om, og i hvilket omfang, slike parkeringsplasser skal opprettes. Kommunen må ovenfor skiltmyndigheten begrunne det særskilte behovet for slik parkeringsadgang.</p><p data-uid="0" class="morTag_a avsnitt">Det må fremgå av skilt på stedet hvem reservasjonen gjelder for. Dersom det ikke kan framgå konkret av skiltet hvem reservasjonen gjelder, skal underskilt «Med særskilt tillatelse» benyttes. Da må kommunen utstede særskilt tillatelse, jf. <a data-id="forskrift/2016-03-18-260/§30" class=" reference" href="/forskrift/2016-03-18-260/%C2%A730">§ 30</a>. Det er kun en bestemt kommunal instans som kan utstede slike tillatelser.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2016-03-18-260/§29" class=" reference" href="/forskrift/2016-03-18-260/%C2%A729">§ 29</a> Boligsoneparkering skal lyde:</p><p data-uid="0" class="morTag_a avsnitt">Kommunen kan i nærmere avgrensede områder på kommunale vilkårsparkeringsplasser, etter behovsprøving, reservere parkering for parkerende bosatt i området eller for andre med særlig behov for slik parkering.</p><p data-uid="0" class="morTag_a avsnitt">Innføring av boligsoneparkering skjer ved særskilt lokal forskrift. Forskriften skal fastsette på hvilke vilkår man får tildelt boligsoneparkering. Den lokale forskriften skal kunngjøres i Norsk Lovtidend avdeling II.</p><p data-uid="0" class="morTag_a avsnitt">Slik forskrift kan ikke innsnevre beboernes adgang til å kunne parkere i det området de bor, ved at kommunen begrenser adgangen til kun å gjelde bestemt(e) kjøretøygruppe(r). Slike begrensninger kan kun skje ved hjelp av offentlige skilt fastsatt av skiltmyndigheten. Forskriften kan heller ikke begrense adgangen til boligsoneparkering til å kun gjelde registrert eier av kjøretøy. Det er tilstrekkelig at det forefinnes nødvendig dokumentasjon på at søker disponerer kjøretøy og at vedkommende bor eller har tilhold i sonen.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2016-03-18-260/§31" class=" reference" href="/forskrift/2016-03-18-260/%C2%A731">§ 31</a> Generelt om betaling skal lyde:</p><p data-uid="0" class="morTag_a avsnitt">Der det tilbys vilkårsparkering for allmennheten mot betaling skal det være mulig å betale på forskudd og på etterskudd. I tilfeller hvor det foreligger særlig tungtveiende grunner kan Statens vegvesen gjøre unntak fra dette kravet.</p><p data-uid="0" class="morTag_a avsnitt">Betaling og/eller registrering skal skje umiddelbart etter parkering. Eventuell kvittering for betalt parkering skal, om ikke annet fremgår av kvitteringen, plasseres godt synlig bak frontruten. Har motorvognen ikke frontrute plasseres kvitteringen på et annet godt synlig sted.</p><p data-uid="0" class="morTag_a avsnitt">Det er brukerens ansvar å påse at man betaler for riktig kjøretøy, herunder at man taster rett kjennemerke ved betalingen. Ved elektronisk betaling/registrering må brukeren gis mulighet til å kontrollere at vedkommende har tastet korrekt kjennemerke før betaling/registrering bekreftes.</p><p data-uid="0" class="morTag_a avsnitt">Der det tilbys vilkårsparkering mot betaling skal betalingssystemet utformes mest mulig brukervennlig. Betalingsløsningen skal være universelt utformet i samsvar med <a data-id="forskrift/2016-03-18-260/§32" class=" reference" href="/forskrift/2016-03-18-260/%C2%A732">§ 32</a>.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2016-03-18-260/§32" class=" reference" href="/forskrift/2016-03-18-260/%C2%A732">§ 32</a> Universelt utformet betalingsløsning skal lyde:</p><p data-uid="0" class="morTag_a avsnitt">Der det tilbys vilkårsparkering til allmennheten mot betaling skal det tilbys en universelt utformet betalingsautomat og en betalingsløsning som ikke forutsetter bruk av automat eller annen fysisk innretning på parkeringsstedet, men som den parkerende ved hjelp av mobiltelefon eller annen teknologi kan betjene fra motorvognen.</p><p data-uid="0" class="morTag_a avsnitt">Med universelt utformet betalingsautomat menes en automat som har hinderfri og tilstrekkelig adkomstareal, god generell brukbarhet på betjenings- og lesepanel, samt hensiktsmessig betjeningshøyde. Automat som oppfyller kravene i Statens vegvesens håndbok V 129 punkt 11.2 og 11.3 skal anses som en slik universelt utformet betalingsautomat.</p><p data-uid="0" class="morTag_a avsnitt">Kravet til universelt utformet betalingsautomat gjelder likevel ikke der det ellers er automat som sikrer likeverdig tilgjengelighet til parkeringstilbudet.</p><p data-uid="0" class="morTag_a avsnitt">Vegdirektoratet kan fastsette nærmere bestemmelser om hva som anses som en universelt utformet betalingsløsning.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2016-03-18-260/§36" class=" reference" href="/forskrift/2016-03-18-260/%C2%A736">§ 36 andre ledd</a> skal lyde:</p><p data-uid="0" class="morTag_a avsnitt">For brudd på dokumentasjonsplikt ved tidsbegrenset gratisparkering er satsen kr 330.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2016-03-18-260/§37" class=" reference" href="/forskrift/2016-03-18-260/%C2%A737">§ 37</a> skal lyde:</p><a class="documentPart_scrollMargin" name="§37"></a><a name="PARAGRAF_37"></a><div data-id="PARAGRAF_37" class="morTag_xp display-only paragraf" id="PARAGRAF_37"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 37.</span><span class=" paragrafTittel "><em class=" ">Betalingsansvar og kontrollsanksjonens lovlighet</em></span></span></h3><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">a.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Kontrollsanksjon skal ilegges fører av motorvognen på stedet. Dersom føreren er en annen enn den som var registrert som eier ved tidspunktet for overtredelsen, er de solidarisk ansvarlig for betalingen, med mindre motorvognen var fratatt eieren ved et lovbrudd med en strafferamme på mer enn ett år. Der føreren er kjent, må føreren først kreves for beløpet. Dersom kontrollsanksjon ikke er betalt 30 dager etter at betalingsoppfordring er sendt fører, kan beløpet kreves inn fra registrert eier av motorvognen.</td></tr></table><p data-level="1" data-uid="0" class="morTag_na leftMargin_1 avsnitt">Solidaransvaret etter første ledd omfatter også kostnader ved fjerning og oppbevaring av motorvogn.</p><p data-level="1" data-uid="0" class="morTag_na leftMargin_1 avsnitt">Blanketten for sanksjonen skal normalt festes på motorvognen sammen med nødvendig informasjon om innbetaling eller leveres føreren. I særlige tilfeller kan den likevel sendes fører eller eier i posten.</p><p data-level="1" data-uid="0" class="morTag_na leftMargin_1 avsnitt">Betalingsfrist for ilagt kontrollsanksjon skal være minst tre uker etter ileggelse av denne. For fristberegningen gjelder <a data-id="lov/1967-02-10/§30" class=" reference" href="/lov/1967-02-10/%C2%A730">forvaltningsloven § 30 annet ledd</a> tilsvarende. Dersom kontrollsanksjonen ikke betales innen fristen, kan den inndrives som et alminnelig pengekrav. Det kan ikke tas særskilte gebyr for inndriving av kontrollsanksjon, utover det som eventuelt måtte følge av annen lovgivning.</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">b.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Blanketten skal, for at sanksjonen skal anses lovlig ilagt, inneholde informasjon om:</td></tr></table><table data-level="2" class="morTag_nn leftMargin_2 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="2" class="morTag_nn leftMargin_2 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent10">1.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">hvordan man kan kontakte virksomheten som har ilagt kontrollsanksjonen</td></tr></table><table data-level="2" class="morTag_nn leftMargin_2 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="2" class="morTag_nn leftMargin_2 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent10">2.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">det faktiske og rettslige grunnlaget for sanksjonen, herunder blant annet hvilken bestemmelse som er overtrådt, sted og tidspunkt for overtredelsen og korrekt kjennemerke for det ilagte kjøretøyet</td></tr></table><table data-level="2" class="morTag_nn leftMargin_2 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="2" class="morTag_nn leftMargin_2 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent10">3.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">klagerett og klagefrist og at bestridte krav, forutsatt at fristene for klage i <a data-id="forskrift/2016-03-18-260/kap9" class=" reference" href="/forskrift/2016-03-18-260/kap9">kapittel 9</a> er overholdt, ikke kan sendes til inkasso før kravets rettmessighet er endelig avgjort.</td></tr></table><table data-level="2" class="morTag_nn leftMargin_2 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="2" class="morTag_nn leftMargin_2 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent10">4.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">at klageretten gjelder uavhengig av om klager har bistand fra advokat eller lignende.</td></tr></table><p data-level="1" data-uid="0" class="morTag_na leftMargin_1 avsnitt">Dersom nr. 1–4 i denne bestemmelsen ikke er ivaretatt, skal sanksjonen oppheves.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2016-03-18-260/§45" class=" reference" href="/forskrift/2016-03-18-260/%C2%A745">§ 45</a> Klagerett til parkeringsklagenemnda, nemndas kompetanse og litispendensvirkninger skal lyde:</p><p data-uid="0" class="morTag_a avsnitt">Eier og fører av motorvogn som ikke har fått fullt medhold i sin klage etter <a data-id="forskrift/2016-03-18-260/§44" class=" reference" href="/forskrift/2016-03-18-260/%C2%A744">§ 44</a> innen åtte uker etter at klagen er mottatt av virksomheten, har rett til å klage saken inn for parkeringsklagenemnda. Dersom klager ikke har mottatt foreløpig svar innen tre uker, gjelder klageretten fra dette tidspunkt.</p><p data-uid="0" class="morTag_a avsnitt">Klagen må fremsettes skriftlig for parkeringsklagenemndas sekretariat. Klagen må fremsettes innen ett år etter den dato det er klaget til virksomheten. Den ilagte sanksjonen må likevel betales dersom det ikke klages til parkeringsklagenemnda innen tre uker etter at vedkommende har klagemulighet etter førsteledd.</p><p data-uid="0" class="morTag_a avsnitt">Tas klagen under behandling, kan klageinstansen prøve alle sider av saken og herunder ta hensyn til nye omstendigheter. Den skal vurdere de synspunkter som klageren kommer med, og kan også ta opp forhold som ikke er berørt av klager.</p><p data-uid="0" class="morTag_a avsnitt">Enhver virksomhet som ilegger kontrollsanksjon etter <a data-id="forskrift/2016-03-18-260/§36" class=" reference" href="/forskrift/2016-03-18-260/%C2%A736">§ 36</a>, eller som fjerner eller får fjernet motorvogn etter <a data-id="forskrift/2016-03-18-260/§38" class=" reference" href="/forskrift/2016-03-18-260/%C2%A738">§ 38</a>, er underlagt parkeringsklagenemndas kompetanse. Dette gjelder også der virksomheter eller personer ilegger sanksjoner etter <a data-id="forskrift/2016-03-18-260/§3" class=" reference" href="/forskrift/2016-03-18-260/%C2%A73">§ 3 annet ledd</a> eller håndhever parkeringsrestriksjoner etter <a data-id="forskrift/2016-03-18-260/§3" class=" reference" href="/forskrift/2016-03-18-260/%C2%A73">§ 3 tredje ledd</a>. Med håndheving av parkeringsrestriksjoner menes her også fjerning med hjemmel i <a data-id="forskrift/2016-03-18-260/§42" class=" reference" href="/forskrift/2016-03-18-260/%C2%A742">§ 42</a>.</p><p data-uid="0" class="morTag_a avsnitt">Så lenge en tvist er til behandling i nemnda, kan ikke en part bringe den inn til behandling for de alminnelige domstolene. Er søksmål reist ved de alminnelige domstoler og en part ønsker tvisten avgjort av parkeringsklagenemnda, kan vedkommende domstol stanse den videre behandling inntil parkeringsklagenemndas vedtak foreligger.</p><p data-uid="0" class="morTag_a avsnitt">Fristene i denne paragraf beregnes i samsvar med <a data-id="lov/1967-02-10/§29" class=" reference" href="/lov/1967-02-10/%C2%A729">forvaltningsloven § 29</a> og <a data-id="lov/1967-02-10/§30" class=" reference" href="/lov/1967-02-10/%C2%A730">§ 30</a>.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2016-03-18-260/§52" class=" reference" href="/forskrift/2016-03-18-260/%C2%A752">§ 52</a> Nemndas avgjørelse skal lyde:</p><p data-uid="0" class="morTag_a avsnitt">Nemnda skal avgjøre klagen på grunnlag av de til enhver tid gjeldende lover, forskrifter og vilkår på det enkelte parkeringsområde. Nemnda kan helt eller delvis sette til side kontrollsanksjon dersom det vil virke urimelig eller være i strid med god forretningsskikk å opprettholde den. Dersom ilagt kontrollsanksjon er betalt, jf. forskriften <a data-id="forskrift/2016-03-18-260/§45" class=" reference" href="/forskrift/2016-03-18-260/%C2%A745">§ 45 annet ledd annet punktum</a>, og klager gis helt eller delvis medhold, skal nemnda også kreve at sanksjonen helt eller delvis betales tilbake.</p><p data-uid="0" class="morTag_a avsnitt">Nemndas avgjørelse skal være skriftlig og begrunnet. Det skal opplyses om avgjørelsen er enstemmig, og hvilke medlemmer som eventuelt er uenige. Mindretallets standpunkt skal også begrunnes.</p><p data-uid="0" class="morTag_a avsnitt">Nemnda kan avgi generelle uttalelser som er foranlediget av tilbakevendende problemstillinger i konkrete saker.</p><p data-uid="0" class="morTag_a avsnitt">Nemnda kan omgjøre sin egen avgjørelse uten at det er påklaget dersom:</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">a.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">endringen ikke er til skade for noen som avgjørelsen retter seg mot eller direkte tilgodeser eller</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">b.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">underretning om avgjørelsen ikke er kommet fram til vedkommende og avgjørelsen heller ikke er offentlig kunngjort, eller</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">c.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">avgjørelsen er fattet med grunnlag i åpenbare feil som har hatt avgjørende betydning for sakens utfall.</td></tr></table><p data-uid="0" class="morTag_a avsnitt">Dersom avgjørelsen blir omgjort til gunst for virksomheten, faller kravet om å betale sats for tapt eller trukket sak som omtalt i denne forskrifts <a data-id="forskrift/2016-03-18-260/§58" class=" reference" href="/forskrift/2016-03-18-260/%C2%A758">§ 58 andre ledd</a> bort.</p><p data-uid="0" class="morTag_a avsnitt">Nemnda kan i spesielle tilfeller der klager skriftlig har krevet dekning av nødvendige saksomkostninger, pålegge den innklagede virksomheten å dekke dette. Helt unntaksvis kan klageren pålegges å dekke nødvendige sakskostnader for virksomheten.</p><p data-uid="0" class="morTag_a avsnitt">Nemndas avgjørelser skal forkynnes for partene innen to uker etter at saken er endelig behandlet og avgjort.</p><p data-uid="0" class="morTag_a avsnitt">Nemndas avgjørelser kan ikke påklages. Sak som nemnda har realitetsbehandlet kan innen fire uker etter at avgjørelsen er forkynt bringes inn for tingretten ved stevning. Dersom sak ikke er reist, har nemndas vedtak samme virkning som rettskraftig dom. Ved oversittelse av fristen kan nemnda etter reglene i <a data-id="lov/1967-02-10/§31" class=" reference" href="/lov/1967-02-10/%C2%A731">forvaltningsloven § 31</a> vedta at saken tas til behandling i tingretten. Vedtaket om fristoversittelsen kan ankes til tingretten.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2016-03-18-260/§56" class=" reference" href="/forskrift/2016-03-18-260/%C2%A756">§ 56</a> Gjenopptakelse nytt annet ledd skal lyde:</p><p data-uid="0" class="morTag_a avsnitt">En avsluttet sak kan gjenopptas dersom en av partene fremlegger nye opplysninger som nemnda antar ville hatt betydning for utfallet av den tidligere behandlingen dersom de hadde vært kjent. Dette gjelder ikke dersom den part som krever gjenopptagelse kan bebreides for ikke å ha lagt frem opplysningene ved den opprinnelige behandlingen.</p><p data-uid="0" class="morTag_a avsnitt">Parkeringsklagenemnda kan avvise begjæringen om gjenopptakelse uten videre behandling dersom det er åpenbart at denne ikke vil føre frem.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2016-03-18-260/vedlegg1" class=" reference" href="/forskrift/2016-03-18-260/vedlegg1">Vedlegg 1</a>, punkt 2.2 nytt siste ledd skal lyde:</p><p data-uid="0" class="morTag_a avsnitt">Rene parkerings- eller stanseforbud anses ikke som vilkårsparkering, jf. <a data-id="forskrift/2016-03-18-260/§2" class=" reference" href="/forskrift/2016-03-18-260/%C2%A72">§ 2</a> a. For vilkårsparkering gitt med skilt som vist i denne forskrift (<a data-id="forskrift/2016-03-18-260/vedlegg1" class=" reference" href="/forskrift/2016-03-18-260/vedlegg1">vedlegg 1</a>-skilt) kan virksomheten likevel benytte skilt med parkerings- eller stanseforbud i sammenheng med at det tilbys vilkårsparkering. Dersom private virksomheter eller grunneiere ønsker å skilte med rene stanse- og parkeringsforbud, uten å samtidig tilby vilkårsparkering, må dette reguleres med private skilt. Eventuell håndheving av slike private skilt med stanse- eller parkeringsforbud omfattes av <a data-id="forskrift/2016-03-18-260/§3" class=" reference" href="/forskrift/2016-03-18-260/%C2%A73">parkeringsforskriften § 3 tredje ledd</a>, slik at forskriftens <a data-id="forskrift/2016-03-18-260/kap3" class=" reference" href="/forskrift/2016-03-18-260/kap3">kapittel 3</a>, <a data-id="forskrift/2016-03-18-260/kap8" class=" reference" href="/forskrift/2016-03-18-260/kap8">8</a> og <a data-id="forskrift/2016-03-18-260/kap9" class=" reference" href="/forskrift/2016-03-18-260/kap9">9</a> kommer til anvendelse ved håndheving.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2016-03-18-260/vedlegg1" class=" reference" href="/forskrift/2016-03-18-260/vedlegg1">Vedlegg 1</a>, punkt 5 skal lyde:</p><a class="namedAnchor" name="a5"></a><a class="namedAnchor" name="AVSNITT_5"></a><table data-level="1" data-id="AVSNITT_5" class="leftAdjustedNumeral numeral morTag_v1 leftMargin_1 avsnitt" style="width:100%"><tr><td class="avsnittNummer leftMargin_1 leftAdjustedNumeral numeral morTag_v1  morTableVerticalAlignTop morTableAlignLeft morTableWidthPercent5">5.</td><td class="morTableVerticalAlignTop morTableAlignLeft "> <em class=" ">Nærmere bestemmelser</em></td></tr></table><a class="namedAnchor" name="a5.1"></a><a class="namedAnchor" name="AVSNITT_5.1"></a><table data-level="1" data-id="AVSNITT_5.1" class="leftAdjustedNumeral numeral morTag_v1 leftMargin_1 avsnitt" style="width:100%"><tr><td class="avsnittNummer leftMargin_1 leftAdjustedNumeral numeral morTag_v1  morTableVerticalAlignTop morTableAlignLeft morTableWidthPercent5">5.1</td><td class="morTableVerticalAlignTop morTableAlignLeft "> Skilt i punkt 1.2, 2.2, 3.2 og <a data-id="forskrift/2016-03-18-260/§22" class=" reference" href="/forskrift/2016-03-18-260/%C2%A722">§ 22</a> skal ha en størrelse, folieklasse og skriftstørrelse som gjør dem godt synlige og lesbare. Skilt 1P til 7P skal ha folieklasse 1. Ved behov for tydeligere skilting kan folieklasse 2 likevel brukes. Informasjonsskilt skal ha folieklasse 1, eller være godt belyst. Underskilt skal ha samme klasse som hovedskilt.</td></tr></table><a class="namedAnchor" name="a5.2"></a><a class="namedAnchor" name="AVSNITT_5.2"></a><table data-level="1" data-id="AVSNITT_5.2" class="leftAdjustedNumeral numeral morTag_v1 leftMargin_1 avsnitt" style="width:100%"><tr><td class="avsnittNummer leftMargin_1 leftAdjustedNumeral numeral morTag_v1  morTableVerticalAlignTop morTableAlignLeft morTableWidthPercent5">5.2</td><td class="morTableVerticalAlignTop morTableAlignLeft "> Skilt 1P «Parkering» skal minimum ha størrelse 400 x 400 mm (40 cm x 40 cm). Skilt 5P «Parkering forbudt» skal minimum ha en størrelse på 400 mm (40 cm) i diameter. Skilt 4P «Stans forbudt» skal ha størrelse på 600 mm (60 cm) i diameter.</td></tr></table><a class="namedAnchor" name="a5.3"></a><a class="namedAnchor" name="AVSNITT_5.3"></a><table data-level="1" data-id="AVSNITT_5.3" class="leftAdjustedNumeral numeral morTag_v1 leftMargin_1 avsnitt" style="width:100%"><tr><td class="avsnittNummer leftMargin_1 leftAdjustedNumeral numeral morTag_v1  morTableVerticalAlignTop morTableAlignLeft morTableWidthPercent5">5.3</td><td class="morTableVerticalAlignTop morTableAlignLeft "> Skilt 2P «Parkeringssone», 3P «Slutt på parkeringssone», 6P «Sone med parkeringsforbud» og 7P «Slutt på sone med parkeringsforbud», skal ha bredde lik 600 mm (60 cm) og høyde lik 800 mm (80 cm).</td></tr></table><a class="namedAnchor" name="a5.4"></a><a class="namedAnchor" name="AVSNITT_5.4"></a><table data-level="1" data-id="AVSNITT_5.4" class="leftAdjustedNumeral numeral morTag_v1 leftMargin_1 avsnitt" style="width:100%"><tr><td class="avsnittNummer leftMargin_1 leftAdjustedNumeral numeral morTag_v1  morTableVerticalAlignTop morTableAlignLeft morTableWidthPercent5">5.4</td><td class="morTableVerticalAlignTop morTableAlignLeft "> Skilt 5P og 4P skal i hovedsak formes som sirkulære skilt, slik som de er vist i <a data-id="forskrift/2016-03-18-260/vedlegg1" class=" reference" href="/forskrift/2016-03-18-260/vedlegg1">vedlegg 1</a>. Imidlertid kan skiltene likevel settes på en skiltplate, også med underskilt, forutsatt at det aktuelle skiltet er i riktig størrelse og symbolet har riktig utforming og størrelse. Skiltsymbolene kan også vises i miniatyr på underskilt. Dersom symbolene benyttes på en skiltplate, altså slik at de ikke er sirkulære, skal dette skiltet ikke ha bord, slik skilt 1P og soneskilt vist i <a data-id="forskrift/2016-03-18-260" class=" reference" href="/forskrift/2016-03-18-260">parkeringsforskriften</a> har.</td></tr></table><a class="namedAnchor" name="a5.5"></a><a class="namedAnchor" name="AVSNITT_5.5"></a><table data-level="1" data-id="AVSNITT_5.5" class="leftAdjustedNumeral numeral morTag_v1 leftMargin_1 avsnitt" style="width:100%"><tr><td class="avsnittNummer leftMargin_1 leftAdjustedNumeral numeral morTag_v1  morTableVerticalAlignTop morTableAlignLeft morTableWidthPercent5">5.5</td><td class="morTableVerticalAlignTop morTableAlignLeft "> Vegdirektoratet kan fastsette nærmere tekniske bestemmelser om krav til skiltets størrelse, folieklasse og skriftstørrelse og gi retningslinjer (normaler) for anvendelse, utforming og plassering av skilt og oppmerking som omtalt i denne forskrift.</td></tr></table></div></div><a class="namedAnchor" name="kapII"></a><a class="namedAnchor" name="kapii"></a><div data-level="1" data-id="KAPITTEL_2" data-refID="kapII" class="morTag_bz center kapittel" id="KAPITTEL_2"><h2 class="  ">II</h2><p data-uid="0" class="morTag_a avsnitt">Endringene trer i kraft 4. desember 2023.</p></div></div></div></div>
+		</div>
+	</div>
+	<ul class="pager">
+
+		<li class="previous">
+        
+		</li>
+				<li class="complete">
+
+				</li>
+		<li class="next ">
+
+		</li>
+	</ul>
+
+
+	</div> <!-- / Wrapper-->
+
+	<div class="modal fade" id="deleModal" tabindex="-1" role="dialog" aria-labelledby="del" aria-hidden="true">
+		<div class="modal-dialog">
+			<div class="modal-content">
+				<div class="modal-header">
+					<button type="button" class="close" data-dismiss="modal" aria-hidden="true">&times;</button>
+					<p id="del" class="modal-title">Del dokument</p>
+				</div>
+						<div class="modal-body">
+							<input id="urlTextInput" aria-label="Lenken som fører til denne siden" class="form-control dele-url" value="https://lovdata.no/LTI/forskrift/2023-11-24-1950" autoselect/>
+							<a class="btn btn-primary btn-block URL" tabindex="0" role="button">Kopier URL</a>
+							<a class="btn btn-primary btn-block twitter" href="" target="_blank" role="button">Del på X</a>
+							<a class="btn btn-primary btn-block facebook" href="" target="_blank" role="button">Del på Facebook</a>
+							<a class="btn btn-primary btn-block linkedin" href="" target="_blank" role="button">Del på LinkedIn</a>
+							<a class="btn btn-primary btn-block email" href="" role="button">Del på e-post</a>
+						</div>
+			</div>
+			<!-- /.modal-content -->
+		</div>
+		<!-- /.modal-dialog -->
+	</div><!-- /.modal -->
+
+</main>
+
+	<script type="text/javascript">
+		$('.btn.btn-primary.btn-block.URL').click(function () {
+			$(".btn.btn-primary.btn-block.URL").select();
+			// Copy text to clipboard
+			document.execCommand('copy');
+		});
+		$(document).ready(function () {
+			var isSafari = /Safari/.test(navigator.userAgent) && /Apple Computer/.test(navigator.vendor);
+			if (navigator.userAgent.match(/(iPhone|iPod|iPad)/i) || isSafari) { // iOS + Safari does not like to have this decoded
+			} else if (location.hash != '' && decodeURIComponent(location.hash) != location.hash) {
+				location.hash = decodeURIComponent(location.hash);
+			} else if (window.location.hash == '') {
+			}
+		});
+	</script>
+
+
+
+<aside role="region" aria-labelledby="faq" class="help closed hidden-xs">
+	<h1 class="sr-only" id="faq">Brukerveiledning</h1>
+	<div class="open-help">
+		<button aria-label="Åpne informasjon om brukerveiledning" aria-expanded="false">
+			<span aria-hidden="true" class="toggle-open ss-icon ss-symbolicons-block">&#x2753;</span>
+			<span aria-hidden="true" class="toggle-close ss-icon ss-symbolicons-block">&#x2421;</span>
+		</button>
+		<noscript>
+			<a aria-label="Gå til hjelpeside" class="open-help-noscript" href="/info/faq"></a>
+		</noscript>
+	</div>
+	<div class="help-container hiddenSidePanel" aria-hidden="true">
+		<h2>Trenger du brukerveiledning?</h2>
+		<p><a class="infolink" href="/info/faq">Få svar på ofte stilte spørsmål her (FAQ)</a></p>
+		<p>Lovdata kan dessverre ikke svare på spørsmål angående juridiske problemer. Lovdata kan heller ikke bidra med å tolke regelverket eller finne frem til rettsregler som passer i et bestemt tilfelle. Kontakt den offentlige etaten spørsmålet gjelder, eventuelt advokat eller rettshjelper hvis du har behov for slik bistand.</p>
+
+		<h2>Fant du ikke det du lette etter?</h2>
+		<p>Send en e-post til <a class="infolink" href="mailto:support@lovdata.no">support@lovdata.no</a></p>
+	</div>
+</aside>
+<footer class="footer">
+	<a href="/info/personvern#cookies" class="cookieInfo" aria-hidden="true"><i class="ss-icon ss-symbolicons-line">&#x1F36A;</i><span class="cookie-label">Om informasjonskapsler</span></a>
+	<ul class="footer-nav">
+		<li><a lang="en" href="/info/information_in_english">Information in English</a></li>
+		<li class="ld-hidden-xs"><p tabindex="0" class="popover-parent" data-placement="top" data-toggle="popover" data-trigger="focus hover" title="" data-content="Hold inne Ctrl-tasten (Cmd-tasten på Mac). Trykk samtidig på + for å forstørre eller - for å forminske.">Juster tekststørrelse<span class="sr-only">Hold inne Ctrl-tasten (Cmd-tasten på Mac). Trykk samtidig på + for å forstørre eller - for å forminske.</span></p></li>
+		<li class="visible-xs"><a href="/info/faq">Hjelp</a></li>
+		<li><a href="/info/kontakt">Kontakt</a></li>
+		<li><a href="/info/brukeravtale">Brukeravtale</a></li>
+	</ul>
+</footer>
+
+	</body>
+</html>
+

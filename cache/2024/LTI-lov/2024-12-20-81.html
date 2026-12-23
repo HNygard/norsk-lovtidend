@@ -1,0 +1,472 @@
+
+<!DOCTYPE html
+>
+<html lang="no" class="no-js">
+
+<head>
+	
+	<!-- Le styles --><link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Caveat">
+	<!-- Modaal -->
+	<link rel="stylesheet" href="/resources/css/modaal.min.css"><!--[if lt IE 9]><![endif]--><!-- Le scripts --><script>
+			var dev = false;
+		</script>
+		<!-- Plausible -->
+		<script defer data-domain="lovdata.no" src="https://plausible.io/js/plausible.js"></script>
+		<!-- End Plausible --><!-- Modaal --><link rel="icon" href="/resources/img/logo/new/lovdata-logosymbol-stortingsrod.svg" type="image/svg+xml" sizes="16x16 32x32 48x48 64x64">
+	<link rel="apple-touch-icon-precomposed" href="/resources/img/logo/new/lovdata-logosymbol-stortingsrod.svg" type="image/svg+xml" sizes="152x152">
+	<link rel="apple-touch-icon" href="/resources/img/logo/new/lovdata-logosymbol-stortingsrod.svg" type="image/svg+xml" sizes="152x152">
+
+	<meta charset="utf-8">
+	<title>Lov om endringar i folketrygdlova og enkelte andre lover (oppfølging av forslag i statsbudsjettet 2025 m.m.) - Lovdata</title>
+	<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5">
+	<meta name="google-site-verification" content="ENJVlOsNC5zBiaC_PChgiRbBrUBjN6P-Owo6nwS9--Q"/>
+	<meta name="application-name" content="Lovdata"/>
+	<meta property="fb:admins" content="711945576, 714678011"/>
+		<meta name="robots" content="noodp">
+		<meta name="description" content="Endringslov til folketrygdlova mv.">
+		<meta name="twitter:card" content="summary"/>
+		<meta name="twitter:description" content="Endringslov til folketrygdlova mv.">
+		<meta name="twitter:site" content="@lovdata"/>
+		<meta name="twitter:title" content="Lov om endringar i folketrygdlova og enkelte andre lover (oppfølging av forslag i statsbudsjettet 2025 m.m.)"/>
+</head>
+
+	<body class="template-document">
+
+	<div aria-hidden="true" class="print-logo">
+		<img src="/resources/img/logo/new/lovdata-logo-primaer.svg" alt="Lovdata-logo"/>
+	</div>
+
+	<div id="skiplinks">
+		<a href="#main-content">Til hovedinnhold</a>
+	</div>
+
+<header>
+	<div class="ld-navbar" id="ld-navbar">
+
+		<a class="logo" href="/" aria-label="Til forsiden"></a>
+
+				<button class="open-search" aria-label="Åpne søk">
+			<i class="ss-icon ss-symbolicons-block" aria-hidden="true">&#x1F50D;</i>
+		</button>
+
+		<div class="middleContainer">
+			<a tabindex="0" role="button" aria-label="Åpne/lukk meny" class="menu_toggler" aria-expanded="false">
+				<span></span>
+			</a>
+
+			<form class="mainSearch" role="search" id="sok" action="/sok" METHOD="get">
+
+
+				<script>
+					document.addEventListener("DOMContentLoaded", function () {
+						const searchInput = document.getElementById("globSearch");
+						const form = document.querySelector("form");
+
+						form.addEventListener("submit", function () {
+							searchInput.classList.add("loading");
+						});
+
+						searchInput.addEventListener('keydown', event => { //Turn textarea into input.
+							if (event.code === 'Enter') {
+								event.preventDefault();
+								form.submit();
+								searchInput.classList.add("loading");
+							}
+						});
+					});
+
+					var searchInDocumentPlaceholder = '';
+					var searchInDocument = '';
+
+					// JavaScript function to monitor input and apply changes
+					document.addEventListener("DOMContentLoaded", function () {
+						const searchInput = document.getElementById("globSearch");
+						const form = document.getElementById("sok");
+						const wordCounter = document.getElementById("word-counter");
+						const freeSearchHelpText = document.getElementById("freesearch-help-text");
+						const bottomInfo = document.getElementById("search-bottom-info");
+
+						searchInput.placeholder = 'Søk med opp til fem søkeord eller skriv lengre for å gjøre et frisøk'
+
+						// Handle changes to the form class and action
+						searchInput.addEventListener("input", function () {
+							var startsWithQuote = (searchInput.value.startsWith("\"") || searchInput.value.startsWith("\'") || searchInput.value.startsWith("«"));
+							var blankSpaceCount = (searchInput.value.match(/ ./g) || []).length;
+							if (blankSpaceCount !== 0) {
+								blankSpaceCount += 1;
+							}
+
+							if (blankSpaceCount > 5 && !startsWithQuote) {
+								wordCounter.style.visibility = "visible"
+								searchInput.classList.add("expanded");
+
+								// Change the form action to "/frisok"
+								form.setAttribute("action", "/frisok");
+								form.setAttribute("method", "POST");
+								wordCounter.innerHTML = searchInput.value.length + "/500";
+								freeSearchHelpText.innerHTML = 'Nå gjør du et frisøk. Du kan stille et spørsmål, forklare en situasjon eller beskrive hva du leter etter.'
+								searchInput.classList.add("frisok-icon")
+							} else {
+								if (blankSpaceCount === 0) {
+									bottomInfo.style.display = "none"
+								} else {
+									bottomInfo.style.display = "flex"
+									wordCounter.innerHTML = blankSpaceCount + "/5";
+									freeSearchHelpText.innerHTML = 'Bruk mer enn fem søkeord for å gjøre et frisøk.'
+								}
+
+								searchInput.classList.remove("expanded");
+								searchInput.classList.remove("frisok-icon")
+
+								form.setAttribute("action", "/sok"); // Set the form action back to "/sok"
+								form.setAttribute("method", "GET");
+							}
+						});
+
+						const updateHeightOfSearchBox = () => {
+							var expandedSearchField = 0
+							searchInput.style.height = 'auto';
+							const newHeightOfInput = expandedSearchField + searchInput.scrollHeight;
+							searchInput.style.height = newHeightOfInput + 'px';
+						};
+						searchInput.addEventListener('input', updateHeightOfSearchBox);
+					});
+				</script>
+
+				<div class="search">
+					<label class="sr-only" for="globSearch">Søketekst</label>
+					<span class="search-box-container">
+						<div class="search-box-container-absolute">
+							<textarea class="search-input" type="text" id="globSearch" name="q"
+							
+							placeholder="Søk med opp til fem søkeord eller skriv lengre for å gjøre et frisøk"></textarea>
+							<div class="search-bottom-info" id="search-bottom-info">
+								<div class="freesearch-help-text" id="freesearch-help-text"></div>
+								<div class="word-counter" id="word-counter" title="Dersom du bruker mer enn fem søkeord vil du utføre et frisøk"></div>
+							</div>
+						</div>
+					</span>
+					<input type="submit" class="submit" value="Søk">
+					<div class="close-mobile-search">Avbryt</div>
+				</div>
+			</form>
+		</div>
+		<a class="pro-login" href="/pro&#x2f;LTI&#x2f;lov&#x2f;2024-12-20-81" title="Logg inn"><span>Logg inn</span><i class="ss-icon ss-symbolicons-block">&#x1F512;</i></a>
+	</div>
+</header>
+	<nav aria-labelledby="menuHeader">
+		<h1 class="sr-only" id="menuHeader">Hovedmeny</h1>
+		<!-- Menu content -->
+		<div class="leftPanel">
+		<div class="left-menu" aria-hidden="true">
+			<div class="menu-item-container hidden">
+				<ul class="top-level-menu">
+					<li class="resIcon top-level">
+						<div class="gmi-container leftIcon">
+							<button class="gliding-menu-item menuTgl" aria-expanded="false">Rettskilder</button>
+						</div>
+						<ul class="second-level-menu hiddenSubMenu" aria-hidden="true">
+							<li class="lovIcon second-level-icon resources">
+								<div class="gmi-container leftIcon">
+									<a class="gliding-menu-item" href="/register/lover">Lover</a>
+								</div>
+							</li>
+							<li class="sntForIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/forskrifter">Sentrale forskrifter mv.</a></div>
+							</li>
+							<li class="lokForIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/lokaleForskrifter">Lokale forskrifter</a></div>
+							</li>
+							<li class="ltIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/lovtidend">Norsk Lovtidend</a></div>
+							</li>
+							<li class="storVedIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/stortingsvedtak">Stortingsvedtak</a></div>
+							</li>
+							<li class="eosIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/eosAvtalen">EØS-avtalen</a></div>
+							</li>
+							<li class="traIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/traktater">Norges traktater</a></div>
+							</li>
+							<li class="decIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/avgjørelser">Rettsavgjørelser</a></div>
+							</li>
+							<li class="trrIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/trygderetten">Trygderettssaker</a></div>
+							</li>
+							<li class="tarIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/tariffavtaler">Tariffavtaler</a></div>
+							</li>
+							<li class="forarbeidIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/husleietvistutvalget">Husleietvistutvalget</a></div>
+							</li>
+							<li class="forarbeidIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/personvernnemnda">Personvernnemnda</a></div>
+							</li>
+							<li class="sphIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/sph">Statens Personalhåndbok</a></div>
+							</li>
+							<li class="lovIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/loverEngelsk">Translated acts</a></div>
+							</li>
+							<li class="sntForIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/forskrifterEngelsk">Translated regulations</a></div>
+							</li>
+							<li class="decIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/avgjørelserEngelsk">Translated decisions</a></div>
+							</li>
+						</ul>
+					</li>
+					<li class="servIcon top-level">
+						<div class="gmi-container leftIcon">
+							<button class="gliding-menu-item menuTgl">Tjenester</button>
+						</div>
+						<ul class="second-level-menu hiddenSubMenu" aria-hidden="true">
+							<li class="proIcon second-level-icon">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="https://pro.lovdata.no">Lovdata Pro</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="https://www.europalov.no">Europalov.no</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/api">API</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/rss">RSS-feed</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/eli">ELI (beta)</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/publikasjoner">E-publikasjoner</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/tjenester/tidsskrift">Tidsskrifter</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="https://hjelp.lovdata.no/article/170-sokeoppdrag-og-utskrifter">Søkeoppdrag</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="http://hjelp.lovdata.no/article/97-kursinformasjon">Kurs</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/eksamen">Eksamen</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/landslov">Landsloven</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/22juli">22. juli-saken</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/advokater">Advokatoversikt</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/lenker">Lenker</a>
+								</div>
+							</li>
+						</ul>
+					</li>
+					<li class="infIcon top-level">
+						<div class="gmi-container leftIcon">
+							<button class="gliding-menu-item menuTgl">Om Lovdata</button>
+						</div>
+						<ul class="second-level-menu hiddenSubMenu" aria-hidden="true">
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/om_lovdata">Generell informasjon</a></div>
+							</li>
+							<li>
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/brukeravtale">Brukeravtale</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/redaktoransvar">Redaktøransvar</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/kontakt">Kontakt oss</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/milopolicy">Miljøpolicy</a></div>
+							</li>
+						</ul>
+					</li>
+				</ul>
+
+				<ul class="top-level-menu">
+					<li class="menuItm grlIcon top-level btmIcon">
+						<div class="gmi-container leftIcon"><a class="gliding-menu-item grl" href="https://grunnloven.lovdata.no">Grunnloven</a></div>
+					</li>
+					<li class="menuItm cookIcon top-level btmIcon">
+						<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/info/personvern">Personvern</a></div>
+					</li>
+					<li class="menuItm linkedinIcon top-level btmIcon">
+						<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="https://www.linkedin.com/company/lovdata/">Linkedin</a></div>
+					</li>
+				</ul>
+			</div>
+		</div>
+		</div>
+	</nav>
+
+<main id="main-content" class="docMain">
+
+
+	<script type="text/javascript">
+		var documentURL = "/dokument/LTI/lov/2024-12-20-81";
+	</script>
+
+	<section aria-labelledby="toolHeader">
+		<h1 class="sr-only" id="toolHeader">Verktøylinje</h1>
+		<div class="fixed-header">
+			<div class="dropdown-wrap">
+				<div class="bgcDoc">
+					<p aria-hidden="true">Lov om endringar i folketrygdlova og enkelte andre lover (oppfølging av forslag i statsbudsjettet 2025 m.m.)</p>
+				</div>
+			</div>
+			<a class="open-meta-list open-meta-list-dropdown"><i class="ss-icon  ss-symbolicons-block">&#xEE00;</i></a>
+			<ul class="meta-list">
+				<li>
+					<a role="button" aria-label="Skriv ut" href="javascript:print()" class="tooltip-parent" data-toggle="tooltip" data-placement="bottom" title="Skriv ut"><i aria-hidden="true" class="ss-icon ss-symbolicons-block">&#x2399;</i></a>
+				</li>
+						<li>
+							<a role="button" tabindex="0" aria-label="Del dokument" class="tooltip-parent share-dokument" data-toggle="tooltip" data-placement="bottom" title="Del dokument" data-id="https://lovdata.no/LTI/lov/2024-12-20-81"><i aria-hidden="true" class="ss-icon  ss-symbolicons-block">&#xF601;</i></a>
+						</li>
+			</ul>
+			<ul class="meta-list-dropdown">
+				<li class="mobile-only"><a><i class="ss-icon ss-symbolicons-block">&#x2399;</i>Skriv ut</a></li>
+						<li><a tabindex="0" role="button" class="share-dokument" data-id="https://lovdata.no/LTI/lov/2024-12-20-81"><i aria-hidden="true" class="ss-icon  ss-symbolicons-block">&#xF601;</i>Del dokument</a></li>
+			</ul>
+		</div>
+
+	</section>
+
+
+	<div class="outer-main-content specialDoc gazetteBorder ">
+				<div class="docStatusBanner gazette"><p>Opprinnelig kunngjort versjon</p></div>
+				<div class="printDocStatusBanner gazette"><p>Opprinnelig kunngjort versjon</p></div>
+		<div class="lt-inner-main-content main-content" > 
+			<div class="header inner-max-width">
+				<p class="hjemmel small gray"></p>
+			</div>
+
+			<div id="map" class="map"></div>
+
+<div id="maincolOneColumn"><div id="lovdataDocument" class=" commentWidget desktop"><div class="lt-ajour-varsel"><a href="/static/lovtidend/ltavd1/2024/nl-20241220-081.pdf" target="blank" role="button" class="btn btn-default docView"><img src="/resources/images/blue-document-pdf.png" alt="PDF-ikon" class="freeBtnIcon"/>PDF-versjon</a><a href="/static/lovtidend/ltavd1/2024/nl-20241220-081.pdf.asc" target="blank" role="button" class="btn btn-default docView"><img src="/resources/images/lock.png" alt="Hengelås-ikon" class="freeBtnIcon"/>Signatur</a><a href="/xml/LTI/nl-20241220-081.xml" target="blank" role="button" class="btn btn-default docView"><img src="/resources/images/blue-document-node.png" alt="Dokument-ikon" class="freeBtnIcon"/>XML-versjon</a></div><div class=" metaWrapper" id="documentMeta"><table style="width:100%" class="metaTitle"><tr><td class="metaTitleEmblem mediumIcons lightgray"><img width="40" style="background-size: 100%" src="/resources/images/document/lovtidend-skjold.png" alt="Norsk Lovtidend logo"/></td><td class="metaTitleText"><h1 aria-labelledby="docStatus">Lov om endringar i folketrygdlova og enkelte andre lover (oppfølging av forslag i statsbudsjettet 2025 m.m.)</h1></td></tr></table><table class=" meta" style="width:100%"><tbody><tr class="odd"><th class=" metafieldLabel">Dato</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_dato">LOV-2024-12-20-81</td></tr><tr class="even"><th class=" metafieldLabel">Departement</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_departement">Arbeids- og inkluderingsdepartementet</td></tr><tr class="odd"><th class=" metafieldLabel">Ikrafttredelse</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_ikraft">20.12.2024, 20.12.2024 med verknad frå 01.10.2024, 01.01.2025, 01.07.2025, Kongen fastset</td></tr><tr class="even"><th class=" metafieldLabel">Endrer</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_endrer"><a data-id="lov/1949-07-28-26" class=" reference" href="/lov/1949-07-28-26">LOV-1949-07-28-26</a>, <a data-id="lov/1953-06-26-11" class=" reference" href="/lov/1953-06-26-11">LOV-1953-06-26-11</a>, <a data-id="lov/1957-07-06-26" class=" reference" href="/lov/1957-07-06-26">LOV-1957-07-06-26</a>, <a data-id="lov/1962-06-22-12" class=" reference" href="/lov/1962-06-22-12">LOV-1962-06-22-12</a>, <a data-id="lov/1997-02-28-19" class=" reference" href="/lov/1997-02-28-19">LOV-1997-02-28-19</a>, <a data-id="lov/2004-12-10-76" class=" reference" href="/lov/2004-12-10-76">LOV-2004-12-10-76</a>, <a data-id="lov/2005-06-10-51" class=" reference" href="/lov/2005-06-10-51">LOV-2005-06-10-51</a>, <a data-id="lov/2010-02-12-4" class=" reference" href="/lov/2010-02-12-4">LOV-2010-02-12-4</a>, <a data-id="lov/2010-02-19-5" class=" reference" href="/lov/2010-02-19-5">LOV-2010-02-19-5</a>, <a data-id="lov/2010-06-25-28" class=" reference" href="/lov/2010-06-25-28">LOV-2010-06-25-28</a>, <a data-id="lov/2023-11-24-83" class=" reference" href="/lov/2023-11-24-83">LOV-2023-11-24-83</a></td></tr><tr class="odd"><th class=" metafieldLabel">Kunngjort</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_kunngjort">20.12.2024   kl. 11.10</td></tr><tr class="even"><th class=" metafieldLabel">Journalnr</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_journalfoert">2024-1474</td></tr><tr class="odd"><th class=" metafieldLabel">Korttittel</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_korttittel">Endringslov til folketrygdlova mv.</td></tr></tbody></table></div><div class="metaBottom"></div><hr class="red"/><div id="documentBody"><p data-uid="0" class="morTag_mf small no-text-indent marg"><a data-id="forarbeid/prop-5-l-202425" class=" reference" href="/forarbeid/prop-5-l-202425">Prop. 5 L (2024–2025)</a>, <a data-id="forarbeid/inns-89-l-202425" class=" reference" href="/forarbeid/inns-89-l-202425">Innst. 89 L (2024–2025)</a>, <a data-id="forarbeid/lovvedtak-30-202425" class=" reference" href="/forarbeid/lovvedtak-30-202425">Lovvedtak 30 (2024–2025)</a>. Stortingets første og andre gongs behandling hv. 13. og 16. desember 2024. Fremja av Arbeids- og inkluderingsdepartementet.</p><p data-uid="0" class="morTag_amf small no-text-indent avsnitt">Endringar i følgjande lover:</p><table data-level="1" class="morTag_nf small leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_nf small leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">1.</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><a data-id="lov/1949-07-28-26" class=" reference" href="/lov/1949-07-28-26">Lov 28. juli 1949 nr. 26 om Statens pensjonskasse</a>.</td></tr></table><table data-level="1" class="morTag_nf small leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_nf small leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">2.</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><a data-id="lov/1953-06-26-11" class=" reference" href="/lov/1953-06-26-11">Lov 26. juni 1953 nr. 11 om pensjonsordning for apotekvirksomhet mv.</a>.</td></tr></table><table data-level="1" class="morTag_nf small leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_nf small leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">3.</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><a data-id="lov/1957-07-06-26" class=" reference" href="/lov/1957-07-06-26">Lov 6. juli 1957 nr. 26 om samordning av pensjons- og trygdeytelser (samordningsloven)</a>.</td></tr></table><table data-level="1" class="morTag_nf small leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_nf small leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">4.</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><a data-id="lov/1962-06-22-12" class=" reference" href="/lov/1962-06-22-12">Lov 22. juni 1962 nr. 12 om pensjonsordning for sykepleiere</a>.</td></tr></table><table data-level="1" class="morTag_nf small leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_nf small leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">5.</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><a data-id="lov/1997-02-28-19" class=" reference" href="/lov/1997-02-28-19">Lov 28. februar 1997 nr. 19 om folketrygd (folketrygdloven)</a>.</td></tr></table><table data-level="1" class="morTag_nf small leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_nf small leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">6.</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><a data-id="lov/2004-12-10-76" class=" reference" href="/lov/2004-12-10-76">Lov 10. desember 2004 nr. 76 om arbeidsmarkedstjenester (arbeidsmarkedsloven)</a>.</td></tr></table><table data-level="1" class="morTag_nf small leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_nf small leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">7.</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><a data-id="lov/2005-06-10-51" class=" reference" href="/lov/2005-06-10-51">Lov 10. juni 2005 nr. 51 om norsk statsborgerskap (statsborgerloven)</a>.</td></tr></table><table data-level="1" class="morTag_nf small leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_nf small leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">8.</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><a data-id="lov/2010-02-12-4" class=" reference" href="/lov/2010-02-12-4">Lov 12. februar 2010 nr. 4 om pensjonsordning for oppdragstaker i statlig beredskapshjem eller spesialisert fosterhjem</a>.</td></tr></table><table data-level="1" class="morTag_nf small leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_nf small leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">9.</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><a data-id="lov/2010-02-19-5" class=" reference" href="/lov/2010-02-19-5">Lov 19. februar 2010 nr. 5 om statstilskott til arbeidstakere som tar ut avtalefestet pensjon i privat sektor (AFP-tilskottsloven)</a>.</td></tr></table><table data-level="1" class="morTag_nf small leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_nf small leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">10.</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><a data-id="lov/2010-06-25-28" class=" reference" href="/lov/2010-06-25-28">Lov 25. juni 2010 nr. 28 om avtalefestet pensjon for medlemmer av Statens pensjonskasse</a>.</td></tr></table><table data-level="1" class="morTag_nf small leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_nf small leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">11.</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><a data-id="lov/2023-11-24-83" class=" reference" href="/lov/2023-11-24-83">Lov 24. november 2023 nr. 83 om endringer i lov om Statens pensjonskasse og enkelte andre lover (opphevelse av minstegrensen for rett til medlemskap)</a>.</td></tr></table><a class="namedAnchor" name="kapI"></a><a class="namedAnchor" name="kapi"></a><div data-level="1" data-id="KAPITTEL_1" data-refID="kapI" class="morTag_bz center kapittel" id="KAPITTEL_1"><h2 class="  ">I</h2><div classid="" container="true" class="morTag_dokumentendring" data-document="lov/1949-07-28-26"><p data-uid="0" class="morTag_am no-text-indent avsnitt">I <a data-id="lov/1949-07-28-26" class=" reference" href="/lov/1949-07-28-26">lov 28. juli 1949 nr. 26 om Statens pensjonskasse</a> skal desse endringane gjerast:<span class="break">&nbsp;</span></p><div classid="" container="true" class="morTag_endring" data-change-part="lov/1949-07-28-26/§15/ledd/2/setning/2"><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/1949-07-28-26/§15" class=" reference" href="/lov/1949-07-28-26/%C2%A715">§ 15 andre ledd andre punktum</a> skal lyde:</p><p data-uid="0" class="morTag_a avsnitt">Departementet kan fastsette vilkårene for at et midlertidig høyere pensjonsgrunnlag og et tidligere høyere pensjonsgrunnlag skal få virkning for pensjonsberegningen.</p></div><span class="break">&nbsp;</span><div classid="" container="true" class="morTag_endring" data-change-part="lov/1949-07-28-26/§29/ledd/1/setning/4"><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/1949-07-28-26/§29" class=" reference" href="/lov/1949-07-28-26/%C2%A729">§ 29 første ledd fjerde punktum</a> skal lyde:</p><p data-uid="0" class="morTag_a avsnitt">Pensjonen reduseres ikke for arbeidsavklaringspenger, overgangsstønad eller omstillingsstønad fra folketrygden.</p></div><span class="break">&nbsp;</span><div classid="" container="true" class="morTag_endring" data-repeal-part="lov/1949-07-28-26/§29/ledd/1/setning/5"><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/1949-07-28-26/§29" class=" reference" href="/lov/1949-07-28-26/%C2%A729">§ 29 første ledd femte punktum</a> blir oppheva.</p></div></div></div><a class="namedAnchor" name="kapII"></a><a class="namedAnchor" name="kapii"></a><div data-level="1" data-id="KAPITTEL_2" data-refID="kapII" class="morTag_bz center kapittel" id="KAPITTEL_2"><h2 class="  ">II</h2><div classid="" container="true" class="morTag_dokumentendring" data-document="lov/1953-06-26-11"><p data-uid="0" class="morTag_am no-text-indent avsnitt">I <a data-id="lov/1953-06-26-11" class=" reference" href="/lov/1953-06-26-11">lov 26. juni 1953 nr. 11 om pensjonsordning for apotekvirksomhet mv.</a> skal desse endringane gjerast:<span class="break">&nbsp;</span></p><div classid="" container="true" class="morTag_endring" data-change-part="lov/1953-06-26-11/§8/nummer/2/ledd/2/setning/2"><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/1953-06-26-11/§8" class=" reference" href="/lov/1953-06-26-11/%C2%A78">§ 8 nr. 2 andre ledd andre punktum</a> skal lyde:</p><p data-uid="0" class="morTag_a avsnitt">Departementet kan fastsette vilkårene for at et midlertidig høyere pensjonsgrunnlag og et tidligere høyere pensjonsgrunnlag skal få virkning for pensjonsberegningen.</p></div><span class="break">&nbsp;</span><div classid="" container="true" class="morTag_endring" data-change-part="lov/1953-06-26-11/§12/ledd/1/setning/4"><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/1953-06-26-11/§12" class=" reference" href="/lov/1953-06-26-11/%C2%A712">§ 12 første ledd fjerde punktum</a> skal lyde:</p><p data-uid="0" class="morTag_a avsnitt">Pensjonen reduseres ikke for arbeidsavklaringspenger, overgangsstønad eller omstillingsstønad fra folketrygden.</p></div><span class="break">&nbsp;</span><div classid="" container="true" class="morTag_endring" data-repeal-part="lov/1953-06-26-11/§12/ledd/1/setning/5"><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/1953-06-26-11/§12" class=" reference" href="/lov/1953-06-26-11/%C2%A712">§ 12 første ledd femte punktum</a> blir oppheva.</p></div></div></div><a class="namedAnchor" name="kapIII"></a><a class="namedAnchor" name="kapiii"></a><div data-level="1" data-id="KAPITTEL_3" data-refID="kapIII" class="morTag_bz center kapittel" id="KAPITTEL_3"><h2 class="  ">III</h2><div classid="" container="true" class="morTag_dokumentendring" data-document="lov/1957-07-06-26"><p data-uid="0" class="morTag_am no-text-indent avsnitt">I <a data-id="lov/1957-07-06-26" class=" reference" href="/lov/1957-07-06-26">lov 6. juli 1957 nr. 26 om samordning av pensjons- og trygdeytelser</a> skal desse endringane gjerast:<span class="break">&nbsp;</span></p><div classid="" container="true" class="morTag_endring" data-change-part="lov/1957-07-06-26/§18/nummer/3"><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/1957-07-06-26/§18" class=" reference" href="/lov/1957-07-06-26/%C2%A718">§ 18 nr. 3</a> skal lyde:</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">3.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Barnepensjon fra personskadetrygd (jfr. <a data-id="lov/1957-07-06-26/§4" class=" reference" href="/lov/1957-07-06-26/%C2%A74">§ 4 annet ledd</a>) samordnes ved at regelen i nr. 1 anvendes tilsvarende.</td></tr></table></div><span class="break">&nbsp;</span><div classid="" container="true" class="morTag_endring" data-change-part="lov/1957-07-06-26/§22/nummer/1"><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/1957-07-06-26/§22" class=" reference" href="/lov/1957-07-06-26/%C2%A722">§ 22 nr. 1</a> skal lyde:</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">1.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Barnepensjon fra personskadetrygd skal settes ned med barnepensjon fra folketrygden. Blir barnet tilstått uføretrygd fra folketrygden, skal barnepensjonen fra personskadetrygd settes ned med det beløp barnepensjonen fra folketrygden har eller ville ha utgjort om uføretrygd ikke var tilstått.</td></tr></table></div><span class="break">&nbsp;</span><div classid="" container="true" class="morTag_endring" data-repeal-part="lov/1957-07-06-26/§23/nummer/1/bokstav/c"><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/1957-07-06-26/§23" class=" reference" href="/lov/1957-07-06-26/%C2%A723">§ 23 nr. 1 bokstav c</a> blir oppheva.</p></div><span class="break">&nbsp;</span><div classid="" container="true" class="morTag_endring" data-change-part="lov/1957-07-06-26/§24a"><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/1957-07-06-26/§24a" class=" reference" href="/lov/1957-07-06-26/%C2%A724a">§ 24 a</a> overskrifta skal lyde:</p><p data-uid="0" class="morTag_am no-text-indent avsnitt">Samordning av alderspensjon fra tjenestepensjonsordning med alderspensjon etter folketrygdloven kapittel 20 for medlemmer født i 1954 eller senere som ikke er omfattet av påslagspensjon mv. fra tjenestepensjonsordningen</p></div><span class="break">&nbsp;</span><div classid="" container="true" class="morTag_endring" data-change-part="lov/1957-07-06-26/§24c"><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/1957-07-06-26/§24c" class=" reference" href="/lov/1957-07-06-26/%C2%A724c">§ 24 c</a> overskrifta skal lyde:</p><p data-uid="0" class="morTag_am no-text-indent avsnitt">Samordning av oppsatt alderspensjon fra tjenestepensjonsordning med alderspensjon fra folketrygden for medlemmer født i 1963 eller senere som er omfattet av påslagspensjon mv. fra tjenestepensjonsordningen</p></div></div></div><a class="namedAnchor" name="kapIV"></a><a class="namedAnchor" name="kapiv"></a><div data-level="1" data-id="KAPITTEL_4" data-refID="kapIV" class="morTag_bz center kapittel" id="KAPITTEL_4"><h2 class="  ">IV</h2><div classid="" container="true" class="morTag_dokumentendring" data-document="lov/1962-06-22-12"><p data-uid="0" class="morTag_am no-text-indent avsnitt">I <a data-id="lov/1962-06-22-12" class=" reference" href="/lov/1962-06-22-12">lov 22. juni 1962 nr. 12 om pensjonsordning for sykepleiere</a> skal desse endringane gjerast:<span class="break">&nbsp;</span></p><div classid="" container="true" class="morTag_endring" data-change-part="lov/1962-06-22-12/§15/ledd/1/setning/4"><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/1962-06-22-12/§15" class=" reference" href="/lov/1962-06-22-12/%C2%A715">§ 15 første ledd fjerde punktum</a> skal lyde:</p><p data-uid="0" class="morTag_a avsnitt">Pensjonen reduseres ikke for arbeidsavklaringspenger, overgangsstønad eller omstillingsstønad fra folketrygden.</p></div><span class="break">&nbsp;</span><div classid="" container="true" class="morTag_endring" data-repeal-part="lov/1962-06-22-12/§15/ledd/1/setning/5"><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/1962-06-22-12/§15" class=" reference" href="/lov/1962-06-22-12/%C2%A715">§ 15 første ledd femte punktum</a> blir oppheva.</p></div></div></div><a class="namedAnchor" name="kapV"></a><a class="namedAnchor" name="kapv"></a><div data-level="1" data-id="KAPITTEL_5" data-refID="kapV" class="morTag_bz center kapittel" id="KAPITTEL_5"><h2 class="  ">V</h2><div classid="" container="true" class="morTag_dokumentendring" data-document="lov/1997-02-28-19"><p data-uid="0" class="morTag_am no-text-indent avsnitt">I <a data-id="lov/1997-02-28-19" class=" reference" href="/lov/1997-02-28-19">lov 28. februar 1997 nr. 19 om folketrygd</a> skal desse endringane gjerast:<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt">Den innleiande innhaldslista «Hvordan folketrygdloven er oppbygd» og dei kapittelvise innhaldslistene blir oppheva.<span class="break">&nbsp;</span></p><div classid="" container="true" class="morTag_endring" data-change-part="lov/1997-02-28-19/§3-3/ledd/6"><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/1997-02-28-19/§3-3" class=" reference" href="/lov/1997-02-28-19/%C2%A73-3">§ 3-3 sjette ledd</a> skal lyde:</p><p data-uid="0" class="morTag_a avsnitt">For en pensjonist som forsørger ektefelle over 60 år og fyller vilkårene for rett til ektefelletillegg i <a data-id="lov/1997-02-28-19/§3-24" class=" reference" href="/lov/1997-02-28-19/%C2%A73-24">§ 3-24 første</a> og <a data-id="lov/1997-02-28-19/§3-24" class=" reference" href="/lov/1997-02-28-19/%C2%A73-24">fjerde ledd</a> slik bestemmelsene lød før 1. januar 2025, utgjør særtillegget to ganger ordinær sats.</p></div><span class="break">&nbsp;</span><p data-uid="0" class="morTag_am no-text-indent avsnitt">Overskrifta «V. Forsørgingstillegg» i <a data-id="lov/1997-02-28-19/kap3" class=" reference" href="/lov/1997-02-28-19/kap3">kapittel 3</a> blir oppheva.<span class="break">&nbsp;</span></p><div classid="" container="true" class="morTag_endring" data-repeal-part="lov/1997-02-28-19/§3-24 lov/1997-02-28-19/§3-25 lov/1997-02-28-19/§3-26"><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/1997-02-28-19/§3-24" class=" reference" href="/lov/1997-02-28-19/%C2%A73-24">§§ 3-24</a> til <a data-id="lov/1997-02-28-19/§3-26" class=" reference" href="/lov/1997-02-28-19/%C2%A73-26">3-26</a> blir oppheva.</p></div><span class="break">&nbsp;</span><div classid="" container="true" class="morTag_endring" data-change-part="lov/1997-02-28-19/§4-5/ledd/1"><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/1997-02-28-19/§4-5" class=" reference" href="/lov/1997-02-28-19/%C2%A74-5">§ 4-5 første ledd</a> skal lyde:</p><p data-uid="0" class="morTag_a avsnitt">For å ha rett til dagpenger må medlemmet være reell arbeidssøker. Som reell arbeidssøker regnes den som er arbeidsfør, er registrert som arbeidssøker hos Arbeids- og velferdsetaten og er villig til</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">a.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">å ta ethvert arbeid som er lønnet etter tariff eller sedvane,</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">b.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">å ta arbeid hvor som helst i Norge,</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">c.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">å ta arbeid uavhengig av om det er på heltid eller deltid, og</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">d.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">å delta på arbeidsmarkedstiltak.</td></tr></table></div><span class="break">&nbsp;</span><div classid="" container="true" class="morTag_endring" data-change-part="lov/1997-02-28-19/§4-9/ledd/1"><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/1997-02-28-19/§4-9" class=" reference" href="/lov/1997-02-28-19/%C2%A74-9">§ 4-9 første ledd</a> skal lyde:</p><p data-uid="0" class="morTag_a avsnitt">Etter at dagpengene er innvilget, beregnes det en egenandel som tilsvarer tre ganger medlemmets dagsats medregnet eventuelt barnetillegg, jf. <a data-id="lov/1997-02-28-19/§4-12" class=" reference" href="/lov/1997-02-28-19/%C2%A74-12">§ 4-12</a>. Egenandelen går til fradrag i medlemmets første dagpengeutbetalinger.</p></div><span class="break">&nbsp;</span><div classid="" container="true" class="morTag_endring" data-change-part="lov/1997-02-28-19/§4-10"><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/1997-02-28-19/§4-10" class=" reference" href="/lov/1997-02-28-19/%C2%A74-10">§ 4-10</a> skal lyde:</p><a class="documentPart_scrollMargin" name="§4-10"></a><a name="PARAGRAF_4-10"></a><div data-id="PARAGRAF_4-10" class="morTag_xp display-only paragraf" id="PARAGRAF_4-10"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 4-10.</span><span class=" paragrafTittel "><em class=" ">Sanksjonsperiode ved selvforskyldt arbeidsløshet</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Det ytes dagpenger først etter en sanksjonsperiode når medlemmet</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">a.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">har sagt opp sin stilling uten rimelig grunn,</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">b.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">har sluttet uten rimelig grunn,</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">c.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">er avskjediget eller oppsagt på grunn av forhold som kan bebreides vedkommende, eller</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">d.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">handler som beskrevet i <a data-id="lov/1997-02-28-19/§4-20" class=" reference" href="/lov/1997-02-28-19/%C2%A74-20">§ 4-20 første ledd bokstav a</a> til <a data-id="lov/1997-02-28-19/§4-20" class=" reference" href="/lov/1997-02-28-19/%C2%A74-20">c</a>.</td></tr></table><p data-uid="0" class="morTag_a avsnitt">Sanksjonsperioden løper fra det tidspunkt det er søkt om stønad, og fastsettes til</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">a.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">atten uker første gang forhold som nevnt i første ledd inntreffer,</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">b.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">seks måneder dersom forhold som nevnt i første ledd eller <a data-id="lov/1997-02-28-19/§4-20" class=" reference" href="/lov/1997-02-28-19/%C2%A74-20">§ 4-20</a> har inntruffet to eller flere ganger innenfor de siste tolv månedene.</td></tr></table><p data-uid="0" class="morTag_a avsnitt">For at det skal kunne fastsettes sanksjonsperiode etter andre ledd bokstav b, må det som følge av de tidligere forholdene ha blitt fattet vedtak om sanksjonsperiode etter bestemmelsene i denne paragraf eller vedtak om tidsbegrenset bortfall av dagpenger etter bestemmelsene i <a data-id="lov/1997-02-28-19/§4-20" class=" reference" href="/lov/1997-02-28-19/%C2%A74-20">§ 4-20</a>.</p><p data-uid="0" class="morTag_a avsnitt">Sanksjonsperioden kan bare fastsettes på grunnlag av forhold som ikke ligger lenger tilbake i tid enn seks måneder. Seksmånedersfristen regnes fra det tidspunkt medlemmet ikke lenger har krav på lønn.</p><p data-uid="0" class="morTag_a avsnitt">Medlemmet må stå tilmeldt Arbeids- og velferdsetaten og fylle vilkårene for rett til dagpenger i sanksjonsperioden.</p><p data-uid="0" class="morTag_a avsnitt">Det skal ikke fastsettes sanksjonsperiode for medlem som har sagt opp sin stilling for å flytte med ektefelle eller samboer til nytt arbeidssted et annet sted i landet dersom vedkommende kan regnes som reell arbeidssøker etter <a data-id="lov/1997-02-28-19/§4-5" class=" reference" href="/lov/1997-02-28-19/%C2%A74-5">§ 4-5 andre ledd</a>.<span class="break">&nbsp;</span></p></div></div><div classid="" container="true" class="morTag_endring" data-change-part="lov/1997-02-28-19/§4-15/ledd/3"><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/1997-02-28-19/§4-15" class=" reference" href="/lov/1997-02-28-19/%C2%A74-15">§ 4-15 tredje ledd</a> skal lyde:</p><p data-uid="0" class="morTag_a avsnitt">Uker da medlemmet har fått fastsatt sanksjonsperiode etter <a data-id="lov/1997-02-28-19/§4-10" class=" reference" href="/lov/1997-02-28-19/%C2%A74-10">§ 4-10</a>, eller tidsbegrenset bortfall av dagpenger etter <a data-id="lov/1997-02-28-19/§4-20" class=" reference" href="/lov/1997-02-28-19/%C2%A74-20">§ 4-20</a>, likestilles med uker med stønad i forhold til bestemmelsene i denne paragraf. Dersom forholdet inntreffer så sent i en stønadsperiode at sanksjonsperioden eller det tidsbegrensede bortfallet av dagpenger ikke kan avvikles innen utløpet av stønadsperioden, overføres de gjenstående ukene til en eventuell ny stønadsperiode dersom denne påbegynnes innen 52 uker.</p></div><span class="break">&nbsp;</span><div classid="" container="true" class="morTag_endring" data-change-part="lov/1997-02-28-19/§4-16/ledd/1/setning/1"><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/1997-02-28-19/§4-16" class=" reference" href="/lov/1997-02-28-19/%C2%A74-16">§ 4-16 første ledd første punktum</a> skal lyde:</p><p data-uid="0" class="morTag_a avsnitt">En løpende stønadsperiode som er avbrutt i inntil 52 uker, gjenopptas uten ny prøving av kravet til minsteinntekt etter <a data-id="lov/1997-02-28-19/§4-4" class=" reference" href="/lov/1997-02-28-19/%C2%A74-4">§ 4-4</a>, uten ny egenandel etter <a data-id="lov/1997-02-28-19/§4-9" class=" reference" href="/lov/1997-02-28-19/%C2%A74-9">§ 4-9</a>, og uten at dagpengegrunnlaget etter <a data-id="lov/1997-02-28-19/§4-11" class=" reference" href="/lov/1997-02-28-19/%C2%A74-11">§ 4-11</a> fastsettes på nytt.</p></div><span class="break">&nbsp;</span><div classid="" container="true" class="morTag_endring" data-change-part="lov/1997-02-28-19/§4-20/ledd/5"><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/1997-02-28-19/§4-20" class=" reference" href="/lov/1997-02-28-19/%C2%A74-20">§ 4-20 femte ledd</a> skal lyde:</p><p data-uid="0" class="morTag_a avsnitt">For at det skal kunne fastsettes tidsbegrenset bortfall av dagpenger etter tredje ledd bokstav b eller etter fjerde ledd bokstav b eller c, må det som følge av de tidligere forholdene ha blitt fattet vedtak om tidsbegrenset bortfall av dagpenger etter denne paragraf eller vedtak om sanksjonsperiode etter <a data-id="lov/1997-02-28-19/§4-10" class=" reference" href="/lov/1997-02-28-19/%C2%A74-10">§ 4-10</a>.</p></div><span class="break">&nbsp;</span><div classid="" container="true" class="morTag_endring" data-add-new-part="lov/1997-02-28-19/§4-21/ledd/2"><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/1997-02-28-19/§4-21" class=" reference" href="/lov/1997-02-28-19/%C2%A74-21">§ 4-21</a> nytt andre ledd skal lyde:</p><p data-uid="0" class="morTag_a avsnitt">Det kan fattes vedtak om stans når medlemmet ikke lenger fyller vilkårene for retten til dagpenger etter dette kapittelet og retten dermed faller bort. Departementet kan gi forskrift om stans av dagpenger, blant annet om fra hvilket tidspunkt dagpengene kan stanses etter at retten til ytelsen er bortfalt.</p></div><span class="break">&nbsp;</span><div classid="" container="true" class="morTag_endring" data-change-part="lov/1997-02-28-19/§4-23"><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/1997-02-28-19/§4-23" class=" reference" href="/lov/1997-02-28-19/%C2%A74-23">§ 4-23</a> skal lyde:</p><a class="documentPart_scrollMargin" name="§4-23"></a><a name="PARAGRAF_4-23"></a><div data-id="PARAGRAF_4-23" class="morTag_xp display-only paragraf" id="PARAGRAF_4-23"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 4-23.</span><span class=" paragrafTittel "><em class=" ">Bortfall på grunn av alder</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Retten til dagpenger faller bort ved utgangen av den måneden medlemmet fyller 67 år.<span class="break">&nbsp;</span></p></div></div><div classid="" container="true" class="morTag_endring" data-change-part="lov/1997-02-28-19/§4-26/ledd/1/bokstav/a"><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/1997-02-28-19/§4-26" class=" reference" href="/lov/1997-02-28-19/%C2%A74-26">§ 4-26 første ledd bokstav a</a> skal lyde:</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">a.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">pensjon fra en offentlig tjenestepensjonsordning som ikke er utformet etter prinsippene om nøytralt og fleksibelt uttak, som tidligpensjon fra stillinger med lavere aldersgrense enn den alminnelige, og alderspensjon eller tidsbegrenset avtalefestet pensjon mellom fylte 65 og 67 år,</td></tr></table></div><span class="break">&nbsp;</span><div classid="" container="true" class="morTag_endring" data-change-part="lov/1997-02-28-19/§8-49/ledd/1/setning/1"><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/1997-02-28-19/§8-49" class=" reference" href="/lov/1997-02-28-19/%C2%A78-49">§ 8-49 første ledd første punktum</a> skal lyde:</p><p data-uid="0" class="morTag_a avsnitt">Til et medlem som mottar dagpenger under arbeidsløshet, ytes det sykepenger etter bestemmelsene i kapitlet her fra og med den dag medlemmet blir arbeidsufør.</p></div><span class="break">&nbsp;</span><div classid="" container="true" class="morTag_endring" data-change-part="lov/1997-02-28-19/§11-4/ledd/1"><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/1997-02-28-19/§11-4" class=" reference" href="/lov/1997-02-28-19/%C2%A711-4">§ 11-4 første ledd</a> skal lyde:</p><p data-uid="0" class="morTag_a avsnitt">Det er et vilkår for rett til arbeidsavklaringspenger at medlemmet har fylt 18 år. Retten til arbeidsavklaringspenger opphører ved utgangen av den måneden medlemmet fyller 67 år.</p></div><span class="break">&nbsp;</span><div classid="" container="true" class="morTag_endring" data-change-part="lov/1997-02-28-19/§11-13/ledd/1"><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/1997-02-28-19/§11-13" class=" reference" href="/lov/1997-02-28-19/%C2%A711-13">§ 11-13 første ledd</a> skal lyde:</p><p data-uid="0" class="morTag_a avsnitt">Det kan gis arbeidsavklaringspenger i inntil seks måneder til et medlem som ikke har opparbeidet seg ny rett til sykepenger etter kapittel 8. Medlemmet skal oppfylle vilkårene i <a data-id="lov/1997-02-28-19/§11-5" class=" reference" href="/lov/1997-02-28-19/%C2%A711-5">§ 11-5</a>, men det stilles likevel ikke krav til varigheten av den nedsatte arbeidsevnen. Vilkårene i <a data-id="lov/1997-02-28-19/§11-6" class=" reference" href="/lov/1997-02-28-19/%C2%A711-6">§ 11-6</a> gjelder ikke. Ett av følgende vilkår skal i tillegg være oppfylt:</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">a.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Medlemmet har tidligere mottatt arbeidsavklaringspenger og har blitt arbeidsufør som følge av en annen sykdom innen seks måneder etter at arbeidsavklaringspengene opphørte.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">b.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Medlemmet har tidligere mottatt arbeidsavklaringspenger og har blitt arbeidsufør som følge av samme sykdom innen ett år etter at arbeidsavklaringspengene opphørte.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">c.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Medlemmet har tidligere mottatt sykepenger etter kapittel 8 i til sammen 248, 250 eller 260 sykepengedager i løpet av de tre siste årene, se <a data-id="lov/1997-02-28-19/§8-12" class=" reference" href="/lov/1997-02-28-19/%C2%A78-12">§ 8-12</a>, og har igjen blitt arbeidsufør på grunn av sykdom eller skade mens han eller hun er i arbeid.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">d.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Medlemmet har tidligere mottatt sykepenger etter kapittel 8 i til sammen 248, 250 eller 260 sykepengedager i løpet av de tre siste årene, se <a data-id="lov/1997-02-28-19/§8-12" class=" reference" href="/lov/1997-02-28-19/%C2%A78-12">§ 8-12</a>, og er fortsatt arbeidsufør på grunn av sykdom eller skade.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">e.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Medlemmet har mottatt arbeidsavklaringspenger og deretter foreldrepenger og har blitt arbeidsufør på grunn av sykdom eller skade, se <a data-id="lov/1997-02-28-19/§8-2" class=" reference" href="/lov/1997-02-28-19/%C2%A78-2">§ 8-2 andre ledd</a>, innen seks måneder etter at foreldrepengene opphørte.</td></tr></table></div><span class="break">&nbsp;</span><div classid="" container="true" class="morTag_endring" data-repeal-part="lov/1997-02-28-19/§11-16"><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/1997-02-28-19/§11-16" class=" reference" href="/lov/1997-02-28-19/%C2%A711-16">§ 11-16</a> blir oppheva.</p></div><span class="break">&nbsp;</span><div classid="" container="true" class="morTag_endring" data-change-part="lov/1997-02-28-19/§11-18/ledd/1"><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/1997-02-28-19/§11-18" class=" reference" href="/lov/1997-02-28-19/%C2%A711-18">§ 11-18 første ledd</a> skal lyde:</p><p data-uid="0" class="morTag_a avsnitt">Det kan gis arbeidsavklaringspenger i inntil åtte måneder når medlemmet skal vurderes for uføretrygd.</p></div><span class="break">&nbsp;</span><div classid="" container="true" class="morTag_endring" data-change-part="lov/1997-02-28-19/§12-15/ledd/3/setning/1"><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/1997-02-28-19/§12-15" class=" reference" href="/lov/1997-02-28-19/%C2%A712-15">§ 12-15 tredje ledd første punktum</a> skal lyde:</p><p data-uid="0" class="morTag_a avsnitt">Når et barn blir forsørget av flere som mottar uføretrygd, ytes tillegget til den som har rett til høyest tillegg.</p></div><span class="break">&nbsp;</span><div classid="" container="true" class="morTag_endring" data-change-part="lov/1997-02-28-19/§13-2/ledd/2"><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/1997-02-28-19/§13-2" class=" reference" href="/lov/1997-02-28-19/%C2%A713-2">§ 13-2 andre ledd</a> niande, tiande og nytt ellevte strekpunkt skal lyde:</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">-</td><td class=" morTableVerticalAlignTop morTableAlignLeft">barnepensjon står i <a data-id="lov/1997-02-28-19/§18-10" class=" reference" href="/lov/1997-02-28-19/%C2%A718-10">§ 18-10</a></td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">-</td><td class=" morTableVerticalAlignTop morTableAlignLeft">alderspensjon står i <a data-id="lov/1997-02-28-19/§19-20" class=" reference" href="/lov/1997-02-28-19/%C2%A719-20">§ 19-20</a></td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">-</td><td class=" morTableVerticalAlignTop morTableAlignLeft">ny alderspensjon står i <a data-id="lov/1997-02-28-19/§20-10" class=" reference" href="/lov/1997-02-28-19/%C2%A720-10">§ 20-10 fjerde ledd</a> og <a data-id="lov/1997-02-28-19/§20-7a" class=" reference" href="/lov/1997-02-28-19/%C2%A720-7a">20-7 a niende ledd</a>.</td></tr></table></div><span class="break">&nbsp;</span><div classid="" container="true" class="morTag_endring" data-change-part="lov/1997-02-28-19/§13-11/ledd/1/setning/1"><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/1997-02-28-19/§13-11" class=" reference" href="/lov/1997-02-28-19/%C2%A713-11">§ 13-11 første ledd første punktum</a> skal lyde:</p><p data-uid="0" class="morTag_a avsnitt">Medlemmer som deltar i arbeidsrettede tiltak, kurs eller lignende i regi av Arbeids- og velferdsetaten, i kvalifiseringsprogram i kommunal regi, eller i program i henhold til <a data-id="lov/2020-11-06-127" class=" reference" href="/lov/2020-11-06-127">integreringsloven</a>, er yrkesskadedekket.</p></div><span class="break">&nbsp;</span><div classid="" container="true" class="morTag_endring" data-repeal-part="lov/1997-02-28-19/§19-3/ledd/3/setning/2"><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/1997-02-28-19/§19-3" class=" reference" href="/lov/1997-02-28-19/%C2%A719-3">§ 19-3 tredje ledd andre punktum</a> blir oppheva.</p></div><span class="break">&nbsp;</span><div classid="" container="true" class="morTag_endring" data-change-part="lov/1997-02-28-19/§19-8/ledd/6/bokstav/b"><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/1997-02-28-19/§19-8" class=" reference" href="/lov/1997-02-28-19/%C2%A719-8">§ 19-8 sjette ledd bokstav b</a> skal lyde:</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">b.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Personer som forsørger ektefelle over 60 år og fyller vilkårene i <a data-id="lov/1997-02-28-19/§3-24" class=" reference" href="/lov/1997-02-28-19/%C2%A73-24">§ 3-24 første</a> og <a data-id="lov/1997-02-28-19/§3-24" class=" reference" href="/lov/1997-02-28-19/%C2%A73-24">fjerde ledd</a> slik bestemmelsene lød før 1. januar 2025.</td></tr></table></div><span class="break">&nbsp;</span><div classid="" container="true" class="morTag_endring" data-change-part="lov/1997-02-28-19/§19-9a"><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/1997-02-28-19/§19-9a" class=" reference" href="/lov/1997-02-28-19/%C2%A719-9a">§ 19-9 a</a> overskrifta skal lyde:</p><p data-uid="0" class="morTag_am no-text-indent avsnitt">Overgang fra uføretrygd til alderspensjon for personer født i perioden 1944 til 1962</p></div><span class="break">&nbsp;</span><div classid="" container="true" class="morTag_endring" data-change-part="lov/1997-02-28-19/§19-9a/ledd/1"><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/1997-02-28-19/§19-9a" class=" reference" href="/lov/1997-02-28-19/%C2%A719-9a">§ 19-9 a første ledd</a> skal lyde:</p><p data-uid="0" class="morTag_a avsnitt">Personer som er født i perioden 1944 til 1962, og som mottok uføretrygd ved fylte 67 år, får et tillegg til alderspensjonen. Tillegget til personer som er født i perioden 1944 til 1953, skal skjerme vedkommende for 0,25 prosentpoeng av virkningen av levealdersjusteringen etter <a data-id="lov/1997-02-28-19/§19-6" class=" reference" href="/lov/1997-02-28-19/%C2%A719-6">§ 19-6</a>. Prosentsatsen i tillegget for årskullene 1954 til 1962 settes lik satsen til 1953-kullet.</p></div><span class="break">&nbsp;</span><div classid="" container="true" class="morTag_endring" data-change-part="lov/1997-02-28-19/§20-4/ledd/3"><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/1997-02-28-19/§20-4" class=" reference" href="/lov/1997-02-28-19/%C2%A720-4">§ 20-4 tredje ledd</a> skal lyde:</p><p data-uid="0" class="morTag_a avsnitt">Pensjonsopptjeningen for et kalenderår oppreguleres med lønnsvekst og tilføres pensjonsbeholdningen ved utløpet av året fastsettingen av formues- og inntektsskatt for det aktuelle året er ferdig.</p></div><span class="break">&nbsp;</span><div classid="" container="true" class="morTag_endring" data-repeal-part="lov/1997-02-28-19/§20-4/ledd/2/bokstav/a"><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/1997-02-28-19/§22-16" class=" reference" href="/lov/1997-02-28-19/%C2%A722-16">§ 22-16 andre ledd bokstav a</a> blir oppheva.</p></div><span class="break">&nbsp;</span><div classid="" container="true" class="morTag_endring" data-move-part="lov/1997-02-28-19/§20-4/ledd/2/bokstav/b;;lov/1997-02-28-19/§20-4/ledd/2/bokstav/a"><p data-uid="0" class="morTag_am no-text-indent avsnitt">Noverande <a data-id="lov/1997-02-28-19/§22-16" class=" reference" href="/lov/1997-02-28-19/%C2%A722-16">§ 22-16 andre ledd bokstav b</a> til <a data-id="lov/1997-02-28-19/§22-16" class=" reference" href="/lov/1997-02-28-19/%C2%A722-16">e</a> blir bokstav a til d.</p></div></div></div><a class="namedAnchor" name="kapVI"></a><a class="namedAnchor" name="kapvi"></a><div data-level="1" data-id="KAPITTEL_6" data-refID="kapVI" class="morTag_bz center kapittel" id="KAPITTEL_6"><h2 class="  ">VI</h2><div classid="" container="true" class="morTag_dokumentendring" data-document="lov/2004-12-10-76"><p data-uid="0" class="morTag_am no-text-indent avsnitt">I <a data-id="lov/2004-12-10-76" class=" reference" href="/lov/2004-12-10-76">lov 10. desember 2004 nr. 76 om arbeidsmarkedstjenester</a> skal desse endringane gjerast:<span class="break">&nbsp;</span></p><div classid="" container="true" class="morTag_endring" data-add-new-part="lov/2004-12-10-76/§13/ledd/4"><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/2004-12-10-76/§13" class=" reference" href="/lov/2004-12-10-76/%C2%A713">§ 13</a> nytt fjerde ledd skal lyde:</p><p data-uid="0" class="morTag_a avsnitt">Departementet kan gi forskrift om ytelser til deltakere i forsøk med arbeidsmarkedstiltak.</p></div><span class="break">&nbsp;</span><div classid="" container="true" class="morTag_endring" data-change-part="lov/2004-12-10-76/§22/ledd/1"><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/2004-12-10-76/§22" class=" reference" href="/lov/2004-12-10-76/%C2%A722">§ 22 første ledd</a> skal lyde:</p><p data-uid="0" class="morTag_a avsnitt">Ved krav om tilbakebetaling av feilutbetalte ytelser gjelder <a data-id="lov/1997-02-28-19/§22-15" class=" reference" href="/lov/1997-02-28-19/%C2%A722-15">folketrygdloven §§ 22-15</a> og <a data-id="lov/1997-02-28-19/§22-17a" class=" reference" href="/lov/1997-02-28-19/%C2%A722-17a">22-17 a</a> tilsvarende.</p></div></div></div><a class="namedAnchor" name="kapVII"></a><a class="namedAnchor" name="kapvii"></a><div data-level="1" data-id="KAPITTEL_7" data-refID="kapVII" class="morTag_bz center kapittel" id="KAPITTEL_7"><h2 class="  ">VII</h2><div classid="" container="true" class="morTag_dokumentendring" data-document="lov/2005-06-10-51"><p data-uid="0" class="morTag_am no-text-indent avsnitt">I <a data-id="lov/2005-06-10-51" class=" reference" href="/lov/2005-06-10-51">lov 10. juni 2005 nr. 51 om norsk statsborgerskap</a> skal desse endringane gjerast:<span class="break">&nbsp;</span></p><div classid="" container="true" class="morTag_endring" data-change-part="lov/2005-06-10-51/§2/ledd/1"><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/2005-06-10-51/§2" class=" reference" href="/lov/2005-06-10-51/%C2%A72">§ 2 første ledd</a> skal lyde:</p><p data-uid="0" class="morTag_a avsnitt">Loven gjennomføres av Kongen, departementet, Utlendingsnemnda, Utlendingsdirektoratet, politiet, Sysselmesteren på Svalbard og norske utenriksstasjoner.</p></div><span class="break">&nbsp;</span><div classid="" container="true" class="morTag_endring" data-change-part="lov/2005-06-10-51/§7/ledd/3/setning/1"><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/2005-06-10-51/§7" class=" reference" href="/lov/2005-06-10-51/%C2%A77">§ 7 tredje ledd første punktum</a> skal lyde:</p><p data-uid="0" class="morTag_a avsnitt">Opphold med tillatelser som ville vært gitt med minst ett års varighet, men som ble gitt med kortere varighet, jf. <a data-id="lov/2008-05-15-35/§60" class=" reference" href="/lov/2008-05-15-35/%C2%A760">utlendingsloven § 60 første ledd tredje punktum</a>, skal medregnes ved beregning av oppholdstid, jf. <a data-id="lov/2005-06-10-51/§7" class=" reference" href="/lov/2005-06-10-51/%C2%A77">§ 7 første ledd bokstav e</a>, <a data-id="lov/2005-06-10-51/§10" class=" reference" href="/lov/2005-06-10-51/%C2%A710">§§ 10</a>, <a data-id="lov/2005-06-10-51/§11" class=" reference" href="/lov/2005-06-10-51/%C2%A711">11</a>, <a data-id="lov/2005-06-10-51/§12" class=" reference" href="/lov/2005-06-10-51/%C2%A712">12</a>, <a data-id="lov/2005-06-10-51/§15" class=" reference" href="/lov/2005-06-10-51/%C2%A715">15</a>, <a data-id="lov/2005-06-10-51/§16" class=" reference" href="/lov/2005-06-10-51/%C2%A716">16</a>, <a data-id="lov/2005-06-10-51/§16a" class=" reference" href="/lov/2005-06-10-51/%C2%A716a">16 a</a>, <a data-id="lov/2005-06-10-51/§17" class=" reference" href="/lov/2005-06-10-51/%C2%A717">17</a> og <a data-id="lov/2005-06-10-51/§18" class=" reference" href="/lov/2005-06-10-51/%C2%A718">18</a> i loven her.</p></div><span class="break">&nbsp;</span><div classid="" container="true" class="morTag_endring" data-change-part="lov/2005-06-10-51/§29b/ledd/1/bokstav/j"><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/2005-06-10-51/§29b" class=" reference" href="/lov/2005-06-10-51/%C2%A729b">§ 29 b første ledd bokstav j</a> skal lyde:</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">j.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Direktoratet for høyere utdanning og kompetanse.</td></tr></table></div></div></div><a class="namedAnchor" name="kapVIII"></a><a class="namedAnchor" name="kapviii"></a><div data-level="1" data-id="KAPITTEL_8" data-refID="kapVIII" class="morTag_bz center kapittel" id="KAPITTEL_8"><h2 class="  ">VIII</h2><div classid="" container="true" class="morTag_dokumentendring" data-document="lov/2010-02-12-4"><p data-uid="0" class="morTag_am no-text-indent avsnitt">I <a data-id="lov/2010-02-12-4" class=" reference" href="/lov/2010-02-12-4">lov 12. februar 2010 nr. 4 om pensjonsordning for oppdragstaker i statlig beredskapshjem eller spesialisert fosterhjem</a> skal desse endringane gjerast:<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt">Tittelen på lova skal lyde:</p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><strong class=" ">Lov om pensjonsordning for oppdragstaker i beredskapshjem eller spesialisert fosterhjem</strong><span class="break">&nbsp;</span></p><div classid="" container="true" class="morTag_endring" data-change-part="lov/2010-02-12-4/§1/ledd/1"><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/2010-02-12-4/§1" class=" reference" href="/lov/2010-02-12-4/%C2%A71">§ 1 første ledd</a> skal lyde:</p><p data-uid="0" class="morTag_a avsnitt">Loven gjelder for oppdragstaker i beredskapshjem eller spesialisert fosterhjem som har inngått oppdragskontrakt med staten eller Oslo kommune som oppdragsgiver.</p></div></div></div><a class="namedAnchor" name="kapIX"></a><a class="namedAnchor" name="kapix"></a><div data-level="1" data-id="KAPITTEL_9" data-refID="kapIX" class="morTag_bz center kapittel" id="KAPITTEL_9"><h2 class="  ">IX</h2><div classid="" container="true" class="morTag_dokumentendring" data-document="lov/2010-02-19-5"><div classid="" container="true" class="morTag_endring" data-add-new-part="lov/2010-02-19-5/§7/ledd/1/setning/4"><p data-uid="0" class="morTag_am no-text-indent avsnitt">I <a data-id="lov/2010-02-19-5" class=" reference" href="/lov/2010-02-19-5">lov 19. februar 2010 nr. 5 om statstilskott til arbeidstakere som tar ut avtalefestet pensjon i privat sektor</a> skal <a data-id="lov/2010-02-19-5/§7" class=" reference" href="/lov/2010-02-19-5/%C2%A77">§ 7 første ledd fjerde punktum</a> lyde:</p><p data-uid="0" class="morTag_a avsnitt">For arbeidstakere født i 1963 eller senere fastsetter Arbeids- og velferdsdirektoratet forholdstall ut fra prinsippene som følger av <a data-id="lov/1997-02-28-19/§19-7" class=" reference" href="/lov/1997-02-28-19/%C2%A719-7">folketrygdloven § 19-7</a>.</p></div><span class="break">&nbsp;</span><div classid="" container="true" class="morTag_endring" data-move-part="lov/2010-02-19-5/§7/ledd/1/setning/4;;lov/2010-02-19-5/§7/ledd/1/setning/5"><p data-uid="0" class="morTag_am no-text-indent avsnitt">Noverande <a data-id="lov/2010-02-19-5/§7" class=" reference" href="/lov/2010-02-19-5/%C2%A77">§ 7 første ledd fjerde punktum</a> blir nytt femte punktum.</p></div></div></div><a class="namedAnchor" name="kapX"></a><a class="namedAnchor" name="kapx"></a><div data-level="1" data-id="KAPITTEL_10" data-refID="kapX" class="morTag_bz center kapittel" id="KAPITTEL_10"><h2 class="  ">X</h2><div classid="" container="true" class="morTag_dokumentendring" data-document="lov/2010-06-25-28"><p data-uid="0" class="morTag_am no-text-indent avsnitt">I <a data-id="lov/2010-06-25-28" class=" reference" href="/lov/2010-06-25-28">lov 25. juni 2010 nr. 28 om avtalefestet pensjon for medlemmer av Statens pensjonskasse</a> skal desse endringane gjerast:<span class="break">&nbsp;</span></p><div classid="" container="true" class="morTag_endring" data-repeal-part="lov/2010-06-25-28/§3/ledd/1/bokstav/b/setning/4"><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/2010-06-25-28/§3" class=" reference" href="/lov/2010-06-25-28/%C2%A73">§ 3 første ledd bokstav b fjerde punktum</a> blir oppheva.</p></div><span class="break">&nbsp;</span><div classid="" container="true" class="morTag_endring" data-move-part="lov/2010-06-25-28/§3/ledd/1/bokstav/b/setning/5;;lov/2010-06-25-28/§3/ledd/1/bokstav/b/setning/4"><p data-uid="0" class="morTag_am no-text-indent avsnitt">Noverande <a data-id="lov/2010-06-25-28/§3" class=" reference" href="/lov/2010-06-25-28/%C2%A73">§ 3 første ledd bokstav b femte punktum</a> blir fjerde punktum.</p></div><span class="break">&nbsp;</span><div classid="" container="true" class="morTag_endring" data-change-part="lov/2010-06-25-28/§4/ledd/1/setning/5"><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/2010-06-25-28/§4" class=" reference" href="/lov/2010-06-25-28/%C2%A74">§ 4 første ledd femte punktum</a> skal lyde:</p><p data-uid="0" class="morTag_a avsnitt">Ved første reguleringstidspunkt etter pensjonsuttak i månedene juni til april reguleres pensjonen, unntatt AFP-tillegg, med en faktor som består av lønnsvekst og av gjennomsnittlig lønns- og prisvekst, vektet ut fra når i denne perioden pensjonen ble tatt ut.</p></div><span class="break">&nbsp;</span><div classid="" container="true" class="morTag_endring" data-change-part="lov/2010-06-25-28/§7/ledd/1/setning/3"><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/2010-06-25-28/§7" class=" reference" href="/lov/2010-06-25-28/%C2%A77">§ 7 første ledd tredje punktum</a> skal lyde:</p><p data-uid="0" class="morTag_a avsnitt">Andre ledd i paragrafen her gjelder også arbeidstakere født i 1963 eller senere som har vært omfattet av andre avtaler enn den statlige som gir rett til offentlig avtalefestet pensjon.</p></div><span class="break">&nbsp;</span><div classid="" container="true" class="morTag_endring" data-change-part="lov/2010-06-25-28/§8/ledd/1/bokstav/a/setning/1"><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/2010-06-25-28/§8" class=" reference" href="/lov/2010-06-25-28/%C2%A78">§ 8 første ledd bokstav a første punktum</a> skal lyde:</p><p data-uid="0" class="morTag_a avsnitt">Vedkommende har vært arbeidstaker i minst 7 av de siste 9 årene hos en arbeidsgiver med tariffavtale hvor staten er part eller tilsvarende avtale om avtalefestet pensjon.</p></div><span class="break">&nbsp;</span><div classid="" container="true" class="morTag_endring" data-change-part="lov/2010-06-25-28/§9/ledd/1/bokstav/a/setning/1"><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/2010-06-25-28/§9" class=" reference" href="/lov/2010-06-25-28/%C2%A79">§ 9 første ledd bokstav a første punktum</a> skal lyde:</p><p data-uid="0" class="morTag_a avsnitt">Vedkommende har de siste tre årene før uttakstidspunktet sammenhengende vært ansatt og reell arbeidstaker hos en arbeidsgiver med tariffavtale hvor staten er part eller med tilsvarende avtale om avtalefestet pensjon.</p></div><span class="break">&nbsp;</span><div classid="" container="true" class="morTag_endring" data-add-new-part="lov/2010-06-25-28/§13/ledd/3"><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/2010-06-25-28/§13" class=" reference" href="/lov/2010-06-25-28/%C2%A713">§ 13 tredje ledd</a> skal lyde:</p><p data-uid="0" class="morTag_a avsnitt">Statens pensjonskasse kan uten hinder av taushetsplikt innhente nødvendige lønnsopplysninger som er gitt etter <a data-id="lov/2016-05-27-14/§7-2" class=" reference" href="/lov/2016-05-27-14/%C2%A77-2">skatteforvaltningsloven § 7-2</a>, og opplysninger om pensjonsgivende inntekt fra skattemyndighetene til bruk i arbeidet med avtalefestet pensjon etter denne loven.</p></div><span class="break">&nbsp;</span><div classid="" container="true" class="morTag_endring" data-move-part="lov/2010-06-25-28/§13/ledd/3;;lov/2010-06-25-28/§13/ledd/4 lov/2010-06-25-28/§13/ledd/4;;lov/2010-06-25-28/§13/ledd/5 lov/2010-06-25-28/§13/ledd/5;;lov/2010-06-25-28/§13/ledd/6"><p data-uid="0" class="morTag_am no-text-indent avsnitt">Noverande tredje til femte ledd blir fjerde til nytt sjette ledd.</p></div><span class="break">&nbsp;</span><div classid="" container="true" class="morTag_endring" data-add-new-part="lov/2010-06-25-28/§13/ledd/7"><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/2010-06-25-28/§13" class=" reference" href="/lov/2010-06-25-28/%C2%A713">§ 13</a> nytt sjuande ledd skal lyde:</p><p data-uid="0" class="morTag_a avsnitt">Statens pensjonskasse kan inngå avtale med andre pensjonsleverandører om fordeling av kostnader for avtalefestet pensjon. Avtalen må godkjennes av departementet.</p></div></div></div><a class="namedAnchor" name="kapXI"></a><a class="namedAnchor" name="kapxi"></a><div data-level="1" data-id="KAPITTEL_11" data-refID="kapXI" class="morTag_bz center kapittel" id="KAPITTEL_11"><h2 class="  ">XI</h2><div classid="" container="true" class="morTag_dokumentendring" data-document="lov/2023-11-24-83 lov/1953-06-26-11 lov/1962-06-22-12"><p data-uid="0" class="morTag_am no-text-indent avsnitt">I <a data-id="lov/2023-11-24-83" class=" reference" href="/lov/2023-11-24-83">lov 24. november 2023 nr. 83 om endringer i lov om Statens pensjonskasse og enkelte andre lover</a> skal desse endringane gjerast:<span class="break">&nbsp;</span></p><div classid="" container="true" class="morTag_endring" data-change-part="lov/2023-11-24-83/kapII lov/1953-06-26-11/§1/ledd/"><p data-uid="0" class="morTag_am no-text-indent avsnitt">Under <a data-id="lov/2023-11-24-83/kapII" class=" reference" href="/lov/2023-11-24-83/kapII">del II</a> om endringer i <a data-id="lov/1953-06-26-11" class=" reference" href="/lov/1953-06-26-11">lov om pensjonsordning for apotekvirksomhet mv.</a> skal <a data-id="lov/1953-06-26-11/§1" class=" reference" href="/lov/1953-06-26-11/%C2%A71">§ 1 første ledd</a> lyde:</p><p data-uid="0" class="morTag_a avsnitt">Pensjonsordning for apotekvirksomhet mv. omfatter, med de unntakene som følger av denne loven, apotekere og arbeidstakere ansatt ved apotek. Arbeidstakere født i 1964 eller tidligere som er ansatt i en eller flere stillinger ved apotek der samlet arbeidstid er mindre enn 20 prosent av full stilling, og som samtidig er alderspensjonist etter loven her, er unntatt fra medlemskap.</p></div><span class="break">&nbsp;</span><div classid="" container="true" class="morTag_endring" data-change-part="lov/2023-11-24-83/kapIII lov/1962-06-22-12/§3/ledd/1"><p data-uid="0" class="morTag_am no-text-indent avsnitt">Under <a data-id="lov/2023-11-24-83/kapIII" class=" reference" href="/lov/2023-11-24-83/kapIII">del III</a> om endringer i <a data-id="lov/1962-06-22-12" class=" reference" href="/lov/1962-06-22-12">lov om pensjonsordning for sykepleiere</a> skal <a data-id="lov/1962-06-22-12/§3" class=" reference" href="/lov/1962-06-22-12/%C2%A73">§ 3 første ledd</a> lyde:</p><p data-uid="0" class="morTag_a avsnitt">Unntatt fra medlemskap er sykepleier som gjør tjeneste på pensjonistvilkår. Departementet kan gi forskrift med utfyllende bestemmelser om tjeneste på pensjonistvilkår. Sykepleier født i 1964 eller tidligere som er ansatt i en eller flere stillinger omfattet av pensjonsordningen der samlet arbeidstid er mindre enn 20 prosent av full stilling, og som samtidig er alderspensjonist etter loven her, er også unntatt fra medlemskap.</p></div></div></div><a class="namedAnchor" name="kapXII"></a><a class="namedAnchor" name="kapxii"></a><div data-level="1" data-id="KAPITTEL_12" data-refID="kapXII" class="morTag_bz center kapittel" id="KAPITTEL_12"><h2 class="  ">XII</h2><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">1.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Lova tek til å gjelde straks. Del X får verknad frå 1. oktober 2024, med unntak av endringane i <a data-id="lov/2010-06-25-28/§3" class=" reference" href="/lov/2010-06-25-28/%C2%A73">§§ 3</a> og <a data-id="lov/2010-06-25-28/§4" class=" reference" href="/lov/2010-06-25-28/%C2%A74">4</a>, som gjeld frå 1. januar 2025.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">2.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Del I, II, III og IV gjeld frå den tida Kongen fastset.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">3.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Under del V gjeld opphevinga av overskrifta «V. Forsørgingstillegg» i <a data-id="lov/1997-02-28-19/kap3" class=" reference" href="/lov/1997-02-28-19/kap3">kapittel 3</a> og endringane i <a data-id="lov/1997-02-28-19/§3-3" class=" reference" href="/lov/1997-02-28-19/%C2%A73-3">§§ 3-3</a>, <a data-id="lov/1997-02-28-19/§3-24" class=" reference" href="/lov/1997-02-28-19/%C2%A73-24">3-24</a>, <a data-id="lov/1997-02-28-19/§3-25" class=" reference" href="/lov/1997-02-28-19/%C2%A73-25">3-25</a>, <a data-id="lov/1997-02-28-19/§3-26" class=" reference" href="/lov/1997-02-28-19/%C2%A73-26">3-26</a>, <a data-id="lov/1997-02-28-19/§4-5" class=" reference" href="/lov/1997-02-28-19/%C2%A74-5">4-5</a>, <a data-id="lov/1997-02-28-19/§4-9" class=" reference" href="/lov/1997-02-28-19/%C2%A74-9">4-9</a>, <a data-id="lov/1997-02-28-19/§4-10" class=" reference" href="/lov/1997-02-28-19/%C2%A74-10">4-10</a>, <a data-id="lov/1997-02-28-19/§4-15" class=" reference" href="/lov/1997-02-28-19/%C2%A74-15">4-15</a>, <a data-id="lov/1997-02-28-19/§4-16" class=" reference" href="/lov/1997-02-28-19/%C2%A74-16">4-16</a>, <a data-id="lov/1997-02-28-19/§4-20" class=" reference" href="/lov/1997-02-28-19/%C2%A74-20">4-20</a>, <a data-id="lov/1997-02-28-19/§4-21" class=" reference" href="/lov/1997-02-28-19/%C2%A74-21">4-21</a>, <a data-id="lov/1997-02-28-19/§4-23" class=" reference" href="/lov/1997-02-28-19/%C2%A74-23">4-23</a>, <a data-id="lov/1997-02-28-19/§4-26" class=" reference" href="/lov/1997-02-28-19/%C2%A74-26">4-26</a>, <a data-id="lov/1997-02-28-19/§12-15" class=" reference" href="/lov/1997-02-28-19/%C2%A712-15">12-15</a>, <a data-id="lov/1997-02-28-19/§19-3" class=" reference" href="/lov/1997-02-28-19/%C2%A719-3">19-3</a>, <a data-id="lov/1997-02-28-19/§19-8" class=" reference" href="/lov/1997-02-28-19/%C2%A719-8">19-8</a>, <a data-id="lov/1997-02-28-19/§19-9a" class=" reference" href="/lov/1997-02-28-19/%C2%A719-9a">19-9 a</a> og <a data-id="lov/1997-02-28-19/§22-16" class=" reference" href="/lov/1997-02-28-19/%C2%A722-16">22-16</a> frå 1. januar 2025.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">4.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Del VIII gjeld frå 1. juli 2025.</td></tr></table></div></div></div></div>
+		</div>
+	</div>
+	<ul class="pager">
+
+		<li class="previous">
+        
+		</li>
+				<li class="complete">
+
+				</li>
+		<li class="next ">
+
+		</li>
+	</ul>
+
+
+	</div> <!-- / Wrapper-->
+
+	<div class="modal fade" id="deleModal" tabindex="-1" role="dialog" aria-labelledby="del" aria-hidden="true">
+		<div class="modal-dialog">
+			<div class="modal-content">
+				<div class="modal-header">
+					<button type="button" class="close" data-dismiss="modal" aria-hidden="true">&times;</button>
+					<p id="del" class="modal-title">Del dokument</p>
+				</div>
+						<div class="modal-body">
+							<input id="urlTextInput" aria-label="Lenken som fører til denne siden" class="form-control dele-url" value="https://lovdata.no/LTI/lov/2024-12-20-81" autoselect/>
+							<a class="btn btn-primary btn-block URL" tabindex="0" role="button">Kopier URL</a>
+							<a class="btn btn-primary btn-block twitter" href="" target="_blank" role="button">Del på X</a>
+							<a class="btn btn-primary btn-block facebook" href="" target="_blank" role="button">Del på Facebook</a>
+							<a class="btn btn-primary btn-block linkedin" href="" target="_blank" role="button">Del på LinkedIn</a>
+							<a class="btn btn-primary btn-block email" href="" role="button">Del på e-post</a>
+						</div>
+			</div>
+			<!-- /.modal-content -->
+		</div>
+		<!-- /.modal-dialog -->
+	</div><!-- /.modal -->
+
+</main>
+
+	<script type="text/javascript">
+		$('.btn.btn-primary.btn-block.URL').click(function () {
+			$(".btn.btn-primary.btn-block.URL").select();
+			// Copy text to clipboard
+			document.execCommand('copy');
+		});
+		$(document).ready(function () {
+			var isSafari = /Safari/.test(navigator.userAgent) && /Apple Computer/.test(navigator.vendor);
+			if (navigator.userAgent.match(/(iPhone|iPod|iPad)/i) || isSafari) { // iOS + Safari does not like to have this decoded
+			} else if (location.hash != '' && decodeURIComponent(location.hash) != location.hash) {
+				location.hash = decodeURIComponent(location.hash);
+			} else if (window.location.hash == '') {
+			}
+		});
+	</script>
+
+
+
+<aside role="region" aria-labelledby="faq" class="help closed hidden-xs">
+	<h1 class="sr-only" id="faq">Brukerveiledning</h1>
+	<div class="open-help">
+		<button aria-label="Åpne informasjon om brukerveiledning" aria-expanded="false">
+			<span aria-hidden="true" class="toggle-open ss-icon ss-symbolicons-block">&#x2753;</span>
+			<span aria-hidden="true" class="toggle-close ss-icon ss-symbolicons-block">&#x2421;</span>
+		</button>
+		<noscript>
+			<a aria-label="Gå til hjelpeside" class="open-help-noscript" href="/info/faq"></a>
+		</noscript>
+	</div>
+	<div class="help-container hiddenSidePanel" aria-hidden="true">
+		<h2>Trenger du brukerveiledning?</h2>
+		<p><a class="infolink" href="/info/faq">Få svar på ofte stilte spørsmål her (FAQ)</a></p>
+		<p>Lovdata kan dessverre ikke svare på spørsmål angående juridiske problemer. Lovdata kan heller ikke bidra med å tolke regelverket eller finne frem til rettsregler som passer i et bestemt tilfelle. Kontakt den offentlige etaten spørsmålet gjelder, eventuelt advokat eller rettshjelper hvis du har behov for slik bistand.</p>
+
+		<h2>Fant du ikke det du lette etter?</h2>
+		<p>Send en e-post til <a class="infolink" href="mailto:support@lovdata.no">support@lovdata.no</a></p>
+	</div>
+</aside>
+<footer class="footer">
+	<a href="/info/personvern#cookies" class="cookieInfo" aria-hidden="true"><i class="ss-icon ss-symbolicons-line">&#x1F36A;</i><span class="cookie-label">Om informasjonskapsler</span></a>
+	<ul class="footer-nav">
+		<li><a lang="en" href="/info/information_in_english">Information in English</a></li>
+		<li class="ld-hidden-xs"><p tabindex="0" class="popover-parent" data-placement="top" data-toggle="popover" data-trigger="focus hover" title="" data-content="Hold inne Ctrl-tasten (Cmd-tasten på Mac). Trykk samtidig på + for å forstørre eller - for å forminske.">Juster tekststørrelse<span class="sr-only">Hold inne Ctrl-tasten (Cmd-tasten på Mac). Trykk samtidig på + for å forstørre eller - for å forminske.</span></p></li>
+		<li class="visible-xs"><a href="/info/faq">Hjelp</a></li>
+		<li><a href="/info/kontakt">Kontakt</a></li>
+		<li><a href="/info/brukeravtale">Brukeravtale</a></li>
+	</ul>
+</footer>
+
+	</body>
+</html>
+

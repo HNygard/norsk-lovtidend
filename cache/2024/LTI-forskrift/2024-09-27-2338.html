@@ -1,0 +1,472 @@
+
+<!DOCTYPE html
+>
+<html lang="no" class="no-js">
+
+<head>
+	
+	<!-- Le styles --><link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Caveat">
+	<!-- Modaal -->
+	<link rel="stylesheet" href="/resources/css/modaal.min.css"><!--[if lt IE 9]><![endif]--><!-- Le scripts --><script>
+			var dev = false;
+		</script>
+		<!-- Plausible -->
+		<script defer data-domain="lovdata.no" src="https://plausible.io/js/plausible.js"></script>
+		<!-- End Plausible --><!-- Modaal --><link rel="icon" href="/resources/img/logo/new/lovdata-logosymbol-stortingsrod.svg" type="image/svg+xml" sizes="16x16 32x32 48x48 64x64">
+	<link rel="apple-touch-icon-precomposed" href="/resources/img/logo/new/lovdata-logosymbol-stortingsrod.svg" type="image/svg+xml" sizes="152x152">
+	<link rel="apple-touch-icon" href="/resources/img/logo/new/lovdata-logosymbol-stortingsrod.svg" type="image/svg+xml" sizes="152x152">
+
+	<meta charset="utf-8">
+	<title>Forskrift om skikkethetsvurdering, utvisning, bortvisning og utestenging av studenter ved Politihøgskolen (skikkethetsforskriften) - Lovdata</title>
+	<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5">
+	<meta name="google-site-verification" content="ENJVlOsNC5zBiaC_PChgiRbBrUBjN6P-Owo6nwS9--Q"/>
+	<meta name="application-name" content="Lovdata"/>
+	<meta property="fb:admins" content="711945576, 714678011"/>
+		<meta name="robots" content="noodp">
+		<meta name="description" content="Skikkethetsforskriften">
+		<meta name="twitter:card" content="summary"/>
+		<meta name="twitter:description" content="Skikkethetsforskriften">
+		<meta name="twitter:site" content="@lovdata"/>
+		<meta name="twitter:title" content="Forskrift om skikkethetsvurdering, utvisning, bortvisning og utestenging av studenter ved Politihøgskolen (skikkethetsforskriften)"/>
+</head>
+
+	<body class="template-document">
+
+	<div aria-hidden="true" class="print-logo">
+		<img src="/resources/img/logo/new/lovdata-logo-primaer.svg" alt="Lovdata-logo"/>
+	</div>
+
+	<div id="skiplinks">
+		<a href="#main-content">Til hovedinnhold</a>
+	</div>
+
+<header>
+	<div class="ld-navbar" id="ld-navbar">
+
+		<a class="logo" href="/" aria-label="Til forsiden"></a>
+
+				<button class="open-search" aria-label="Åpne søk">
+			<i class="ss-icon ss-symbolicons-block" aria-hidden="true">&#x1F50D;</i>
+		</button>
+
+		<div class="middleContainer">
+			<a tabindex="0" role="button" aria-label="Åpne/lukk meny" class="menu_toggler" aria-expanded="false">
+				<span></span>
+			</a>
+
+			<form class="mainSearch" role="search" id="sok" action="/sok" METHOD="get">
+
+
+				<script>
+					document.addEventListener("DOMContentLoaded", function () {
+						const searchInput = document.getElementById("globSearch");
+						const form = document.querySelector("form");
+
+						form.addEventListener("submit", function () {
+							searchInput.classList.add("loading");
+						});
+
+						searchInput.addEventListener('keydown', event => { //Turn textarea into input.
+							if (event.code === 'Enter') {
+								event.preventDefault();
+								form.submit();
+								searchInput.classList.add("loading");
+							}
+						});
+					});
+
+					var searchInDocumentPlaceholder = '';
+					var searchInDocument = '';
+
+					// JavaScript function to monitor input and apply changes
+					document.addEventListener("DOMContentLoaded", function () {
+						const searchInput = document.getElementById("globSearch");
+						const form = document.getElementById("sok");
+						const wordCounter = document.getElementById("word-counter");
+						const freeSearchHelpText = document.getElementById("freesearch-help-text");
+						const bottomInfo = document.getElementById("search-bottom-info");
+
+						searchInput.placeholder = 'Søk med opp til fem søkeord eller skriv lengre for å gjøre et frisøk'
+
+						// Handle changes to the form class and action
+						searchInput.addEventListener("input", function () {
+							var startsWithQuote = (searchInput.value.startsWith("\"") || searchInput.value.startsWith("\'") || searchInput.value.startsWith("«"));
+							var blankSpaceCount = (searchInput.value.match(/ ./g) || []).length;
+							if (blankSpaceCount !== 0) {
+								blankSpaceCount += 1;
+							}
+
+							if (blankSpaceCount > 5 && !startsWithQuote) {
+								wordCounter.style.visibility = "visible"
+								searchInput.classList.add("expanded");
+
+								// Change the form action to "/frisok"
+								form.setAttribute("action", "/frisok");
+								form.setAttribute("method", "POST");
+								wordCounter.innerHTML = searchInput.value.length + "/500";
+								freeSearchHelpText.innerHTML = 'Nå gjør du et frisøk. Du kan stille et spørsmål, forklare en situasjon eller beskrive hva du leter etter.'
+								searchInput.classList.add("frisok-icon")
+							} else {
+								if (blankSpaceCount === 0) {
+									bottomInfo.style.display = "none"
+								} else {
+									bottomInfo.style.display = "flex"
+									wordCounter.innerHTML = blankSpaceCount + "/5";
+									freeSearchHelpText.innerHTML = 'Bruk mer enn fem søkeord for å gjøre et frisøk.'
+								}
+
+								searchInput.classList.remove("expanded");
+								searchInput.classList.remove("frisok-icon")
+
+								form.setAttribute("action", "/sok"); // Set the form action back to "/sok"
+								form.setAttribute("method", "GET");
+							}
+						});
+
+						const updateHeightOfSearchBox = () => {
+							var expandedSearchField = 0
+							searchInput.style.height = 'auto';
+							const newHeightOfInput = expandedSearchField + searchInput.scrollHeight;
+							searchInput.style.height = newHeightOfInput + 'px';
+						};
+						searchInput.addEventListener('input', updateHeightOfSearchBox);
+					});
+				</script>
+
+				<div class="search">
+					<label class="sr-only" for="globSearch">Søketekst</label>
+					<span class="search-box-container">
+						<div class="search-box-container-absolute">
+							<textarea class="search-input" type="text" id="globSearch" name="q"
+							
+							placeholder="Søk med opp til fem søkeord eller skriv lengre for å gjøre et frisøk"></textarea>
+							<div class="search-bottom-info" id="search-bottom-info">
+								<div class="freesearch-help-text" id="freesearch-help-text"></div>
+								<div class="word-counter" id="word-counter" title="Dersom du bruker mer enn fem søkeord vil du utføre et frisøk"></div>
+							</div>
+						</div>
+					</span>
+					<input type="submit" class="submit" value="Søk">
+					<div class="close-mobile-search">Avbryt</div>
+				</div>
+			</form>
+		</div>
+		<a class="pro-login" href="/pro&#x2f;LTI&#x2f;forskrift&#x2f;2024-09-27-2338" title="Logg inn"><span>Logg inn</span><i class="ss-icon ss-symbolicons-block">&#x1F512;</i></a>
+	</div>
+</header>
+	<nav aria-labelledby="menuHeader">
+		<h1 class="sr-only" id="menuHeader">Hovedmeny</h1>
+		<!-- Menu content -->
+		<div class="leftPanel">
+		<div class="left-menu" aria-hidden="true">
+			<div class="menu-item-container hidden">
+				<ul class="top-level-menu">
+					<li class="resIcon top-level">
+						<div class="gmi-container leftIcon">
+							<button class="gliding-menu-item menuTgl" aria-expanded="false">Rettskilder</button>
+						</div>
+						<ul class="second-level-menu hiddenSubMenu" aria-hidden="true">
+							<li class="lovIcon second-level-icon resources">
+								<div class="gmi-container leftIcon">
+									<a class="gliding-menu-item" href="/register/lover">Lover</a>
+								</div>
+							</li>
+							<li class="sntForIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/forskrifter">Sentrale forskrifter mv.</a></div>
+							</li>
+							<li class="lokForIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/lokaleForskrifter">Lokale forskrifter</a></div>
+							</li>
+							<li class="ltIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/lovtidend">Norsk Lovtidend</a></div>
+							</li>
+							<li class="storVedIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/stortingsvedtak">Stortingsvedtak</a></div>
+							</li>
+							<li class="eosIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/eosAvtalen">EØS-avtalen</a></div>
+							</li>
+							<li class="traIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/traktater">Norges traktater</a></div>
+							</li>
+							<li class="decIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/avgjørelser">Rettsavgjørelser</a></div>
+							</li>
+							<li class="trrIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/trygderetten">Trygderettssaker</a></div>
+							</li>
+							<li class="tarIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/tariffavtaler">Tariffavtaler</a></div>
+							</li>
+							<li class="forarbeidIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/husleietvistutvalget">Husleietvistutvalget</a></div>
+							</li>
+							<li class="forarbeidIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/personvernnemnda">Personvernnemnda</a></div>
+							</li>
+							<li class="sphIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/sph">Statens Personalhåndbok</a></div>
+							</li>
+							<li class="lovIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/loverEngelsk">Translated acts</a></div>
+							</li>
+							<li class="sntForIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/forskrifterEngelsk">Translated regulations</a></div>
+							</li>
+							<li class="decIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/avgjørelserEngelsk">Translated decisions</a></div>
+							</li>
+						</ul>
+					</li>
+					<li class="servIcon top-level">
+						<div class="gmi-container leftIcon">
+							<button class="gliding-menu-item menuTgl">Tjenester</button>
+						</div>
+						<ul class="second-level-menu hiddenSubMenu" aria-hidden="true">
+							<li class="proIcon second-level-icon">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="https://pro.lovdata.no">Lovdata Pro</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="https://www.europalov.no">Europalov.no</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/api">API</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/rss">RSS-feed</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/eli">ELI (beta)</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/publikasjoner">E-publikasjoner</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/tjenester/tidsskrift">Tidsskrifter</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="https://hjelp.lovdata.no/article/170-sokeoppdrag-og-utskrifter">Søkeoppdrag</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="http://hjelp.lovdata.no/article/97-kursinformasjon">Kurs</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/eksamen">Eksamen</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/landslov">Landsloven</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/22juli">22. juli-saken</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/advokater">Advokatoversikt</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/lenker">Lenker</a>
+								</div>
+							</li>
+						</ul>
+					</li>
+					<li class="infIcon top-level">
+						<div class="gmi-container leftIcon">
+							<button class="gliding-menu-item menuTgl">Om Lovdata</button>
+						</div>
+						<ul class="second-level-menu hiddenSubMenu" aria-hidden="true">
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/om_lovdata">Generell informasjon</a></div>
+							</li>
+							<li>
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/brukeravtale">Brukeravtale</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/redaktoransvar">Redaktøransvar</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/kontakt">Kontakt oss</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/milopolicy">Miljøpolicy</a></div>
+							</li>
+						</ul>
+					</li>
+				</ul>
+
+				<ul class="top-level-menu">
+					<li class="menuItm grlIcon top-level btmIcon">
+						<div class="gmi-container leftIcon"><a class="gliding-menu-item grl" href="https://grunnloven.lovdata.no">Grunnloven</a></div>
+					</li>
+					<li class="menuItm cookIcon top-level btmIcon">
+						<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/info/personvern">Personvern</a></div>
+					</li>
+					<li class="menuItm linkedinIcon top-level btmIcon">
+						<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="https://www.linkedin.com/company/lovdata/">Linkedin</a></div>
+					</li>
+				</ul>
+			</div>
+		</div>
+		</div>
+	</nav>
+
+<main id="main-content" class="docMain">
+
+
+	<script type="text/javascript">
+		var documentURL = "/dokument/LTI/forskrift/2024-09-27-2338";
+	</script>
+
+	<section aria-labelledby="toolHeader">
+		<h1 class="sr-only" id="toolHeader">Verktøylinje</h1>
+		<div class="fixed-header">
+			<div class="dropdown-wrap">
+				<div class="bgcDoc">
+					<p aria-hidden="true">Forskrift om skikkethetsvurdering, utvisning, bortvisning og utestenging av studenter ved Politihøgskolen (skikkethetsforskriften)</p>
+				</div>
+			</div>
+			<a class="open-meta-list open-meta-list-dropdown"><i class="ss-icon  ss-symbolicons-block">&#xEE00;</i></a>
+			<ul class="meta-list">
+				<li>
+					<a role="button" aria-label="Skriv ut" href="javascript:print()" class="tooltip-parent" data-toggle="tooltip" data-placement="bottom" title="Skriv ut"><i aria-hidden="true" class="ss-icon ss-symbolicons-block">&#x2399;</i></a>
+				</li>
+						<li>
+							<a role="button" tabindex="0" aria-label="Del dokument" class="tooltip-parent share-dokument" data-toggle="tooltip" data-placement="bottom" title="Del dokument" data-id="https://lovdata.no/LTI/forskrift/2024-09-27-2338"><i aria-hidden="true" class="ss-icon  ss-symbolicons-block">&#xF601;</i></a>
+						</li>
+			</ul>
+			<ul class="meta-list-dropdown">
+				<li class="mobile-only"><a><i class="ss-icon ss-symbolicons-block">&#x2399;</i>Skriv ut</a></li>
+						<li><a tabindex="0" role="button" class="share-dokument" data-id="https://lovdata.no/LTI/forskrift/2024-09-27-2338"><i aria-hidden="true" class="ss-icon  ss-symbolicons-block">&#xF601;</i>Del dokument</a></li>
+			</ul>
+		</div>
+
+	</section>
+
+
+	<div class="outer-main-content specialDoc gazetteBorder ">
+				<div class="docStatusBanner gazette"><p>Opprinnelig kunngjort versjon</p></div>
+				<div class="printDocStatusBanner gazette"><p>Opprinnelig kunngjort versjon</p></div>
+		<div class="lt-inner-main-content main-content" > 
+			<div class="header inner-max-width">
+				<p class="hjemmel small gray"></p>
+			</div>
+
+			<div id="map" class="map"></div>
+
+<div id="maincolOneColumn"><div id="lovdataDocument" class=" commentWidget desktop"><div class="lt-ajour-varsel"><a href="/static/lovtidend/ltavd1/2024/sf-20240927-2338.pdf" target="blank" role="button" class="btn btn-default docView"><img src="/resources/images/blue-document-pdf.png" alt="PDF-ikon" class="freeBtnIcon"/>PDF-versjon</a><a href="/static/lovtidend/ltavd1/2024/sf-20240927-2338.pdf.asc" target="blank" role="button" class="btn btn-default docView"><img src="/resources/images/lock.png" alt="Hengelås-ikon" class="freeBtnIcon"/>Signatur</a><a href="/xml/LTI/sf-20240927-2338.xml" target="blank" role="button" class="btn btn-default docView"><img src="/resources/images/blue-document-node.png" alt="Dokument-ikon" class="freeBtnIcon"/>XML-versjon</a><a class="reference btn btn-default docView" href="/SF/forskrift/2024-09-27-2338">➦ Gå til ajourført versjon</a></div><div class=" metaWrapper" id="documentMeta"><table style="width:100%" class="metaTitle"><tr><td class="metaTitleEmblem mediumIcons lightgray"><img width="40" style="background-size: 100%" src="/resources/images/document/lovtidend-skjold.png" alt="Norsk Lovtidend logo"/></td><td class="metaTitleText"><h1 aria-labelledby="docStatus">Forskrift om skikkethetsvurdering, utvisning, bortvisning og utestenging av studenter ved Politihøgskolen (skikkethetsforskriften)</h1></td></tr></table><table class=" meta" style="width:100%"><tbody><tr class="odd"><th class=" metafieldLabel">Dato</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_dato">FOR-2024-09-27-2338</td></tr><tr class="even"><th class=" metafieldLabel">Departement</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_departement">Justis- og beredskapsdepartementet</td></tr><tr class="odd"><th class=" metafieldLabel">Ikrafttredelse</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_ikraft">01.10.2024</td></tr><tr class="even"><th class=" metafieldLabel">Endrer</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_endrer"><a data-id="forskrift/2010-03-15-5040" class=" reference" href="/forskrift/2010-03-15-5040">FOR-2010-03-15-5040</a></td></tr><tr class="odd"><th class=" metafieldLabel">Hjemmel</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_hjemmel"><a data-id="lov/1995-08-04-53/§24a" class=" reference" href="/lov/1995-08-04-53/%C2%A724a">LOV-1995-08-04-53-§24a</a>, <a data-id="lov/1995-08-04-53/§24c" class=" reference" href="/lov/1995-08-04-53/%C2%A724c">LOV-1995-08-04-53-§24c</a>, <a data-id="forskrift/2005-11-25-1330/§4" class=" reference" href="/forskrift/2005-11-25-1330/%C2%A74">FOR-2005-11-25-1330-§4</a>, <a data-id="forskrift/2024-07-31-2337" class=" reference" href="/forskrift/2024-07-31-2337">FOR-2024-07-31-2337</a></td></tr><tr class="even"><th class=" metafieldLabel">Kunngjort</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_kunngjort">01.10.2024   kl. 15.10</td></tr><tr class="odd"><th class=" metafieldLabel">Journalnr</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_journalfoert">2024-1041</td></tr><tr class="even"><th class=" metafieldLabel">Korttittel</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_korttittel">Skikkethetsforskriften</td></tr></tbody></table></div><div class="metaBottom"></div><hr class="red"/><div id="documentBody"><p data-uid="0" class="morTag_mf small no-text-indent marg"><strong class=" ">Hjemmel:</strong> Fastsatt av Politidirektoratet 27. september 2024 med hjemmel i <a data-id="lov/1995-08-04-53/§24a" class=" reference" href="/lov/1995-08-04-53/%C2%A724a">lov 4. august 1995 nr. 53 om politiet (politiloven) §§ 24a</a> og <a data-id="lov/1995-08-04-53/§24c" class=" reference" href="/lov/1995-08-04-53/%C2%A724c">24c</a> og <a data-id="forskrift/2005-11-25-1330/§4" class=" reference" href="/forskrift/2005-11-25-1330/%C2%A74">forskrift 25. november 2005 nr. 1330 om Politihøgskolens styre, oppgaver og virksomhet § 4 nr. 1 bokstav c</a>, jf. <a data-id="forskrift/2024-07-31-2337" class=" reference" href="/forskrift/2024-07-31-2337">godkjennelses- og delegeringsvedtak 31. juli 2024 nr. 2337</a>.</p><a class="namedAnchor" name="kap1"></a><div data-level="1" data-id="KAPITTEL_1" data-refID="kap1" class="morTag_b kapittel" id="KAPITTEL_1"><h2 class="  ">Kapittel 1. Innledende bestemmelser</h2><a class="documentPart_scrollMargin" name="§1"></a><a name="PARAGRAF_1"></a><div data-id="PARAGRAF_1" class="morTag_p paragraf" id="PARAGRAF_1"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 1.</span><span class=" paragrafTittel "><em class=" ">Virkeområde</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Denne forskriften regulerer utvisning, bortvisning og utestenging av studenter ved Politihøgskolen samt skikkethetsvurdering av studenter ved Politihøgskolens grunnutdanning (bachelorutdanningen) i medhold av <a data-id="lov/1995-08-04-53/§24c" class=" reference" href="/lov/1995-08-04-53/%C2%A724c">politiloven § 24c</a>.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2024-09-27-2338/§1" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§2"></a><a name="PARAGRAF_2"></a><div data-id="PARAGRAF_2" class="morTag_p paragraf" id="PARAGRAF_2"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 2.</span><span class=" paragrafTittel "><em class=" ">Politihøgskolens informasjonsplikt</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Ved studiestart skal Politihøgskolen sørge for at studentene får informasjon om reglene om utvisning, bortvisning og utestenging, og i hvilke tilfeller <a data-id="lov/1995-08-04-53" class=" reference" href="/lov/1995-08-04-53">politiloven</a> og denne forskriften pålegger Politihøgskolen eller styret å vurdere reaksjoner som nevnt. Politihøgskolen skal sørge for at alle bachelorstudentene får informasjon om innholdet i reglene om skikkethet etter <a data-id="lov/1995-08-04-53" class=" reference" href="/lov/1995-08-04-53">politiloven</a> og denne forskriften.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2024-09-27-2338/§2" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§3"></a><a name="PARAGRAF_3"></a><div data-id="PARAGRAF_3" class="morTag_p paragraf" id="PARAGRAF_3"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 3.</span><span class=" paragrafTittel "><em class=" ">Reaksjoner som kan ilegges</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Politihøgskolen kan ilegge følgende reaksjoner:</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">a.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Utvisning</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">b.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Utestenging</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">c.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Bortvisning</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">d.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Skriftlig advarsel.</td></tr></table><p data-uid="0" class="morTag_a avsnitt">Utvisning innebærer at studenten mister sin studieplass og ikke kan avlegge eksamen. Etter utløp av utvisningsperioden kan studenten søke opptak på nytt på de vilkår som gjelder da. Hvorvidt studenten skal godskrives tidligere gjennomført utdanning ved Politihøgskolen avgjøres etter de vanlige regler for godkjenning av tidligere utdanning. En student kan utvises i inntil fem år eller varig.</p><p data-uid="0" class="morTag_a avsnitt">Utestenging innebærer at studenten utelukkes fra enhver utdanning ved Politihøgskolen og ikke kan avlegge eksamen i tiden vedkommende er utestengt. En student kan utestenges i inntil tre år.</p><p data-uid="0" class="morTag_a avsnitt">Bortvisning innebærer at studenten forbys å oppholde seg på hele eller nærmere angitte områder på Politihøgskolen eller utelukkes fra å delta i nærmere angitt undervisning eller på andre nærmere angitte arrangementer i tilknytning til studiet i regi av Politihøgskolen. Oppholdsforbud og utelukkelse fra deltakelse kan kombineres. Studenten kan ikke avlegge eksamen i den tiden vedkommende er bortvist på grunn av fusk. En student kan bortvises i inntil ett år.</p><p data-uid="0" class="morTag_a avsnitt">Skriftlig advarsel påvirker ikke studentenes rett til opphold og studier ved Politihøgskolen.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2024-09-27-2338/§3" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div></div><a class="namedAnchor" name="kap2"></a><div data-level="1" data-id="KAPITTEL_2" data-refID="kap2" class="morTag_b kapittel" id="KAPITTEL_2"><h2 class="  ">Kapittel 2. Skikkethetsvurdering av studenter på bachelorutdanningen</h2><a class="documentPart_scrollMargin" name="§4"></a><a name="PARAGRAF_4"></a><div data-id="PARAGRAF_4" class="morTag_p paragraf" id="PARAGRAF_4"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 4.</span><span class=" paragrafTittel "><em class=" ">Formålet med skikkethetsvurderingen</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Skikkethetsvurderingen etter <a data-id="lov/1995-08-04-53/§24c" class=" reference" href="/lov/1995-08-04-53/%C2%A724c">politiloven § 24c</a> skal påse at studenten etter opptak og gjennom studiet fyller kravet til skikkethet for å kunne gjøre tjeneste i politiet som følger av <a data-id="lov/1995-08-04-53/§18" class=" reference" href="/lov/1995-08-04-53/%C2%A718">politiloven § 18</a> og de krav til polititjenestepersoner som følger av <a data-id="forskrift/1990-06-22-3963" class=" reference" href="/forskrift/1990-06-22-3963">politiinstruksen</a>. Kravet til skikkethet gjelder gjennom hele studiet, også når studenten er i praksis.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2024-09-27-2338/§4" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§5"></a><a name="PARAGRAF_5"></a><div data-id="PARAGRAF_5" class="morTag_p paragraf" id="PARAGRAF_5"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 5.</span><span class=" paragrafTittel "><em class=" ">Vurderingskriterier for skikkethet</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Vurderingen av en students skikkethet, herunder spørsmålet om en student er uskikket og skal utvises fra Politihøgskolen, skal bygge på de krav til skikkethet for tjeneste i politiet som er gitt i lov og de krav som <a data-id="forskrift/1990-06-22-3963" class=" reference" href="/forskrift/1990-06-22-3963">politiinstruksen</a> stiller til polititjenestepersoners opptreden i og utenfor tjeneste.</p><p data-uid="0" class="morTag_a avsnitt">Kravet til skikkethet innebærer at studenten må være egnet og ha den nødvendige tillit for tjenesten. Det skal foretas en samlet og konkret vurdering av studentens skikkethet. Det skal særlig legges vekt på studentens modenhet, integritet, ansvars- og pliktfølelse og pålitelighet. Alminnelig fremtreden under utdanningen og opptreden overfor publikum skal også tillegges vekt. En enkeltstående hendelse skal normalt ikke være tilstrekkelig grunn til å vurdere studenten som uskikket, men kan være tilstrekkelig dersom studentens handling eller unnlatelse har medført en strafferettslig reaksjon eller det foreligger andre særlige forhold.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2024-09-27-2338/§5" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§6"></a><a name="PARAGRAF_6"></a><div data-id="PARAGRAF_6" class="morTag_p paragraf" id="PARAGRAF_6"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 6.</span><span class=" paragrafTittel "><em class=" ">Tidspunkt for skikkethetsvurdering</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Politihøgskolen kan sette faste tidspunkter for vurdering av skikkethet.</p><p data-uid="0" class="morTag_a avsnitt">Dersom det i løpet av studiet oppstår begrunnet tvil om en student er skikket, skal det foretas en særskilt skikkethetsvurdering. Følgende forhold skal alltid medføre at det foretas en særskilt skikkethetsvurdering:</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">a.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">fusk eller forsøk på fusk</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">b.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">unnlatt medvirkning til dopingkontroll, jf. <a data-id="lov/1995-08-04-53/§24c" class=" reference" href="/lov/1995-08-04-53/%C2%A724c">politiloven § 24c</a></td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">c.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">grove brudd på politiets regler om edruelighet, jf. <a data-id="lov/1995-08-04-53/§24d" class=" reference" href="/lov/1995-08-04-53/%C2%A724d">politiloven § 24d</a>.</td></tr></table><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2024-09-27-2338/§6" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§7"></a><a name="PARAGRAF_7"></a><div data-id="PARAGRAF_7" class="morTag_p paragraf" id="PARAGRAF_7"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 7.</span><span class=" paragrafTittel "><em class=" ">Bruk av opplysninger fra politiets registre</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Politihøgskolen kan i skikkethetsvurderingen legge vekt på opplysninger som den får utlevert fra den behandlingsansvarlige fra straffesaker og følgende registre:</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">a.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">reaksjonsregisteret (<a data-id="forskrift/2013-09-20-1097/kap44" class=" reference" href="/forskrift/2013-09-20-1097/kap44">politiregisterforskriften kap. 44</a>)</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">b.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">kriminaletterretningsregisteret (<a data-id="forskrift/2013-09-20-1097/kap47" class=" reference" href="/forskrift/2013-09-20-1097/kap47">politiregisterforskriften kap. 47</a>)</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">c.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">straffesaksregisteret (<a data-id="forskrift/2013-09-20-1097/kap48" class=" reference" href="/forskrift/2013-09-20-1097/kap48">politiregisterforskriften kap. 48</a>)</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">d.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">politioperativt register (<a data-id="forskrift/2013-09-20-1097/kap53" class=" reference" href="/forskrift/2013-09-20-1097/kap53">politiregisterforskriften kap. 53</a>).</td></tr></table><p data-uid="0" class="morTag_a avsnitt">Politihøgskolen kan i skikkethetsvurderingen legge vekt på opplysninger som mottas fra Politiets sikkerhetstjeneste.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2024-09-27-2338/§7" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div></div><a class="namedAnchor" name="kap3"></a><div data-level="1" data-id="KAPITTEL_3" data-refID="kap3" class="morTag_b kapittel" id="KAPITTEL_3"><h2 class="  ">Kapittel 3. Saksbehandlingsregler ved spørsmål om skikkethet</h2><a class="documentPart_scrollMargin" name="§8"></a><a name="PARAGRAF_8"></a><div data-id="PARAGRAF_8" class="morTag_p paragraf" id="PARAGRAF_8"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 8.</span><span class=" paragrafTittel "><em class=" ">Politihøgskolens mottak av tvilsmeldinger</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Politihøgskolen skal ha rutiner for mottak og behandling av tvilsmeldinger om en students skikkethet. Den som leverer tvilsmelding regnes ikke som part i saken.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2024-09-27-2338/§8" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§9"></a><a name="PARAGRAF_9"></a><div data-id="PARAGRAF_9" class="morTag_p paragraf" id="PARAGRAF_9"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 9.</span><span class=" paragrafTittel "><em class=" ">Vurderingssamtaler og skikkethetsoppfølging</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Rektor oppnevner ansvarlig for gjennomføring av vurderingssamtaler og utvidet oppfølging og veiledning (skikkethetsoppfølging).</p><p data-uid="0" class="morTag_a avsnitt">Dersom det foreligger begrunnet tvil om studentens skikkethet, skal den ansvarlige varsle studenten skriftlig og innkalle til vurderingssamtale. Den ansvarlige skal sørge for at saken blir så godt opplyst som mulig.</p><p data-uid="0" class="morTag_a avsnitt">Dersom det etter vurderingssamtalen fortsatt er tvil om studentens skikkethet, skal studenten få tilbud om skikkethetsoppfølging, med mindre det er åpenbart at slik oppfølging ikke er egnet til å avklare tvil om studentens skikkethet.</p><p data-uid="0" class="morTag_a avsnitt">Fra vurderingssamtalen skal det lages skriftlig referat inneholdende en beskrivelse av saksforholdet og eventuelle planer for skikkethetsoppfølging.</p><p data-uid="0" class="morTag_a avsnitt">Hvis skikkethetsoppfølging ikke er aktuelt eller ikke leder til nødvendige endring og utvikling hos studenten, skal rektor fremme saken for skikkethetsnemnda.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2024-09-27-2338/§9" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§10"></a><a name="PARAGRAF_10"></a><div data-id="PARAGRAF_10" class="morTag_p paragraf" id="PARAGRAF_10"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 10.</span><span class=" paragrafTittel "><em class=" ">Skikkethetsnemnda</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Styret skal oppnevne en skikkethetsnemnd for bachelorutdanningen. Nemnda skal bestå av følgende medlemmer:</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">a.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">rektor ved Politihøgskolen</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">b.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">leder av bachelorutdanningen</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">c.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">en representant fra utdanningslederne eller de praksisansvarlige</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">d.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">en representant fra undervisningspersonalet</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">e.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">en studentrepresentant</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">f.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">en representant fra annen høyskole eller universitet.</td></tr></table><p data-uid="0" class="morTag_a avsnitt">Leder av bachelorutdanningen, representanten fra undervisningspersonalet og studentrepresentanten skal tilhøre den avdelingen studenten studerer ved. Studenter på andre studieår (B2) hører under avdeling Oslo.</p><p data-uid="0" class="morTag_a avsnitt">Minst ett av nemndsmedlemmene skal ha juridisk embetseksamen eller mastergrad i rettsvitenskap.</p><p data-uid="0" class="morTag_a avsnitt">Rektor ved Politihøgskolen og leder av bachelorutdanningen er faste medlemmer av nemnda. Studentrepresentantene og deres varamedlemmer oppnevnes for ett år. De øvrige medlemmene oppnevnes for to år om gangen. Det oppnevnes personlige varamedlemmer for alle medlemmene. Medlemmer og varamedlemmer kan gjenoppnevnes to ganger. Studentrepresentantene kan ikke gjenoppnevnes. Rektor ved Politihøgskolen eller dennes varamedlem er leder for nemnda. Leder av bachelorutdanningen er nestleder. Nemnda er beslutningsdyktig når minst to tredjedeler av medlemmene og enten leder, nestleder eller varamedlem for disse, er til stede.</p><p data-uid="0" class="morTag_a avsnitt">I hastesaker kan rektor ved Politihøgskolen oppnevne et midlertidig medlem av nemnda dersom det ellers vil være uforholdsmessig vanskelig å få saken behandlet innen rimelig tid. Medlemmet som oppnevnes midlertidig må være fra samme kategori som det styreoppnevnte medlemmet som ikke kan møte. Styret skal i så fall varsles innen neste styremøte.</p><p data-uid="0" class="morTag_a avsnitt">Når et medlem trer ut av den funksjonen som var grunnlag for oppnevningen, skal det oppnevnes nytt medlem så snart som mulig. Dersom medlemmet slutter i sin stilling ved Politihøgskolen, skal det tre ut av nemnda senest ved arbeidsforholdets avslutning. Eksternt medlem og studentmedlem kan fortsette som medlem av nemnda inntil nytt medlem er oppnevnt.</p><p data-uid="0" class="morTag_a avsnitt">Et medlem av skikkethetsnemnda kan ikke samtidig være medlem av Politihøgskolens styre.</p><p data-uid="0" class="morTag_a avsnitt">Rektor ved Politihøgskolen oppnevner sekretær for skikkethetsnemnda.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2024-09-27-2338/§10" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§11"></a><a name="PARAGRAF_11"></a><div data-id="PARAGRAF_11" class="morTag_p paragraf" id="PARAGRAF_11"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 11.</span><span class=" paragrafTittel "><em class=" ">Saksbehandlingen i skikkethetsnemnda</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Nemnda skal uten unødig opphold ta til behandling saker fremmet av rektor ved Politihøgskolen. Nemnda skal påse at saken er så godt opplyst som mulig. All skriftlig dokumentasjon skal følge med når en sak fremmes, og nemnda kan foreta egne undersøkelser.</p><p data-uid="0" class="morTag_a avsnitt">Studenten skal gis anledning til å forklare seg muntlig for nemnda. Studenten skal varsles i god tid om tidspunktet for møtet og gjøres kjent med opplysningene i saken.</p><p data-uid="0" class="morTag_a avsnitt">Det skal føres protokoll fra møtene.</p><p data-uid="0" class="morTag_a avsnitt">Nemnda kan avgi innstilling til styret om å fatte vedtak om reaksjoner etter § 12.</p><p data-uid="0" class="morTag_a avsnitt">Dersom nemnda er i tvil om studenten er skikket for tjeneste i politiet eller om det er grunnlag for reaksjon på annet grunnlag etter § 12, kan nemnda, med studentens samtykke, fastsette skikkethetsoppfølging for å få dette avklart.</p><p data-uid="0" class="morTag_a avsnitt">Avgjørelser i skikkethetsnemnda treffes ved alminnelig flertall. Ved stemmelikhet er stemmen til nemndas leder avgjørende. Er nemndas leder eller dennes varamedlem ikke til stede, er møtelederens stemme avgjørende.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2024-09-27-2338/§11" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§12"></a><a name="PARAGRAF_12"></a><div data-id="PARAGRAF_12" class="morTag_p paragraf" id="PARAGRAF_12"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 12.</span><span class=" paragrafTittel "><em class=" ">Styrets vedtakskompetanse</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Styret kan på bakgrunn av innstilling fra skikkethetsnemnda fatte vedtak om følgende reaksjoner:</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">a.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">utvise student som anses uskikket for tjeneste i politiet, jf. <a data-id="lov/1995-08-04-53/§24c" class=" reference" href="/lov/1995-08-04-53/%C2%A724c">politiloven § 24c første ledd</a>. Styret kan etter en konkret vurdering likevel gi en studenten anledning til å fullføre studieåret. Det skal da gis karakterutskrift av avlagte og beståtte eksamener som bekrefter oppnådde studiepoeng, men det skal ikke utstedes vitnemål.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">b.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">utvise eller bortvise student som gjør seg skyldig i fusk eller forsøk på fusk, jf. <a data-id="lov/1995-08-04-53/§24c" class=" reference" href="/lov/1995-08-04-53/%C2%A724c">politiloven § 24c tredje ledd</a></td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">c.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">utvise eller utestenge student som nekter å medvirke til dopingkontroll, jf. <a data-id="lov/1995-08-04-53/§24c" class=" reference" href="/lov/1995-08-04-53/%C2%A724c">politiloven § 24c fjerde ledd</a></td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">d.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">utvise eller utestenge student som ved grovt klanderverdig adferd som skaper fare for liv eller helse for personer som studenten kommer i kontakt med i undervisningen, jf. <a data-id="lov/1995-08-04-53/§24c" class=" reference" href="/lov/1995-08-04-53/%C2%A724c">politiloven § 24c andre ledd</a></td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">e.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">bortvise student som etter forutgående advarsel på ny har opptrådt grovt forstyrrende for medstudenters arbeid eller for virksomheten for øvrig, jf. <a data-id="lov/1995-08-04-53/§24c" class=" reference" href="/lov/1995-08-04-53/%C2%A724c">politiloven § 24c annet ledd</a>.</td></tr></table><p data-uid="0" class="morTag_a avsnitt">Studenten skal gis anledning til å forklare seg muntlig for styret før vedtak fattes.</p><p data-uid="0" class="morTag_a avsnitt">Styret kan delegere behandlingen av saker og vedtakskompetansen til et arbeidsutvalg bestående av styremedlemmer og andre ved Politihøgskolen, jf. <a data-id="forskrift/2005-11-25-1330/§2" class=" reference" href="/forskrift/2005-11-25-1330/%C2%A72">forskrift om Politihøgskolens styre, oppgaver og virksomhet § 2 nr. 6</a>.</p><p data-uid="0" class="morTag_a avsnitt">Styret kan beslutte å gi en skriftlig advarsel til en student som har opptrådt grovt forstyrrende for medstudenters arbeid eller for virksomheten for øvrig.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2024-09-27-2338/§12" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§13"></a><a name="PARAGRAF_13"></a><div data-id="PARAGRAF_13" class="morTag_p paragraf" id="PARAGRAF_13"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 13.</span><span class=" paragrafTittel "><em class=" ">Midlertidig utvisning i særlig alvorlige tilfeller</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Dersom det er grunn til å anta at en student har begått en straffbar handling eller har brutt Politihøgskolens interne instrukser på en måte som kan gi grunnlag for utvisning, og saken krever rask avgjørelse, kan rektor treffe vedtak om midlertidig utvisning inntil styret har behandlet saken.</p><p data-uid="0" class="morTag_a avsnitt">Før vedtak om midlertidig utvisning treffes, skal studenten om mulig gjøres kjent med opplysningene i saken og gis anledning til å forklare seg muntlig for rektor.</p><p data-uid="0" class="morTag_a avsnitt">Vedtak om midlertidig utvisning skal straks meldes til styret. Skikkethetsnemnda plikter å avgi en innstilling til styret om fortsatt midlertidig utvisning senest tre uker etter at rektor har utvist studenten.</p><p data-uid="0" class="morTag_a avsnitt">Styrets vedtak om fortsatt midlertidig utvisning kan forlenges med inntil fire måneder av gangen inntil saken er endelig avgjort. Skikkethetsnemnda skal, uavhengig av varigheten av den midlertidige utvisningen, avgi innstilling i henhold til § 11 tredje ledd så snart saken er ferdig utredet.</p><p data-uid="0" class="morTag_a avsnitt">Dersom grunnen til den midlertidige utvisningen bortfaller, skal vedtak om midlertidig utvisning straks omgjøres.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2024-09-27-2338/§13" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§14"></a><a name="PARAGRAF_14"></a><div data-id="PARAGRAF_14" class="morTag_p paragraf" id="PARAGRAF_14"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 14.</span><span class=" paragrafTittel "><em class=" ">Suspendert vitnemål og utsatt praksisperiode</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Når sak er fremmet for skikkethetsnemnda, suspenderes studentens rett til å få utstedt vitnemål frem til saken er avsluttet. Studenten skal gis skriftlig underretning om dette.</p><p data-uid="0" class="morTag_a avsnitt">Når det er besluttet skikkethetsoppfølging eller saken er fremmet for skikkethetsnemnda, kan rektor beslutte at praksisperioden skal utsettes frem til saken er avgjort.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2024-09-27-2338/§14" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div></div><a class="namedAnchor" name="kap4"></a><div data-level="1" data-id="KAPITTEL_4" data-refID="kap4" class="morTag_b kapittel" id="KAPITTEL_4"><h2 class="  ">Kapittel 4. Bortvisning, utestenging og utvisning av studenter ved Politihøgskolens videreutdanning og høyere grads studier</h2><a class="documentPart_scrollMargin" name="§15"></a><a name="PARAGRAF_15"></a><div data-id="PARAGRAF_15" class="morTag_p paragraf" id="PARAGRAF_15"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 15.</span><span class=" paragrafTittel "><em class=" ">Styrets vedtakskompetanse</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Styret kan på bakgrunn av innstilling fra rektor ved Politihøgskolen fatte vedtak om følgende reaksjoner:</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">a.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">bortvise student som etter forutgående advarsel, på ny har opptrådt grovt forstyrrende for medstudenters arbeid eller for virksomheten for øvrig, jf. <a data-id="lov/1995-08-04-53/§24c" class=" reference" href="/lov/1995-08-04-53/%C2%A724c">politiloven § 24c andre ledd</a>,</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">b.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">utestenge student som opptrer med grov klanderverdig adferd som skaper fare for liv eller helse for personer som studenten kommer i kontakt med i undervisningen, jf. <a data-id="lov/1995-08-04-53/§24c" class=" reference" href="/lov/1995-08-04-53/%C2%A724c">politiloven § 24c andre ledd</a></td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">c.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">utvise eller bortvise student ved fusk eller forsøk på fusk, jf. <a data-id="lov/1995-08-04-53/§24c" class=" reference" href="/lov/1995-08-04-53/%C2%A724c">politiloven § 24c tredje ledd</a></td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">d.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">utvise eller utestenge student som nekter å medvirke til dopingkontroll, jf. <a data-id="lov/1995-08-04-53/§24c" class=" reference" href="/lov/1995-08-04-53/%C2%A724c">politiloven § 24c fjerde ledd</a>.</td></tr></table><p data-uid="0" class="morTag_a avsnitt">Styret kan delegere vedtakskompetansen og ansvaret for forberedende saksbehandling til et arbeidsutvalg bestående av styremedlemmer og andre ved Politihøgskolen, jf. <a data-id="forskrift/2005-11-25-1330/§2" class=" reference" href="/forskrift/2005-11-25-1330/%C2%A72">forskrift om Politihøgskolens styre, oppgaver og virksomhet § 2 nr. 6</a>.</p><p data-uid="0" class="morTag_a avsnitt">Styret kan også beslutte å gi en skriftlig advarsel til en student som har opptrådt grovt forstyrrende for medstudenters arbeid eller for virksomheten for øvrig.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2024-09-27-2338/§15" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§16"></a><a name="PARAGRAF_16"></a><div data-id="PARAGRAF_16" class="morTag_p paragraf" id="PARAGRAF_16"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 16.</span><span class=" paragrafTittel "><em class=" ">Styrets forberedende saksbehandling</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Før styret treffer vedtak om reaksjoner, skal studenten gis skriftlig underretning av rektor og gjøres kjent med opplysningene i saken. Studenten skal gis anledning til å forklare seg muntlig for rektor før innstilling gis til styret.</p><p data-uid="0" class="morTag_a avsnitt">Studenten skal gis anledning til å forklare seg muntlig for styret før vedtak fattes.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2024-09-27-2338/§16" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div></div><a class="namedAnchor" name="kap5"></a><div data-level="1" data-id="KAPITTEL_5" data-refID="kap5" class="morTag_b kapittel" id="KAPITTEL_5"><h2 class="  ">Kapittel 5. Bistand, klageadgang og dopingkontroll</h2><a class="documentPart_scrollMargin" name="§17"></a><a name="PARAGRAF_17"></a><div data-id="PARAGRAF_17" class="morTag_p paragraf" id="PARAGRAF_17"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 17.</span><span class=" paragrafTittel "><em class=" ">Dekning av studentens utgifter til juridisk bistand</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Studentens nødvendige og dokumenterte utgifter til juridisk bistand dekkes av Politihøgskolen, men ikke utover statens offentlige satser for advokatbistand. Dette gjelder fra det tidspunkt sak om skikkethet, utvisning, bortvisning eller utestenging er reist.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2024-09-27-2338/§17" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§18"></a><a name="PARAGRAF_18"></a><div data-id="PARAGRAF_18" class="morTag_p paragraf" id="PARAGRAF_18"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 18.</span><span class=" paragrafTittel "><em class=" ">Klageadgang</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Styrets vedtak om utvisning, bortvisning eller utestengning er enkeltvedtak og kan påklages til Politidirektoratet<sup class=" fotnoteref"><a href="#fotnote_1" class="supAnchor fotnoteref" id="fotnoteref_1">​1</a></sup> i samsvar med <a data-id="lov/1967-02-10" class=" reference" href="/lov/1967-02-10">forvaltningslovens</a> bestemmelser.</p><p data-uid="0" class="morTag_a avsnitt">Vedtaket iverksettes fra vedtakelsestidspunktet, med mindre klagen gis oppsettende virkning.</p><table class="textList fotnote avsnitt liste" style="width:100%"><tr><td data-id="fotnote_1" class="morTag_fn fotnoteNummer"><span class="namedAnchor" data-id="fotnoteNummer_1"></span><a href="#fotnoteref_1" id="fotnote_1">1</a></td><td class="fotnote" data-id="fotnoteContent_1"><span class="namedAnchor" data-id="fotnoteContent_1"></span>Myndigheten etter <a data-id="lov/1995-08-04-53/§24c" class=" reference" href="/lov/1995-08-04-53/%C2%A724c">politiloven § 24c femte ledd</a> til å behandle klagesaker fra styret er delegert fra Justis- og beredskapsdepartementet til Politidirektoratet i <a data-id="forskrift/2019-11-25-1866" class=" reference" href="/forskrift/2019-11-25-1866">FOR-2019-11-25-1866</a> med virkning fra 1. januar 2020.</td></tr></table><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2024-09-27-2338/§18" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§19"></a><a name="PARAGRAF_19"></a><div data-id="PARAGRAF_19" class="morTag_p paragraf" id="PARAGRAF_19"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 19.</span><span class=" paragrafTittel "><em class=" ">Dopingkontroll</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Rektor ved Politihøgskolen fastsetter de til enhver tid gjeldende regler for gjennomføring av dopingkontroll og dopingtesting.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2024-09-27-2338/§19" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div></div><a class="namedAnchor" name="kap6"></a><div data-level="1" data-id="KAPITTEL_6" data-refID="kap6" class="morTag_b kapittel" id="KAPITTEL_6"><h2 class="  ">Kapittel 6. Ikrafttredelse og overgangsregler</h2><a class="documentPart_scrollMargin" name="§20"></a><a name="PARAGRAF_20"></a><div data-id="PARAGRAF_20" class="morTag_p paragraf" id="PARAGRAF_20"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 20.</span><span class=" paragrafTittel "><em class=" ">Ikrafttredelse og overgangsregler</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Forskriften trer i kraft 1. oktober 2024. Fra samme tid oppheves <a data-id="forskrift/2010-03-15-5040" class=" reference" href="/forskrift/2010-03-15-5040">forskrift 15. mars 2010 nr. 5040 om skikkethetsvurdering, utvisning, bortvisning og utestengning av studenter ved Politihøgskolen</a>.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2024-09-27-2338/§20" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div></div></div></div></div>
+		</div>
+	</div>
+	<ul class="pager">
+
+		<li class="previous">
+        
+		</li>
+				<li class="complete">
+
+				</li>
+		<li class="next ">
+
+		</li>
+	</ul>
+
+
+	</div> <!-- / Wrapper-->
+
+	<div class="modal fade" id="deleModal" tabindex="-1" role="dialog" aria-labelledby="del" aria-hidden="true">
+		<div class="modal-dialog">
+			<div class="modal-content">
+				<div class="modal-header">
+					<button type="button" class="close" data-dismiss="modal" aria-hidden="true">&times;</button>
+					<p id="del" class="modal-title">Del dokument</p>
+				</div>
+						<div class="modal-body">
+							<input id="urlTextInput" aria-label="Lenken som fører til denne siden" class="form-control dele-url" value="https://lovdata.no/LTI/forskrift/2024-09-27-2338" autoselect/>
+							<a class="btn btn-primary btn-block URL" tabindex="0" role="button">Kopier URL</a>
+							<a class="btn btn-primary btn-block twitter" href="" target="_blank" role="button">Del på X</a>
+							<a class="btn btn-primary btn-block facebook" href="" target="_blank" role="button">Del på Facebook</a>
+							<a class="btn btn-primary btn-block linkedin" href="" target="_blank" role="button">Del på LinkedIn</a>
+							<a class="btn btn-primary btn-block email" href="" role="button">Del på e-post</a>
+						</div>
+			</div>
+			<!-- /.modal-content -->
+		</div>
+		<!-- /.modal-dialog -->
+	</div><!-- /.modal -->
+
+</main>
+
+	<script type="text/javascript">
+		$('.btn.btn-primary.btn-block.URL').click(function () {
+			$(".btn.btn-primary.btn-block.URL").select();
+			// Copy text to clipboard
+			document.execCommand('copy');
+		});
+		$(document).ready(function () {
+			var isSafari = /Safari/.test(navigator.userAgent) && /Apple Computer/.test(navigator.vendor);
+			if (navigator.userAgent.match(/(iPhone|iPod|iPad)/i) || isSafari) { // iOS + Safari does not like to have this decoded
+			} else if (location.hash != '' && decodeURIComponent(location.hash) != location.hash) {
+				location.hash = decodeURIComponent(location.hash);
+			} else if (window.location.hash == '') {
+			}
+		});
+	</script>
+
+
+
+<aside role="region" aria-labelledby="faq" class="help closed hidden-xs">
+	<h1 class="sr-only" id="faq">Brukerveiledning</h1>
+	<div class="open-help">
+		<button aria-label="Åpne informasjon om brukerveiledning" aria-expanded="false">
+			<span aria-hidden="true" class="toggle-open ss-icon ss-symbolicons-block">&#x2753;</span>
+			<span aria-hidden="true" class="toggle-close ss-icon ss-symbolicons-block">&#x2421;</span>
+		</button>
+		<noscript>
+			<a aria-label="Gå til hjelpeside" class="open-help-noscript" href="/info/faq"></a>
+		</noscript>
+	</div>
+	<div class="help-container hiddenSidePanel" aria-hidden="true">
+		<h2>Trenger du brukerveiledning?</h2>
+		<p><a class="infolink" href="/info/faq">Få svar på ofte stilte spørsmål her (FAQ)</a></p>
+		<p>Lovdata kan dessverre ikke svare på spørsmål angående juridiske problemer. Lovdata kan heller ikke bidra med å tolke regelverket eller finne frem til rettsregler som passer i et bestemt tilfelle. Kontakt den offentlige etaten spørsmålet gjelder, eventuelt advokat eller rettshjelper hvis du har behov for slik bistand.</p>
+
+		<h2>Fant du ikke det du lette etter?</h2>
+		<p>Send en e-post til <a class="infolink" href="mailto:support@lovdata.no">support@lovdata.no</a></p>
+	</div>
+</aside>
+<footer class="footer">
+	<a href="/info/personvern#cookies" class="cookieInfo" aria-hidden="true"><i class="ss-icon ss-symbolicons-line">&#x1F36A;</i><span class="cookie-label">Om informasjonskapsler</span></a>
+	<ul class="footer-nav">
+		<li><a lang="en" href="/info/information_in_english">Information in English</a></li>
+		<li class="ld-hidden-xs"><p tabindex="0" class="popover-parent" data-placement="top" data-toggle="popover" data-trigger="focus hover" title="" data-content="Hold inne Ctrl-tasten (Cmd-tasten på Mac). Trykk samtidig på + for å forstørre eller - for å forminske.">Juster tekststørrelse<span class="sr-only">Hold inne Ctrl-tasten (Cmd-tasten på Mac). Trykk samtidig på + for å forstørre eller - for å forminske.</span></p></li>
+		<li class="visible-xs"><a href="/info/faq">Hjelp</a></li>
+		<li><a href="/info/kontakt">Kontakt</a></li>
+		<li><a href="/info/brukeravtale">Brukeravtale</a></li>
+	</ul>
+</footer>
+
+	</body>
+</html>
+

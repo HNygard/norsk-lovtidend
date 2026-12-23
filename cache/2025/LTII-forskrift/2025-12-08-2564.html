@@ -1,0 +1,472 @@
+
+<!DOCTYPE html
+>
+<html lang="no" class="no-js">
+
+<head>
+	
+	<!-- Le styles --><link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Caveat">
+	<!-- Modaal -->
+	<link rel="stylesheet" href="/resources/css/modaal.min.css"><!--[if lt IE 9]><![endif]--><!-- Le scripts --><script>
+			var dev = false;
+		</script>
+		<!-- Plausible -->
+		<script defer data-domain="lovdata.no" src="https://plausible.io/js/plausible.js"></script>
+		<!-- End Plausible --><!-- Modaal --><link rel="icon" href="/resources/img/logo/new/lovdata-logosymbol-stortingsrod.svg" type="image/svg+xml" sizes="16x16 32x32 48x48 64x64">
+	<link rel="apple-touch-icon-precomposed" href="/resources/img/logo/new/lovdata-logosymbol-stortingsrod.svg" type="image/svg+xml" sizes="152x152">
+	<link rel="apple-touch-icon" href="/resources/img/logo/new/lovdata-logosymbol-stortingsrod.svg" type="image/svg+xml" sizes="152x152">
+
+	<meta charset="utf-8">
+	<title>Forskrift om endring i forskrift om inntak til vidaregåande opplæring og formidling av læreplassar, Møre og Romsdal fylkeskommune - Lovdata</title>
+	<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5">
+	<meta name="google-site-verification" content="ENJVlOsNC5zBiaC_PChgiRbBrUBjN6P-Owo6nwS9--Q"/>
+	<meta name="application-name" content="Lovdata"/>
+	<meta property="fb:admins" content="711945576, 714678011"/>
+		<meta name="robots" content="noodp">
+		<meta name="description" content="Forskrift om endring i forskrift om inntak til vidaregåande opplæring og formidling av læreplassar, Møre og Romsdal fylkeskommune">
+		<meta name="twitter:card" content="summary"/>
+		<meta name="twitter:description" content="Forskrift om endring i forskrift om inntak til vidaregåande opplæring og formidling av læreplassar, Møre og Romsdal fylkeskommune">
+		<meta name="twitter:site" content="@lovdata"/>
+		<meta name="twitter:title" content="Forskrift om endring i forskrift om inntak til vidaregåande opplæring og formidling av læreplassar, Møre og Romsdal fylkeskommune"/>
+</head>
+
+	<body class="template-document">
+
+	<div aria-hidden="true" class="print-logo">
+		<img src="/resources/img/logo/new/lovdata-logo-primaer.svg" alt="Lovdata-logo"/>
+	</div>
+
+	<div id="skiplinks">
+		<a href="#main-content">Til hovedinnhold</a>
+	</div>
+
+<header>
+	<div class="ld-navbar" id="ld-navbar">
+
+		<a class="logo" href="/" aria-label="Til forsiden"></a>
+
+				<button class="open-search" aria-label="Åpne søk">
+			<i class="ss-icon ss-symbolicons-block" aria-hidden="true">&#x1F50D;</i>
+		</button>
+
+		<div class="middleContainer">
+			<a tabindex="0" role="button" aria-label="Åpne/lukk meny" class="menu_toggler" aria-expanded="false">
+				<span></span>
+			</a>
+
+			<form class="mainSearch" role="search" id="sok" action="/sok" METHOD="get">
+
+
+				<script>
+					document.addEventListener("DOMContentLoaded", function () {
+						const searchInput = document.getElementById("globSearch");
+						const form = document.querySelector("form");
+
+						form.addEventListener("submit", function () {
+							searchInput.classList.add("loading");
+						});
+
+						searchInput.addEventListener('keydown', event => { //Turn textarea into input.
+							if (event.code === 'Enter') {
+								event.preventDefault();
+								form.submit();
+								searchInput.classList.add("loading");
+							}
+						});
+					});
+
+					var searchInDocumentPlaceholder = '';
+					var searchInDocument = '';
+
+					// JavaScript function to monitor input and apply changes
+					document.addEventListener("DOMContentLoaded", function () {
+						const searchInput = document.getElementById("globSearch");
+						const form = document.getElementById("sok");
+						const wordCounter = document.getElementById("word-counter");
+						const freeSearchHelpText = document.getElementById("freesearch-help-text");
+						const bottomInfo = document.getElementById("search-bottom-info");
+
+						searchInput.placeholder = 'Søk med opp til fem søkeord eller skriv lengre for å gjøre et frisøk'
+
+						// Handle changes to the form class and action
+						searchInput.addEventListener("input", function () {
+							var startsWithQuote = (searchInput.value.startsWith("\"") || searchInput.value.startsWith("\'") || searchInput.value.startsWith("«"));
+							var blankSpaceCount = (searchInput.value.match(/ ./g) || []).length;
+							if (blankSpaceCount !== 0) {
+								blankSpaceCount += 1;
+							}
+
+							if (blankSpaceCount > 5 && !startsWithQuote) {
+								wordCounter.style.visibility = "visible"
+								searchInput.classList.add("expanded");
+
+								// Change the form action to "/frisok"
+								form.setAttribute("action", "/frisok");
+								form.setAttribute("method", "POST");
+								wordCounter.innerHTML = searchInput.value.length + "/500";
+								freeSearchHelpText.innerHTML = 'Nå gjør du et frisøk. Du kan stille et spørsmål, forklare en situasjon eller beskrive hva du leter etter.'
+								searchInput.classList.add("frisok-icon")
+							} else {
+								if (blankSpaceCount === 0) {
+									bottomInfo.style.display = "none"
+								} else {
+									bottomInfo.style.display = "flex"
+									wordCounter.innerHTML = blankSpaceCount + "/5";
+									freeSearchHelpText.innerHTML = 'Bruk mer enn fem søkeord for å gjøre et frisøk.'
+								}
+
+								searchInput.classList.remove("expanded");
+								searchInput.classList.remove("frisok-icon")
+
+								form.setAttribute("action", "/sok"); // Set the form action back to "/sok"
+								form.setAttribute("method", "GET");
+							}
+						});
+
+						const updateHeightOfSearchBox = () => {
+							var expandedSearchField = 0
+							searchInput.style.height = 'auto';
+							const newHeightOfInput = expandedSearchField + searchInput.scrollHeight;
+							searchInput.style.height = newHeightOfInput + 'px';
+						};
+						searchInput.addEventListener('input', updateHeightOfSearchBox);
+					});
+				</script>
+
+				<div class="search">
+					<label class="sr-only" for="globSearch">Søketekst</label>
+					<span class="search-box-container">
+						<div class="search-box-container-absolute">
+							<textarea class="search-input" type="text" id="globSearch" name="q"
+							
+							placeholder="Søk med opp til fem søkeord eller skriv lengre for å gjøre et frisøk"></textarea>
+							<div class="search-bottom-info" id="search-bottom-info">
+								<div class="freesearch-help-text" id="freesearch-help-text"></div>
+								<div class="word-counter" id="word-counter" title="Dersom du bruker mer enn fem søkeord vil du utføre et frisøk"></div>
+							</div>
+						</div>
+					</span>
+					<input type="submit" class="submit" value="Søk">
+					<div class="close-mobile-search">Avbryt</div>
+				</div>
+			</form>
+		</div>
+		<a class="pro-login" href="/pro&#x2f;LTII&#x2f;forskrift&#x2f;2025-12-08-2564" title="Logg inn"><span>Logg inn</span><i class="ss-icon ss-symbolicons-block">&#x1F512;</i></a>
+	</div>
+</header>
+	<nav aria-labelledby="menuHeader">
+		<h1 class="sr-only" id="menuHeader">Hovedmeny</h1>
+		<!-- Menu content -->
+		<div class="leftPanel">
+		<div class="left-menu" aria-hidden="true">
+			<div class="menu-item-container hidden">
+				<ul class="top-level-menu">
+					<li class="resIcon top-level">
+						<div class="gmi-container leftIcon">
+							<button class="gliding-menu-item menuTgl" aria-expanded="false">Rettskilder</button>
+						</div>
+						<ul class="second-level-menu hiddenSubMenu" aria-hidden="true">
+							<li class="lovIcon second-level-icon resources">
+								<div class="gmi-container leftIcon">
+									<a class="gliding-menu-item" href="/register/lover">Lover</a>
+								</div>
+							</li>
+							<li class="sntForIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/forskrifter">Sentrale forskrifter mv.</a></div>
+							</li>
+							<li class="lokForIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/lokaleForskrifter">Lokale forskrifter</a></div>
+							</li>
+							<li class="ltIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/lovtidend">Norsk Lovtidend</a></div>
+							</li>
+							<li class="storVedIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/stortingsvedtak">Stortingsvedtak</a></div>
+							</li>
+							<li class="eosIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/eosAvtalen">EØS-avtalen</a></div>
+							</li>
+							<li class="traIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/traktater">Norges traktater</a></div>
+							</li>
+							<li class="decIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/avgjørelser">Rettsavgjørelser</a></div>
+							</li>
+							<li class="trrIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/trygderetten">Trygderettssaker</a></div>
+							</li>
+							<li class="tarIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/tariffavtaler">Tariffavtaler</a></div>
+							</li>
+							<li class="forarbeidIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/husleietvistutvalget">Husleietvistutvalget</a></div>
+							</li>
+							<li class="forarbeidIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/personvernnemnda">Personvernnemnda</a></div>
+							</li>
+							<li class="sphIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/sph">Statens Personalhåndbok</a></div>
+							</li>
+							<li class="lovIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/loverEngelsk">Translated acts</a></div>
+							</li>
+							<li class="sntForIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/forskrifterEngelsk">Translated regulations</a></div>
+							</li>
+							<li class="decIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/avgjørelserEngelsk">Translated decisions</a></div>
+							</li>
+						</ul>
+					</li>
+					<li class="servIcon top-level">
+						<div class="gmi-container leftIcon">
+							<button class="gliding-menu-item menuTgl">Tjenester</button>
+						</div>
+						<ul class="second-level-menu hiddenSubMenu" aria-hidden="true">
+							<li class="proIcon second-level-icon">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="https://pro.lovdata.no">Lovdata Pro</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="https://www.europalov.no">Europalov.no</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/api">API</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/rss">RSS-feed</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/eli">ELI (beta)</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/publikasjoner">E-publikasjoner</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/tjenester/tidsskrift">Tidsskrifter</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="https://hjelp.lovdata.no/article/170-sokeoppdrag-og-utskrifter">Søkeoppdrag</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="http://hjelp.lovdata.no/article/97-kursinformasjon">Kurs</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/eksamen">Eksamen</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/landslov">Landsloven</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/22juli">22. juli-saken</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/advokater">Advokatoversikt</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/lenker">Lenker</a>
+								</div>
+							</li>
+						</ul>
+					</li>
+					<li class="infIcon top-level">
+						<div class="gmi-container leftIcon">
+							<button class="gliding-menu-item menuTgl">Om Lovdata</button>
+						</div>
+						<ul class="second-level-menu hiddenSubMenu" aria-hidden="true">
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/om_lovdata">Generell informasjon</a></div>
+							</li>
+							<li>
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/brukeravtale">Brukeravtale</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/redaktoransvar">Redaktøransvar</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/kontakt">Kontakt oss</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/milopolicy">Miljøpolicy</a></div>
+							</li>
+						</ul>
+					</li>
+				</ul>
+
+				<ul class="top-level-menu">
+					<li class="menuItm grlIcon top-level btmIcon">
+						<div class="gmi-container leftIcon"><a class="gliding-menu-item grl" href="https://grunnloven.lovdata.no">Grunnloven</a></div>
+					</li>
+					<li class="menuItm cookIcon top-level btmIcon">
+						<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/info/personvern">Personvern</a></div>
+					</li>
+					<li class="menuItm linkedinIcon top-level btmIcon">
+						<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="https://www.linkedin.com/company/lovdata/">Linkedin</a></div>
+					</li>
+				</ul>
+			</div>
+		</div>
+		</div>
+	</nav>
+
+<main id="main-content" class="docMain">
+
+
+	<script type="text/javascript">
+		var documentURL = "/dokument/LTII/forskrift/2025-12-08-2564";
+	</script>
+
+	<section aria-labelledby="toolHeader">
+		<h1 class="sr-only" id="toolHeader">Verktøylinje</h1>
+		<div class="fixed-header">
+			<div class="dropdown-wrap">
+				<div class="bgcDoc">
+					<p aria-hidden="true">Forskrift om endring i forskrift om inntak til vidaregåande opplæring og formidling av læreplassar, Møre og Romsdal fylkeskommune</p>
+				</div>
+			</div>
+			<a class="open-meta-list open-meta-list-dropdown"><i class="ss-icon  ss-symbolicons-block">&#xEE00;</i></a>
+			<ul class="meta-list">
+				<li>
+					<a role="button" aria-label="Skriv ut" href="javascript:print()" class="tooltip-parent" data-toggle="tooltip" data-placement="bottom" title="Skriv ut"><i aria-hidden="true" class="ss-icon ss-symbolicons-block">&#x2399;</i></a>
+				</li>
+						<li>
+							<a role="button" tabindex="0" aria-label="Del dokument" class="tooltip-parent share-dokument" data-toggle="tooltip" data-placement="bottom" title="Del dokument" data-id="https://lovdata.no/LTII/forskrift/2025-12-08-2564"><i aria-hidden="true" class="ss-icon  ss-symbolicons-block">&#xF601;</i></a>
+						</li>
+			</ul>
+			<ul class="meta-list-dropdown">
+				<li class="mobile-only"><a><i class="ss-icon ss-symbolicons-block">&#x2399;</i>Skriv ut</a></li>
+						<li><a tabindex="0" role="button" class="share-dokument" data-id="https://lovdata.no/LTII/forskrift/2025-12-08-2564"><i aria-hidden="true" class="ss-icon  ss-symbolicons-block">&#xF601;</i>Del dokument</a></li>
+			</ul>
+		</div>
+
+	</section>
+
+
+	<div class="outer-main-content specialDoc gazetteBorder ">
+				<div class="docStatusBanner gazette"><p>Opprinnelig kunngjort versjon</p></div>
+				<div class="printDocStatusBanner gazette"><p>Opprinnelig kunngjort versjon</p></div>
+		<div class="lt-inner-main-content main-content" > 
+			<div class="header inner-max-width">
+				<p class="hjemmel small gray"></p>
+			</div>
+
+			<div id="map" class="map"></div>
+
+<div id="maincolOneColumn"><div id="lovdataDocument" class=" commentWidget desktop"><div class="lt-ajour-varsel"><a href="/static/lovtidend/ltavd2/2025/lf-20251208-2564.pdf" target="blank" role="button" class="btn btn-default docView"><img src="/resources/images/blue-document-pdf.png" alt="PDF-ikon" class="freeBtnIcon"/>PDF-versjon</a><a href="/static/lovtidend/ltavd2/2025/lf-20251208-2564.pdf.asc" target="blank" role="button" class="btn btn-default docView"><img src="/resources/images/lock.png" alt="Hengelås-ikon" class="freeBtnIcon"/>Signatur</a><a href="/xml/LTII/lf-20251208-2564.xml" target="blank" role="button" class="btn btn-default docView"><img src="/resources/images/blue-document-node.png" alt="Dokument-ikon" class="freeBtnIcon"/>XML-versjon</a></div><div class=" metaWrapper" id="documentMeta"><table style="width:100%" class="metaTitle"><tr><td class="metaTitleEmblem mediumIcons lightgray"><img width="40" style="background-size: 100%" src="/resources/images/document/lovtidend-skjold.png" alt="Norsk Lovtidend logo"/></td><td class="metaTitleText"><h1 aria-labelledby="docStatus">Forskrift om endring i forskrift om inntak til vidaregåande opplæring og formidling av læreplassar, Møre og Romsdal fylkeskommune</h1></td></tr></table><table class=" meta" style="width:100%"><tbody><tr class="odd"><th class=" metafieldLabel">Dato</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_dato">FOR-2025-12-08-2564</td></tr><tr class="even"><th class=" metafieldLabel">Ikrafttredelse</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_ikraft">08.12.2025</td></tr><tr class="odd"><th class=" metafieldLabel">Endrer</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_endrer"><a data-id="forskrift/2024-12-09-3160" class=" reference" href="/forskrift/2024-12-09-3160">FOR-2024-12-09-3160</a></td></tr><tr class="even"><th class=" metafieldLabel">Gjelder for</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_gjelder">Møre og Romsdal</td></tr><tr class="odd"><th class=" metafieldLabel">Hjemmel</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_hjemmel"><a data-id="forskrift/2024-12-09-3160/§27" class=" reference" href="/forskrift/2024-12-09-3160/%C2%A727">FOR-2024-12-09-3160-§27</a>, <a data-id="lov/2023-06-09-30/§5-1" class=" reference" href="/lov/2023-06-09-30/%C2%A75-1">LOV-2023-06-09-30-§5-1</a>, <a data-id="forskrift/2024-06-03-900/§4-5" class=" reference" href="/forskrift/2024-06-03-900/%C2%A74-5">FOR-2024-06-03-900-§4-5</a>, <a data-id="forskrift/2024-06-03-900/§7-2" class=" reference" href="/forskrift/2024-06-03-900/%C2%A77-2">FOR-2024-06-03-900-§7-2</a></td></tr><tr class="even"><th class=" metafieldLabel">Kunngjort</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_kunngjort">15.12.2025   kl. 14.55</td></tr><tr class="odd"><th class=" metafieldLabel">Journalnr</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_journalfoert">2025-1611</td></tr></tbody></table></div><div class="metaBottom"></div><hr class="red"/><div id="documentBody"><p data-uid="0" class="morTag_mf small no-text-indent marg"><strong class=" ">Heimel:</strong> Fastsett av kompetansesjefen i Møre og Romsdal 8. desember 2025 med heimel i <a data-id="forskrift/2024-12-09-3160/§27" class=" reference" href="/forskrift/2024-12-09-3160/%C2%A727">forskrift 9. desember 2024 nr. 3160 om inntak til vidaregåande opplæring og formidling av læreplassar, Møre og Romsdal fylkeskommune § 27</a>, <a data-id="lov/2023-06-09-30/§5-1" class=" reference" href="/lov/2023-06-09-30/%C2%A75-1">lov 9. juni 2023 nr. 30 om grunnskoleopplæringa og den vidaregåande opplæringa (opplæringslova) § 5-1</a> og <a data-id="forskrift/2024-06-03-900/§4-5" class=" reference" href="/forskrift/2024-06-03-900/%C2%A74-5">forskrift 3. juni 2024 nr. 900 til opplæringslova (opplæringsforskrifta) § 4-5</a> og <a data-id="forskrift/2024-06-03-900/§7-2" class=" reference" href="/forskrift/2024-06-03-900/%C2%A77-2">§ 7-2</a>.</p><a class="namedAnchor" name="kapI"></a><a class="namedAnchor" name="kapi"></a><div data-level="1" data-id="KAPITTEL_1" data-refID="kapI" class="morTag_bz center kapittel" id="KAPITTEL_1"><h2 class="  ">I</h2><p data-uid="0" class="morTag_am no-text-indent avsnitt">I <a data-id="forskrift/2024-12-09-3160" class=" reference" href="/forskrift/2024-12-09-3160">forskrift 9. desember 2024 nr. 3160 om inntak til vidaregåande opplæring og formidling av læreplassar, Møre og Romsdal fylkeskommune</a> vert det gjort følgande endringar:<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2024-12-09-3160/§7" class=" reference" href="/forskrift/2024-12-09-3160/%C2%A77">§ 7</a> skal lyde:</p><a class="documentPart_scrollMargin" name="§7"></a><a name="PARAGRAF_7"></a><div data-id="PARAGRAF_7" class="morTag_xp display-only paragraf" id="PARAGRAF_7"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 7.</span><span class=" paragrafTittel "><em class=" ">Søknadsfrist og behandling av søknader som kjem inn etter fristen</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Søknadsfrist er 1. mars for elevar som søker seg inn i det ordinære inntaket, jf. <a data-id="forskrift/2024-06-03-900/§4-9" class=" reference" href="/forskrift/2024-06-03-900/%C2%A74-9">opplæringsforskrifta § 4-9 første ledd</a>.</p><p data-uid="0" class="morTag_a avsnitt">Søknadsfristen er 1. februar for søkarar som fell under <a data-id="forskrift/2024-06-03-900/§4-9" class=" reference" href="/forskrift/2024-06-03-900/%C2%A74-9">opplæringsforskrifta § 4-9 andre ledd</a>.</p><p data-uid="0" class="morTag_a avsnitt">Søknader som kjem etter 1. juni blir som hovudregel ikkje behandla. Søkaren kan sette seg opp på intern venteliste ved ein eller fleire skolar, men vil ikkje ha krav på tilbod om skoleplass sjølv om dei har rett til opplæring etter <a data-id="lov/2023-06-09-30/§5-1" class=" reference" href="/lov/2023-06-09-30/%C2%A75-1">opplæringslova § 5-1</a>.</p><p data-uid="0" class="morTag_a avsnitt">Dei som søker i samarbeid med oppfølgingstenesta vil bli registrert fortløpande og så langt som råd, men ikkje etter 1. juni. Desse stiller ikkje bak dei som har søkt innan fristen. Etter 1. juni må søkar sjølv kontakte skolane og be om å bli sett opp på intern venteliste. Dei har rett til inntak dersom det blir ledig skoleplass.</p><p data-uid="0" class="morTag_a avsnitt">Søknad til landslinjer kan ikkje registrerast etter søknadsfristen 1. mars.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2024-12-09-3160/§8" class=" reference" href="/forskrift/2024-12-09-3160/%C2%A78">§ 8</a> skal lyde:</p></div><a class="documentPart_scrollMargin" name="§8"></a><a name="PARAGRAF_8"></a><div data-id="PARAGRAF_8" class="morTag_xp display-only paragraf" id="PARAGRAF_8"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 8.</span><span class=" paragrafTittel "><em class=" ">Endring av søknaden etter fristen</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Søkarar med fortrinnsrett etter <a data-id="forskrift/2024-06-03-900/§4-21" class=" reference" href="/forskrift/2024-06-03-900/%C2%A74-21">opplæringsforskrifta §§ 4-21</a>, <a data-id="forskrift/2024-06-03-900/§4-23" class=" reference" href="/forskrift/2024-06-03-900/%C2%A74-23">4-23</a>, <a data-id="forskrift/2024-06-03-900/§4-27" class=" reference" href="/forskrift/2024-06-03-900/%C2%A74-27">4-27</a> og <a data-id="forskrift/2024-06-03-900/§4-28" class=" reference" href="/forskrift/2024-06-03-900/%C2%A74-28">4-28</a>, kan ikkje endre søknaden etter fristen 1. februar.</p><p data-uid="0" class="morTag_a avsnitt">Søkarar med søknadsfrist 1. mars kan ikkje endre søknaden etter 1. mars med mindre dei kan dokumentere tungtvegande grunnar. Det same gjeld søkarar som søker om individuell behandling med søknadsfrist 1. februar etter <a data-id="forskrift/2024-06-03-900/§4-20" class=" reference" href="/forskrift/2024-06-03-900/%C2%A74-20">opplæringsforskrifta § 4-20</a> og <a data-id="forskrift/2024-06-03-900/§4-26" class=" reference" href="/forskrift/2024-06-03-900/%C2%A74-26">§ 4-26</a>.</p><p data-uid="0" class="morTag_a avsnitt">Søknader til landslinjer kan ikkje endrast etter fristen 1. mars.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2024-12-09-3160/§9" class=" reference" href="/forskrift/2024-12-09-3160/%C2%A79">§ 9 fjerde ledd</a> skal lyde:</p><p data-uid="0" class="morTag_a avsnitt">Retningslinjer for inntak til vidaregåande trinn 3 yrkessjåfør, landslinje, er gitt av Utdanningsdirektoratet i brev datert 18. mai 2022. Det er delegert til skolen å gjere inntak til tilbodet.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt">I <a data-id="forskrift/2024-12-09-3160/kapII" class=" reference" href="/forskrift/2024-12-09-3160/kapII">kapittel 2</a> skal ny <a data-id="forskrift/2024-12-09-3160/§17" class=" reference" href="/forskrift/2024-12-09-3160/%C2%A717">§ 17</a> lyde:</p></div><a class="documentPart_scrollMargin" name="§17"></a><a name="PARAGRAF_17"></a><div data-id="PARAGRAF_17" class="morTag_xp display-only paragraf" id="PARAGRAF_17"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 17.</span><span class=" paragrafTittel "><em class=" ">Frammøte første skuledag</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Elevar må møte på skulen første skuledag.</p><p data-uid="0" class="morTag_a avsnitt">Dersom ein elev blir borte frå skulen første skuledag utan gyldig grunn, mister eleven skuleplassen. Ved sjukdom eller andre tvingande grunnar pliktar eleven å gi beskjed til skulen snarast mogleg og seinast innan oppmøtetidspunkt første skuledag om at vedkommande ikkje kan møte. Fråværet må dokumenterast.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2024-12-09-3160/kapIII" class=" reference" href="/forskrift/2024-12-09-3160/kapIII">Kapittel 3</a> Inntak av søkarar med fortrinnsrett og individuell behandling (§§ 18–20) startar med <a data-id="forskrift/2024-12-09-3160/§18" class=" reference" href="/forskrift/2024-12-09-3160/%C2%A718">§ 18</a> og skal lyde:</p></div><a class="documentPart_scrollMargin" name="§18"></a><a name="PARAGRAF_18"></a><div data-id="PARAGRAF_18" class="morTag_xp display-only paragraf" id="PARAGRAF_18"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 18.</span><span class=" paragrafTittel "><em class=" ">Inntak av søkarar med fortrinnsrett og individuell behandling</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Inntak av søkar med fortrinnsrett etter <a data-id="forskrift/2024-06-03-900/§4-21" class=" reference" href="/forskrift/2024-06-03-900/%C2%A74-21">opplæringsforskrifta § 4-21</a> til <a data-id="forskrift/2024-06-03-900/§4-23" class=" reference" href="/forskrift/2024-06-03-900/%C2%A74-23">§ 4-23</a> og <a data-id="forskrift/2024-06-03-900/§4-27" class=" reference" href="/forskrift/2024-06-03-900/%C2%A74-27">§ 4-27</a> blir gjennomført seinast medio april.</p><p data-uid="0" class="morTag_a avsnitt">Inntak av søkarar etter <a data-id="forskrift/2024-06-03-900/§4-20" class=" reference" href="/forskrift/2024-06-03-900/%C2%A74-20">opplæringsforskrifta § 4-20 bokstav a</a>, som gjeld elevar som har enkeltvedtak om individuelt tilrettelagt opplæring og fritak frå vurdering i over halvparten av faga, blir gjennomført i mai.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2024-12-09-3160/§19" class=" reference" href="/forskrift/2024-12-09-3160/%C2%A719">§ 19</a> skal lyde:</p></div><a class="documentPart_scrollMargin" name="§19"></a><a name="PARAGRAF_19"></a><div data-id="PARAGRAF_19" class="morTag_xp display-only paragraf" id="PARAGRAF_19"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 19.</span><span class=" paragrafTittel "><em class=" ">Inntak av søkarar med sterkt nedsett funksjonsevne</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Møre og Romsdal fylkeskommune skal sikre at elevar med store tilretteleggingsbehov og sterkt nedsett funksjonsevne som blir tatt inn ved skolen, skal få eit individuelt tilpassa opplæringstilbod.</p><p data-uid="0" class="morTag_a avsnitt">Fylkeskommunen vurderer på individuelt grunnlag om det er tungtvegande grunnar til å godkjenne søknad om inntak på ein bestemt skole. I den individuelle vurderinga skal det bli gjort ei vurdering av barnet sitt beste<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2024-12-09-3160/§20" class=" reference" href="/forskrift/2024-12-09-3160/%C2%A720">§ 20</a> skal lyde:</p></div><a class="documentPart_scrollMargin" name="§20"></a><a name="PARAGRAF_20"></a><div data-id="PARAGRAF_20" class="morTag_xp display-only paragraf" id="PARAGRAF_20"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 20.</span><span class=" paragrafTittel "><em class=" ">Søkarar som av andre særlege grunnar må behandlast individuelt jf. opplæringsforskrifta § 4-20 tredje ledd og § 4-26 bokstav c</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Søkar med rett til opplæring etter <a data-id="lov/2023-06-09-30/§5-1" class=" reference" href="/lov/2023-06-09-30/%C2%A75-1">opplæringslova § 5-1</a>, som bor i institusjon eller i fosterheim og som barnevernet har ansvaret for, vil ha behov for inntak på ein skole nær bustaden. Dette gjeld også mindreårige som er busett på mottak og flyktningar som vert busett Norge kalenderåret før inntak.</p><p data-uid="0" class="morTag_a avsnitt">Det same gjeld søkarar som på grunn av medisinske årsaker er inne i eit planlagd behandlingsopplegg over tid.</p><p data-uid="0" class="morTag_a avsnitt">Frist for å søke inntak er 1. februar.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2024-12-09-3160/kapIV" class=" reference" href="/forskrift/2024-12-09-3160/kapIV">Kapittel 4</a> får følgjande nye paragrafnummer:</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5"></td><td class=" morTableVerticalAlignTop morTableAlignLeft"><a data-id="forskrift/2024-12-09-3160/§20" class=" reference" href="/forskrift/2024-12-09-3160/%C2%A720">§ 20</a> får nytt paragrafnummer <a data-id="forskrift/2024-12-09-3160/§21" class=" reference" href="/forskrift/2024-12-09-3160/%C2%A721">§ 21</a>.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5"></td><td class=" morTableVerticalAlignTop morTableAlignLeft"><a data-id="forskrift/2024-12-09-3160/§21" class=" reference" href="/forskrift/2024-12-09-3160/%C2%A721">§ 21</a> får nytt paragrafnummer <a data-id="forskrift/2024-12-09-3160/§22" class=" reference" href="/forskrift/2024-12-09-3160/%C2%A722">§ 22</a>.<span class="break">&nbsp;</span></td></tr></table><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2024-12-09-3160/kapV" class=" reference" href="/forskrift/2024-12-09-3160/kapV">Kapittel 5</a> får følgjande nye paragrafnummer:</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5"></td><td class=" morTableVerticalAlignTop morTableAlignLeft"><a data-id="forskrift/2024-12-09-3160/§22" class=" reference" href="/forskrift/2024-12-09-3160/%C2%A722">§ 22</a> får nytt paragrafnummer <a data-id="forskrift/2024-12-09-3160/§23" class=" reference" href="/forskrift/2024-12-09-3160/%C2%A723">§ 23</a>.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5"></td><td class=" morTableVerticalAlignTop morTableAlignLeft"><a data-id="forskrift/2024-12-09-3160/§23" class=" reference" href="/forskrift/2024-12-09-3160/%C2%A723">§ 23</a> får nytt paragrafnummer <a data-id="forskrift/2024-12-09-3160/§24" class=" reference" href="/forskrift/2024-12-09-3160/%C2%A724">§ 24</a>.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5"></td><td class=" morTableVerticalAlignTop morTableAlignLeft"><a data-id="forskrift/2024-12-09-3160/§24" class=" reference" href="/forskrift/2024-12-09-3160/%C2%A724">§ 24</a> får nytt paragrafnummer <a data-id="forskrift/2024-12-09-3160/§25" class=" reference" href="/forskrift/2024-12-09-3160/%C2%A725">§ 25</a>.<span class="break">&nbsp;</span></td></tr></table><p data-uid="0" class="morTag_am no-text-indent avsnitt">I <a data-id="forskrift/2024-12-09-3160/kapVI" class=" reference" href="/forskrift/2024-12-09-3160/kapVI">kapittel 6</a> skal <a data-id="forskrift/2024-12-09-3160/§26" class=" reference" href="/forskrift/2024-12-09-3160/%C2%A726">§ 26</a> lyde:</p></div><a class="documentPart_scrollMargin" name="§26"></a><a name="PARAGRAF_26"></a><div data-id="PARAGRAF_26" class="morTag_xp display-only paragraf" id="PARAGRAF_26"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 26.</span><span class=" paragrafTittel "><em class=" ">Søknad</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Vaksne søker vidaregåande opplæring og realkompetansevurdering på www.vigo.no.</p><p data-uid="0" class="morTag_a avsnitt">Søkarar som fyller 19 år det året skoleåret tar til, kan velje å søke ordinær vidaregåande opplæring eller vidaregåande opplæring for vaksne. Vaksne søkarar skal søke vidaregåande opplæring for vaksne.</p><p data-uid="0" class="morTag_a avsnitt">Det er ikkje søknadsfrist for inntak til vidaregåande opplæring for vaksne. Søkaren bør likevel registrere søknaden innan 1. mars for tilbod med oppstart i august, og innan 15. september for tilbod med oppstart i januar. Søkaren må føre opp tre sluttkompetansar og prioritere desse.</p><p data-uid="0" class="morTag_a avsnitt">Søkar må ha folkeregistrert adresse i Møre og Romsdal eller dokumentere planlagt flytting til fylket.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2024-12-09-3160/§27" class=" reference" href="/forskrift/2024-12-09-3160/%C2%A727">§ 27</a> skal lyde:</p></div><a class="documentPart_scrollMargin" name="§27"></a><a name="PARAGRAF_27"></a><div data-id="PARAGRAF_27" class="morTag_xp display-only paragraf" id="PARAGRAF_27"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 27.</span><span class=" paragrafTittel "><em class=" ">Rettar og vilkår for inntak til vidaregåande opplæring for vaksne</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Retten til å komme inn på ein av tre sluttkompetansar er knytt til dei opplæringstilboda som Møre og Romsdal fylkeskommune tilbyr.</p><p data-uid="0" class="morTag_a avsnitt">Søkar med betydeleg realkompetanse knytt til ein viss yrkeskompetanse får høve til å formalisere denne kompetansen gjennom fag- eller sveinebrev, jf. <a data-id="lov/2023-06-09-30/§18-3" class=" reference" href="/lov/2023-06-09-30/%C2%A718-3">opplæringslova § 18-3 andre ledd</a><span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2024-12-09-3160/§28" class=" reference" href="/forskrift/2024-12-09-3160/%C2%A728">§ 28</a> skal lyde:</p></div><a class="documentPart_scrollMargin" name="§28"></a><a name="PARAGRAF_28"></a><div data-id="PARAGRAF_28" class="morTag_xp display-only paragraf" id="PARAGRAF_28"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 28.</span><span class=" paragrafTittel "><em class=" ">Inntaksrekkefølge</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Om det er knapt om plassar følger inntaksrekkefølga <a data-id="forskrift/2024-06-03-900/§13-4" class=" reference" href="/forskrift/2024-06-03-900/%C2%A713-4">opplæringsforskrifta § 13-4</a>. Søkaren blir prioritert etter det kartlagde opplæringsbehovet og datoen søknaden var klar til endeleg behandling.</p><p data-uid="0" class="morTag_a avsnitt">Søkarar som har takka ja til eit opplæringstilbod, eller allereie er i opplæring for vaksne, har ikkje rett til fleire opplæringstilbod i same periode. Om opplæringa er avslutta utan at søkaren har oppnådd sluttkompetanse, har ein rett til å søke på nytt opplæringstilbod.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt">§ 29 skal lyde:</p></div><a class="documentPart_scrollMargin" name="§29"></a><a name="PARAGRAF_29"></a><div data-id="PARAGRAF_29" class="morTag_xp display-only paragraf" id="PARAGRAF_29"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 29.</span><span class=" paragrafTittel "><em class=" ">Tilbod til søkar utan rett</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Søkar med godkjend studiekompetanse frå utlandet (GSU) eller høgare utdanning frå utlandet som er godkjend som studiepoeng eller høgare utdanning i Norge, kan få tilbod om opplæring i norsk og engelsk for å dekke språkkrav til inntak til høgare utdanning i Norge. Søkar må ha grunnleggande kompetanse i engelsk for å få tilbod om opplæring i faget.</p><p data-uid="0" class="morTag_a avsnitt">Søkar utan rett som ønsker eit anna opplæringstilbod, må registrere tre opplæringsønske i VIGO. Søkar har då rett til inntak til éin av tre ønskte sluttkompetansar blant tilboda fylkeskommunen har. Søkar stiller etter dei som har vaksenrett og fullføringsrett i inntaket.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt">§ 30 skal lyde:</p></div><a class="documentPart_scrollMargin" name="§30"></a><a name="PARAGRAF_30"></a><div data-id="PARAGRAF_30" class="morTag_xp display-only paragraf" id="PARAGRAF_30"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 30.</span><span class=" paragrafTittel "><em class=" ">Frammøte ved oppstart</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Deltakar må møte til avtalt tid og stad ved oppstart. Deltakarar som ikkje møter utan gyldig grunn, mistar tilbodet. Ved sjukdom pliktar deltakar å gi beskjed til skolen/læringsstaden så snart som mogleg om at han eller ho ikkje kan møte, og seinast innan oppmøtetidspunktet ved oppstart. Forholdet må dokumenterast med legeerklæring.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt">§ 31 skal lyde:</p></div><a class="documentPart_scrollMargin" name="§31"></a><a name="PARAGRAF_31"></a><div data-id="PARAGRAF_31" class="morTag_xp display-only paragraf" id="PARAGRAF_31"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 31.</span><span class=" paragrafTittel "><em class=" ">Flytting til Møre og Romsdal</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Søkarar som ikkje har folkeregistrert adresse i Møre og Romsdal, men planlegg å flytte, må dokumentere at dei skal flytte til Møre og Romsdal i nær framtid. Dersom flyttinga ikkje er registrert i Folkeregisteret ved oppstart av opplæringstilbodet, mistar søkaren tilbodet. Vidaregåande opplæring for vaksne kan etter avtale med andre fylkeskommunar gi opplæring til enkeltpersonar frå andre fylke.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt">§ 32 skal lyde:</p></div><a class="documentPart_scrollMargin" name="§32"></a><a name="PARAGRAF_32"></a><div data-id="PARAGRAF_32" class="morTag_xp display-only paragraf" id="PARAGRAF_32"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 32.</span><span class=" paragrafTittel "><em class=" ">Godkjenning av fag og vurdering av realkompetanse</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Deltakarar som truleg får godkjend tidlegare utdanning, må søke om å få godkjent fag.</p><p data-uid="0" class="morTag_a avsnitt">Deltakarar med relevant utdanning og eller praksis må få vurdert realkompetansen for å fastsette opplæringsbehovet.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt">§ 33 skal lyde:</p></div><a class="documentPart_scrollMargin" name="§33"></a><a name="PARAGRAF_33"></a><div data-id="PARAGRAF_33" class="morTag_xp display-only paragraf" id="PARAGRAF_33"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 33.</span><span class=" paragrafTittel "><em class=" ">Fritak frå fellesfaga</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Privatistar og vaksne som følgjer vidaregåande opplæring som er særskilt organisert for dei, er fritekne frå kravet om fellesfag for å få vitnemål som gir yrkeskompetanse. Eit vilkår er mellom anna at dei har minst fem år allsidig yrkespraksis, eventuelt inkludert opplæring i faget. Dei yrkesfaglege utdanningsprogramma dette gjeld, er dei som fører til yrkeskompetanse i eit skuleløp utan opplæring i bedrift (til dømes helsesekretær, tannhelsesekretær og apotekteknikar). Jf. Utdanningsdirektoratets retningslinjer 9. april 2025 <a class="link" href="https://www.udir.no/eksamen-og-prover/dokumentasjon/vitnemal-og-kompetansebevis/foring-vitnemal-kompetansebevis-vgs-25/7-fritak/">Føring av vitnemål og kompetansebevis for videregående opplæring i Kunnskapsløftet – 2025 punkt 7.</a><span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt">§ 34 skal lyde:</p></div><a class="documentPart_scrollMargin" name="§34"></a><a name="PARAGRAF_34"></a><div data-id="PARAGRAF_34" class="morTag_xp display-only paragraf" id="PARAGRAF_34"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 34.</span><span class=" paragrafTittel "><em class=" ">Halde tilbake viktig informasjon eller gje feil informasjon</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Søkar som held tilbake viktig informasjon, eller medvite gir feil informasjon i søknaden, kan få søknaden avvist eller miste eit tilbod dei allereie har fått.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2024-12-09-3160/kapVII" class=" reference" href="/forskrift/2024-12-09-3160/kapVII">Kapittel 7</a> får følgjande nye paragrafnummer:</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5"></td><td class=" morTableVerticalAlignTop morTableAlignLeft"><a data-id="forskrift/2024-12-09-3160/§27" class=" reference" href="/forskrift/2024-12-09-3160/%C2%A727">§ 27</a> får nytt paragrafnummer § 35.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5"></td><td class=" morTableVerticalAlignTop morTableAlignLeft"><a data-id="forskrift/2024-12-09-3160/§28" class=" reference" href="/forskrift/2024-12-09-3160/%C2%A728">§ 28</a> får nytt paragrafnummer § 36.</td></tr></table></div></div><a class="namedAnchor" name="kapII"></a><a class="namedAnchor" name="kapii"></a><div data-level="1" data-id="KAPITTEL_2" data-refID="kapII" class="morTag_bz center kapittel" id="KAPITTEL_2"><h2 class="  ">II</h2><p data-uid="0" class="morTag_a avsnitt">Forskrifta trer i kraft straks.</p></div></div></div></div>
+		</div>
+	</div>
+	<ul class="pager">
+
+		<li class="previous">
+        
+		</li>
+				<li class="complete">
+
+				</li>
+		<li class="next ">
+
+		</li>
+	</ul>
+
+
+	</div> <!-- / Wrapper-->
+
+	<div class="modal fade" id="deleModal" tabindex="-1" role="dialog" aria-labelledby="del" aria-hidden="true">
+		<div class="modal-dialog">
+			<div class="modal-content">
+				<div class="modal-header">
+					<button type="button" class="close" data-dismiss="modal" aria-hidden="true">&times;</button>
+					<p id="del" class="modal-title">Del dokument</p>
+				</div>
+						<div class="modal-body">
+							<input id="urlTextInput" aria-label="Lenken som fører til denne siden" class="form-control dele-url" value="https://lovdata.no/LTII/forskrift/2025-12-08-2564" autoselect/>
+							<a class="btn btn-primary btn-block URL" tabindex="0" role="button">Kopier URL</a>
+							<a class="btn btn-primary btn-block twitter" href="" target="_blank" role="button">Del på X</a>
+							<a class="btn btn-primary btn-block facebook" href="" target="_blank" role="button">Del på Facebook</a>
+							<a class="btn btn-primary btn-block linkedin" href="" target="_blank" role="button">Del på LinkedIn</a>
+							<a class="btn btn-primary btn-block email" href="" role="button">Del på e-post</a>
+						</div>
+			</div>
+			<!-- /.modal-content -->
+		</div>
+		<!-- /.modal-dialog -->
+	</div><!-- /.modal -->
+
+</main>
+
+	<script type="text/javascript">
+		$('.btn.btn-primary.btn-block.URL').click(function () {
+			$(".btn.btn-primary.btn-block.URL").select();
+			// Copy text to clipboard
+			document.execCommand('copy');
+		});
+		$(document).ready(function () {
+			var isSafari = /Safari/.test(navigator.userAgent) && /Apple Computer/.test(navigator.vendor);
+			if (navigator.userAgent.match(/(iPhone|iPod|iPad)/i) || isSafari) { // iOS + Safari does not like to have this decoded
+			} else if (location.hash != '' && decodeURIComponent(location.hash) != location.hash) {
+				location.hash = decodeURIComponent(location.hash);
+			} else if (window.location.hash == '') {
+			}
+		});
+	</script>
+
+
+
+<aside role="region" aria-labelledby="faq" class="help closed hidden-xs">
+	<h1 class="sr-only" id="faq">Brukerveiledning</h1>
+	<div class="open-help">
+		<button aria-label="Åpne informasjon om brukerveiledning" aria-expanded="false">
+			<span aria-hidden="true" class="toggle-open ss-icon ss-symbolicons-block">&#x2753;</span>
+			<span aria-hidden="true" class="toggle-close ss-icon ss-symbolicons-block">&#x2421;</span>
+		</button>
+		<noscript>
+			<a aria-label="Gå til hjelpeside" class="open-help-noscript" href="/info/faq"></a>
+		</noscript>
+	</div>
+	<div class="help-container hiddenSidePanel" aria-hidden="true">
+		<h2>Trenger du brukerveiledning?</h2>
+		<p><a class="infolink" href="/info/faq">Få svar på ofte stilte spørsmål her (FAQ)</a></p>
+		<p>Lovdata kan dessverre ikke svare på spørsmål angående juridiske problemer. Lovdata kan heller ikke bidra med å tolke regelverket eller finne frem til rettsregler som passer i et bestemt tilfelle. Kontakt den offentlige etaten spørsmålet gjelder, eventuelt advokat eller rettshjelper hvis du har behov for slik bistand.</p>
+
+		<h2>Fant du ikke det du lette etter?</h2>
+		<p>Send en e-post til <a class="infolink" href="mailto:support@lovdata.no">support@lovdata.no</a></p>
+	</div>
+</aside>
+<footer class="footer">
+	<a href="/info/personvern#cookies" class="cookieInfo" aria-hidden="true"><i class="ss-icon ss-symbolicons-line">&#x1F36A;</i><span class="cookie-label">Om informasjonskapsler</span></a>
+	<ul class="footer-nav">
+		<li><a lang="en" href="/info/information_in_english">Information in English</a></li>
+		<li class="ld-hidden-xs"><p tabindex="0" class="popover-parent" data-placement="top" data-toggle="popover" data-trigger="focus hover" title="" data-content="Hold inne Ctrl-tasten (Cmd-tasten på Mac). Trykk samtidig på + for å forstørre eller - for å forminske.">Juster tekststørrelse<span class="sr-only">Hold inne Ctrl-tasten (Cmd-tasten på Mac). Trykk samtidig på + for å forstørre eller - for å forminske.</span></p></li>
+		<li class="visible-xs"><a href="/info/faq">Hjelp</a></li>
+		<li><a href="/info/kontakt">Kontakt</a></li>
+		<li><a href="/info/brukeravtale">Brukeravtale</a></li>
+	</ul>
+</footer>
+
+	</body>
+</html>
+

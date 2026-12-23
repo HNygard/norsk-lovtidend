@@ -1,0 +1,472 @@
+
+<!DOCTYPE html
+>
+<html lang="no" class="no-js">
+
+<head>
+	
+	<!-- Le styles --><link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Caveat">
+	<!-- Modaal -->
+	<link rel="stylesheet" href="/resources/css/modaal.min.css"><!--[if lt IE 9]><![endif]--><!-- Le scripts --><script>
+			var dev = false;
+		</script>
+		<!-- Plausible -->
+		<script defer data-domain="lovdata.no" src="https://plausible.io/js/plausible.js"></script>
+		<!-- End Plausible --><!-- Modaal --><link rel="icon" href="/resources/img/logo/new/lovdata-logosymbol-stortingsrod.svg" type="image/svg+xml" sizes="16x16 32x32 48x48 64x64">
+	<link rel="apple-touch-icon-precomposed" href="/resources/img/logo/new/lovdata-logosymbol-stortingsrod.svg" type="image/svg+xml" sizes="152x152">
+	<link rel="apple-touch-icon" href="/resources/img/logo/new/lovdata-logosymbol-stortingsrod.svg" type="image/svg+xml" sizes="152x152">
+
+	<meta charset="utf-8">
+	<title>Lov om endringer i forbrukerkjøpsloven mv. (gjennomføring av nytt forbrukerkjøpsdirektiv i norsk rett) - Lovdata</title>
+	<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5">
+	<meta name="google-site-verification" content="ENJVlOsNC5zBiaC_PChgiRbBrUBjN6P-Owo6nwS9--Q"/>
+	<meta name="application-name" content="Lovdata"/>
+	<meta property="fb:admins" content="711945576, 714678011"/>
+		<meta name="robots" content="noodp">
+		<meta name="description" content="Endringslov til forbrukerkjøpsloven mv.">
+		<meta name="twitter:card" content="summary"/>
+		<meta name="twitter:description" content="Endringslov til forbrukerkjøpsloven mv.">
+		<meta name="twitter:site" content="@lovdata"/>
+		<meta name="twitter:title" content="Lov om endringer i forbrukerkjøpsloven mv. (gjennomføring av nytt forbrukerkjøpsdirektiv i norsk rett)"/>
+</head>
+
+	<body class="template-document">
+
+	<div aria-hidden="true" class="print-logo">
+		<img src="/resources/img/logo/new/lovdata-logo-primaer.svg" alt="Lovdata-logo"/>
+	</div>
+
+	<div id="skiplinks">
+		<a href="#main-content">Til hovedinnhold</a>
+	</div>
+
+<header>
+	<div class="ld-navbar" id="ld-navbar">
+
+		<a class="logo" href="/" aria-label="Til forsiden"></a>
+
+				<button class="open-search" aria-label="Åpne søk">
+			<i class="ss-icon ss-symbolicons-block" aria-hidden="true">&#x1F50D;</i>
+		</button>
+
+		<div class="middleContainer">
+			<a tabindex="0" role="button" aria-label="Åpne/lukk meny" class="menu_toggler" aria-expanded="false">
+				<span></span>
+			</a>
+
+			<form class="mainSearch" role="search" id="sok" action="/sok" METHOD="get">
+
+
+				<script>
+					document.addEventListener("DOMContentLoaded", function () {
+						const searchInput = document.getElementById("globSearch");
+						const form = document.querySelector("form");
+
+						form.addEventListener("submit", function () {
+							searchInput.classList.add("loading");
+						});
+
+						searchInput.addEventListener('keydown', event => { //Turn textarea into input.
+							if (event.code === 'Enter') {
+								event.preventDefault();
+								form.submit();
+								searchInput.classList.add("loading");
+							}
+						});
+					});
+
+					var searchInDocumentPlaceholder = '';
+					var searchInDocument = '';
+
+					// JavaScript function to monitor input and apply changes
+					document.addEventListener("DOMContentLoaded", function () {
+						const searchInput = document.getElementById("globSearch");
+						const form = document.getElementById("sok");
+						const wordCounter = document.getElementById("word-counter");
+						const freeSearchHelpText = document.getElementById("freesearch-help-text");
+						const bottomInfo = document.getElementById("search-bottom-info");
+
+						searchInput.placeholder = 'Søk med opp til fem søkeord eller skriv lengre for å gjøre et frisøk'
+
+						// Handle changes to the form class and action
+						searchInput.addEventListener("input", function () {
+							var startsWithQuote = (searchInput.value.startsWith("\"") || searchInput.value.startsWith("\'") || searchInput.value.startsWith("«"));
+							var blankSpaceCount = (searchInput.value.match(/ ./g) || []).length;
+							if (blankSpaceCount !== 0) {
+								blankSpaceCount += 1;
+							}
+
+							if (blankSpaceCount > 5 && !startsWithQuote) {
+								wordCounter.style.visibility = "visible"
+								searchInput.classList.add("expanded");
+
+								// Change the form action to "/frisok"
+								form.setAttribute("action", "/frisok");
+								form.setAttribute("method", "POST");
+								wordCounter.innerHTML = searchInput.value.length + "/500";
+								freeSearchHelpText.innerHTML = 'Nå gjør du et frisøk. Du kan stille et spørsmål, forklare en situasjon eller beskrive hva du leter etter.'
+								searchInput.classList.add("frisok-icon")
+							} else {
+								if (blankSpaceCount === 0) {
+									bottomInfo.style.display = "none"
+								} else {
+									bottomInfo.style.display = "flex"
+									wordCounter.innerHTML = blankSpaceCount + "/5";
+									freeSearchHelpText.innerHTML = 'Bruk mer enn fem søkeord for å gjøre et frisøk.'
+								}
+
+								searchInput.classList.remove("expanded");
+								searchInput.classList.remove("frisok-icon")
+
+								form.setAttribute("action", "/sok"); // Set the form action back to "/sok"
+								form.setAttribute("method", "GET");
+							}
+						});
+
+						const updateHeightOfSearchBox = () => {
+							var expandedSearchField = 0
+							searchInput.style.height = 'auto';
+							const newHeightOfInput = expandedSearchField + searchInput.scrollHeight;
+							searchInput.style.height = newHeightOfInput + 'px';
+						};
+						searchInput.addEventListener('input', updateHeightOfSearchBox);
+					});
+				</script>
+
+				<div class="search">
+					<label class="sr-only" for="globSearch">Søketekst</label>
+					<span class="search-box-container">
+						<div class="search-box-container-absolute">
+							<textarea class="search-input" type="text" id="globSearch" name="q"
+							
+							placeholder="Søk med opp til fem søkeord eller skriv lengre for å gjøre et frisøk"></textarea>
+							<div class="search-bottom-info" id="search-bottom-info">
+								<div class="freesearch-help-text" id="freesearch-help-text"></div>
+								<div class="word-counter" id="word-counter" title="Dersom du bruker mer enn fem søkeord vil du utføre et frisøk"></div>
+							</div>
+						</div>
+					</span>
+					<input type="submit" class="submit" value="Søk">
+					<div class="close-mobile-search">Avbryt</div>
+				</div>
+			</form>
+		</div>
+		<a class="pro-login" href="/pro&#x2f;LTI&#x2f;lov&#x2f;2023-06-16-60" title="Logg inn"><span>Logg inn</span><i class="ss-icon ss-symbolicons-block">&#x1F512;</i></a>
+	</div>
+</header>
+	<nav aria-labelledby="menuHeader">
+		<h1 class="sr-only" id="menuHeader">Hovedmeny</h1>
+		<!-- Menu content -->
+		<div class="leftPanel">
+		<div class="left-menu" aria-hidden="true">
+			<div class="menu-item-container hidden">
+				<ul class="top-level-menu">
+					<li class="resIcon top-level">
+						<div class="gmi-container leftIcon">
+							<button class="gliding-menu-item menuTgl" aria-expanded="false">Rettskilder</button>
+						</div>
+						<ul class="second-level-menu hiddenSubMenu" aria-hidden="true">
+							<li class="lovIcon second-level-icon resources">
+								<div class="gmi-container leftIcon">
+									<a class="gliding-menu-item" href="/register/lover">Lover</a>
+								</div>
+							</li>
+							<li class="sntForIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/forskrifter">Sentrale forskrifter mv.</a></div>
+							</li>
+							<li class="lokForIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/lokaleForskrifter">Lokale forskrifter</a></div>
+							</li>
+							<li class="ltIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/lovtidend">Norsk Lovtidend</a></div>
+							</li>
+							<li class="storVedIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/stortingsvedtak">Stortingsvedtak</a></div>
+							</li>
+							<li class="eosIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/eosAvtalen">EØS-avtalen</a></div>
+							</li>
+							<li class="traIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/traktater">Norges traktater</a></div>
+							</li>
+							<li class="decIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/avgjørelser">Rettsavgjørelser</a></div>
+							</li>
+							<li class="trrIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/trygderetten">Trygderettssaker</a></div>
+							</li>
+							<li class="tarIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/tariffavtaler">Tariffavtaler</a></div>
+							</li>
+							<li class="forarbeidIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/husleietvistutvalget">Husleietvistutvalget</a></div>
+							</li>
+							<li class="forarbeidIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/personvernnemnda">Personvernnemnda</a></div>
+							</li>
+							<li class="sphIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/sph">Statens Personalhåndbok</a></div>
+							</li>
+							<li class="lovIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/loverEngelsk">Translated acts</a></div>
+							</li>
+							<li class="sntForIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/forskrifterEngelsk">Translated regulations</a></div>
+							</li>
+							<li class="decIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/avgjørelserEngelsk">Translated decisions</a></div>
+							</li>
+						</ul>
+					</li>
+					<li class="servIcon top-level">
+						<div class="gmi-container leftIcon">
+							<button class="gliding-menu-item menuTgl">Tjenester</button>
+						</div>
+						<ul class="second-level-menu hiddenSubMenu" aria-hidden="true">
+							<li class="proIcon second-level-icon">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="https://pro.lovdata.no">Lovdata Pro</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="https://www.europalov.no">Europalov.no</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/api">API</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/rss">RSS-feed</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/eli">ELI (beta)</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/publikasjoner">E-publikasjoner</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/tjenester/tidsskrift">Tidsskrifter</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="https://hjelp.lovdata.no/article/170-sokeoppdrag-og-utskrifter">Søkeoppdrag</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="http://hjelp.lovdata.no/article/97-kursinformasjon">Kurs</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/eksamen">Eksamen</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/landslov">Landsloven</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/22juli">22. juli-saken</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/advokater">Advokatoversikt</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/lenker">Lenker</a>
+								</div>
+							</li>
+						</ul>
+					</li>
+					<li class="infIcon top-level">
+						<div class="gmi-container leftIcon">
+							<button class="gliding-menu-item menuTgl">Om Lovdata</button>
+						</div>
+						<ul class="second-level-menu hiddenSubMenu" aria-hidden="true">
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/om_lovdata">Generell informasjon</a></div>
+							</li>
+							<li>
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/brukeravtale">Brukeravtale</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/redaktoransvar">Redaktøransvar</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/kontakt">Kontakt oss</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/milopolicy">Miljøpolicy</a></div>
+							</li>
+						</ul>
+					</li>
+				</ul>
+
+				<ul class="top-level-menu">
+					<li class="menuItm grlIcon top-level btmIcon">
+						<div class="gmi-container leftIcon"><a class="gliding-menu-item grl" href="https://grunnloven.lovdata.no">Grunnloven</a></div>
+					</li>
+					<li class="menuItm cookIcon top-level btmIcon">
+						<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/info/personvern">Personvern</a></div>
+					</li>
+					<li class="menuItm linkedinIcon top-level btmIcon">
+						<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="https://www.linkedin.com/company/lovdata/">Linkedin</a></div>
+					</li>
+				</ul>
+			</div>
+		</div>
+		</div>
+	</nav>
+
+<main id="main-content" class="docMain">
+
+
+	<script type="text/javascript">
+		var documentURL = "/dokument/LTI/lov/2023-06-16-60";
+	</script>
+
+	<section aria-labelledby="toolHeader">
+		<h1 class="sr-only" id="toolHeader">Verktøylinje</h1>
+		<div class="fixed-header">
+			<div class="dropdown-wrap">
+				<div class="bgcDoc">
+					<p aria-hidden="true">Lov om endringer i forbrukerkjøpsloven mv. (gjennomføring av nytt forbrukerkjøpsdirektiv i norsk rett)</p>
+				</div>
+			</div>
+			<a class="open-meta-list open-meta-list-dropdown"><i class="ss-icon  ss-symbolicons-block">&#xEE00;</i></a>
+			<ul class="meta-list">
+				<li>
+					<a role="button" aria-label="Skriv ut" href="javascript:print()" class="tooltip-parent" data-toggle="tooltip" data-placement="bottom" title="Skriv ut"><i aria-hidden="true" class="ss-icon ss-symbolicons-block">&#x2399;</i></a>
+				</li>
+						<li>
+							<a role="button" tabindex="0" aria-label="Del dokument" class="tooltip-parent share-dokument" data-toggle="tooltip" data-placement="bottom" title="Del dokument" data-id="https://lovdata.no/LTI/lov/2023-06-16-60"><i aria-hidden="true" class="ss-icon  ss-symbolicons-block">&#xF601;</i></a>
+						</li>
+			</ul>
+			<ul class="meta-list-dropdown">
+				<li class="mobile-only"><a><i class="ss-icon ss-symbolicons-block">&#x2399;</i>Skriv ut</a></li>
+						<li><a tabindex="0" role="button" class="share-dokument" data-id="https://lovdata.no/LTI/lov/2023-06-16-60"><i aria-hidden="true" class="ss-icon  ss-symbolicons-block">&#xF601;</i>Del dokument</a></li>
+			</ul>
+		</div>
+
+	</section>
+
+
+	<div class="outer-main-content specialDoc gazetteBorder ">
+				<div class="docStatusBanner gazette"><p>Opprinnelig kunngjort versjon</p></div>
+				<div class="printDocStatusBanner gazette"><p>Opprinnelig kunngjort versjon</p></div>
+		<div class="lt-inner-main-content main-content" > 
+			<div class="header inner-max-width">
+				<p class="hjemmel small gray"></p>
+			</div>
+
+			<div id="map" class="map"></div>
+
+<div id="maincolOneColumn"><div id="lovdataDocument" class=" commentWidget desktop"><div class="lt-ajour-varsel"><a href="/static/lovtidend/ltavd1/2023/nl-20230616-060.pdf" target="blank" role="button" class="btn btn-default docView"><img src="/resources/images/blue-document-pdf.png" alt="PDF-ikon" class="freeBtnIcon"/>PDF-versjon</a><a href="/static/lovtidend/ltavd1/2023/nl-20230616-060.pdf.asc" target="blank" role="button" class="btn btn-default docView"><img src="/resources/images/lock.png" alt="Hengelås-ikon" class="freeBtnIcon"/>Signatur</a><a href="/xml/LTI/nl-20230616-060.xml" target="blank" role="button" class="btn btn-default docView"><img src="/resources/images/blue-document-node.png" alt="Dokument-ikon" class="freeBtnIcon"/>XML-versjon</a></div><div class=" metaWrapper" id="documentMeta"><table style="width:100%" class="metaTitle"><tr><td class="metaTitleEmblem mediumIcons lightgray"><img width="40" style="background-size: 100%" src="/resources/images/document/lovtidend-skjold.png" alt="Norsk Lovtidend logo"/></td><td class="metaTitleText"><h1 aria-labelledby="docStatus">Lov om endringer i forbrukerkjøpsloven mv. (gjennomføring av nytt forbrukerkjøpsdirektiv i norsk rett)</h1></td></tr></table><table class=" meta" style="width:100%"><tbody><tr class="odd"><th class=" metafieldLabel">Dato</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_dato">LOV-2023-06-16-60</td></tr><tr class="even"><th class=" metafieldLabel">Departement</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_departement">Justis- og beredskapsdepartementet</td></tr><tr class="odd"><th class=" metafieldLabel">Ikrafttredelse</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_ikraft">Kongen bestemmer</td></tr><tr class="even"><th class=" metafieldLabel">Endrer</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_endrer"><a data-id="lov/2002-06-21-34" class=" reference" href="/lov/2002-06-21-34">LOV-2002-06-21-34</a>, <a data-id="lov/2009-01-09-2" class=" reference" href="/lov/2009-01-09-2">LOV-2009-01-09-2</a></td></tr><tr class="odd"><th class=" metafieldLabel">Kunngjort</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_kunngjort">16.06.2023   kl. 14.00</td></tr><tr class="even"><th class=" metafieldLabel">Journalnr</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_journalfoert">2023-0612</td></tr><tr class="odd"><th class=" metafieldLabel">Korttittel</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_korttittel">Endringslov til forbrukerkjøpsloven mv.</td></tr><tr class="even"><th class=" metafieldLabel">EØS/EU/Schengen</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_eoshenvisning"><a data-id="avtale/avt-1992-05-02-1-v19" class=" reference" href="/avtale/avt-1992-05-02-1-v19">EØS-avtalens vedlegg XIX</a><br/>nr. 7n (direktiv <a data-id="eu/32019l0771" class=" reference" href="/eu/32019l0771">(EU) 2019/771</a>).</td></tr></tbody></table></div><div class="metaBottom"></div><hr class="red"/><div id="documentBody"><p data-uid="0" class="morTag_mf small no-text-indent marg"><a data-id="forarbeid/prop-49-ls-202223" class=" reference" href="/forarbeid/prop-49-ls-202223">Prop.49 LS (2022–2023)</a>, <a data-id="forarbeid/inns-435-l-202223" class=" reference" href="/forarbeid/inns-435-l-202223">Innst.435 L (2022–2023)</a>, <a data-id="forarbeid/lovvedtak-97-202223" class=" reference" href="/forarbeid/lovvedtak-97-202223">Lovvedtak 97 (2022–2023)</a>. Stortingets første og andre gangs behandling hhv. 7. og 12. juni 2023. Fremmet av Justis- og beredskapsdepartementet.</p><p data-uid="0" class="morTag_amf small no-text-indent avsnitt">Endringer i følgende lover:</p><table data-level="1" class="morTag_nf small leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_nf small leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">1</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><a data-id="lov/2002-06-21-34" class=" reference" href="/lov/2002-06-21-34">Lov 21. juni 2002 nr. 34 om forbrukerkjøp (forbrukerkjøpsloven)</a>.</td></tr></table><table data-level="1" class="morTag_nf small leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_nf small leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">2</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><a data-id="lov/2009-01-09-2" class=" reference" href="/lov/2009-01-09-2">Lov 9. januar 2009 nr. 2 om kontroll med markedsføring og avtalevilkår mv. (markedsføringsloven)</a>.</td></tr></table><a class="namedAnchor" name="kapI"></a><a class="namedAnchor" name="kapi"></a><div data-level="1" data-id="KAPITTEL_1" data-refID="kapI" class="morTag_bz center kapittel" id="KAPITTEL_1"><h2 class="  ">I</h2><p data-uid="0" class="morTag_am no-text-indent avsnitt">I <a data-id="lov/2002-06-21-34" class=" reference" href="/lov/2002-06-21-34">lov 21. juni 2002 nr. 34 om forbrukerkjøp</a> gjøres følgende endringer:<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/2002-06-21-34/§2" class=" reference" href="/lov/2002-06-21-34/%C2%A72">§ 2</a> skal lyde:</p><a class="documentPart_scrollMargin" name="§2"></a><a name="PARAGRAF_2"></a><div data-id="PARAGRAF_2" class="morTag_xp display-only paragraf" id="PARAGRAF_2"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 2.</span><span class=" paragrafTittel "><em class=" ">Lovens anvendelse i noen særlige forhold</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Loven gjelder for</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">a.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">bestilling av ting som skal tilvirkes (tilvirkningskjøp)</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">b.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">levering av vann</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">c.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">kjøp av fordringer eller rettigheter</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">d.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">avtale med et nettselskap om overføring av elektrisk energi</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">e.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">digitale ytelser som etter kjøpsavtalen skal leveres sammen med en ting, og som er sammenknyttet med tingen på en slik måte at ytelsene er nødvendige for tingens funksjoner. Dette gjelder uavhengig av om de digitale ytelsene skal leveres av selgeren eller en tredjeperson. Er det tvil om levering av de digitale ytelsene omfattes av kjøpsavtalen, legges det til grunn at ytelsene er omfattet av avtalen.</td></tr></table><p data-uid="0" class="morTag_a avsnitt">Loven gjelder ikke for</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">a.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">kjøp av fast eiendom</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">b.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">avtale om oppføring av bygning eller annet anlegg på fast eiendom</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">c.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">avtale med en kraftleverandør om levering av elektrisk energi. <a data-id="lov/2002-06-21-34/kap5" class=" reference" href="/lov/2002-06-21-34/kap5"><a data-id="lov/2002-06-21-34/kap5" class=" reference" href="/lov/2002-06-21-34/kap5">Kapittel 5</a></a> om forsinkelse gjelder likevel ved forsinket oppstart av levering av elektrisk energi</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">d.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">avtale som pålegger den part som skal levere tingen, også å utføre et arbeid eller annen tjeneste, dersom dette utgjør den overveiende del av hans eller hennes forpliktelser</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">e.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">avtale om levering av digitale ytelser som ikke er omfattet av første ledd bokstav e</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">f.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">kjøp av fysiske medier som etter avtalen utelukkende brukes som bærere av digitalt innhold. <a data-id="lov/2002-06-21-34/§6" class=" reference" href="/lov/2002-06-21-34/%C2%A76">§§ 6</a>, <a data-id="lov/2002-06-21-34/§7" class=" reference" href="/lov/2002-06-21-34/%C2%A77">7</a> og <a data-id="lov/2002-06-21-34/§23" class=" reference" href="/lov/2002-06-21-34/%C2%A723">23</a> gjelder likevel for levering og forbrukerens krav ved forsinket levering av slike fysiske medier.</td></tr></table><p data-uid="0" class="morTag_a avsnitt">Med digitale ytelser menes ytelser som nevnt i <a data-id="lov/2022-06-17-56/§1" class=" reference" href="/lov/2022-06-17-56/%C2%A71">digitalytelsesloven § 1</a> annet ledd.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/2002-06-21-34/§3" class=" reference" href="/lov/2002-06-21-34/%C2%A73">§ 3</a> første ledd skal lyde:</p><p data-uid="0" class="morTag_a avsnitt">Loven kan ikke fravikes ved avtale til skade for en forbruker. Første punktum har ikke betydning for gyldigheten av avtaler som inngås etter at forbrukeren har gitt melding om et kontraktsbrudd.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/2002-06-21-34/§7" class=" reference" href="/lov/2002-06-21-34/%C2%A77">§ 7</a> skal lyde:</p></div><a class="documentPart_scrollMargin" name="§7"></a><a name="PARAGRAF_7"></a><div data-id="PARAGRAF_7" class="morTag_xp display-only paragraf" id="PARAGRAF_7"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 7.</span><span class=" paragrafTittel "><em class=" ">Leveringen</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Levering skjer når tingen overtas av forbrukeren. For ting som i samsvar med <a data-id="lov/2002-06-21-34/§2" class=" reference" href="/lov/2002-06-21-34/%C2%A72">§ 2</a> første ledd bokstav e skal leveres sammen med en digital ytelse, kreves det i tillegg at den digitale ytelsen er gjort tilgjengelig for forbrukeren. For ting som etter avtalen skal installeres av eller på vegne av selgeren, kreves det i tillegg at tingen er installert.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/2002-06-21-34/§14" class=" reference" href="/lov/2002-06-21-34/%C2%A714">§ 14</a> første og annet ledd skal lyde:</p><p data-uid="0" class="morTag_a avsnitt">Risikoen går over på forbrukeren når tingen er overtatt av forbrukeren. Hvis overtakelsestidspunktet er kommet og forbrukeren unnlater å overta en ting som er stilt til hans eller hennes rådighet, har forbrukeren likevel risikoen for tap eller skade som skyldes egenskaper ved tingen selv, for eksempel forråtnelse.</p><p data-uid="0" class="morTag_a avsnitt">Skal forbrukeren hente tingen på et annet sted enn hos selgeren, går risikoen over når overtakelsestidspunktet er kommet og forbrukeren er kjent med at tingen er stilt til hans eller hennes rådighet på leveringsstedet.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/2002-06-21-34/§15" class=" reference" href="/lov/2002-06-21-34/%C2%A715">§ 15</a> skal lyde:</p></div><a class="documentPart_scrollMargin" name="§15"></a><a name="PARAGRAF_15"></a><div data-id="PARAGRAF_15" class="morTag_xp display-only paragraf" id="PARAGRAF_15"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 15.</span><span class=" paragrafTittel "><em class=" ">Tingens egenskaper</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Tingen skal være i samsvar med de krav til art, mengde, kvalitet, funksjonalitet og andre egenskaper som følger av avtalen. Tingen skal leveres med innpakning og alt tilbehør som følger av avtalen. Det samme gjelder veiledning, herunder veiledning om installasjon, og eventuelle oppdateringer. Tingen skal passe til særlige formål som forbrukeren senest på tidspunktet for avtaleinngåelsen har gjort selgeren kjent med, dersom selgeren har akseptert dette.</p><p data-uid="0" class="morTag_a avsnitt">Tingen skal også være i samsvar med kravene som følger av tredje og fjerde ledd, med mindre forbrukeren ved inngåelsen av avtalen ble spesielt opplyst om at en bestemt egenskap ved tingen ville avvike fra disse kravene, og uttrykkelig og særskilt aksepterte dette avviket.</p><p data-uid="0" class="morTag_a avsnitt">Hvis det ikke er avtalt noe annet i samsvar med reglene i annet ledd, skal tingen</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">a.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">passe for de formål som tilsvarende ting vanligvis brukes til</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">b.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">svare til den mengde og ha de egenskaper og andre funksjoner, blant annet med hensyn til holdbarhet, funksjonalitet og sikkerhet, som er vanlige for ting av samme type, og som forbrukeren med rimelighet kan forvente ved kjøp av en slik ting</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">c.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">være av samme kvalitet som og tilsvare beskrivelsen av en prøve eller modell som selgeren har gjort tilgjengelig for forbrukeren før inngåelsen av avtalen</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">d.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">leveres med relevant tilbehør, slik som innpakning, installasjonsveiledning, bruksanvisning eller annen veiledning, som forbrukeren med rimelighet kan forvente å få</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">e.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">være i samsvar med offentligrettslige krav som stilles i lovgivningen eller offentlig vedtak i medhold av lov på den tid kjøpet inngås, hvis ikke forbrukeren har til hensikt å anvende tingen på en slik måte at kravet er uten betydning.</td></tr></table><p data-uid="0" class="morTag_a avsnitt">For ting som i samsvar med <a data-id="lov/2002-06-21-34/§2" class=" reference" href="/lov/2002-06-21-34/%C2%A72">§ 2</a> første ledd bokstav e skal leveres sammen med en digital ytelse, skal selgeren sikre at forbrukeren får informasjon om og får levert oppdateringer, herunder sikkerhetsoppdateringer, som er nødvendige for at tingen fortsetter å være i samsvar med lovens krav. Gjelder avtalen en enkelt levering av en digital ytelse, gjelder selgerens plikter etter første punktum i den tidsperioden som forbrukeren med rimelighet kan forvente ut fra typen og formålet med tingen og den digitale ytelsen og under hensyn til avtalens omstendigheter og art. Gjelder avtalen en løpende levering av den digitale ytelsen, gjelder selgerens plikter etter første punktum så lenge den digitale ytelsen skal leveres, men likevel i minst to år etter leveringen av tingen.</p><p data-uid="0" class="morTag_a avsnitt">Selgeren er ikke ansvarlig for mangler som utelukkende skyldes at forbrukeren innen rimelig tid unnlater å installere oppdateringer som nevnt i fjerde ledd. Dette gjelder likevel bare dersom selgeren har informert forbrukeren om at oppdateringen var tilgjengelig og om følgene av at denne ikke installeres, og den manglende installeringen ikke skyldes feil i installasjonsveiledningen som er levert til forbrukeren.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/2002-06-21-34/§16" class=" reference" href="/lov/2002-06-21-34/%C2%A716">§ 16</a> skal lyde:</p></div><a class="documentPart_scrollMargin" name="§16"></a><a name="PARAGRAF_16"></a><div data-id="PARAGRAF_16" class="morTag_xp display-only paragraf" id="PARAGRAF_16"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 16.</span><span class=" paragrafTittel "><em class=" ">Mangel</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Tingen har en mangel dersom</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">a.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">den ikke er i samsvar med ett eller flere av kravene i <a data-id="lov/2002-06-21-34/§15" class=" reference" href="/lov/2002-06-21-34/%C2%A715">§ 15</a>, med mindre det er avtalt unntak fra kravene i samsvar med <a data-id="lov/2002-06-21-34/§15" class=" reference" href="/lov/2002-06-21-34/%C2%A715">§ 15</a> annet ledd</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">b.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">selgeren ved kjøpet har forsømt å opplyse om forhold ved tingen eller dens bruk som han eller hun burde kjenne til, og som forbrukeren hadde grunn til å regne med å få, dersom unnlatelsen kan antas å ha virket inn på kjøpet</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">c.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">den ikke svarer til opplysninger som selgeren i sin markedsføring eller ellers har gitt om tingen eller dens bruk, dersom selgeren ikke viser at opplysningene før kjøpet er rettet på samme eller tilsvarende måte som de ble fremsatt, eller at de ikke kan ha innvirket på kjøpet</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">d.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">bruken av tingen hindres eller begrenses som følge av krenkelse av en tredjepersons rett i tingen, for eksempel eiendomsrett, panterett eller immaterialrett, om ikke annet er avtalt.</td></tr></table><p data-uid="0" class="morTag_a avsnitt">Første ledd bokstav c gjelder tilsvarende for opplysninger noen annen enn selgeren har gitt på tingens innpakning, i annonse eller annen markedsføring på vegne av selgeren eller tidligere salgsledd. Dette gjelder likevel ikke hvis selgeren viser at han eller hun verken kjente til eller med rimelighet kunne ha kjent til opplysningene.</p><p data-uid="0" class="morTag_a avsnitt">Forbrukeren kan ikke gjøre gjeldende som en mangel noe som har sin årsak i materialer som er levert av forbrukeren. Dette gjelder likevel ikke dersom selgeren på grunn av materialenes uegnethet burde ha frarådet bruken av dem.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/2002-06-21-34/§17" class=" reference" href="/lov/2002-06-21-34/%C2%A717">§ 17</a> skal lyde:</p></div><a class="documentPart_scrollMargin" name="§17"></a><a name="PARAGRAF_17"></a><div data-id="PARAGRAF_17" class="morTag_xp display-only paragraf" id="PARAGRAF_17"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 17.</span><span class=" paragrafTittel "><em class=" ">Mangel som skyldes uriktig installering</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Feil ved tingen som skyldes uriktig installering, anses som en mangel dersom</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">a.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">installering er del av kjøpsavtalen og ble utført av selgeren eller under selgerens ansvar, eller</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">b.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">installeringen var ment å utføres av forbrukeren og ble utført av ham eller henne, og den uriktige installeringen skyldes mangler i installasjonsveiledningen som ble levert av selgeren. For ting som i samsvar med <a data-id="lov/2002-06-21-34/§2" class=" reference" href="/lov/2002-06-21-34/%C2%A72">§ 2</a> første ledd bokstav e skal leveres sammen med en digital ytelse, gjelder dette også der installasjonsveiledningen ble levert av tilbyderen av den digitale ytelsen.<span class="break">&nbsp;</span></td></tr></table><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/2002-06-21-34/§18" class=" reference" href="/lov/2002-06-21-34/%C2%A718">§ 18</a> skal lyde:</p></div><a class="documentPart_scrollMargin" name="§18"></a><a name="PARAGRAF_18"></a><div data-id="PARAGRAF_18" class="morTag_xp display-only paragraf" id="PARAGRAF_18"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 18.</span><span class=" paragrafTittel "><em class=" ">Tidspunktet for mangelsbedømmelsen. Bevisbyrde</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Ved bedømmelsen av om tingen har en mangel, skal tidspunktet for leveringen av tingen legges til grunn, selv om mangelen først viser seg senere. For digitale ytelser som skal leveres løpende over en periode, jf. <a data-id="lov/2002-06-21-34/§2" class=" reference" href="/lov/2002-06-21-34/%C2%A72">§ 2</a> første ledd bokstav e, skal bedømmelsen skje ut fra tidspunktet eller perioden ytelsene ble eller skulle blitt levert. Det samme gjelder oppdateringer etter <a data-id="lov/2002-06-21-34/§15" class=" reference" href="/lov/2002-06-21-34/%C2%A715">§ 15</a> fjerde ledd.</p><p data-uid="0" class="morTag_a avsnitt">Hvis ikke noe annet bevises, skal en mangel som viser seg innen to år etter leveringen av tingen, formodes å ha eksistert ved leveringen. Gjelder avtalen digitale ytelser som skal leveres løpende, formodes selgeren, med mindre annet bevises, å være ansvarlig for mangler som oppstår eller viser seg innenfor perioden de digitale ytelsene skal leveres, men likevel i minst to år fra leveringen av ytelsene startet. Første og annet punktum gjelder likevel ikke dersom formodningen er uforenlig med varens eller mangelens art.</p><p data-uid="0" class="morTag_a avsnitt">Selgeren svarer også for en mangel som oppstår senere, dersom den skyldes kontraktsbrudd fra hans eller hennes side.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/2002-06-21-34/§18a" class=" reference" href="/lov/2002-06-21-34/%C2%A718a">§ 18 a</a> fjerde ledd skal lyde:</p><p data-uid="0" class="morTag_a avsnitt">En garanti er rettslig bindende for garantigiveren på de vilkår som er fastsatt i garantierklæringen og i tilknyttet reklame, og den begrenser ikke forbrukerens rettigheter etter loven her, jf. <a data-id="lov/2002-06-21-34/§3" class=" reference" href="/lov/2002-06-21-34/%C2%A73">§ 3</a> første ledd. Dersom vilkårene i garantierklæringen er mindre fordelaktige for forbrukeren enn vilkårene som fremgår av tilknyttet reklame, er garantien bindende på de vilkårene som fremgår av den tilknyttede reklamen. Dette gjelder likevel ikke dersom den tilknyttede reklamen før inngåelsen av avtalen er blitt rettet på samme eller tilsvarende måte som den ble fremsatt.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/2002-06-21-34/§19" class=" reference" href="/lov/2002-06-21-34/%C2%A719">§ 19</a> tredje ledd skal lyde:</p><p data-uid="0" class="morTag_a avsnitt">Dersom selgeren ikke i tide oppfyller sine plikter ellers etter kjøpet, gjelder bestemmelsene om forsinkelse tilsvarende så langt de passer. Forbrukeren kan likevel heve avtalen ved forsinkelse av slike plikter først når forsinkelsen er vesentlig. Partene kan avtale en annen løsning.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/2002-06-21-34/§26" class=" reference" href="/lov/2002-06-21-34/%C2%A726">§ 26</a> tredje ledd tredje punktum oppheves.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/2002-06-21-34/§27" class=" reference" href="/lov/2002-06-21-34/%C2%A727">§ 27</a> annet ledd skal lyde:</p><p data-uid="0" class="morTag_a avsnitt">Reklamasjon må senest skje to år etter at tingen ble levert. Dersom tingen eller deler av den ved vanlig bruk er ment å vare vesentlig lenger, er fristen for å reklamere fem år. For oppdateringer og digitale ytelser som etter avtalen skal leveres løpende over en lengre periode, er fristen for å reklamere likevel like lang som denne perioden. Fristene etter første til tredje punktum gjelder ikke der selgeren ved garanti eller annen avtale har påtatt seg ansvar for mangler i lengre tid, eller der det foreligger en mangel etter <a data-id="lov/2002-06-21-34/§16" class=" reference" href="/lov/2002-06-21-34/%C2%A716">§ 16</a> første ledd bokstav d.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/2002-06-21-34/§29" class=" reference" href="/lov/2002-06-21-34/%C2%A729">§ 29</a> skal lyde:</p></div><a class="documentPart_scrollMargin" name="§29"></a><a name="PARAGRAF_29"></a><div data-id="PARAGRAF_29" class="morTag_xp display-only paragraf" id="PARAGRAF_29"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 29.</span><span class=" paragrafTittel "><em class=" ">Retting og omlevering (avhjelp)</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Forbrukeren kan velge mellom å kreve at selgeren sørger for retting av mangelen eller leverer tilsvarende ting (omlevering). Dette gjelder ikke hvis den valgte beføyelsen er umulig å gjennomføre eller vil påføre selgeren uforholdsmessig store kostnader. Ved avgjørelsen av om kostnadene er uforholdsmessige, skal det blant annet legges vekt på verdien av en mangelfri ting, mangelens betydning og om den andre beføyelsen kan gjennomføres uten vesentlig ulempe for forbrukeren.</p><p data-uid="0" class="morTag_a avsnitt">Hvis både retting og omlevering er umulig å gjennomføre eller vil påføre selgeren uforholdsmessig store kostnader, kan selgeren avvise å avhjelpe mangelen. Ved avgjørelsen av om kostnadene er uforholdsmessige, skal det blant annet legges vekt på verdien av en mangelfri ting og mangelens betydning.</p><p data-uid="0" class="morTag_a avsnitt">Selv om forbrukeren verken krever retting eller omlevering etter loven, kan selgeren tilby retting eller omlevering. Dersom selgeren sørger for slik retting eller omlevering i samsvar med loven, kan forbrukeren ikke kreve prisavslag eller heving. Forbrukeren kan likevel umiddelbart kreve prisavslag eller heving hvis mangelen etter sin art er så alvorlig at det ikke er rimelig å forvente at forbrukeren skal godta et tilbud om avhjelp.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/2002-06-21-34/§30" class=" reference" href="/lov/2002-06-21-34/%C2%A730">§ 30</a> skal lyde:</p></div><a class="documentPart_scrollMargin" name="§30"></a><a name="PARAGRAF_30"></a><div data-id="PARAGRAF_30" class="morTag_xp display-only paragraf" id="PARAGRAF_30"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 30.</span><span class=" paragrafTittel "><em class=" ">Gjennomføring av avhjelp</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Avhjelp skal skje uten kostnad, uten vesentlig ulempe for forbrukeren og innen rimelig tid etter at forbrukeren har reklamert over mangelen. Ved avgjørelsen av om avhjelpen er i samsvar med første punktum, skal det blant annet legges vekt på om selgeren for egen regning stiller en erstatningsgjenstand til rådighet for forbrukeren forutsatt at dette fremstår som rimelig ut fra forbrukerens behov.</p><p data-uid="0" class="morTag_a avsnitt">Forbrukeren skal ved avhjelp stille tingen til rådighet for selgeren. Ved omlevering skal selgeren for egen regning ta den omleverte tingen tilbake. Frem til omlevering skjer, kan forbrukeren holde tilbake det som er mottatt.</p><p data-uid="0" class="morTag_a avsnitt">Dersom det er nødvendig for avhjelp, skal selgeren demontere den mangelfulle tingen og installere en rettet eller omlevert ting. Dette gjelder likevel bare dersom tingen er installert i samsvar med sin art og sitt formål før mangelen ble synlig.</p><p data-uid="0" class="morTag_a avsnitt">Viser det seg en mangel etter retting eller omlevering, kan forbrukeren avvise ytterligere avhjelp, med mindre det er rimelig at selgeren får et nytt forsøk.</p><p data-uid="0" class="morTag_a avsnitt">Dersom det ikke foreligger en mangel, kan selgeren bare kreve betaling for undersøkelser som har vært nødvendige for å avgjøre om det foreligger en mangel, og betaling for reparasjon av tingen, dersom selgeren har gjort forbrukeren uttrykkelig oppmerksom på at han eller hun selv må dekke slike kostnader.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/2002-06-21-34/§31" class=" reference" href="/lov/2002-06-21-34/%C2%A731">§ 31</a> skal lyde:</p></div><a class="documentPart_scrollMargin" name="§31"></a><a name="PARAGRAF_31"></a><div data-id="PARAGRAF_31" class="morTag_xp display-only paragraf" id="PARAGRAF_31"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 31.</span><span class=" paragrafTittel "><em class=" ">Prisavslag</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Dersom mangelen ikke rettes eller tingen omleveres i samsvar med <a data-id="lov/2002-06-21-34/§29" class=" reference" href="/lov/2002-06-21-34/%C2%A729">§§ 29</a> til <a data-id="lov/2002-06-21-34/§30" class=" reference" href="/lov/2002-06-21-34/%C2%A730">30</a>, eller det er klart at dette ikke vil skje, kan forbrukeren kreve et prisavslag slik at forholdet mellom nedsatt og avtalt pris svarer til forholdet mellom tingens verdi i mangelfull og kontraktsmessig stand på leveringstiden.</p><p data-uid="0" class="morTag_a avsnitt">Forbrukeren kan ikke kreve prisavslag ved salg av brukte ting på auksjon hvor han eller hun har anledning til å være til stede.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/2002-06-21-34/§32" class=" reference" href="/lov/2002-06-21-34/%C2%A732">§ 32</a> skal lyde:</p></div><a class="documentPart_scrollMargin" name="§32"></a><a name="PARAGRAF_32"></a><div data-id="PARAGRAF_32" class="morTag_xp display-only paragraf" id="PARAGRAF_32"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 32.</span><span class=" paragrafTittel "><em class=" ">Heving</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">I stedet for prisavslag etter <a data-id="lov/2002-06-21-34/§31" class=" reference" href="/lov/2002-06-21-34/%C2%A731">§ 31</a> kan forbrukeren heve avtalen, med mindre selgeren beviser at mangelen er uvesentlig.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/2002-06-21-34/§33" class=" reference" href="/lov/2002-06-21-34/%C2%A733">§ 33</a> tredje ledd skal lyde:</p><p data-uid="0" class="morTag_a avsnitt">Erstatning etter første ledd utmåles etter reglene i <a data-id="lov/2002-06-21-34/kap11" class=" reference" href="/lov/2002-06-21-34/kap11">kapittel 11</a>, men dersom særlige grunner taler for det, kan erstatningen i stedet fastsettes ut fra mangelens betydning for forbrukeren.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/2002-06-21-34/§49" class=" reference" href="/lov/2002-06-21-34/%C2%A749">§ 49</a> skal lyde:</p></div><a class="documentPart_scrollMargin" name="§49"></a><a name="PARAGRAF_49"></a><div data-id="PARAGRAF_49" class="morTag_xp display-only paragraf" id="PARAGRAF_49"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 49.</span><span class=" paragrafTittel "><em class=" ">Virkninger av heving</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Når kjøpet heves, faller partenes plikt til å oppfylle kjøpet bort.</p><p data-uid="0" class="morTag_a avsnitt">Er kjøpet helt eller delvis oppfylt fra noen av sidene, kan det mottatte kreves tilbakeført. En part kan likevel holde tilbake det som er mottatt, inntil den andre parten gir tilbake det han eller hun har fått. Tilsvarende gjelder når parten har krav på erstatning eller rente, og betryggende sikkerhet ikke blir stilt.</p><p data-uid="0" class="morTag_a avsnitt">Forbrukeren skal sørge for at tingen leveres til selgeren. Er det forbrukeren som hever kjøpet, bæres kostnader ved tilbakeleveringen av selgeren. Selgeren skal tilbakebetale kjøpesummen når tingen mottas eller forbrukeren har dokumentert at den er sendt.</p><p data-uid="0" class="morTag_a avsnitt">Hevingen har ingen betydning for avtalevilkår om forretningshemmeligheter, om løsning av tvister eller om partenes rettigheter og plikter som følge av hevingen.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/2002-06-21-34/§50" class=" reference" href="/lov/2002-06-21-34/%C2%A750">§ 50</a> nytt tredje ledd skal lyde:</p><p data-uid="0" class="morTag_a avsnitt">Ved forsinkelse skal selgeren betale renter fra den dagen betalingen ble mottatt.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/2002-06-21-34/§51" class=" reference" href="/lov/2002-06-21-34/%C2%A751">§ 51</a> skal lyde:</p></div><a class="documentPart_scrollMargin" name="§51"></a><a name="PARAGRAF_51"></a><div data-id="PARAGRAF_51" class="morTag_xp display-only paragraf" id="PARAGRAF_51"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 51.</span><span class=" paragrafTittel "><em class=" ">Tingens tilstand ved heving og omlevering</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Hvis forbrukeren ved heving eller omlevering ikke kan levere tilbake tingen i vesentlig samme stand og mengde som han eller hun mottok den, skal forbrukeren erstatte verdien eller den verdireduksjonen tingen har hatt. Dette gjelder likevel ikke dersom</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">a.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">årsaken til at det er umulig å tilbakelevere tingen i vesentlig samme stand og mengde, er tingens egen beskaffenhet eller annet forhold som ikke beror på forbrukeren</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">b.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">tingen er helt eller delvis gått til grunne eller forringet som følge av en handling som trengs for å undersøke om tingen har en mangel, eller</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">c.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">tingen helt eller delvis er forbrukt eller forandret av forbrukeren under forutsatt bruk før hevingen eller omleveringen.<span class="break">&nbsp;</span></td></tr></table><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/2002-06-21-34/§57" class=" reference" href="/lov/2002-06-21-34/%C2%A757">§ 57</a> skal lyde:</p></div><a class="documentPart_scrollMargin" name="§57"></a><a name="PARAGRAF_57"></a><div data-id="PARAGRAF_57" class="morTag_xp display-only paragraf" id="PARAGRAF_57"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 57.</span><span class=" paragrafTittel "><em class=" ">Kontraktsbrudd ved del av tingen</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Omfatter selgerens kontraktsbrudd bare en del av det solgte, gjelder reglene om mangler og forsinkelse i <a data-id="lov/2002-06-21-34/kap5" class=" reference" href="/lov/2002-06-21-34/kap5">kapittel 5</a> og <a data-id="lov/2002-06-21-34/kap6" class=" reference" href="/lov/2002-06-21-34/kap6">6</a> for denne delen. Må selgeren etter forholdene antas å ha avsluttet sin levering enda ikke alt er levert, gjelder reglene om mangler.</p><p data-uid="0" class="morTag_a avsnitt">Hever forbrukeren for en del av det solgte, kan forbrukeren også heve for andre deler som han eller hun ikke med rimelighet kan forventes å beholde.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/2002-06-21-34/§58" class=" reference" href="/lov/2002-06-21-34/%C2%A758">§ 58</a> oppheves.</p></div></div><a class="namedAnchor" name="kapII"></a><a class="namedAnchor" name="kapii"></a><div data-level="1" data-id="KAPITTEL_2" data-refID="kapII" class="morTag_bz center kapittel" id="KAPITTEL_2"><h2 class="  ">II</h2><p data-uid="0" class="morTag_am no-text-indent avsnitt">I <a data-id="lov/2009-01-09-2" class=" reference" href="/lov/2009-01-09-2">lov 9. januar 2009 nr. 2 om kontroll med markedsføring og avtalevilkår mv.</a> skal <a data-id="lov/2009-01-09-2/§23" class=" reference" href="/lov/2009-01-09-2/%C2%A723">§ 23</a> tredje ledd lyde:</p><p data-uid="0" class="morTag_a avsnitt">Garantivilkårene skal utleveres til forbrukeren på et varig medium senest ved levering av ytelsen.</p></div><a class="namedAnchor" name="kapIII"></a><a class="namedAnchor" name="kapiii"></a><div data-level="1" data-id="KAPITTEL_3" data-refID="kapIII" class="morTag_bz center kapittel" id="KAPITTEL_3"><h2 class="  ">III</h2><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">1.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Loven gjelder fra det tidspunktet Kongen bestemmer. De enkelte bestemmelsene i loven kan settes i kraft til ulik tid.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">2.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Loven gjelder ikke avtaler som er inngått før lovens ikrafttredelse. Departementet kan gi nærmere overgangsregler. I overgangsreglene kan det gjøres unntak fra første punktum.</td></tr></table></div></div></div></div>
+		</div>
+	</div>
+	<ul class="pager">
+
+		<li class="previous">
+        
+		</li>
+				<li class="complete">
+
+				</li>
+		<li class="next ">
+
+		</li>
+	</ul>
+
+
+	</div> <!-- / Wrapper-->
+
+	<div class="modal fade" id="deleModal" tabindex="-1" role="dialog" aria-labelledby="del" aria-hidden="true">
+		<div class="modal-dialog">
+			<div class="modal-content">
+				<div class="modal-header">
+					<button type="button" class="close" data-dismiss="modal" aria-hidden="true">&times;</button>
+					<p id="del" class="modal-title">Del dokument</p>
+				</div>
+						<div class="modal-body">
+							<input id="urlTextInput" aria-label="Lenken som fører til denne siden" class="form-control dele-url" value="https://lovdata.no/LTI/lov/2023-06-16-60" autoselect/>
+							<a class="btn btn-primary btn-block URL" tabindex="0" role="button">Kopier URL</a>
+							<a class="btn btn-primary btn-block twitter" href="" target="_blank" role="button">Del på X</a>
+							<a class="btn btn-primary btn-block facebook" href="" target="_blank" role="button">Del på Facebook</a>
+							<a class="btn btn-primary btn-block linkedin" href="" target="_blank" role="button">Del på LinkedIn</a>
+							<a class="btn btn-primary btn-block email" href="" role="button">Del på e-post</a>
+						</div>
+			</div>
+			<!-- /.modal-content -->
+		</div>
+		<!-- /.modal-dialog -->
+	</div><!-- /.modal -->
+
+</main>
+
+	<script type="text/javascript">
+		$('.btn.btn-primary.btn-block.URL').click(function () {
+			$(".btn.btn-primary.btn-block.URL").select();
+			// Copy text to clipboard
+			document.execCommand('copy');
+		});
+		$(document).ready(function () {
+			var isSafari = /Safari/.test(navigator.userAgent) && /Apple Computer/.test(navigator.vendor);
+			if (navigator.userAgent.match(/(iPhone|iPod|iPad)/i) || isSafari) { // iOS + Safari does not like to have this decoded
+			} else if (location.hash != '' && decodeURIComponent(location.hash) != location.hash) {
+				location.hash = decodeURIComponent(location.hash);
+			} else if (window.location.hash == '') {
+			}
+		});
+	</script>
+
+
+
+<aside role="region" aria-labelledby="faq" class="help closed hidden-xs">
+	<h1 class="sr-only" id="faq">Brukerveiledning</h1>
+	<div class="open-help">
+		<button aria-label="Åpne informasjon om brukerveiledning" aria-expanded="false">
+			<span aria-hidden="true" class="toggle-open ss-icon ss-symbolicons-block">&#x2753;</span>
+			<span aria-hidden="true" class="toggle-close ss-icon ss-symbolicons-block">&#x2421;</span>
+		</button>
+		<noscript>
+			<a aria-label="Gå til hjelpeside" class="open-help-noscript" href="/info/faq"></a>
+		</noscript>
+	</div>
+	<div class="help-container hiddenSidePanel" aria-hidden="true">
+		<h2>Trenger du brukerveiledning?</h2>
+		<p><a class="infolink" href="/info/faq">Få svar på ofte stilte spørsmål her (FAQ)</a></p>
+		<p>Lovdata kan dessverre ikke svare på spørsmål angående juridiske problemer. Lovdata kan heller ikke bidra med å tolke regelverket eller finne frem til rettsregler som passer i et bestemt tilfelle. Kontakt den offentlige etaten spørsmålet gjelder, eventuelt advokat eller rettshjelper hvis du har behov for slik bistand.</p>
+
+		<h2>Fant du ikke det du lette etter?</h2>
+		<p>Send en e-post til <a class="infolink" href="mailto:support@lovdata.no">support@lovdata.no</a></p>
+	</div>
+</aside>
+<footer class="footer">
+	<a href="/info/personvern#cookies" class="cookieInfo" aria-hidden="true"><i class="ss-icon ss-symbolicons-line">&#x1F36A;</i><span class="cookie-label">Om informasjonskapsler</span></a>
+	<ul class="footer-nav">
+		<li><a lang="en" href="/info/information_in_english">Information in English</a></li>
+		<li class="ld-hidden-xs"><p tabindex="0" class="popover-parent" data-placement="top" data-toggle="popover" data-trigger="focus hover" title="" data-content="Hold inne Ctrl-tasten (Cmd-tasten på Mac). Trykk samtidig på + for å forstørre eller - for å forminske.">Juster tekststørrelse<span class="sr-only">Hold inne Ctrl-tasten (Cmd-tasten på Mac). Trykk samtidig på + for å forstørre eller - for å forminske.</span></p></li>
+		<li class="visible-xs"><a href="/info/faq">Hjelp</a></li>
+		<li><a href="/info/kontakt">Kontakt</a></li>
+		<li><a href="/info/brukeravtale">Brukeravtale</a></li>
+	</ul>
+</footer>
+
+	</body>
+</html>
+

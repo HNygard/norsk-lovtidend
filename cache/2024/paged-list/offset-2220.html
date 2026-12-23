@@ -4,7 +4,7 @@
 <html lang="no" class="no-js">
 
 <head>
-  
+	
 	<!-- Le styles --><link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Caveat">
 	<!-- Modaal -->
 	<link rel="stylesheet" href="/resources/css/modaal.min.css"><!--[if lt IE 9]><![endif]-->
@@ -16,6 +16,7 @@
 		<script defer data-domain="lovdata.no" src="https://plausible.io/js/plausible.js"></script>
 		<!-- End Plausible --><!-- Modaal --><link rel="icon" href="/resources/img/logo/new/lovdata-logosymbol-stortingsrod.svg" type="image/svg+xml" sizes="16x16 32x32 48x48 64x64">
 	<link rel="apple-touch-icon-precomposed" href="/resources/img/logo/new/lovdata-logosymbol-stortingsrod.svg" type="image/svg+xml" sizes="152x152">
+	<link rel="apple-touch-icon" href="/resources/img/logo/new/lovdata-logosymbol-stortingsrod.svg" type="image/svg+xml" sizes="152x152">
 
 	<meta charset="utf-8">
 	<title>Lovtidend fra 2024 - side 112 - Lovdata</title>
@@ -38,41 +39,115 @@
 <header>
 	<div class="ld-navbar" id="ld-navbar">
 
-
-			<a class="logo" href="/" aria-label="Til forsiden"></a>
-
-
-
+		<a class="logo" href="/" aria-label="Til forsiden"></a>
 
 				<button class="open-search" aria-label="Åpne søk">
 			<i class="ss-icon ss-symbolicons-block" aria-hidden="true">&#x1F50D;</i>
 		</button>
 
 		<div class="middleContainer">
-		<a tabindex="0" role="button" aria-label="Åpne/lukk meny" class="menu_toggler" aria-expanded="false">
-			<span></span>
-		</a>
+			<a tabindex="0" role="button" aria-label="Åpne/lukk meny" class="menu_toggler" aria-expanded="false">
+				<span></span>
+			</a>
 
-		<form class="mainSearch" role="search" id="sok" action="/sok" METHOD="get">
+			<form class="mainSearch" role="search" id="sok" action="/sok" METHOD="get">
 
 
-			<script>
-				var searchInDocumentPlaceholder = '';
-				var searchInDocument = '';
-				var searchGlobalPlaceholder = 'Søk etter lover, forskrifter, dommer, stortingsvedtak, tariffavtaler m.m.';
-			</script>
+				<script>
+					document.addEventListener("DOMContentLoaded", function () {
+						const searchInput = document.getElementById("globSearch");
+						const form = document.querySelector("form");
 
-			<div class="search">
-				<label class="sr-only" for="globSearch">Søketekst</label>
-				<input class="search-input" type="text" id="globSearch" name="q"  placeholder="Søk etter lover, forskrifter, dommer, stortingsvedtak, tariffavtaler m.m."/>
+						form.addEventListener("submit", function () {
+							searchInput.classList.add("loading");
+						});
 
-				<input type="submit" class="submit" value="Søk">
-				<div class="close-mobile-search">Avbryt</div>
-			</div>
-		</form>
+						searchInput.addEventListener('keydown', event => { //Turn textarea into input.
+							if (event.code === 'Enter') {
+								event.preventDefault();
+								form.submit();
+								searchInput.classList.add("loading");
+							}
+						});
+					});
+
+					var searchInDocumentPlaceholder = '';
+					var searchInDocument = '';
+
+					// JavaScript function to monitor input and apply changes
+					document.addEventListener("DOMContentLoaded", function () {
+						const searchInput = document.getElementById("globSearch");
+						const form = document.getElementById("sok");
+						const wordCounter = document.getElementById("word-counter");
+						const freeSearchHelpText = document.getElementById("freesearch-help-text");
+						const bottomInfo = document.getElementById("search-bottom-info");
+
+						searchInput.placeholder = 'Søk med opp til fem søkeord eller skriv lengre for å gjøre et frisøk'
+
+						// Handle changes to the form class and action
+						searchInput.addEventListener("input", function () {
+							var startsWithQuote = (searchInput.value.startsWith("\"") || searchInput.value.startsWith("\'") || searchInput.value.startsWith("«"));
+							var blankSpaceCount = (searchInput.value.match(/ ./g) || []).length;
+							if (blankSpaceCount !== 0) {
+								blankSpaceCount += 1;
+							}
+
+							if (blankSpaceCount > 5 && !startsWithQuote) {
+								wordCounter.style.visibility = "visible"
+								searchInput.classList.add("expanded");
+
+								// Change the form action to "/frisok"
+								form.setAttribute("action", "/frisok");
+								form.setAttribute("method", "POST");
+								wordCounter.innerHTML = searchInput.value.length + "/500";
+								freeSearchHelpText.innerHTML = 'Nå gjør du et frisøk. Du kan stille et spørsmål, forklare en situasjon eller beskrive hva du leter etter.'
+								searchInput.classList.add("frisok-icon")
+							} else {
+								if (blankSpaceCount === 0) {
+									bottomInfo.style.display = "none"
+								} else {
+									bottomInfo.style.display = "flex"
+									wordCounter.innerHTML = blankSpaceCount + "/5";
+									freeSearchHelpText.innerHTML = 'Bruk mer enn fem søkeord for å gjøre et frisøk.'
+								}
+
+								searchInput.classList.remove("expanded");
+								searchInput.classList.remove("frisok-icon")
+
+								form.setAttribute("action", "/sok"); // Set the form action back to "/sok"
+								form.setAttribute("method", "GET");
+							}
+						});
+
+						const updateHeightOfSearchBox = () => {
+							var expandedSearchField = 0
+							searchInput.style.height = 'auto';
+							const newHeightOfInput = expandedSearchField + searchInput.scrollHeight;
+							searchInput.style.height = newHeightOfInput + 'px';
+						};
+						searchInput.addEventListener('input', updateHeightOfSearchBox);
+					});
+				</script>
+
+				<div class="search">
+					<label class="sr-only" for="globSearch">Søketekst</label>
+					<span class="search-box-container">
+						<div class="search-box-container-absolute">
+							<textarea class="search-input" type="text" id="globSearch" name="q"
+							
+							placeholder="Søk med opp til fem søkeord eller skriv lengre for å gjøre et frisøk"></textarea>
+							<div class="search-bottom-info" id="search-bottom-info">
+								<div class="freesearch-help-text" id="freesearch-help-text"></div>
+								<div class="word-counter" id="word-counter" title="Dersom du bruker mer enn fem søkeord vil du utføre et frisøk"></div>
+							</div>
+						</div>
+					</span>
+					<input type="submit" class="submit" value="Søk">
+					<div class="close-mobile-search">Avbryt</div>
+				</div>
+			</form>
 		</div>
 		<a class="pro-login" href="/pro" title="Logg inn"><span>Logg inn</span><i class="ss-icon ss-symbolicons-block">&#x1F512;</i></a>
-
 	</div>
 </header>
 	<nav aria-labelledby="menuHeader">
@@ -119,8 +194,11 @@
 							<li class="tarIcon second-level-icon resources">
 								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/tariffavtaler">Tariffavtaler</a></div>
 							</li>
-							<li class="htuIcon second-level-icon resources">
+							<li class="forarbeidIcon second-level-icon resources">
 								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/husleietvistutvalget">Husleietvistutvalget</a></div>
+							</li>
+							<li class="forarbeidIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/personvernnemnda">Personvernnemnda</a></div>
 							</li>
 							<li class="sphIcon second-level-icon resources">
 								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/sph">Statens Personalhåndbok</a></div>
@@ -245,12 +323,6 @@
 					<li class="menuItm linkedinIcon top-level btmIcon">
 						<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="https://www.linkedin.com/company/lovdata/">Linkedin</a></div>
 					</li>
-					<li class="menuItm twitIcon top-level btmIcon">
-						<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="https://www.twitter.com/lovdata">Twitter</a></div>
-					</li>
-					<li class="menuItm faceIcon top-level btmIcon">
-						<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="https://www.facebook.com/lovdata">Facebook</a></div>
-					</li>
 				</ul>
 			</div>
 		</div>
@@ -263,18 +335,18 @@
 		<div class="row">
 
 <div class="col-sm-8">
-  <div class="row headerContainer">
-    <h1 class="header  ">
-        <span class="lovtidend-logo headerIcon" aria-label="Bilde av Norges riksvåpen"></span>Norsk Lovtidend
-    </h1>
-    <p class="header-meta header red">
-      <i class="ss-icon ss-symbolicons-line headerIcon" aria-hidden="true">&#xEC00;</i>
-      2505 treff </p>
-  </div>
-  <section aria-labelledby="aboutDocs">
-    <h2 id="aboutDocs" class="sr-only">Om rettskilden</h2>
-    <div class="col-sm-10">
-      <div class="row">
+	<div class="row headerContainer">
+		<h1 class="header  ">
+				<span class="lovtidend-logo headerIcon" aria-label="Bilde av Norges riksvåpen"></span>Norsk Lovtidend
+		</h1>
+		<p class="header-meta header red">
+			<i class="ss-icon ss-symbolicons-line headerIcon" aria-hidden="true">&#xEC00;</i>
+			3879 treff </p>
+	</div>
+	<section aria-labelledby="aboutDocs">
+		<h2 id="aboutDocs" class="sr-only">Om rettskilden</h2>
+		<div class="col-sm-10">
+			<div class="row">
 <p class="medium gray">
     Norsk Lovtidend er en publikasjon som utgis av Lovdata på vegne av Justis- og beredskapsdepartementet. Lovtidend inneholder offisielle kunngjøringer av grunnlovsbestemmelser, lover, forskrifter, ikrafttredelses- og delegeringsvedtak, skatte-, avgifts- og tollvedtak m.m.
 </p>
@@ -283,9 +355,9 @@
 </p>
 <p class="medium gray">
     Tekstene er gjengitt slik de ble opprinnelig vedtatt. Gå til lover, sentrale eller lokale forskrifter dersom du ønsker å lese tekstene slik de lyder i dag.
-</p>      </div>
-    </div>
-  </section>
+</p>			</div>
+		</div>
+	</section>
 </div>
 
 <nav aria-labelledby="registryMenu">
@@ -293,7 +365,7 @@
         <h2 class="sr-only" id="registryMenu">Lenker og snarveier</h2>
                     <div class="row">
                 <div class="col-sm-4 col-lg-4">
-                     <a href="http://lovdata.no/pro/#registry/chronological/LTI/2024" class="btn btn-default btn-pro proRedirect filter registryMenuBtn">
+                     <a href="https://pro2.lovdata.no/sok?q=*&sortField=publicationDate&base%5B%5D=LTI" class="btn btn-default btn-pro proRedirect filter registryMenuBtn">
                         Åpne i Lovdata Pro
                         <i class="ss-icon ss-symbolicons-block icon-left" aria-hidden="true">&nbsp;&nbsp;&nbsp;redirect</i>
                     </a>
@@ -352,6 +424,14 @@
             </a>
         </div>
     </div>
+
+	<div class="row">
+		<div class="col-sm-4 col-lg-4">
+			<a href="/lovtidend/rettelser" class="btn btn-default btn-pro tiny filter registryMenuBtn">
+				Rettelser m.m.
+			</a>
+		</div>
+	</div>
 
     </div>
 </nav>
@@ -428,11 +508,8 @@
 						<option class="dropdown" >Miljøverndepartementet</option>
 						<option class="dropdown" >Moderniseringsdepartementet</option>
 						<option class="dropdown" >Norges miljø- og biovitenskapelige universitet</option>
-						<option class="dropdown" >Nærigs- og fiskeridepartementet</option>
-						<option class="dropdown" >Nærings</option>
 						<option class="dropdown" >Nærings- og energidepartementet</option>
 						<option class="dropdown" >Nærings- og fiskeridepartementet</option>
-						<option class="dropdown" >Nærings- og fiskeridepartmentet</option>
 						<option class="dropdown" >Nærings- og handelsdepartementet</option>
 						<option class="dropdown" >Næringsdepartementet</option>
 						<option class="dropdown" >Olje- og energidepartementet</option>
@@ -454,6 +531,12 @@
 		<label class="selector-label gray" for="yearSelect">Årstall</label>
 		<select id="yearSelect" name="year" class="dropdown selector-small overflow">
 			<option value="*">Alle år</option>
+				<option >
+					2026
+				</option>
+				<option >
+					2025
+				</option>
 				<option selected="selected">
 					2024
 				</option>
@@ -593,6 +676,552 @@
     <label class="selector-label gray" for="announcementDateSelect">Kunngjøringstidspunkt</label>
     <select id="announcementDateSelect" name="kunngjortDato" class="dropdown selector-medium overflow">
         <option value="*">Alle tidspunkt</option>
+            <option >
+                30.12.2024 kl. 17.40
+            </option>
+            <option >
+                30.12.2024 kl. 16.25
+            </option>
+            <option >
+                30.12.2024 kl. 15.45
+            </option>
+            <option >
+                30.12.2024 kl. 15.00
+            </option>
+            <option >
+                27.12.2024 kl. 15.20
+            </option>
+            <option >
+                27.12.2024 kl. 15.00
+            </option>
+            <option >
+                27.12.2024 kl. 14.50
+            </option>
+            <option >
+                27.12.2024 kl. 14.05
+            </option>
+            <option >
+                23.12.2024 kl. 16.35
+            </option>
+            <option >
+                23.12.2024 kl. 15.15
+            </option>
+            <option >
+                23.12.2024 kl. 12.55
+            </option>
+            <option >
+                23.12.2024 kl. 12.25
+            </option>
+            <option >
+                23.12.2024 kl. 10.10
+            </option>
+            <option >
+                23.12.2024 kl. 10.00
+            </option>
+            <option >
+                20.12.2024 kl. 17.00
+            </option>
+            <option >
+                20.12.2024 kl. 16.20
+            </option>
+            <option >
+                20.12.2024 kl. 16.05
+            </option>
+            <option >
+                20.12.2024 kl. 14.40
+            </option>
+            <option >
+                20.12.2024 kl. 11.10
+            </option>
+            <option >
+                20.12.2024 kl. 10.10
+            </option>
+            <option >
+                19.12.2024 kl. 18.30
+            </option>
+            <option >
+                19.12.2024 kl. 16.50
+            </option>
+            <option >
+                19.12.2024 kl. 14.50
+            </option>
+            <option >
+                19.12.2024 kl. 13.35
+            </option>
+            <option >
+                18.12.2024 kl. 15.00
+            </option>
+            <option >
+                18.12.2024 kl. 14.45
+            </option>
+            <option >
+                18.12.2024 kl. 12.55
+            </option>
+            <option >
+                17.12.2024 kl. 15.35
+            </option>
+            <option >
+                17.12.2024 kl. 15.15
+            </option>
+            <option >
+                17.12.2024 kl. 14.45
+            </option>
+            <option >
+                16.12.2024 kl. 15.50
+            </option>
+            <option >
+                16.12.2024 kl. 15.00
+            </option>
+            <option >
+                16.12.2024 kl. 14.40
+            </option>
+            <option >
+                13.12.2024 kl. 16.05
+            </option>
+            <option >
+                13.12.2024 kl. 15.50
+            </option>
+            <option >
+                13.12.2024 kl. 15.35
+            </option>
+            <option >
+                13.12.2024 kl. 15.10
+            </option>
+            <option >
+                13.12.2024 kl. 12.50
+            </option>
+            <option >
+                13.12.2024 kl. 11.15
+            </option>
+            <option >
+                13.12.2024 kl. 11.00
+            </option>
+            <option >
+                12.12.2024 kl. 15.30
+            </option>
+            <option >
+                12.12.2024 kl. 15.10
+            </option>
+            <option >
+                11.12.2024 kl. 14.50
+            </option>
+            <option >
+                11.12.2024 kl. 14.30
+            </option>
+            <option >
+                10.12.2024 kl. 15.05
+            </option>
+            <option >
+                10.12.2024 kl. 14.55
+            </option>
+            <option >
+                10.12.2024 kl. 14.45
+            </option>
+            <option >
+                10.12.2024 kl. 10.25
+            </option>
+            <option >
+                09.12.2024 kl. 14.45
+            </option>
+            <option >
+                09.12.2024 kl. 14.35
+            </option>
+            <option >
+                06.12.2024 kl. 15.05
+            </option>
+            <option >
+                06.12.2024 kl. 14.45
+            </option>
+            <option >
+                06.12.2024 kl. 13.55
+            </option>
+            <option >
+                06.12.2024 kl. 13.45
+            </option>
+            <option >
+                06.12.2024 kl. 13.05
+            </option>
+            <option >
+                06.12.2024 kl. 11.45
+            </option>
+            <option >
+                05.12.2024 kl. 15.25
+            </option>
+            <option >
+                05.12.2024 kl. 14.40
+            </option>
+            <option >
+                04.12.2024 kl. 14.25
+            </option>
+            <option >
+                04.12.2024 kl. 14.15
+            </option>
+            <option >
+                03.12.2024 kl. 14.30
+            </option>
+            <option >
+                03.12.2024 kl. 14.15
+            </option>
+            <option >
+                02.12.2024 kl. 14.45
+            </option>
+            <option >
+                02.12.2024 kl. 14.35
+            </option>
+            <option >
+                29.11.2024 kl. 15.05
+            </option>
+            <option >
+                29.11.2024 kl. 14.50
+            </option>
+            <option >
+                29.11.2024 kl. 13.30
+            </option>
+            <option >
+                29.11.2024 kl. 13.00
+            </option>
+            <option >
+                29.11.2024 kl. 11.50
+            </option>
+            <option >
+                28.11.2024 kl. 14.50
+            </option>
+            <option >
+                28.11.2024 kl. 14.40
+            </option>
+            <option >
+                28.11.2024 kl. 13.10
+            </option>
+            <option >
+                27.11.2024 kl. 15.00
+            </option>
+            <option >
+                27.11.2024 kl. 14.50
+            </option>
+            <option >
+                26.11.2024 kl. 15.25
+            </option>
+            <option >
+                26.11.2024 kl. 15.10
+            </option>
+            <option >
+                25.11.2024 kl. 14.55
+            </option>
+            <option >
+                25.11.2024 kl. 14.50
+            </option>
+            <option >
+                25.11.2024 kl. 10.05
+            </option>
+            <option >
+                22.11.2024 kl. 14.40
+            </option>
+            <option >
+                22.11.2024 kl. 14.10
+            </option>
+            <option >
+                21.11.2024 kl. 15.00
+            </option>
+            <option >
+                21.11.2024 kl. 14.15
+            </option>
+            <option >
+                20.11.2024 kl. 14.35
+            </option>
+            <option >
+                20.11.2024 kl. 14.20
+            </option>
+            <option >
+                19.11.2024 kl. 14.30
+            </option>
+            <option >
+                19.11.2024 kl. 14.20
+            </option>
+            <option >
+                18.11.2024 kl. 15.40
+            </option>
+            <option >
+                18.11.2024 kl. 14.50
+            </option>
+            <option >
+                15.11.2024 kl. 14.45
+            </option>
+            <option >
+                15.11.2024 kl. 13.55
+            </option>
+            <option >
+                15.11.2024 kl. 08.45
+            </option>
+            <option >
+                14.11.2024 kl. 14.40
+            </option>
+            <option >
+                14.11.2024 kl. 14.30
+            </option>
+            <option >
+                13.11.2024 kl. 14.55
+            </option>
+            <option >
+                13.11.2024 kl. 14.45
+            </option>
+            <option >
+                13.11.2024 kl. 10.35
+            </option>
+            <option >
+                12.11.2024 kl. 14.15
+            </option>
+            <option >
+                12.11.2024 kl. 13.35
+            </option>
+            <option >
+                12.11.2024 kl. 09.05
+            </option>
+            <option >
+                11.11.2024 kl. 14.40
+            </option>
+            <option >
+                11.11.2024 kl. 14.15
+            </option>
+            <option >
+                11.11.2024 kl. 08.15
+            </option>
+            <option >
+                08.11.2024 kl. 15.45
+            </option>
+            <option >
+                08.11.2024 kl. 14.00
+            </option>
+            <option >
+                08.11.2024 kl. 13.50
+            </option>
+            <option >
+                07.11.2024 kl. 16.35
+            </option>
+            <option >
+                07.11.2024 kl. 16.10
+            </option>
+            <option >
+                06.11.2024 kl. 14.45
+            </option>
+            <option >
+                06.11.2024 kl. 14.25
+            </option>
+            <option >
+                06.11.2024 kl. 12.55
+            </option>
+            <option >
+                05.11.2024 kl. 14.50
+            </option>
+            <option >
+                05.11.2024 kl. 14.45
+            </option>
+            <option >
+                04.11.2024 kl. 14.45
+            </option>
+            <option >
+                04.11.2024 kl. 14.40
+            </option>
+            <option >
+                01.11.2024 kl. 15.30
+            </option>
+            <option >
+                01.11.2024 kl. 14.10
+            </option>
+            <option >
+                01.11.2024 kl. 12.50
+            </option>
+            <option >
+                01.11.2024 kl. 12.35
+            </option>
+            <option >
+                31.10.2024 kl. 14.50
+            </option>
+            <option >
+                31.10.2024 kl. 12.05
+            </option>
+            <option >
+                30.10.2024 kl. 14.30
+            </option>
+            <option >
+                30.10.2024 kl. 14.25
+            </option>
+            <option >
+                29.10.2024 kl. 14.25
+            </option>
+            <option >
+                29.10.2024 kl. 14.15
+            </option>
+            <option >
+                28.10.2024 kl. 14.25
+            </option>
+            <option >
+                28.10.2024 kl. 13.45
+            </option>
+            <option >
+                25.10.2024 kl. 15.35
+            </option>
+            <option >
+                25.10.2024 kl. 15.10
+            </option>
+            <option >
+                24.10.2024 kl. 15.20
+            </option>
+            <option >
+                24.10.2024 kl. 14.55
+            </option>
+            <option >
+                23.10.2024 kl. 15.05
+            </option>
+            <option >
+                23.10.2024 kl. 14.40
+            </option>
+            <option >
+                22.10.2024 kl. 14.55
+            </option>
+            <option >
+                22.10.2024 kl. 14.50
+            </option>
+            <option >
+                21.10.2024 kl. 14.50
+            </option>
+            <option >
+                21.10.2024 kl. 14.35
+            </option>
+            <option >
+                18.10.2024 kl. 16.00
+            </option>
+            <option >
+                16.10.2024 kl. 09.20
+            </option>
+            <option >
+                16.10.2024 kl. 09.00
+            </option>
+            <option >
+                16.10.2024 kl. 08.40
+            </option>
+            <option >
+                15.10.2024 kl. 14.30
+            </option>
+            <option >
+                15.10.2024 kl. 14.20
+            </option>
+            <option >
+                14.10.2024 kl. 15.15
+            </option>
+            <option >
+                14.10.2024 kl. 15.00
+            </option>
+            <option >
+                14.10.2024 kl. 10.50
+            </option>
+            <option >
+                11.10.2024 kl. 16.05
+            </option>
+            <option >
+                11.10.2024 kl. 15.25
+            </option>
+            <option >
+                10.10.2024 kl. 15.20
+            </option>
+            <option >
+                10.10.2024 kl. 15.10
+            </option>
+            <option >
+                09.10.2024 kl. 14.40
+            </option>
+            <option >
+                09.10.2024 kl. 14.15
+            </option>
+            <option >
+                08.10.2024 kl. 14.50
+            </option>
+            <option >
+                08.10.2024 kl. 14.30
+            </option>
+            <option >
+                07.10.2024 kl. 15.20
+            </option>
+            <option >
+                07.10.2024 kl. 14.45
+            </option>
+            <option >
+                04.10.2024 kl. 15.15
+            </option>
+            <option >
+                04.10.2024 kl. 14.55
+            </option>
+            <option >
+                03.10.2024 kl. 15.25
+            </option>
+            <option >
+                03.10.2024 kl. 15.15
+            </option>
+            <option >
+                03.10.2024 kl. 14.20
+            </option>
+            <option >
+                02.10.2024 kl. 15.00
+            </option>
+            <option >
+                02.10.2024 kl. 14.30
+            </option>
+            <option >
+                01.10.2024 kl. 15.10
+            </option>
+            <option >
+                01.10.2024 kl. 15.05
+            </option>
+            <option >
+                30.09.2024 kl. 15.50
+            </option>
+            <option >
+                30.09.2024 kl. 14.35
+            </option>
+            <option >
+                27.09.2024 kl. 15.10
+            </option>
+            <option >
+                27.09.2024 kl. 14.05
+            </option>
+            <option >
+                26.09.2024 kl. 15.55
+            </option>
+            <option >
+                26.09.2024 kl. 15.35
+            </option>
+            <option >
+                26.09.2024 kl. 15.30
+            </option>
+            <option >
+                25.09.2024 kl. 14.40
+            </option>
+            <option >
+                25.09.2024 kl. 14.20
+            </option>
+            <option >
+                24.09.2024 kl. 14.45
+            </option>
+            <option >
+                24.09.2024 kl. 14.15
+            </option>
+            <option >
+                23.09.2024 kl. 15.45
+            </option>
+            <option >
+                23.09.2024 kl. 14.40
+            </option>
+            <option >
+                23.09.2024 kl. 14.15
+            </option>
+            <option >
+                23.09.2024 kl. 10.40
+            </option>
+            <option >
+                20.09.2024 kl. 15.00
+            </option>
+            <option >
+                20.09.2024 kl. 14.50
+            </option>
             <option >
                 19.09.2024 kl. 15.45
             </option>
@@ -1951,26 +2580,26 @@
 
 <section aria-labelledby="doclistheader">
 	<h1 class="sr-only" id="doclistheader">Dokumentliste</h1>
-	<p class="sr-only">2505 treff</p>
+	<p class="sr-only">3879 treff</p>
 	<div class="list-items">
 
 
 
 				<div class="documentList">
 
-			<section aria-labelledby="30.01.202414.45">
-				<a class="namedAnchor" name="30.01.202414.45"></a>
-				<h2 id="30.01.202414.45" class="devider">
-					<a href="/register/lovtidend?kunngjortDato=30.01.2024 kl. 14.45#30.01.202414.45">
-						Kunngjort 30.01.2024 kl. 14.45
+			<section aria-labelledby="28.06.202415.55">
+				<a class="namedAnchor" name="28.06.202415.55"></a>
+				<h2 id="28.06.202415.55" class="devider">
+					<a href="/register/lovtidend?kunngjortDato=28.06.2024 kl. 15.55#28.06.202415.55">
+						Kunngjort 28.06.2024 kl. 15.55
 					</a>
 				</h2>
 
-				<article aria-labelledby="LTII/forskrift/2024-01-30-142">
-					<h3 id="LTII/forskrift/2024-01-30-142">
-						<a href="/dokument/LTII/forskrift/2024-01-30-142">
+				<article aria-labelledby="LTI/forskrift/2024-06-27-1364">
+					<h3 id="LTI/forskrift/2024-06-27-1364">
+						<a href="/dokument/LTI/forskrift/2024-06-27-1364">
 							<strong>
-                  Forskrift om opphevelse av forskrift om ekstraordinær båndtvang, Sarpsborg kommune, Østfold
+                  Forskrift om endring i forskrift om straffegjennomføring, forskrift om konfliktrådsbehandling og stykkprisforskriften (gjennomføring av elektronisk kontroll ved ungdomsstraff mv.)
 							</strong>
 						</a>
 					</h3>
@@ -1978,26 +2607,27 @@
 	            
 
 					<p>
-						<span class="red">FOR-2024-01-30-142</span>
+						<span class="red">FOR-2024-06-27-1364</span>
 
 						<span class="blueLight">
+                    Justis- og beredskapsdepartementet
 						</span>
 					</p>
 
 								<div style="float:right">
-									<a title="Åpne som PDF" href="/static/lovtidend/ltavd2/2024/lf-20240130-0142.pdf"><img alt="Åpne som PDF" src="/resources/images/blue-document-pdf.png"/></a>
-                    <a title="Last ned elektronisk signatur" href="/static/lovtidend/ltavd2/2024/lf-20240130-0142.pdf.asc"><img alt="Last ned elektronisk signatur"
+									<a title="Åpne som PDF" href="/static/lovtidend/ltavd1/2024/sf-20240627-1364.pdf"><img alt="Åpne som PDF" src="/resources/images/blue-document-pdf.png"/></a>
+                    <a title="Last ned elektronisk signatur" href="/static/lovtidend/ltavd1/2024/sf-20240627-1364.pdf.asc"><img alt="Last ned elektronisk signatur"
 										                                                                                                                                       src="/resources/images/lock.png"/></a>
 								</div>
 
 				</article>
 				<hr/>
 
-				<article aria-labelledby="LTII/forskrift/2024-01-29-141">
-					<h3 id="LTII/forskrift/2024-01-29-141">
-						<a href="/dokument/LTII/forskrift/2024-01-29-141">
+				<article aria-labelledby="LTI/forskrift/2024-06-27-1363">
+					<h3 id="LTI/forskrift/2024-06-27-1363">
+						<a href="/dokument/LTI/forskrift/2024-06-27-1363">
 							<strong>
-                  Forskrift om opphevelse av forskrift om ekstraordinær båndtvang, Bamble kommune, Telemark
+                  Forskrift om endring i merverdiavgiftsforskriften
 							</strong>
 						</a>
 					</h3>
@@ -2005,26 +2635,27 @@
 	            
 
 					<p>
-						<span class="red">FOR-2024-01-29-141</span>
+						<span class="red">FOR-2024-06-27-1363</span>
 
 						<span class="blueLight">
+                    Finansdepartementet
 						</span>
 					</p>
 
 								<div style="float:right">
-									<a title="Åpne som PDF" href="/static/lovtidend/ltavd2/2024/lf-20240129-0141.pdf"><img alt="Åpne som PDF" src="/resources/images/blue-document-pdf.png"/></a>
-                    <a title="Last ned elektronisk signatur" href="/static/lovtidend/ltavd2/2024/lf-20240129-0141.pdf.asc"><img alt="Last ned elektronisk signatur"
+									<a title="Åpne som PDF" href="/static/lovtidend/ltavd1/2024/sf-20240627-1363.pdf"><img alt="Åpne som PDF" src="/resources/images/blue-document-pdf.png"/></a>
+                    <a title="Last ned elektronisk signatur" href="/static/lovtidend/ltavd1/2024/sf-20240627-1363.pdf.asc"><img alt="Last ned elektronisk signatur"
 										                                                                                                                                       src="/resources/images/lock.png"/></a>
 								</div>
 
 				</article>
 				<hr/>
 
-				<article aria-labelledby="LTII/forskrift/2024-01-29-140">
-					<h3 id="LTII/forskrift/2024-01-29-140">
-						<a href="/dokument/LTII/forskrift/2024-01-29-140">
+				<article aria-labelledby="LTI/forskrift/2024-06-27-1362">
+					<h3 id="LTI/forskrift/2024-06-27-1362">
+						<a href="/dokument/LTI/forskrift/2024-06-27-1362">
 							<strong>
-                  Forskrift om opphevelse av forskrift om ekstraordinær båndtvang, Kristiansand kommune, Agder
+                  Forskrift om endring i økonomiforskrift til privatskolelova
 							</strong>
 						</a>
 					</h3>
@@ -2032,26 +2663,27 @@
 	            
 
 					<p>
-						<span class="red">FOR-2024-01-29-140</span>
+						<span class="red">FOR-2024-06-27-1362</span>
 
 						<span class="blueLight">
+                    Kunnskapsdepartementet
 						</span>
 					</p>
 
 								<div style="float:right">
-									<a title="Åpne som PDF" href="/static/lovtidend/ltavd2/2024/lf-20240129-0140.pdf"><img alt="Åpne som PDF" src="/resources/images/blue-document-pdf.png"/></a>
-                    <a title="Last ned elektronisk signatur" href="/static/lovtidend/ltavd2/2024/lf-20240129-0140.pdf.asc"><img alt="Last ned elektronisk signatur"
+									<a title="Åpne som PDF" href="/static/lovtidend/ltavd1/2024/sf-20240627-1362.pdf"><img alt="Åpne som PDF" src="/resources/images/blue-document-pdf.png"/></a>
+                    <a title="Last ned elektronisk signatur" href="/static/lovtidend/ltavd1/2024/sf-20240627-1362.pdf.asc"><img alt="Last ned elektronisk signatur"
 										                                                                                                                                       src="/resources/images/lock.png"/></a>
 								</div>
 
 				</article>
 				<hr/>
 
-				<article aria-labelledby="LTII/forskrift/2024-01-29-139">
-					<h3 id="LTII/forskrift/2024-01-29-139">
-						<a href="/dokument/LTII/forskrift/2024-01-29-139">
+				<article aria-labelledby="LTI/forskrift/2024-06-27-1361">
+					<h3 id="LTI/forskrift/2024-06-27-1361">
+						<a href="/dokument/LTI/forskrift/2024-06-27-1361">
 							<strong>
-                  Forskrift om opphevelse av forskrift om ekstraordinær båndtvang, 2024, Ås kommune, Akershus
+                  Forskrift om endring i forskrift om kapitalkrav og nasjonal tilpasning av CRR/CRD IV (CRR/CRD IV-forskriften)
 							</strong>
 						</a>
 					</h3>
@@ -2059,26 +2691,27 @@
 	            
 
 					<p>
-						<span class="red">FOR-2024-01-29-139</span>
+						<span class="red">FOR-2024-06-27-1361</span>
 
 						<span class="blueLight">
+                    Finansdepartementet
 						</span>
 					</p>
 
 								<div style="float:right">
-									<a title="Åpne som PDF" href="/static/lovtidend/ltavd2/2024/lf-20240129-0139.pdf"><img alt="Åpne som PDF" src="/resources/images/blue-document-pdf.png"/></a>
-                    <a title="Last ned elektronisk signatur" href="/static/lovtidend/ltavd2/2024/lf-20240129-0139.pdf.asc"><img alt="Last ned elektronisk signatur"
+									<a title="Åpne som PDF" href="/static/lovtidend/ltavd1/2024/sf-20240627-1361.pdf"><img alt="Åpne som PDF" src="/resources/images/blue-document-pdf.png"/></a>
+                    <a title="Last ned elektronisk signatur" href="/static/lovtidend/ltavd1/2024/sf-20240627-1361.pdf.asc"><img alt="Last ned elektronisk signatur"
 										                                                                                                                                       src="/resources/images/lock.png"/></a>
 								</div>
 
 				</article>
 				<hr/>
 
-				<article aria-labelledby="LTII/forskrift/2024-01-11-138">
-					<h3 id="LTII/forskrift/2024-01-11-138">
-						<a href="/dokument/LTII/forskrift/2024-01-11-138">
+				<article aria-labelledby="LTI/forskrift/2024-06-26-1360">
+					<h3 id="LTI/forskrift/2024-06-26-1360">
+						<a href="/dokument/LTI/forskrift/2024-06-26-1360">
 							<strong>
-                  Forskrift om opphevelse av forskrift om lokale smitteverntiltak - campingplassar og bubilparkering, Fyresdal kommune, Telemark og Vestfold
+                  Forskrift om overgangsregler til endringer i lov 8. mars 2002 nr. 4 om barnetrygd (barnetrygdloven) § 4 femte ledd og § 11
 							</strong>
 						</a>
 					</h3>
@@ -2086,26 +2719,27 @@
 	            
 
 					<p>
-						<span class="red">FOR-2024-01-11-138</span>
+						<span class="red">FOR-2024-06-26-1360</span>
 
 						<span class="blueLight">
+                    Barne- og familiedepartementet
 						</span>
 					</p>
 
 								<div style="float:right">
-									<a title="Åpne som PDF" href="/static/lovtidend/ltavd2/2024/lf-20240111-0138.pdf"><img alt="Åpne som PDF" src="/resources/images/blue-document-pdf.png"/></a>
-                    <a title="Last ned elektronisk signatur" href="/static/lovtidend/ltavd2/2024/lf-20240111-0138.pdf.asc"><img alt="Last ned elektronisk signatur"
+									<a title="Åpne som PDF" href="/static/lovtidend/ltavd1/2024/sf-20240626-1360.pdf"><img alt="Åpne som PDF" src="/resources/images/blue-document-pdf.png"/></a>
+                    <a title="Last ned elektronisk signatur" href="/static/lovtidend/ltavd1/2024/sf-20240626-1360.pdf.asc"><img alt="Last ned elektronisk signatur"
 										                                                                                                                                       src="/resources/images/lock.png"/></a>
 								</div>
 
 				</article>
 				<hr/>
 
-				<article aria-labelledby="LTII/forskrift/2024-01-04-137">
-					<h3 id="LTII/forskrift/2024-01-04-137">
-						<a href="/dokument/LTII/forskrift/2024-01-04-137">
+				<article aria-labelledby="LTI/forskrift/2024-06-26-1359">
+					<h3 id="LTI/forskrift/2024-06-26-1359">
+						<a href="/dokument/LTI/forskrift/2024-06-26-1359">
 							<strong>
-                  Renovasjons- og slamforskrift for SIMAS IKS (Sogn interkommunale miljø- og avfallsselskap), Vestland
+                  Midlertidig forskrift om endring i integreringsforskriften som følge av ankomst av fordrevne fra Ukraina
 							</strong>
 						</a>
 					</h3>
@@ -2113,26 +2747,27 @@
 	            
 
 					<p>
-						<span class="red">FOR-2024-01-04-137</span>
+						<span class="red">FOR-2024-06-26-1359</span>
 
 						<span class="blueLight">
+                    Arbeids- og inkluderingsdepartementet
 						</span>
 					</p>
 
 								<div style="float:right">
-									<a title="Åpne som PDF" href="/static/lovtidend/ltavd2/2024/lf-20240104-0137.pdf"><img alt="Åpne som PDF" src="/resources/images/blue-document-pdf.png"/></a>
-                    <a title="Last ned elektronisk signatur" href="/static/lovtidend/ltavd2/2024/lf-20240104-0137.pdf.asc"><img alt="Last ned elektronisk signatur"
+									<a title="Åpne som PDF" href="/static/lovtidend/ltavd1/2024/sf-20240626-1359.pdf"><img alt="Åpne som PDF" src="/resources/images/blue-document-pdf.png"/></a>
+                    <a title="Last ned elektronisk signatur" href="/static/lovtidend/ltavd1/2024/sf-20240626-1359.pdf.asc"><img alt="Last ned elektronisk signatur"
 										                                                                                                                                       src="/resources/images/lock.png"/></a>
 								</div>
 
 				</article>
 				<hr/>
 
-				<article aria-labelledby="LTII/forskrift/2023-12-18-2471">
-					<h3 id="LTII/forskrift/2023-12-18-2471">
-						<a href="/dokument/LTII/forskrift/2023-12-18-2471">
+				<article aria-labelledby="LTI/forskrift/2024-06-26-1358">
+					<h3 id="LTI/forskrift/2024-06-26-1358">
+						<a href="/dokument/LTI/forskrift/2024-06-26-1358">
 							<strong>
-                  Forskrift om økonomisk godtgjersle for folkevalde, Klepp kommune, Rogaland
+                  Forskrift om endring i forskrift om 12/100-vegnett på riks-, fylkes- og kommunale veger
 							</strong>
 						</a>
 					</h3>
@@ -2140,292 +2775,7 @@
 	            
 
 					<p>
-						<span class="red">FOR-2023-12-18-2471</span>
-
-						<span class="blueLight">
-						</span>
-					</p>
-
-								<div style="float:right">
-									<a title="Åpne som PDF" href="/static/lovtidend/ltavd2/2024/lf-20231218-2471.pdf"><img alt="Åpne som PDF" src="/resources/images/blue-document-pdf.png"/></a>
-                    <a title="Last ned elektronisk signatur" href="/static/lovtidend/ltavd2/2024/lf-20231218-2471.pdf.asc"><img alt="Last ned elektronisk signatur"
-										                                                                                                                                       src="/resources/images/lock.png"/></a>
-								</div>
-
-				</article>
-				<hr/>
-
-				<article aria-labelledby="LTII/forskrift/2023-12-13-2470">
-					<h3 id="LTII/forskrift/2023-12-13-2470">
-						<a href="/dokument/LTII/forskrift/2023-12-13-2470">
-							<strong>
-                  Forskrift om godtgjøring til kommunalt folkevalgte, Lurøy kommune, Nordland
-							</strong>
-						</a>
-					</h3>
-          
-	            
-
-					<p>
-						<span class="red">FOR-2023-12-13-2470</span>
-
-						<span class="blueLight">
-						</span>
-					</p>
-
-								<div style="float:right">
-									<a title="Åpne som PDF" href="/static/lovtidend/ltavd2/2024/lf-20231213-2470.pdf"><img alt="Åpne som PDF" src="/resources/images/blue-document-pdf.png"/></a>
-                    <a title="Last ned elektronisk signatur" href="/static/lovtidend/ltavd2/2024/lf-20231213-2470.pdf.asc"><img alt="Last ned elektronisk signatur"
-										                                                                                                                                       src="/resources/images/lock.png"/></a>
-								</div>
-
-				</article>
-				<hr/>
-
-				<article aria-labelledby="LTII/forskrift/2023-12-07-2469">
-					<h3 id="LTII/forskrift/2023-12-07-2469">
-						<a href="/dokument/LTII/forskrift/2023-12-07-2469">
-							<strong>
-                  Forskrift om eigedomsskatt 2024, Kvam herad, Vestland
-							</strong>
-						</a>
-					</h3>
-          
-	            
-
-					<p>
-						<span class="red">FOR-2023-12-07-2469</span>
-
-						<span class="blueLight">
-						</span>
-					</p>
-
-								<div style="float:right">
-									<a title="Åpne som PDF" href="/static/lovtidend/ltavd2/2024/lf-20231207-2469.pdf"><img alt="Åpne som PDF" src="/resources/images/blue-document-pdf.png"/></a>
-                    <a title="Last ned elektronisk signatur" href="/static/lovtidend/ltavd2/2024/lf-20231207-2469.pdf.asc"><img alt="Last ned elektronisk signatur"
-										                                                                                                                                       src="/resources/images/lock.png"/></a>
-								</div>
-
-				</article>
-				<hr/>
-
-				<article aria-labelledby="LTII/forskrift/2023-10-17-2468">
-					<h3 id="LTII/forskrift/2023-10-17-2468">
-						<a href="/dokument/LTII/forskrift/2023-10-17-2468">
-							<strong>
-                  Forskrift om folkevalgtes arbeidsvilkår og regler om fylkeskommunal støtte til partiene i Akershus fylkeskommune
-							</strong>
-						</a>
-					</h3>
-          
-	            
-
-					<p>
-						<span class="red">FOR-2023-10-17-2468</span>
-
-						<span class="blueLight">
-						</span>
-					</p>
-
-								<div style="float:right">
-									<a title="Åpne som PDF" href="/static/lovtidend/ltavd2/2024/lf-20231017-2468.pdf"><img alt="Åpne som PDF" src="/resources/images/blue-document-pdf.png"/></a>
-                    <a title="Last ned elektronisk signatur" href="/static/lovtidend/ltavd2/2024/lf-20231017-2468.pdf.asc"><img alt="Last ned elektronisk signatur"
-										                                                                                                                                       src="/resources/images/lock.png"/></a>
-								</div>
-
-				</article>
-				<hr/>
-			</section>
-
-			<section aria-labelledby="30.01.202414.25">
-				<a class="namedAnchor" name="30.01.202414.25"></a>
-				<h2 id="30.01.202414.25" class="devider">
-					<a href="/register/lovtidend?kunngjortDato=30.01.2024 kl. 14.25#30.01.202414.25">
-						Kunngjort 30.01.2024 kl. 14.25
-					</a>
-				</h2>
-
-				<article aria-labelledby="LTI/forskrift/2024-01-29-136">
-					<h3 id="LTI/forskrift/2024-01-29-136">
-						<a href="/dokument/LTI/forskrift/2024-01-29-136">
-							<strong>
-                  Forskrift om endring i forskrift om særskilte beskyttelsestiltak rettet mot import av muslinger fra Tyrkia
-							</strong>
-						</a>
-					</h3>
-          
-	            
-
-					<p>
-						<span class="red">FOR-2024-01-29-136</span>
-
-						<span class="blueLight">
-                    Helse- og omsorgsdepartementet, Landbruks- og matdepartementet, Nærings- og fiskeridepartementet
-						</span>
-					</p>
-
-								<div style="float:right">
-									<a title="Åpne som PDF" href="/static/lovtidend/ltavd1/2024/sf-20240129-0136.pdf"><img alt="Åpne som PDF" src="/resources/images/blue-document-pdf.png"/></a>
-                    <a title="Last ned elektronisk signatur" href="/static/lovtidend/ltavd1/2024/sf-20240129-0136.pdf.asc"><img alt="Last ned elektronisk signatur"
-										                                                                                                                                       src="/resources/images/lock.png"/></a>
-								</div>
-
-				</article>
-				<hr/>
-
-				<article aria-labelledby="LTI/forskrift/2024-01-29-135">
-					<h3 id="LTI/forskrift/2024-01-29-135">
-						<a href="/dokument/LTI/forskrift/2024-01-29-135">
-							<strong>
-                  Forskrift om endring i forskrift om sektoravgift og gebyr til Nasjonal kommunikasjonsmyndigheit
-							</strong>
-						</a>
-					</h3>
-          
-	            
-
-					<p>
-						<span class="red">FOR-2024-01-29-135</span>
-
-						<span class="blueLight">
-                    Digitaliserings- og forvaltningsdepartementet
-						</span>
-					</p>
-
-								<div style="float:right">
-									<a title="Åpne som PDF" href="/static/lovtidend/ltavd1/2024/sf-20240129-0135.pdf"><img alt="Åpne som PDF" src="/resources/images/blue-document-pdf.png"/></a>
-                    <a title="Last ned elektronisk signatur" href="/static/lovtidend/ltavd1/2024/sf-20240129-0135.pdf.asc"><img alt="Last ned elektronisk signatur"
-										                                                                                                                                       src="/resources/images/lock.png"/></a>
-								</div>
-
-				</article>
-				<hr/>
-
-				<article aria-labelledby="LTI/forskrift/2024-01-29-134">
-					<h3 id="LTI/forskrift/2024-01-29-134">
-						<a href="/dokument/LTI/forskrift/2024-01-29-134">
-							<strong>
-                  Forskrift om regulering av fisket etter brosme, lange og blålange i Islands økonomiske sone i 2024
-							</strong>
-						</a>
-					</h3>
-          
-	            
-
-					<p>
-						<span class="red">FOR-2024-01-29-134</span>
-
-						<span class="blueLight">
-                    Nærings- og fiskeridepartementet
-						</span>
-					</p>
-
-								<div style="float:right">
-									<a title="Åpne som PDF" href="/static/lovtidend/ltavd1/2024/sf-20240129-0134.pdf"><img alt="Åpne som PDF" src="/resources/images/blue-document-pdf.png"/></a>
-                    <a title="Last ned elektronisk signatur" href="/static/lovtidend/ltavd1/2024/sf-20240129-0134.pdf.asc"><img alt="Last ned elektronisk signatur"
-										                                                                                                                                       src="/resources/images/lock.png"/></a>
-								</div>
-
-				</article>
-				<hr/>
-
-				<article aria-labelledby="LTI/forskrift/2024-01-29-133">
-					<h3 id="LTI/forskrift/2024-01-29-133">
-						<a href="/dokument/LTI/forskrift/2024-01-29-133">
-							<strong>
-                  Forskrift om endring i dyreimportforskriften for å gjennomføre endringer av tredjelandslista, forordning (EU) 2024/393
-							</strong>
-						</a>
-					</h3>
-          
-	            
-
-					<p>
-						<span class="red">FOR-2024-01-29-133</span>
-
-						<span class="blueLight">
-                    Landbruks- og matdepartementet
-						</span>
-					</p>
-
-								<div style="float:right">
-									<a title="Åpne som PDF" href="/static/lovtidend/ltavd1/2024/sf-20240129-0133.pdf"><img alt="Åpne som PDF" src="/resources/images/blue-document-pdf.png"/></a>
-                    <a title="Last ned elektronisk signatur" href="/static/lovtidend/ltavd1/2024/sf-20240129-0133.pdf.asc"><img alt="Last ned elektronisk signatur"
-										                                                                                                                                       src="/resources/images/lock.png"/></a>
-								</div>
-
-				</article>
-				<hr/>
-
-				<article aria-labelledby="LTI/forskrift/2024-01-26-132">
-					<h3 id="LTI/forskrift/2024-01-26-132">
-						<a href="/dokument/LTI/forskrift/2024-01-26-132">
-							<strong>
-                  Forskrift om endring i forskrift om offentlig kontroll - importkontroll av ikke animalske produkter - forordning (EU) 2019/1793
-							</strong>
-						</a>
-					</h3>
-          
-	            
-
-					<p>
-						<span class="red">FOR-2024-01-26-132</span>
-
-						<span class="blueLight">
-                    Helse- og omsorgsdepartementet, Landbruks- og matdepartementet, Nærings- og fiskeridepartementet
-						</span>
-					</p>
-
-								<div style="float:right">
-									<a title="Åpne som PDF" href="/static/lovtidend/ltavd1/2024/sf-20240126-0132.pdf"><img alt="Åpne som PDF" src="/resources/images/blue-document-pdf.png"/></a>
-                    <a title="Last ned elektronisk signatur" href="/static/lovtidend/ltavd1/2024/sf-20240126-0132.pdf.asc"><img alt="Last ned elektronisk signatur"
-										                                                                                                                                       src="/resources/images/lock.png"/></a>
-								</div>
-
-				</article>
-				<hr/>
-
-				<article aria-labelledby="LTI/forskrift/2024-01-25-131">
-					<h3 id="LTI/forskrift/2024-01-25-131">
-						<a href="/dokument/LTI/forskrift/2024-01-25-131">
-							<strong>
-                  Forskrift om endring i forskrift om rammer for vannforvaltningen
-							</strong>
-						</a>
-					</h3>
-          
-	            
-
-					<p>
-						<span class="red">FOR-2024-01-25-131</span>
-
-						<span class="blueLight">
-                    Energidepartementet, Klima- og miljødepartementet
-						</span>
-					</p>
-
-								<div style="float:right">
-									<a title="Åpne som PDF" href="/static/lovtidend/ltavd1/2024/sf-20240125-0131.pdf"><img alt="Åpne som PDF" src="/resources/images/blue-document-pdf.png"/></a>
-                    <a title="Last ned elektronisk signatur" href="/static/lovtidend/ltavd1/2024/sf-20240125-0131.pdf.asc"><img alt="Last ned elektronisk signatur"
-										                                                                                                                                       src="/resources/images/lock.png"/></a>
-								</div>
-
-				</article>
-				<hr/>
-
-				<article aria-labelledby="LTI/forskrift/2024-01-24-130">
-					<h3 id="LTI/forskrift/2024-01-24-130">
-						<a href="/dokument/LTI/forskrift/2024-01-24-130">
-							<strong>
-                  Forskrift om endring i forskrift om gebyrsatser for overlasting med kjøretøy på offentlig veg (forskrift om satser for overlastgebyr)
-							</strong>
-						</a>
-					</h3>
-          
-	            
-
-					<p>
-						<span class="red">FOR-2024-01-24-130</span>
+						<span class="red">FOR-2024-06-26-1358</span>
 
 						<span class="blueLight">
                     Samferdselsdepartementet
@@ -2433,19 +2783,19 @@
 					</p>
 
 								<div style="float:right">
-									<a title="Åpne som PDF" href="/static/lovtidend/ltavd1/2024/sf-20240124-0130.pdf"><img alt="Åpne som PDF" src="/resources/images/blue-document-pdf.png"/></a>
-                    <a title="Last ned elektronisk signatur" href="/static/lovtidend/ltavd1/2024/sf-20240124-0130.pdf.asc"><img alt="Last ned elektronisk signatur"
+									<a title="Åpne som PDF" href="/static/lovtidend/ltavd1/2024/sf-20240626-1358.pdf"><img alt="Åpne som PDF" src="/resources/images/blue-document-pdf.png"/></a>
+                    <a title="Last ned elektronisk signatur" href="/static/lovtidend/ltavd1/2024/sf-20240626-1358.pdf.asc"><img alt="Last ned elektronisk signatur"
 										                                                                                                                                       src="/resources/images/lock.png"/></a>
 								</div>
 
 				</article>
 				<hr/>
 
-				<article aria-labelledby="LTI/forskrift/2024-01-24-129">
-					<h3 id="LTI/forskrift/2024-01-24-129">
-						<a href="/dokument/LTI/forskrift/2024-01-24-129">
+				<article aria-labelledby="LTI/forskrift/2024-06-26-1357">
+					<h3 id="LTI/forskrift/2024-06-26-1357">
+						<a href="/dokument/LTI/forskrift/2024-06-26-1357">
 							<strong>
-                  Departementsvedtak om endringer i satser for utpeking av Norge i internasjonale varemerkeregistreringer etter Madridprotokollen, jf. varemerkeloven § 70, og fornyelse av internasjonale registreringer,...
+                  Forskrift om endring i forskrift om spesialtransport på riks-, fylkes- og kommunale veger
 							</strong>
 						</a>
 					</h3>
@@ -2453,16 +2803,296 @@
 	            
 
 					<p>
-						<span class="red">FOR-2024-01-24-129</span>
+						<span class="red">FOR-2024-06-26-1357</span>
 
 						<span class="blueLight">
-                    Nærings- og fiskeridepartementet
+                    Samferdselsdepartementet
 						</span>
 					</p>
 
 								<div style="float:right">
-									<a title="Åpne som PDF" href="/static/lovtidend/ltavd1/2024/sf-20240124-0129.pdf"><img alt="Åpne som PDF" src="/resources/images/blue-document-pdf.png"/></a>
-                    <a title="Last ned elektronisk signatur" href="/static/lovtidend/ltavd1/2024/sf-20240124-0129.pdf.asc"><img alt="Last ned elektronisk signatur"
+									<a title="Åpne som PDF" href="/static/lovtidend/ltavd1/2024/sf-20240626-1357.pdf"><img alt="Åpne som PDF" src="/resources/images/blue-document-pdf.png"/></a>
+                    <a title="Last ned elektronisk signatur" href="/static/lovtidend/ltavd1/2024/sf-20240626-1357.pdf.asc"><img alt="Last ned elektronisk signatur"
+										                                                                                                                                       src="/resources/images/lock.png"/></a>
+								</div>
+
+				</article>
+				<hr/>
+
+				<article aria-labelledby="LTI/forskrift/2024-06-26-1356">
+					<h3 id="LTI/forskrift/2024-06-26-1356">
+						<a href="/dokument/LTI/forskrift/2024-06-26-1356">
+							<strong>
+                  Forskrift om endring i forskrift om tømmertransport på riks-, fylkes- og kommunale veger
+							</strong>
+						</a>
+					</h3>
+          
+	            
+
+					<p>
+						<span class="red">FOR-2024-06-26-1356</span>
+
+						<span class="blueLight">
+                    Samferdselsdepartementet
+						</span>
+					</p>
+
+								<div style="float:right">
+									<a title="Åpne som PDF" href="/static/lovtidend/ltavd1/2024/sf-20240626-1356.pdf"><img alt="Åpne som PDF" src="/resources/images/blue-document-pdf.png"/></a>
+                    <a title="Last ned elektronisk signatur" href="/static/lovtidend/ltavd1/2024/sf-20240626-1356.pdf.asc"><img alt="Last ned elektronisk signatur"
+										                                                                                                                                       src="/resources/images/lock.png"/></a>
+								</div>
+
+				</article>
+				<hr/>
+
+				<article aria-labelledby="LTI/forskrift/2024-06-26-1355">
+					<h3 id="LTI/forskrift/2024-06-26-1355">
+						<a href="/dokument/LTI/forskrift/2024-06-26-1355">
+							<strong>
+                  Forskrift om endring i forskrift om normaltransport på riks-, fylkes- og kommunale veger
+							</strong>
+						</a>
+					</h3>
+          
+	            
+
+					<p>
+						<span class="red">FOR-2024-06-26-1355</span>
+
+						<span class="blueLight">
+                    Samferdselsdepartementet
+						</span>
+					</p>
+
+								<div style="float:right">
+									<a title="Åpne som PDF" href="/static/lovtidend/ltavd1/2024/sf-20240626-1355.pdf"><img alt="Åpne som PDF" src="/resources/images/blue-document-pdf.png"/></a>
+                    <a title="Last ned elektronisk signatur" href="/static/lovtidend/ltavd1/2024/sf-20240626-1355.pdf.asc"><img alt="Last ned elektronisk signatur"
+										                                                                                                                                       src="/resources/images/lock.png"/></a>
+								</div>
+
+				</article>
+				<hr/>
+
+				<article aria-labelledby="LTI/forskrift/2024-06-26-1354">
+					<h3 id="LTI/forskrift/2024-06-26-1354">
+						<a href="/dokument/LTI/forskrift/2024-06-26-1354">
+							<strong>
+                  Forskrift om endring i forskrift om grossistvirksomhet med legemidler og forskrift om apotek
+							</strong>
+						</a>
+					</h3>
+          
+	            
+
+					<p>
+						<span class="red">FOR-2024-06-26-1354</span>
+
+						<span class="blueLight">
+                    Helse- og omsorgsdepartementet
+						</span>
+					</p>
+
+								<div style="float:right">
+									<a title="Åpne som PDF" href="/static/lovtidend/ltavd1/2024/sf-20240626-1354.pdf"><img alt="Åpne som PDF" src="/resources/images/blue-document-pdf.png"/></a>
+                    <a title="Last ned elektronisk signatur" href="/static/lovtidend/ltavd1/2024/sf-20240626-1354.pdf.asc"><img alt="Last ned elektronisk signatur"
+										                                                                                                                                       src="/resources/images/lock.png"/></a>
+								</div>
+
+				</article>
+				<hr/>
+
+				<article aria-labelledby="LTI/forskrift/2024-06-26-1353">
+					<h3 id="LTI/forskrift/2024-06-26-1353">
+						<a href="/dokument/LTI/forskrift/2024-06-26-1353">
+							<strong>
+                  Forskrift om endring i forskrift om betaling frå pasientar for poliklinisk helsehjelp i spesialisthelsetenesta
+							</strong>
+						</a>
+					</h3>
+          
+	            
+
+					<p>
+						<span class="red">FOR-2024-06-26-1353</span>
+
+						<span class="blueLight">
+                    Helse- og omsorgsdepartementet
+						</span>
+					</p>
+
+								<div style="float:right">
+									<a title="Åpne som PDF" href="/static/lovtidend/ltavd1/2024/sf-20240626-1353.pdf"><img alt="Åpne som PDF" src="/resources/images/blue-document-pdf.png"/></a>
+                    <a title="Last ned elektronisk signatur" href="/static/lovtidend/ltavd1/2024/sf-20240626-1353.pdf.asc"><img alt="Last ned elektronisk signatur"
+										                                                                                                                                       src="/resources/images/lock.png"/></a>
+								</div>
+
+				</article>
+				<hr/>
+
+				<article aria-labelledby="LTI/forskrift/2024-06-26-1352">
+					<h3 id="LTI/forskrift/2024-06-26-1352">
+						<a href="/dokument/LTI/forskrift/2024-06-26-1352">
+							<strong>
+                  Forskrift om endring i forskrift om stønad til dekning av utgifter til undersøkelse og behandling i private medisinske laboratorie- og røntgenvirksomheter
+							</strong>
+						</a>
+					</h3>
+          
+	            
+
+					<p>
+						<span class="red">FOR-2024-06-26-1352</span>
+
+						<span class="blueLight">
+                    Helse- og omsorgsdepartementet
+						</span>
+					</p>
+
+								<div style="float:right">
+									<a title="Åpne som PDF" href="/static/lovtidend/ltavd1/2024/sf-20240626-1352.pdf"><img alt="Åpne som PDF" src="/resources/images/blue-document-pdf.png"/></a>
+                    <a title="Last ned elektronisk signatur" href="/static/lovtidend/ltavd1/2024/sf-20240626-1352.pdf.asc"><img alt="Last ned elektronisk signatur"
+										                                                                                                                                       src="/resources/images/lock.png"/></a>
+								</div>
+
+				</article>
+				<hr/>
+
+				<article aria-labelledby="LTI/forskrift/2024-06-26-1351">
+					<h3 id="LTI/forskrift/2024-06-26-1351">
+						<a href="/dokument/LTI/forskrift/2024-06-26-1351">
+							<strong>
+                  Forskrift om endring i forskrift om godtgjørelse for å yte poliklinisk helsehjelp i spesialisthelsetjenesten (poliklinikkforskriften)
+							</strong>
+						</a>
+					</h3>
+          
+	            
+
+					<p>
+						<span class="red">FOR-2024-06-26-1351</span>
+
+						<span class="blueLight">
+                    Helse- og omsorgsdepartementet
+						</span>
+					</p>
+
+								<div style="float:right">
+									<a title="Åpne som PDF" href="/static/lovtidend/ltavd1/2024/sf-20240626-1351.pdf"><img alt="Åpne som PDF" src="/resources/images/blue-document-pdf.png"/></a>
+                    <a title="Last ned elektronisk signatur" href="/static/lovtidend/ltavd1/2024/sf-20240626-1351.pdf.asc"><img alt="Last ned elektronisk signatur"
+										                                                                                                                                       src="/resources/images/lock.png"/></a>
+								</div>
+
+				</article>
+				<hr/>
+
+				<article aria-labelledby="LTI/forskrift/2024-06-24-1350">
+					<h3 id="LTI/forskrift/2024-06-24-1350">
+						<a href="/dokument/LTI/forskrift/2024-06-24-1350">
+							<strong>
+                  Forskrift om endring i forskrift om satser i prisutjevningsordningen for melk og satser for produksjonsfløte og tilvirkningsverdi på smør
+							</strong>
+						</a>
+					</h3>
+          
+	            
+
+					<p>
+						<span class="red">FOR-2024-06-24-1350</span>
+
+						<span class="blueLight">
+                    Landbruks- og matdepartementet
+						</span>
+					</p>
+
+								<div style="float:right">
+									<a title="Åpne som PDF" href="/static/lovtidend/ltavd1/2024/sf-20240624-1350.pdf"><img alt="Åpne som PDF" src="/resources/images/blue-document-pdf.png"/></a>
+                    <a title="Last ned elektronisk signatur" href="/static/lovtidend/ltavd1/2024/sf-20240624-1350.pdf.asc"><img alt="Last ned elektronisk signatur"
+										                                                                                                                                       src="/resources/images/lock.png"/></a>
+								</div>
+
+				</article>
+				<hr/>
+
+				<article aria-labelledby="LTI/forskrift/2024-06-23-1349">
+					<h3 id="LTI/forskrift/2024-06-23-1349">
+						<a href="/dokument/LTI/forskrift/2024-06-23-1349">
+							<strong>
+                  Forskrift om endring i fagskoleforskriften
+							</strong>
+						</a>
+					</h3>
+          
+	            
+
+					<p>
+						<span class="red">FOR-2024-06-23-1349</span>
+
+						<span class="blueLight">
+                    Kunnskapsdepartementet
+						</span>
+					</p>
+
+								<div style="float:right">
+									<a title="Åpne som PDF" href="/static/lovtidend/ltavd1/2024/sf-20240623-1349.pdf"><img alt="Åpne som PDF" src="/resources/images/blue-document-pdf.png"/></a>
+                    <a title="Last ned elektronisk signatur" href="/static/lovtidend/ltavd1/2024/sf-20240623-1349.pdf.asc"><img alt="Last ned elektronisk signatur"
+										                                                                                                                                       src="/resources/images/lock.png"/></a>
+								</div>
+
+				</article>
+				<hr/>
+
+				<article aria-labelledby="LTI/forskrift/2024-06-20-1348">
+					<h3 id="LTI/forskrift/2024-06-20-1348">
+						<a href="/dokument/LTI/forskrift/2024-06-20-1348">
+							<strong>
+                  Forskrift om endring i forskrift om priskompensasjon ved innenlands produksjon av skilleprodukter av egg
+							</strong>
+						</a>
+					</h3>
+          
+	            
+
+					<p>
+						<span class="red">FOR-2024-06-20-1348</span>
+
+						<span class="blueLight">
+                    Landbruks- og matdepartementet
+						</span>
+					</p>
+
+								<div style="float:right">
+									<a title="Åpne som PDF" href="/static/lovtidend/ltavd1/2024/sf-20240620-1348.pdf"><img alt="Åpne som PDF" src="/resources/images/blue-document-pdf.png"/></a>
+                    <a title="Last ned elektronisk signatur" href="/static/lovtidend/ltavd1/2024/sf-20240620-1348.pdf.asc"><img alt="Last ned elektronisk signatur"
+										                                                                                                                                       src="/resources/images/lock.png"/></a>
+								</div>
+
+				</article>
+				<hr/>
+
+				<article aria-labelledby="LTI/forskrift/2024-06-12-1347">
+					<h3 id="LTI/forskrift/2024-06-12-1347">
+						<a href="/dokument/LTI/forskrift/2024-06-12-1347">
+							<strong>
+                  Forskrift om høyere yrkesfaglig utdanning ved Norges grønne fagskole - Vea
+							</strong>
+						</a>
+					</h3>
+          
+	            
+
+					<p>
+						<span class="red">FOR-2024-06-12-1347</span>
+
+						<span class="blueLight">
+                    Kunnskapsdepartementet
+						</span>
+					</p>
+
+								<div style="float:right">
+									<a title="Åpne som PDF" href="/static/lovtidend/ltavd1/2024/sf-20240612-1347.pdf"><img alt="Åpne som PDF" src="/resources/images/blue-document-pdf.png"/></a>
+                    <a title="Last ned elektronisk signatur" href="/static/lovtidend/ltavd1/2024/sf-20240612-1347.pdf.asc"><img alt="Last ned elektronisk signatur"
 										                                                                                                                                       src="/resources/images/lock.png"/></a>
 								</div>
 
@@ -2470,19 +3100,19 @@
 				<hr/>
 			</section>
 
-			<section aria-labelledby="29.01.202414.55">
-				<a class="namedAnchor" name="29.01.202414.55"></a>
-				<h2 id="29.01.202414.55" class="devider">
-					<a href="/register/lovtidend?kunngjortDato=29.01.2024 kl. 14.55#29.01.202414.55">
-						Kunngjort 29.01.2024 kl. 14.55
+			<section aria-labelledby="28.06.202411.35">
+				<a class="namedAnchor" name="28.06.202411.35"></a>
+				<h2 id="28.06.202411.35" class="devider">
+					<a href="/register/lovtidend?kunngjortDato=28.06.2024 kl. 11.35#28.06.202411.35">
+						Kunngjort 28.06.2024 kl. 11.35
 					</a>
 				</h2>
 
-				<article aria-labelledby="LTII/forskrift/2024-01-29-128">
-					<h3 id="LTII/forskrift/2024-01-29-128">
-						<a href="/dokument/LTII/forskrift/2024-01-29-128">
+				<article aria-labelledby="LTII/forskrift/2024-06-20-1346">
+					<h3 id="LTII/forskrift/2024-06-20-1346">
+						<a href="/dokument/LTII/forskrift/2024-06-20-1346">
 							<strong>
-                  Forskrift om opphevelse av forskrift om ekstraordinær båndtvang, Lillesand og Birkenes kommuner, Agder
+                  Forskrift om skolekretser, Oppdal kommune, Trøndelag
 							</strong>
 						</a>
 					</h3>
@@ -2490,26 +3120,26 @@
 	            
 
 					<p>
-						<span class="red">FOR-2024-01-29-128</span>
+						<span class="red">FOR-2024-06-20-1346</span>
 
 						<span class="blueLight">
 						</span>
 					</p>
 
 								<div style="float:right">
-									<a title="Åpne som PDF" href="/static/lovtidend/ltavd2/2024/lf-20240129-0128.pdf"><img alt="Åpne som PDF" src="/resources/images/blue-document-pdf.png"/></a>
-                    <a title="Last ned elektronisk signatur" href="/static/lovtidend/ltavd2/2024/lf-20240129-0128.pdf.asc"><img alt="Last ned elektronisk signatur"
+									<a title="Åpne som PDF" href="/static/lovtidend/ltavd2/2024/lf-20240620-1346.pdf"><img alt="Åpne som PDF" src="/resources/images/blue-document-pdf.png"/></a>
+                    <a title="Last ned elektronisk signatur" href="/static/lovtidend/ltavd2/2024/lf-20240620-1346.pdf.asc"><img alt="Last ned elektronisk signatur"
 										                                                                                                                                       src="/resources/images/lock.png"/></a>
 								</div>
 
 				</article>
 				<hr/>
 
-				<article aria-labelledby="LTII/forskrift/2024-01-29-127">
-					<h3 id="LTII/forskrift/2024-01-29-127">
-						<a href="/dokument/LTII/forskrift/2024-01-29-127">
+				<article aria-labelledby="LTII/forskrift/2024-06-20-1345">
+					<h3 id="LTII/forskrift/2024-06-20-1345">
+						<a href="/dokument/LTII/forskrift/2024-06-20-1345">
 							<strong>
-                  Forskrift om opphevelse av forskrift om ekstraordinær båndtvang, Rakkestad kommune, Østfold
+                  Forskrift om permisjoner i skolen, Oppdal kommune, Trøndelag
 							</strong>
 						</a>
 					</h3>
@@ -2517,15 +3147,15 @@
 	            
 
 					<p>
-						<span class="red">FOR-2024-01-29-127</span>
+						<span class="red">FOR-2024-06-20-1345</span>
 
 						<span class="blueLight">
 						</span>
 					</p>
 
 								<div style="float:right">
-									<a title="Åpne som PDF" href="/static/lovtidend/ltavd2/2024/lf-20240129-0127.pdf"><img alt="Åpne som PDF" src="/resources/images/blue-document-pdf.png"/></a>
-                    <a title="Last ned elektronisk signatur" href="/static/lovtidend/ltavd2/2024/lf-20240129-0127.pdf.asc"><img alt="Last ned elektronisk signatur"
+									<a title="Åpne som PDF" href="/static/lovtidend/ltavd2/2024/lf-20240620-1345.pdf"><img alt="Åpne som PDF" src="/resources/images/blue-document-pdf.png"/></a>
+                    <a title="Last ned elektronisk signatur" href="/static/lovtidend/ltavd2/2024/lf-20240620-1345.pdf.asc"><img alt="Last ned elektronisk signatur"
 										                                                                                                                                       src="/resources/images/lock.png"/></a>
 								</div>
 
@@ -2550,7 +3180,7 @@
         </ul>
     </nav>
 
-			<p class="center-align">Viser 2221 - 2240 av 2505 treff</p>
+			<p class="center-align">Viser 2221 - 2240 av 3879 treff</p>
 
 		</section>
 	</main>

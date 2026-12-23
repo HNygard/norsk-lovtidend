@@ -1,0 +1,472 @@
+
+<!DOCTYPE html
+>
+<html lang="no" class="no-js">
+
+<head>
+	
+	<!-- Le styles --><link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Caveat">
+	<!-- Modaal -->
+	<link rel="stylesheet" href="/resources/css/modaal.min.css"><!--[if lt IE 9]><![endif]--><!-- Le scripts --><script>
+			var dev = false;
+		</script>
+		<!-- Plausible -->
+		<script defer data-domain="lovdata.no" src="https://plausible.io/js/plausible.js"></script>
+		<!-- End Plausible --><!-- Modaal --><link rel="icon" href="/resources/img/logo/new/lovdata-logosymbol-stortingsrod.svg" type="image/svg+xml" sizes="16x16 32x32 48x48 64x64">
+	<link rel="apple-touch-icon-precomposed" href="/resources/img/logo/new/lovdata-logosymbol-stortingsrod.svg" type="image/svg+xml" sizes="152x152">
+	<link rel="apple-touch-icon" href="/resources/img/logo/new/lovdata-logosymbol-stortingsrod.svg" type="image/svg+xml" sizes="152x152">
+
+	<meta charset="utf-8">
+	<title>Forskrift om fremmede fartøyers anløp til og ferdsel i norsk territorialfarvann (anløpsforskriften) - Lovdata</title>
+	<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5">
+	<meta name="google-site-verification" content="ENJVlOsNC5zBiaC_PChgiRbBrUBjN6P-Owo6nwS9--Q"/>
+	<meta name="application-name" content="Lovdata"/>
+	<meta property="fb:admins" content="711945576, 714678011"/>
+		<meta name="robots" content="noodp">
+		<meta name="description" content="Anløpsforskriften">
+		<meta name="twitter:card" content="summary"/>
+		<meta name="twitter:description" content="Anløpsforskriften">
+		<meta name="twitter:site" content="@lovdata"/>
+		<meta name="twitter:title" content="Forskrift om fremmede fartøyers anløp til og ferdsel i norsk territorialfarvann (anløpsforskriften)"/>
+</head>
+
+	<body class="template-document">
+
+	<div aria-hidden="true" class="print-logo">
+		<img src="/resources/img/logo/new/lovdata-logo-primaer.svg" alt="Lovdata-logo"/>
+	</div>
+
+	<div id="skiplinks">
+		<a href="#main-content">Til hovedinnhold</a>
+	</div>
+
+<header>
+	<div class="ld-navbar" id="ld-navbar">
+
+		<a class="logo" href="/" aria-label="Til forsiden"></a>
+
+				<button class="open-search" aria-label="Åpne søk">
+			<i class="ss-icon ss-symbolicons-block" aria-hidden="true">&#x1F50D;</i>
+		</button>
+
+		<div class="middleContainer">
+			<a tabindex="0" role="button" aria-label="Åpne/lukk meny" class="menu_toggler" aria-expanded="false">
+				<span></span>
+			</a>
+
+			<form class="mainSearch" role="search" id="sok" action="/sok" METHOD="get">
+
+
+				<script>
+					document.addEventListener("DOMContentLoaded", function () {
+						const searchInput = document.getElementById("globSearch");
+						const form = document.querySelector("form");
+
+						form.addEventListener("submit", function () {
+							searchInput.classList.add("loading");
+						});
+
+						searchInput.addEventListener('keydown', event => { //Turn textarea into input.
+							if (event.code === 'Enter') {
+								event.preventDefault();
+								form.submit();
+								searchInput.classList.add("loading");
+							}
+						});
+					});
+
+					var searchInDocumentPlaceholder = '';
+					var searchInDocument = '';
+
+					// JavaScript function to monitor input and apply changes
+					document.addEventListener("DOMContentLoaded", function () {
+						const searchInput = document.getElementById("globSearch");
+						const form = document.getElementById("sok");
+						const wordCounter = document.getElementById("word-counter");
+						const freeSearchHelpText = document.getElementById("freesearch-help-text");
+						const bottomInfo = document.getElementById("search-bottom-info");
+
+						searchInput.placeholder = 'Søk med opp til fem søkeord eller skriv lengre for å gjøre et frisøk'
+
+						// Handle changes to the form class and action
+						searchInput.addEventListener("input", function () {
+							var startsWithQuote = (searchInput.value.startsWith("\"") || searchInput.value.startsWith("\'") || searchInput.value.startsWith("«"));
+							var blankSpaceCount = (searchInput.value.match(/ ./g) || []).length;
+							if (blankSpaceCount !== 0) {
+								blankSpaceCount += 1;
+							}
+
+							if (blankSpaceCount > 5 && !startsWithQuote) {
+								wordCounter.style.visibility = "visible"
+								searchInput.classList.add("expanded");
+
+								// Change the form action to "/frisok"
+								form.setAttribute("action", "/frisok");
+								form.setAttribute("method", "POST");
+								wordCounter.innerHTML = searchInput.value.length + "/500";
+								freeSearchHelpText.innerHTML = 'Nå gjør du et frisøk. Du kan stille et spørsmål, forklare en situasjon eller beskrive hva du leter etter.'
+								searchInput.classList.add("frisok-icon")
+							} else {
+								if (blankSpaceCount === 0) {
+									bottomInfo.style.display = "none"
+								} else {
+									bottomInfo.style.display = "flex"
+									wordCounter.innerHTML = blankSpaceCount + "/5";
+									freeSearchHelpText.innerHTML = 'Bruk mer enn fem søkeord for å gjøre et frisøk.'
+								}
+
+								searchInput.classList.remove("expanded");
+								searchInput.classList.remove("frisok-icon")
+
+								form.setAttribute("action", "/sok"); // Set the form action back to "/sok"
+								form.setAttribute("method", "GET");
+							}
+						});
+
+						const updateHeightOfSearchBox = () => {
+							var expandedSearchField = 0
+							searchInput.style.height = 'auto';
+							const newHeightOfInput = expandedSearchField + searchInput.scrollHeight;
+							searchInput.style.height = newHeightOfInput + 'px';
+						};
+						searchInput.addEventListener('input', updateHeightOfSearchBox);
+					});
+				</script>
+
+				<div class="search">
+					<label class="sr-only" for="globSearch">Søketekst</label>
+					<span class="search-box-container">
+						<div class="search-box-container-absolute">
+							<textarea class="search-input" type="text" id="globSearch" name="q"
+							
+							placeholder="Søk med opp til fem søkeord eller skriv lengre for å gjøre et frisøk"></textarea>
+							<div class="search-bottom-info" id="search-bottom-info">
+								<div class="freesearch-help-text" id="freesearch-help-text"></div>
+								<div class="word-counter" id="word-counter" title="Dersom du bruker mer enn fem søkeord vil du utføre et frisøk"></div>
+							</div>
+						</div>
+					</span>
+					<input type="submit" class="submit" value="Søk">
+					<div class="close-mobile-search">Avbryt</div>
+				</div>
+			</form>
+		</div>
+		<a class="pro-login" href="/pro&#x2f;LTI&#x2f;forskrift&#x2f;2024-11-01-2627" title="Logg inn"><span>Logg inn</span><i class="ss-icon ss-symbolicons-block">&#x1F512;</i></a>
+	</div>
+</header>
+	<nav aria-labelledby="menuHeader">
+		<h1 class="sr-only" id="menuHeader">Hovedmeny</h1>
+		<!-- Menu content -->
+		<div class="leftPanel">
+		<div class="left-menu" aria-hidden="true">
+			<div class="menu-item-container hidden">
+				<ul class="top-level-menu">
+					<li class="resIcon top-level">
+						<div class="gmi-container leftIcon">
+							<button class="gliding-menu-item menuTgl" aria-expanded="false">Rettskilder</button>
+						</div>
+						<ul class="second-level-menu hiddenSubMenu" aria-hidden="true">
+							<li class="lovIcon second-level-icon resources">
+								<div class="gmi-container leftIcon">
+									<a class="gliding-menu-item" href="/register/lover">Lover</a>
+								</div>
+							</li>
+							<li class="sntForIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/forskrifter">Sentrale forskrifter mv.</a></div>
+							</li>
+							<li class="lokForIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/lokaleForskrifter">Lokale forskrifter</a></div>
+							</li>
+							<li class="ltIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/lovtidend">Norsk Lovtidend</a></div>
+							</li>
+							<li class="storVedIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/stortingsvedtak">Stortingsvedtak</a></div>
+							</li>
+							<li class="eosIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/eosAvtalen">EØS-avtalen</a></div>
+							</li>
+							<li class="traIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/traktater">Norges traktater</a></div>
+							</li>
+							<li class="decIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/avgjørelser">Rettsavgjørelser</a></div>
+							</li>
+							<li class="trrIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/trygderetten">Trygderettssaker</a></div>
+							</li>
+							<li class="tarIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/tariffavtaler">Tariffavtaler</a></div>
+							</li>
+							<li class="forarbeidIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/husleietvistutvalget">Husleietvistutvalget</a></div>
+							</li>
+							<li class="forarbeidIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/personvernnemnda">Personvernnemnda</a></div>
+							</li>
+							<li class="sphIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/sph">Statens Personalhåndbok</a></div>
+							</li>
+							<li class="lovIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/loverEngelsk">Translated acts</a></div>
+							</li>
+							<li class="sntForIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/forskrifterEngelsk">Translated regulations</a></div>
+							</li>
+							<li class="decIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/avgjørelserEngelsk">Translated decisions</a></div>
+							</li>
+						</ul>
+					</li>
+					<li class="servIcon top-level">
+						<div class="gmi-container leftIcon">
+							<button class="gliding-menu-item menuTgl">Tjenester</button>
+						</div>
+						<ul class="second-level-menu hiddenSubMenu" aria-hidden="true">
+							<li class="proIcon second-level-icon">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="https://pro.lovdata.no">Lovdata Pro</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="https://www.europalov.no">Europalov.no</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/api">API</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/rss">RSS-feed</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/eli">ELI (beta)</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/publikasjoner">E-publikasjoner</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/tjenester/tidsskrift">Tidsskrifter</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="https://hjelp.lovdata.no/article/170-sokeoppdrag-og-utskrifter">Søkeoppdrag</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="http://hjelp.lovdata.no/article/97-kursinformasjon">Kurs</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/eksamen">Eksamen</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/landslov">Landsloven</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/22juli">22. juli-saken</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/advokater">Advokatoversikt</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/lenker">Lenker</a>
+								</div>
+							</li>
+						</ul>
+					</li>
+					<li class="infIcon top-level">
+						<div class="gmi-container leftIcon">
+							<button class="gliding-menu-item menuTgl">Om Lovdata</button>
+						</div>
+						<ul class="second-level-menu hiddenSubMenu" aria-hidden="true">
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/om_lovdata">Generell informasjon</a></div>
+							</li>
+							<li>
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/brukeravtale">Brukeravtale</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/redaktoransvar">Redaktøransvar</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/kontakt">Kontakt oss</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/milopolicy">Miljøpolicy</a></div>
+							</li>
+						</ul>
+					</li>
+				</ul>
+
+				<ul class="top-level-menu">
+					<li class="menuItm grlIcon top-level btmIcon">
+						<div class="gmi-container leftIcon"><a class="gliding-menu-item grl" href="https://grunnloven.lovdata.no">Grunnloven</a></div>
+					</li>
+					<li class="menuItm cookIcon top-level btmIcon">
+						<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/info/personvern">Personvern</a></div>
+					</li>
+					<li class="menuItm linkedinIcon top-level btmIcon">
+						<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="https://www.linkedin.com/company/lovdata/">Linkedin</a></div>
+					</li>
+				</ul>
+			</div>
+		</div>
+		</div>
+	</nav>
+
+<main id="main-content" class="docMain">
+
+
+	<script type="text/javascript">
+		var documentURL = "/dokument/LTI/forskrift/2024-11-01-2627";
+	</script>
+
+	<section aria-labelledby="toolHeader">
+		<h1 class="sr-only" id="toolHeader">Verktøylinje</h1>
+		<div class="fixed-header">
+			<div class="dropdown-wrap">
+				<div class="bgcDoc">
+					<p aria-hidden="true">Forskrift om fremmede fartøyers anløp til og ferdsel i norsk territorialfarvann (anløpsforskriften)</p>
+				</div>
+			</div>
+			<a class="open-meta-list open-meta-list-dropdown"><i class="ss-icon  ss-symbolicons-block">&#xEE00;</i></a>
+			<ul class="meta-list">
+				<li>
+					<a role="button" aria-label="Skriv ut" href="javascript:print()" class="tooltip-parent" data-toggle="tooltip" data-placement="bottom" title="Skriv ut"><i aria-hidden="true" class="ss-icon ss-symbolicons-block">&#x2399;</i></a>
+				</li>
+						<li>
+							<a role="button" tabindex="0" aria-label="Del dokument" class="tooltip-parent share-dokument" data-toggle="tooltip" data-placement="bottom" title="Del dokument" data-id="https://lovdata.no/LTI/forskrift/2024-11-01-2627"><i aria-hidden="true" class="ss-icon  ss-symbolicons-block">&#xF601;</i></a>
+						</li>
+			</ul>
+			<ul class="meta-list-dropdown">
+				<li class="mobile-only"><a><i class="ss-icon ss-symbolicons-block">&#x2399;</i>Skriv ut</a></li>
+						<li><a tabindex="0" role="button" class="share-dokument" data-id="https://lovdata.no/LTI/forskrift/2024-11-01-2627"><i aria-hidden="true" class="ss-icon  ss-symbolicons-block">&#xF601;</i>Del dokument</a></li>
+			</ul>
+		</div>
+
+	</section>
+
+
+	<div class="outer-main-content specialDoc gazetteBorder ">
+				<div class="docStatusBanner gazette"><p>Opprinnelig kunngjort versjon</p></div>
+				<div class="printDocStatusBanner gazette"><p>Opprinnelig kunngjort versjon</p></div>
+		<div class="lt-inner-main-content main-content" > 
+			<div class="header inner-max-width">
+				<p class="hjemmel small gray"></p>
+			</div>
+
+			<div id="map" class="map"></div>
+
+<div id="maincolOneColumn"><div id="lovdataDocument" class=" commentWidget desktop"><div class="lt-ajour-varsel"><a href="/static/lovtidend/ltavd1/2024/sf-20241101-2627.pdf" target="blank" role="button" class="btn btn-default docView"><img src="/resources/images/blue-document-pdf.png" alt="PDF-ikon" class="freeBtnIcon"/>PDF-versjon</a><a href="/static/lovtidend/ltavd1/2024/sf-20241101-2627.pdf.asc" target="blank" role="button" class="btn btn-default docView"><img src="/resources/images/lock.png" alt="Hengelås-ikon" class="freeBtnIcon"/>Signatur</a><a href="/xml/LTI/sf-20241101-2627.xml" target="blank" role="button" class="btn btn-default docView"><img src="/resources/images/blue-document-node.png" alt="Dokument-ikon" class="freeBtnIcon"/>XML-versjon</a><a class="reference btn btn-default docView" href="/SF/forskrift/2024-11-01-2627">➦ Gå til ajourført versjon</a></div><div class=" metaWrapper" id="documentMeta"><table style="width:100%" class="metaTitle"><tr><td class="metaTitleEmblem mediumIcons lightgray"><img width="40" style="background-size: 100%" src="/resources/images/document/lovtidend-skjold.png" alt="Norsk Lovtidend logo"/></td><td class="metaTitleText"><h1 aria-labelledby="docStatus">Forskrift om fremmede fartøyers anløp til og ferdsel i norsk territorialfarvann (anløpsforskriften)</h1></td></tr></table><table class=" meta" style="width:100%"><tbody><tr class="odd"><th class=" metafieldLabel">Dato</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_dato">FOR-2024-11-01-2627</td></tr><tr class="even"><th class=" metafieldLabel">Departement</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_departement">Forsvarsdepartementet</td></tr><tr class="odd"><th class=" metafieldLabel">Ikrafttredelse</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_ikraft">01.01.2025</td></tr><tr class="even"><th class=" metafieldLabel">Endrer</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_endrer"><a data-id="forskrift/2018-12-20-2056" class=" reference" href="/forskrift/2018-12-20-2056">FOR-2018-12-20-2056</a></td></tr><tr class="odd"><th class=" metafieldLabel">Hjemmel</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_hjemmel"><a data-id="lov/2019-06-21-70/§7" class=" reference" href="/lov/2019-06-21-70/%C2%A77">LOV-2019-06-21-70-§7</a>, <a data-id="lov/2019-06-21-70/§20" class=" reference" href="/lov/2019-06-21-70/%C2%A720">LOV-2019-06-21-70-§20</a>, <a data-id="lov/2019-06-21-70/§39" class=" reference" href="/lov/2019-06-21-70/%C2%A739">LOV-2019-06-21-70-§39</a>, <a data-id="lov/2019-06-21-70/§46" class=" reference" href="/lov/2019-06-21-70/%C2%A746">LOV-2019-06-21-70-§46</a>, <a data-id="lov/2019-06-21-70/§50" class=" reference" href="/lov/2019-06-21-70/%C2%A750">LOV-2019-06-21-70-§50</a>, <a data-id="lov/2019-06-21-70/§51" class=" reference" href="/lov/2019-06-21-70/%C2%A751">LOV-2019-06-21-70-§51</a>, <a data-id="lov/2003-06-27-57/§2" class=" reference" href="/lov/2003-06-27-57/%C2%A72">LOV-2003-06-27-57-§2</a>, <a data-id="lov/2017-06-21-88/§3" class=" reference" href="/lov/2017-06-21-88/%C2%A73">LOV-2017-06-21-88-§3</a>, <a data-id="lov/2017-06-21-88/§4" class=" reference" href="/lov/2017-06-21-88/%C2%A74">LOV-2017-06-21-88-§4</a>, <a data-id="lov/2017-06-21-88/§6" class=" reference" href="/lov/2017-06-21-88/%C2%A76">LOV-2017-06-21-88-§6</a>, <a data-id="lov/2018-06-01-24/§7-5" class=" reference" href="/lov/2018-06-01-24/%C2%A77-5">LOV-2018-06-01-24-§7-5</a>, <a data-id="lov/2018-06-01-24/§11-4" class=" reference" href="/lov/2018-06-01-24/%C2%A711-4">LOV-2018-06-01-24-§11-4</a></td></tr><tr class="even"><th class=" metafieldLabel">Kunngjort</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_kunngjort">01.11.2024   kl. 15.30</td></tr><tr class="odd"><th class=" metafieldLabel">Journalnr</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_journalfoert">2024-1190</td></tr><tr class="even"><th class=" metafieldLabel">Korttittel</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_korttittel">Anløpsforskriften</td></tr></tbody></table></div><div class="metaBottom"></div><hr class="red"/><div id="documentBody"><p data-uid="0" class="morTag_mf small no-text-indent marg"><strong class=" ">Hjemmel:</strong> Fastsatt ved kgl.res. 1. november 2024 med hjemmel i <a data-id="lov/2019-06-21-70/§7" class=" reference" href="/lov/2019-06-21-70/%C2%A77">lov 21. juni 2019 nr. 70 om havner og farvann (havne- og farvannsloven) §§ 7</a>, <a data-id="lov/2019-06-21-70/§20" class=" reference" href="/lov/2019-06-21-70/%C2%A720">20</a>, <a data-id="lov/2019-06-21-70/§39" class=" reference" href="/lov/2019-06-21-70/%C2%A739">39</a>, <a data-id="lov/2019-06-21-70/§46" class=" reference" href="/lov/2019-06-21-70/%C2%A746">46</a>, <a data-id="lov/2019-06-21-70/§50" class=" reference" href="/lov/2019-06-21-70/%C2%A750">50</a> og <a data-id="lov/2019-06-21-70/§51" class=" reference" href="/lov/2019-06-21-70/%C2%A751">51</a>, <a data-id="lov/2003-06-27-57/§2" class=" reference" href="/lov/2003-06-27-57/%C2%A72">lov 27. juni 2003 nr. 57 om Norges territorialfarvann og tilstøtende sone (territorialfarvannsloven) §§ 2</a> og <a data-id="lov/2017-06-21-88/§3" class=" reference" href="/lov/2017-06-21-88/%C2%A73">3</a>, <a data-id="lov/2017-06-21-88/§3" class=" reference" href="/lov/2017-06-21-88/%C2%A73">lov 21. juni 2017 nr. 88 om informasjon om bestemt angitte områder, skjermingsverdige objekter og bunnforhold §§ 3</a>, <a data-id="lov/1972-05-12-28/§4" class=" reference" href="/lov/1972-05-12-28/%C2%A74">4</a> og <a data-id="lov/2017-06-21-88/§6" class=" reference" href="/lov/2017-06-21-88/%C2%A76">6</a>, og <a data-id="lov/2018-06-01-24/§7-5" class=" reference" href="/lov/2018-06-01-24/%C2%A77-5">lov 1. juni 2018 nr. 24 om nasjonal sikkerhet (sikkerhetsloven) §§ 7-5</a> og <a data-id="lov/2018-06-01-24/§11-4" class=" reference" href="/lov/2018-06-01-24/%C2%A711-4">11-4</a>. Fremmet av Forsvarsdepartementet.</p><a class="namedAnchor" name="kap1"></a><div data-level="1" data-id="KAPITTEL_1" data-refID="kap1" class="morTag_b kapittel" id="KAPITTEL_1"><h2 class="  ">Kapittel 1. Innledende bestemmelser</h2><a class="documentPart_scrollMargin" name="§1"></a><a name="PARAGRAF_1"></a><div data-id="PARAGRAF_1" class="morTag_p paragraf" id="PARAGRAF_1"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 1.</span><span class=" paragrafTittel "><em class=" ">Formål</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Forskriftens formål er å legge til rette for at norske myndigheter kan utøve suverenitetshevdelse i norsk territorialfarvann, ved å bidra til at norske myndigheter får situasjonsforståelse og kontroll over fremmed skipstrafikk til, fra og i norsk territorialfarvann, av hensyn til rikets sikkerhet, beredskap og forsvar.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2024-11-01-2627/§1" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§2"></a><a name="PARAGRAF_2"></a><div data-id="PARAGRAF_2" class="morTag_p paragraf" id="PARAGRAF_2"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 2.</span><span class=" paragrafTittel "><em class=" ">Virkeområde</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Forskriften gjelder i Norges territorialfarvann, inkludert Jan Mayen.</p><p data-uid="0" class="morTag_a avsnitt">Forskriften gjelder ikke norsk territorialfarvann ved Svalbard, Bouvetøya, Dronning Maud Land og Peter I Øy.</p><p data-uid="0" class="morTag_a avsnitt">Forskriften gjelder i fred, krise og krig.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2024-11-01-2627/§2" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§3"></a><a name="PARAGRAF_3"></a><div data-id="PARAGRAF_3" class="morTag_p paragraf" id="PARAGRAF_3"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 3.</span><span class=" paragrafTittel "><em class=" ">Definisjoner</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">I forskriften menes med:</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">a.</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Anløp:</em> innseiling til norsk indre farvann.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">b.</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Fartøy:</em> enhver flytende innretning som er laget for å bevege seg gjennom vannet.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">c.</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Fremmed fartøy:</em> fartøy som har en annen stat enn Norge som flaggstat, eller norsk fartøy med utenlandsk skipsfører.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">d.</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Indre farvann:</em> alt farvann som ligger innenfor grunnlinjene som fastsatt i og i medhold av <a data-id="lov/2003-06-27-57/§3" class=" reference" href="/lov/2003-06-27-57/%C2%A73">lov 27. juni 2003 nr. 57 om Norges territorialfarvann og tilstøtende sone § 3</a>.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">e.</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Norske myndigheter:</em> Forsvarsdepartementet eller den departementet bemyndiger.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">f.</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Territorialfarvann:</em> sjøterritoriet og indre farvann som fastsatt i og i medhold av <a data-id="lov/2003-06-27-57/§2" class=" reference" href="/lov/2003-06-27-57/%C2%A72">lov 27. juni 2003 nr. 57 om Norges territorialfarvann og tilstøtende sone §§ 2</a> og <a data-id="lov/2017-06-21-88/§3" class=" reference" href="/lov/2017-06-21-88/%C2%A73">3</a>.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">g.</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><em class=" ">SafeSeaNet Norway:</em> felles meldingssystem for sjøfarten.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">h.</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Skipsfører:</em> Den med øverste myndighet om bord i fartøyet, ansvarlig for navigasjon, sikkerhet og fartøy. For autonome, ubemannede og tilsvarende fartøy er skipsfører den som er ansvarlig for navigasjon av det aktuelle fartøyet.</td></tr></table><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2024-11-01-2627/§3" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§4"></a><a name="PARAGRAF_4"></a><div data-id="PARAGRAF_4" class="morTag_p paragraf" id="PARAGRAF_4"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 4.</span><span class=" paragrafTittel "><em class=" ">Hvilke fartøyer forskriften omfatter</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Forskriften gjelder for alle fremmede fartøy med største lengde 15 meter eller mer, eller med bruttotonnasje 50 eller mer. Forskriften gjelder også utstyr som tilhører fartøyet (livbåter, lettbåter, ribbfartøy o.l.). For fremmede fartøy som særskilt nevnt i § 9 gjelder forskriften uansett størrelse.</p><p data-uid="0" class="morTag_a avsnitt">For fremmede undervannsfartøy, inkludert undervannsdroner, gjelder forskriften uansett størrelse.</p><p data-uid="0" class="morTag_a avsnitt">Forskriften gjelder fremmede autonome, ubemannede fartøy, så vel som fartøy med eller uten eget fremdriftssystem, som opereres fra fartøy, plattform eller land uansett størrelse.</p><p data-uid="0" class="morTag_a avsnitt">Forskriften gjelder ikke fremmede statsfartøy benyttet for ikke-kommersielle formål eller militære fartøy.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2024-11-01-2627/§4" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§5"></a><a name="PARAGRAF_5"></a><div data-id="PARAGRAF_5" class="morTag_p paragraf" id="PARAGRAF_5"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 5.</span><span class=" paragrafTittel "><em class=" ">Uskyldig gjennomfart i sjøterritoriet</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Fremmede fartøy har adgang til uskyldig gjennomfart i norsk sjøterritorium. Med uskyldig gjennomfart forstås navigasjon gjennom sjøterritoriet, enten i transitt eller på vei til eller fra norsk indre farvann.</p><p data-uid="0" class="morTag_a avsnitt">Det er bare tillatt å stanse eller ankre i sjøterritoriet under gjennomfarten hvis dette er nødvendig på grunn av force majeure eller havsnød eller for å yte assistanse til personer, skip eller luftfartøy som er i fare eller nød. Blir det nødvendig å stanse eller ankre, skal fartøyet uten unødig opphold melde fra til norske myndigheter.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2024-11-01-2627/§5" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div></div><a class="namedAnchor" name="kap2"></a><div data-level="1" data-id="KAPITTEL_2" data-refID="kap2" class="morTag_b kapittel" id="KAPITTEL_2"><h2 class="  ">Kapittel 2. Anløp, ferdsel og meldeplikt ved seilas i norsk indre farvann</h2><a class="documentPart_scrollMargin" name="§6"></a><a name="PARAGRAF_6"></a><div data-id="PARAGRAF_6" class="morTag_p paragraf" id="PARAGRAF_6"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 6.</span><span class=" paragrafTittel "><em class=" ">Hovedregel om anløpstillatelse</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Det er forbudt for fartøyer som omfattes av denne forskriften å anløpe indre farvann uten innvilget anløpstillatelse fra norske myndigheter.</p><p data-uid="0" class="morTag_a avsnitt">Skipsføreren av fartøy som omfattes av første ledd er ansvarlig for å sende anløpsmelding i henhold til § 8 og tidsfristene fastsatt i § 10 i denne forskriften.</p><p data-uid="0" class="morTag_a avsnitt">Anløpstillatelse anses gitt når fartøyet har meldt sitt forestående anløp til norske myndigheter på den måten som er bestemt i denne forskriften, og norske myndigheter ikke har avslått anløpsmeldingen.</p><p data-uid="0" class="morTag_a avsnitt">Norske myndigheter kan avslå anløpsmeldingen og nekte anløpet, eller stille vilkår og sette begrensninger for anløpet.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2024-11-01-2627/§6" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§7"></a><a name="PARAGRAF_7"></a><div data-id="PARAGRAF_7" class="morTag_p paragraf" id="PARAGRAF_7"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 7.</span><span class=" paragrafTittel "><em class=" ">Unntak fra kravet om anløpstillatelse i nødstilfelle eller ved regelmessig anløp</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Kravet om anløpstillatelse gjelder ikke fremmed fartøy som må anløpe norsk indre farvann på grunn av force majeure, havsnød eller for å yte assistanse til personer, fartøy eller luftfartøy som er i fare.</p><p data-uid="0" class="morTag_a avsnitt">Anløp til indre farvann i nødstilfelle skal meldes til Forsvarets operative hovedkvarter så snart det lar seg gjøre for å motta nærmere anvisninger om ankring og videre seilas. Kystverket kan pålegge tiltak overfor fartøy i fare med hjemmel i <a data-id="lov/2019-06-21-70/§20" class=" reference" href="/lov/2019-06-21-70/%C2%A720">lov 21. juni 2019 nr. 70 om havner og farvann § 20</a>.</p><p data-uid="0" class="morTag_a avsnitt">Person- og bilferger som går i regelmessig fart til og fra norske havner, og har sendt norske myndigheter en godkjent ruteplan senest 14 dager før trafikken iverksettes, kan etter søknad gis unntak fra plikten til å søke om anløpstillatelse før hvert anløp. Opphører den regelmessige person- og biltransporten eller det gjøres større endringer i ruteplanen, skal norske myndigheter underrettes.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2024-11-01-2627/§7" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§8"></a><a name="PARAGRAF_8"></a><div data-id="PARAGRAF_8" class="morTag_p paragraf" id="PARAGRAF_8"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 8.</span><span class=" paragrafTittel "><em class=" ">Anløpsmeldingen</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Anløpsmelding skal inneholde informasjon om:</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">a.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">fartøyets eventuelle IMO-identifiseringsnummer</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">b.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">fartøyets flaggstat, navn, internasjonale radiokallesignal (kjenningsbokstaver) og eventuelle mobil- og satellittelefonnumre</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">c.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">fartøyets type, last, dypgående og størrelse oppgitt i bruttotonn</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">d.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">personer om bord (mannskap og passasjerer)</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">e.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">hensikten med og opplysninger om anløpet</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">f.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">posisjonen i bredde- og lengdegrader der fartøyet planlegger å krysse norsk grunnlinje og når det ankommer og forlater farvannet</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">g.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">opplysninger om hvilke havner som ønskes anløpt, med angivelse av ankomsts- og avgangstidspunkt</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">h.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">norsk kontaktpunkt i form av agent, operatør, reder eller lignende.</td></tr></table><p data-uid="0" class="morTag_a avsnitt">Anløpsmeldingen registreres i SafeSeaNet Norway, på norsk, dansk, svensk eller engelsk. Fartøy uten tilgang til SafeSeaNet Norway sender anløpsmeldingen direkte til Forsvarets operative hovedkvarter etter de samme krav.</p><p data-uid="0" class="morTag_a avsnitt">Forsvarets operative hovedkvarter kan gi unntak fra kravene i første og andre ledd. Forsvarets operative hovedkvarter kan pålegge søker å gi ytterligere opplysninger dersom det antas å ha betydning for anløpet.</p><p data-uid="0" class="morTag_a avsnitt">Forsvarets operative hovedkvarter skal straks underrettes om avvik fra anløpsmeldingen.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2024-11-01-2627/§8" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§9"></a><a name="PARAGRAF_9"></a><div data-id="PARAGRAF_9" class="morTag_p paragraf" id="PARAGRAF_9"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 9.</span><span class=" paragrafTittel "><em class=" ">Særskilt søknadsplikt for visse typer fartøy</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Følgende fremmede fartøy har bare adgang til norsk indre farvann etter skriftlig tillatelse i henhold til den særskilte søknadsplikten i § 10 andre ledd uansett størrelse:</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">a.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">forskningsfartøy</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">b.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">seismikkfartøyer og andre fartøyer med utstyr som benyttes til oppmåling og kartlegging av havbunnen</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">c.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">fabrikkfartøyer, verkstedsfartøyer og ekspedisjonsfartøyer</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">d.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">spesialfartøyer, flyttbar(e) innretning(er), slepebåter, mudderprammer, isbrytere og flytekraner, med mindre anløpet er et nødvendig ledd i forpliktende avtale med norsk firma i forbindelse med oppdrag i norsk havn</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">e.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">sivile statsfartøyer benyttet i kommersielle formål og hjelpe- og støttefartøyer til marineenheter</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">f.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">fartøy som medbringer luft- eller undervannsfartøy</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">g.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">fartøyer som krever tillatelse etter <a data-id="lov/1972-05-12-28/§4" class=" reference" href="/lov/1972-05-12-28/%C2%A74">lov 12. mai 1972 nr. 28 om atomenergivirksomhet § 4</a> og <a data-id="lov/1972-05-12-28/§5" class=" reference" href="/lov/1972-05-12-28/%C2%A75">§ 5</a>.</td></tr></table><p data-uid="0" class="morTag_a avsnitt">I tvilstilfelle avgjør norske myndigheter hvorvidt fartøyet er søknadspliktig etter denne bestemmelsen.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2024-11-01-2627/§9" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§10"></a><a name="PARAGRAF_10"></a><div data-id="PARAGRAF_10" class="morTag_p paragraf" id="PARAGRAF_10"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 10.</span><span class=" paragrafTittel "><em class=" ">Frist for anløpsmeldingen og særskilte søknadsfrister</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Dersom fartøyet skal krysse inn i norsk indre farvann, skal anløpsmelding sendes slik at den er mottatt av Forsvarets operative hovedkvarter senest 24 timer før fartøyet krysser grunnlinjen.</p><p data-uid="0" class="morTag_a avsnitt">For fartøy som nevnt i § 9 første ledd bokstav a til f skal søknad være mottatt av Forsvarets operative hovedkvarter senest 7 dager før fartøyet planlegger å anløpe. For fartøy nevnt i § 9 første ledd bokstav g skal søknad være mottatt av Forsvarets operative hovedkvarter senest 14 dager før fartøyet planlegger å anløpe.</p><p data-uid="0" class="morTag_a avsnitt">Forsvarets operative hovedkvarter kan gi anløpstillatelse uten hensyn til fristene angitt over.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2024-11-01-2627/§10" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§11"></a><a name="PARAGRAF_11"></a><div data-id="PARAGRAF_11" class="morTag_p paragraf" id="PARAGRAF_11"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 11.</span><span class=" paragrafTittel "><em class=" ">Avvisningsrett m.m.</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">En innvilget anløpstillatelse kan endres eller kalles tilbake av norske myndigheter. Dersom en tillatelse kalles tilbake, plikter den eller de tillatelsen gjaldt for, å forlate norsk territorialfarvann straks eller innen en nærmere fastsatt tidsfrist.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2024-11-01-2627/§11" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div></div><a class="namedAnchor" name="kap3"></a><div data-level="1" data-id="KAPITTEL_3" data-refID="kap3" class="morTag_b kapittel" id="KAPITTEL_3"><h2 class="  ">Kapittel 3. Ferdsel og opphold i norsk territorialfarvann</h2><a class="documentPart_scrollMargin" name="§12"></a><a name="PARAGRAF_12"></a><div data-id="PARAGRAF_12" class="morTag_p paragraf" id="PARAGRAF_12"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 12.</span><span class=" paragrafTittel "><em class=" ">Plikt til å følge norsk lov</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Skipsføreren og besetningen ellers på et fremmed fartøy skal følge norsk lovgivning under opphold i norsk territorialfarvann.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2024-11-01-2627/§12" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§13"></a><a name="PARAGRAF_13"></a><div data-id="PARAGRAF_13" class="morTag_p paragraf" id="PARAGRAF_13"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 13.</span><span class=" paragrafTittel "><em class=" ">Farleder som skal følges og plikt til å rapportere posisjon og passeringspunkter</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Fremmede fartøy skal følge de fastsatte, påbudte farleder og kun benytte de anker-, fortøynings- eller havner som anvises av norske myndigheter.</p><p data-uid="0" class="morTag_a avsnitt">Ved inn- og utpassering av indre farvann, samt seilas i norsk territorialfarvann, skal fremmede fartøy som har installert system for elektronisk egenrapportering (AIS), benytte utstyret til å kontinuerlig rapportere egen posisjon.</p><p data-uid="0" class="morTag_a avsnitt">Fartøy uten system for elektronisk egenrapportering, skal ved inn- og utpassering av indre farvann, og ved farledens passeringspunkter som norske myndigheter har fastsatt, rapportere til norske myndigheter. Tilsvarende skal det rapporteres hver 6. time så lenge fartøyet befinner seg i norsk indre farvann. Rapportene sendes til Forsvarets operative hovedkvarter gjennom SafeSeaNet Norway, på norsk, dansk, svensk eller engelsk. Rapporteringen skal inneholde fartøyets navn, kallesignal, bestemmelsessted og antatt tidspunkt for passering av neste rapporteringspunkt eller ankomst til neste havn.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2024-11-01-2627/§13" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§14"></a><a name="PARAGRAF_14"></a><div data-id="PARAGRAF_14" class="morTag_p paragraf" id="PARAGRAF_14"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 14.</span><span class=" paragrafTittel "><em class=" ">Krav om flagg</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Fremmede fartøy skal ha flagg som viser fartøyets flaggstat heist hele døgnet under seilas i norsk territorialfarvann. Ligger fartøyet oppankret eller fortøyd, skal flagget være heist om dagen.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2024-11-01-2627/§14" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§15"></a><a name="PARAGRAF_15"></a><div data-id="PARAGRAF_15" class="morTag_p paragraf" id="PARAGRAF_15"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 15.</span><span class=" paragrafTittel "><em class=" ">Undervannsfarkoster</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Fremmede undervannsfarkoster skal i norsk territorialfarvann alltid være fullt oppdykket og vise flagg, med mindre det foreligger særskilt tillatelse fra norske myndigheter.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2024-11-01-2627/§15" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§16"></a><a name="PARAGRAF_16"></a><div data-id="PARAGRAF_16" class="morTag_p paragraf" id="PARAGRAF_16"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 16.</span><span class=" paragrafTittel "><em class=" ">Forbud mot å lage kart, kartskisser, fotografi, video, beskrivelser og gjennomføre registreringer eller målinger</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Uten særlig tillatelse er det forbudt for alle om bord på fremmede fartøy å</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">a.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">oppta kart eller kartskisse over norske havner, farvann, flyplasser og sjøflyhavner.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">b.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">oppta kart, kartskisse, fotografi, video eller beskrivelse av militære områder og militær aktivitet.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">c.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">gjøre opptak av eller på annen måte bruke informasjon om bunnforhold som er omfattet av <a data-id="lov/2017-06-21-88/§4" class=" reference" href="/lov/2017-06-21-88/%C2%A74">lov 21. juni 2017 nr. 88 om informasjon om bestemt angitte områder, skjermingsverdige objekter og bunnforhold § 4</a> eller forskrifter fastsatt med hjemmel i loven.</td></tr></table><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2024-11-01-2627/§16" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§17"></a><a name="PARAGRAF_17"></a><div data-id="PARAGRAF_17" class="morTag_p paragraf" id="PARAGRAF_17"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 17.</span><span class=" paragrafTittel "><em class=" ">Plikt til å la seg visitere</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Befal på norsk marine- eller bevoktningsfartøy og annet befal i Forsvaret, kan visitere ethvert fremmed fartøy, dets dokumenter, last, utstyr og personer om bord i norsk territorialfarvann. Skipsføreren av det visiterte fartøyet skal yte den assistansen som er aktuell for å lette visiteringen. Fartøyets kommunikasjonsutstyr skal være tilgjengelig uten vederlag. På oppfordring skal skipsføreren gi opplysninger av interesse for norske myndigheter.</p><p data-uid="0" class="morTag_a avsnitt">Skipsføreren skal følge de anvisningene som blir gitt for den videre seilasen.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2024-11-01-2627/§17" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div></div><a class="namedAnchor" name="kap4"></a><div data-level="1" data-id="KAPITTEL_4" data-refID="kap4" class="morTag_b kapittel" id="KAPITTEL_4"><h2 class="  ">Kapittel 4. Overtredelsesgebyr og straff</h2><a class="documentPart_scrollMargin" name="§18"></a><a name="PARAGRAF_18"></a><div data-id="PARAGRAF_18" class="morTag_p paragraf" id="PARAGRAF_18"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 18.</span><span class=" paragrafTittel "><em class=" ">Overtredelsesgebyr</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Forsettlig eller uaktsom overtredelse av §§ 6 til 10 og §§ 13 til 15 ilegges overtredelsesgebyr etter <a data-id="lov/2019-06-21-70/§50" class=" reference" href="/lov/2019-06-21-70/%C2%A750">lov 21. juni 2019 nr. 70 om havner og farvann § 50</a>.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2024-11-01-2627/§18" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§19"></a><a name="PARAGRAF_19"></a><div data-id="PARAGRAF_19" class="morTag_p paragraf" id="PARAGRAF_19"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 19.</span><span class=" paragrafTittel "><em class=" ">Straff</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Forsettlig eller uaktsom overtredelse § 6, § 13 første ledd, §§ 14 og 15 straffes med bot etter <a data-id="lov/2019-06-21-70/§51" class=" reference" href="/lov/2019-06-21-70/%C2%A751">lov 21. juni 2019 nr. 70 om havner og farvann § 51 første ledd</a>.</p><p data-uid="0" class="morTag_a avsnitt">Forsettlig overtredelse av bestemmelsene i § 6 og §§ 13 til 15, på en slik måte at det inntrer eller oppstår fare for betydelig skade på liv eller helse, miljø eller materielle verdier, straffes med bot eller fengsel inntil to år etter <a data-id="lov/2019-06-21-70/§51" class=" reference" href="/lov/2019-06-21-70/%C2%A751">lov 21. juni 2019 nr. 70 om havner og farvann § 51 andre ledd</a>.</p><p data-uid="0" class="morTag_a avsnitt">Grovt uaktsom overtredelse av bestemmelsene i § 6 og §§ 13 til 15, på en slik måte at det inntrer eller oppstår fare for betydelig skade på liv eller helse, straffes med bot eller fengsel inntil ett år etter <a data-id="lov/2019-06-21-70/§51" class=" reference" href="/lov/2019-06-21-70/%C2%A751">lov 21. juni 2019 nr. 70 om havner og farvann § 51 tredje ledd</a>.</p><p data-uid="0" class="morTag_a avsnitt">Forsettlig eller uaktsom overtredelse av § 16 straffes med bot eller fengsel inntil ett år etter <a data-id="lov/2017-06-21-88/§6" class=" reference" href="/lov/2017-06-21-88/%C2%A76">lov 21. juni 2017 nr. 88 om informasjon om bestemt angitte områder, skjermingsverdige objekter og bunnforhold § 6</a> og <a data-id="lov/2018-06-01-24/§11-4" class=" reference" href="/lov/2018-06-01-24/%C2%A711-4">lov 1. juni 2018 nr. 24 om nasjonal sikkerhet § 11-4</a>.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2024-11-01-2627/§19" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div></div><a class="namedAnchor" name="kap5"></a><div data-level="1" data-id="KAPITTEL_5" data-refID="kap5" class="morTag_b kapittel" id="KAPITTEL_5"><h2 class="  ">Kapittel 5. Dispensasjon og ikrafttredelse</h2><a class="documentPart_scrollMargin" name="§20"></a><a name="PARAGRAF_20"></a><div data-id="PARAGRAF_20" class="morTag_p paragraf" id="PARAGRAF_20"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 20.</span><span class=" paragrafTittel "><em class=" ">Dispensasjoner og utfyllende bestemmelser</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Forsvarsdepartementet eller den departementet bemyndiger kan gi dispensasjoner fra forskriften.</p><p data-uid="0" class="morTag_a avsnitt">Forsvarsdepartementet eller den departementet bemyndiger kan gi bestemmelser for utfylling og gjennomføring av forskriften.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2024-11-01-2627/§20" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§21"></a><a name="PARAGRAF_21"></a><div data-id="PARAGRAF_21" class="morTag_p paragraf" id="PARAGRAF_21"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 21.</span><span class=" paragrafTittel "><em class=" ">Ikrafttredelse</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Forskriften trer i kraft 1. januar 2025.</p><p data-uid="0" class="morTag_a avsnitt">Fra samme tid oppheves <a data-id="forskrift/2018-12-20-2056" class=" reference" href="/forskrift/2018-12-20-2056">forskrift av 20. desember 2018 nr. 2056 om utenlandske fartøyers anløp til og ferdsel i norsk territorialfarvann</a>.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2024-11-01-2627/§21" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div></div></div></div></div>
+		</div>
+	</div>
+	<ul class="pager">
+
+		<li class="previous">
+        
+		</li>
+				<li class="complete">
+
+				</li>
+		<li class="next ">
+
+		</li>
+	</ul>
+
+
+	</div> <!-- / Wrapper-->
+
+	<div class="modal fade" id="deleModal" tabindex="-1" role="dialog" aria-labelledby="del" aria-hidden="true">
+		<div class="modal-dialog">
+			<div class="modal-content">
+				<div class="modal-header">
+					<button type="button" class="close" data-dismiss="modal" aria-hidden="true">&times;</button>
+					<p id="del" class="modal-title">Del dokument</p>
+				</div>
+						<div class="modal-body">
+							<input id="urlTextInput" aria-label="Lenken som fører til denne siden" class="form-control dele-url" value="https://lovdata.no/LTI/forskrift/2024-11-01-2627" autoselect/>
+							<a class="btn btn-primary btn-block URL" tabindex="0" role="button">Kopier URL</a>
+							<a class="btn btn-primary btn-block twitter" href="" target="_blank" role="button">Del på X</a>
+							<a class="btn btn-primary btn-block facebook" href="" target="_blank" role="button">Del på Facebook</a>
+							<a class="btn btn-primary btn-block linkedin" href="" target="_blank" role="button">Del på LinkedIn</a>
+							<a class="btn btn-primary btn-block email" href="" role="button">Del på e-post</a>
+						</div>
+			</div>
+			<!-- /.modal-content -->
+		</div>
+		<!-- /.modal-dialog -->
+	</div><!-- /.modal -->
+
+</main>
+
+	<script type="text/javascript">
+		$('.btn.btn-primary.btn-block.URL').click(function () {
+			$(".btn.btn-primary.btn-block.URL").select();
+			// Copy text to clipboard
+			document.execCommand('copy');
+		});
+		$(document).ready(function () {
+			var isSafari = /Safari/.test(navigator.userAgent) && /Apple Computer/.test(navigator.vendor);
+			if (navigator.userAgent.match(/(iPhone|iPod|iPad)/i) || isSafari) { // iOS + Safari does not like to have this decoded
+			} else if (location.hash != '' && decodeURIComponent(location.hash) != location.hash) {
+				location.hash = decodeURIComponent(location.hash);
+			} else if (window.location.hash == '') {
+			}
+		});
+	</script>
+
+
+
+<aside role="region" aria-labelledby="faq" class="help closed hidden-xs">
+	<h1 class="sr-only" id="faq">Brukerveiledning</h1>
+	<div class="open-help">
+		<button aria-label="Åpne informasjon om brukerveiledning" aria-expanded="false">
+			<span aria-hidden="true" class="toggle-open ss-icon ss-symbolicons-block">&#x2753;</span>
+			<span aria-hidden="true" class="toggle-close ss-icon ss-symbolicons-block">&#x2421;</span>
+		</button>
+		<noscript>
+			<a aria-label="Gå til hjelpeside" class="open-help-noscript" href="/info/faq"></a>
+		</noscript>
+	</div>
+	<div class="help-container hiddenSidePanel" aria-hidden="true">
+		<h2>Trenger du brukerveiledning?</h2>
+		<p><a class="infolink" href="/info/faq">Få svar på ofte stilte spørsmål her (FAQ)</a></p>
+		<p>Lovdata kan dessverre ikke svare på spørsmål angående juridiske problemer. Lovdata kan heller ikke bidra med å tolke regelverket eller finne frem til rettsregler som passer i et bestemt tilfelle. Kontakt den offentlige etaten spørsmålet gjelder, eventuelt advokat eller rettshjelper hvis du har behov for slik bistand.</p>
+
+		<h2>Fant du ikke det du lette etter?</h2>
+		<p>Send en e-post til <a class="infolink" href="mailto:support@lovdata.no">support@lovdata.no</a></p>
+	</div>
+</aside>
+<footer class="footer">
+	<a href="/info/personvern#cookies" class="cookieInfo" aria-hidden="true"><i class="ss-icon ss-symbolicons-line">&#x1F36A;</i><span class="cookie-label">Om informasjonskapsler</span></a>
+	<ul class="footer-nav">
+		<li><a lang="en" href="/info/information_in_english">Information in English</a></li>
+		<li class="ld-hidden-xs"><p tabindex="0" class="popover-parent" data-placement="top" data-toggle="popover" data-trigger="focus hover" title="" data-content="Hold inne Ctrl-tasten (Cmd-tasten på Mac). Trykk samtidig på + for å forstørre eller - for å forminske.">Juster tekststørrelse<span class="sr-only">Hold inne Ctrl-tasten (Cmd-tasten på Mac). Trykk samtidig på + for å forstørre eller - for å forminske.</span></p></li>
+		<li class="visible-xs"><a href="/info/faq">Hjelp</a></li>
+		<li><a href="/info/kontakt">Kontakt</a></li>
+		<li><a href="/info/brukeravtale">Brukeravtale</a></li>
+	</ul>
+</footer>
+
+	</body>
+</html>
+

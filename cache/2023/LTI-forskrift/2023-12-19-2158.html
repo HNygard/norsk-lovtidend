@@ -1,0 +1,472 @@
+
+<!DOCTYPE html
+>
+<html lang="no" class="no-js">
+
+<head>
+	
+	<!-- Le styles --><link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Caveat">
+	<!-- Modaal -->
+	<link rel="stylesheet" href="/resources/css/modaal.min.css"><!--[if lt IE 9]><![endif]--><!-- Le scripts --><script>
+			var dev = false;
+		</script>
+		<!-- Plausible -->
+		<script defer data-domain="lovdata.no" src="https://plausible.io/js/plausible.js"></script>
+		<!-- End Plausible --><!-- Modaal --><link rel="icon" href="/resources/img/logo/new/lovdata-logosymbol-stortingsrod.svg" type="image/svg+xml" sizes="16x16 32x32 48x48 64x64">
+	<link rel="apple-touch-icon-precomposed" href="/resources/img/logo/new/lovdata-logosymbol-stortingsrod.svg" type="image/svg+xml" sizes="152x152">
+	<link rel="apple-touch-icon" href="/resources/img/logo/new/lovdata-logosymbol-stortingsrod.svg" type="image/svg+xml" sizes="152x152">
+
+	<meta charset="utf-8">
+	<title>Forskrift om endring i forskrift om rapportering, registrering og merking av luftfartshinder - Lovdata</title>
+	<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5">
+	<meta name="google-site-verification" content="ENJVlOsNC5zBiaC_PChgiRbBrUBjN6P-Owo6nwS9--Q"/>
+	<meta name="application-name" content="Lovdata"/>
+	<meta property="fb:admins" content="711945576, 714678011"/>
+		<meta name="robots" content="noodp">
+		<meta name="description" content="Forskrift om endring i forskrift om rapportering, registrering og merking av luftfartshinder">
+		<meta name="twitter:card" content="summary"/>
+		<meta name="twitter:description" content="Forskrift om endring i forskrift om rapportering, registrering og merking av luftfartshinder">
+		<meta name="twitter:site" content="@lovdata"/>
+		<meta name="twitter:title" content="Forskrift om endring i forskrift om rapportering, registrering og merking av luftfartshinder"/>
+</head>
+
+	<body class="template-document">
+
+	<div aria-hidden="true" class="print-logo">
+		<img src="/resources/img/logo/new/lovdata-logo-primaer.svg" alt="Lovdata-logo"/>
+	</div>
+
+	<div id="skiplinks">
+		<a href="#main-content">Til hovedinnhold</a>
+	</div>
+
+<header>
+	<div class="ld-navbar" id="ld-navbar">
+
+		<a class="logo" href="/" aria-label="Til forsiden"></a>
+
+				<button class="open-search" aria-label="Åpne søk">
+			<i class="ss-icon ss-symbolicons-block" aria-hidden="true">&#x1F50D;</i>
+		</button>
+
+		<div class="middleContainer">
+			<a tabindex="0" role="button" aria-label="Åpne/lukk meny" class="menu_toggler" aria-expanded="false">
+				<span></span>
+			</a>
+
+			<form class="mainSearch" role="search" id="sok" action="/sok" METHOD="get">
+
+
+				<script>
+					document.addEventListener("DOMContentLoaded", function () {
+						const searchInput = document.getElementById("globSearch");
+						const form = document.querySelector("form");
+
+						form.addEventListener("submit", function () {
+							searchInput.classList.add("loading");
+						});
+
+						searchInput.addEventListener('keydown', event => { //Turn textarea into input.
+							if (event.code === 'Enter') {
+								event.preventDefault();
+								form.submit();
+								searchInput.classList.add("loading");
+							}
+						});
+					});
+
+					var searchInDocumentPlaceholder = '';
+					var searchInDocument = '';
+
+					// JavaScript function to monitor input and apply changes
+					document.addEventListener("DOMContentLoaded", function () {
+						const searchInput = document.getElementById("globSearch");
+						const form = document.getElementById("sok");
+						const wordCounter = document.getElementById("word-counter");
+						const freeSearchHelpText = document.getElementById("freesearch-help-text");
+						const bottomInfo = document.getElementById("search-bottom-info");
+
+						searchInput.placeholder = 'Søk med opp til fem søkeord eller skriv lengre for å gjøre et frisøk'
+
+						// Handle changes to the form class and action
+						searchInput.addEventListener("input", function () {
+							var startsWithQuote = (searchInput.value.startsWith("\"") || searchInput.value.startsWith("\'") || searchInput.value.startsWith("«"));
+							var blankSpaceCount = (searchInput.value.match(/ ./g) || []).length;
+							if (blankSpaceCount !== 0) {
+								blankSpaceCount += 1;
+							}
+
+							if (blankSpaceCount > 5 && !startsWithQuote) {
+								wordCounter.style.visibility = "visible"
+								searchInput.classList.add("expanded");
+
+								// Change the form action to "/frisok"
+								form.setAttribute("action", "/frisok");
+								form.setAttribute("method", "POST");
+								wordCounter.innerHTML = searchInput.value.length + "/500";
+								freeSearchHelpText.innerHTML = 'Nå gjør du et frisøk. Du kan stille et spørsmål, forklare en situasjon eller beskrive hva du leter etter.'
+								searchInput.classList.add("frisok-icon")
+							} else {
+								if (blankSpaceCount === 0) {
+									bottomInfo.style.display = "none"
+								} else {
+									bottomInfo.style.display = "flex"
+									wordCounter.innerHTML = blankSpaceCount + "/5";
+									freeSearchHelpText.innerHTML = 'Bruk mer enn fem søkeord for å gjøre et frisøk.'
+								}
+
+								searchInput.classList.remove("expanded");
+								searchInput.classList.remove("frisok-icon")
+
+								form.setAttribute("action", "/sok"); // Set the form action back to "/sok"
+								form.setAttribute("method", "GET");
+							}
+						});
+
+						const updateHeightOfSearchBox = () => {
+							var expandedSearchField = 0
+							searchInput.style.height = 'auto';
+							const newHeightOfInput = expandedSearchField + searchInput.scrollHeight;
+							searchInput.style.height = newHeightOfInput + 'px';
+						};
+						searchInput.addEventListener('input', updateHeightOfSearchBox);
+					});
+				</script>
+
+				<div class="search">
+					<label class="sr-only" for="globSearch">Søketekst</label>
+					<span class="search-box-container">
+						<div class="search-box-container-absolute">
+							<textarea class="search-input" type="text" id="globSearch" name="q"
+							
+							placeholder="Søk med opp til fem søkeord eller skriv lengre for å gjøre et frisøk"></textarea>
+							<div class="search-bottom-info" id="search-bottom-info">
+								<div class="freesearch-help-text" id="freesearch-help-text"></div>
+								<div class="word-counter" id="word-counter" title="Dersom du bruker mer enn fem søkeord vil du utføre et frisøk"></div>
+							</div>
+						</div>
+					</span>
+					<input type="submit" class="submit" value="Søk">
+					<div class="close-mobile-search">Avbryt</div>
+				</div>
+			</form>
+		</div>
+		<a class="pro-login" href="/pro&#x2f;LTI&#x2f;forskrift&#x2f;2023-12-19-2158" title="Logg inn"><span>Logg inn</span><i class="ss-icon ss-symbolicons-block">&#x1F512;</i></a>
+	</div>
+</header>
+	<nav aria-labelledby="menuHeader">
+		<h1 class="sr-only" id="menuHeader">Hovedmeny</h1>
+		<!-- Menu content -->
+		<div class="leftPanel">
+		<div class="left-menu" aria-hidden="true">
+			<div class="menu-item-container hidden">
+				<ul class="top-level-menu">
+					<li class="resIcon top-level">
+						<div class="gmi-container leftIcon">
+							<button class="gliding-menu-item menuTgl" aria-expanded="false">Rettskilder</button>
+						</div>
+						<ul class="second-level-menu hiddenSubMenu" aria-hidden="true">
+							<li class="lovIcon second-level-icon resources">
+								<div class="gmi-container leftIcon">
+									<a class="gliding-menu-item" href="/register/lover">Lover</a>
+								</div>
+							</li>
+							<li class="sntForIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/forskrifter">Sentrale forskrifter mv.</a></div>
+							</li>
+							<li class="lokForIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/lokaleForskrifter">Lokale forskrifter</a></div>
+							</li>
+							<li class="ltIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/lovtidend">Norsk Lovtidend</a></div>
+							</li>
+							<li class="storVedIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/stortingsvedtak">Stortingsvedtak</a></div>
+							</li>
+							<li class="eosIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/eosAvtalen">EØS-avtalen</a></div>
+							</li>
+							<li class="traIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/traktater">Norges traktater</a></div>
+							</li>
+							<li class="decIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/avgjørelser">Rettsavgjørelser</a></div>
+							</li>
+							<li class="trrIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/trygderetten">Trygderettssaker</a></div>
+							</li>
+							<li class="tarIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/tariffavtaler">Tariffavtaler</a></div>
+							</li>
+							<li class="forarbeidIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/husleietvistutvalget">Husleietvistutvalget</a></div>
+							</li>
+							<li class="forarbeidIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/personvernnemnda">Personvernnemnda</a></div>
+							</li>
+							<li class="sphIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/sph">Statens Personalhåndbok</a></div>
+							</li>
+							<li class="lovIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/loverEngelsk">Translated acts</a></div>
+							</li>
+							<li class="sntForIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/forskrifterEngelsk">Translated regulations</a></div>
+							</li>
+							<li class="decIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/avgjørelserEngelsk">Translated decisions</a></div>
+							</li>
+						</ul>
+					</li>
+					<li class="servIcon top-level">
+						<div class="gmi-container leftIcon">
+							<button class="gliding-menu-item menuTgl">Tjenester</button>
+						</div>
+						<ul class="second-level-menu hiddenSubMenu" aria-hidden="true">
+							<li class="proIcon second-level-icon">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="https://pro.lovdata.no">Lovdata Pro</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="https://www.europalov.no">Europalov.no</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/api">API</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/rss">RSS-feed</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/eli">ELI (beta)</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/publikasjoner">E-publikasjoner</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/tjenester/tidsskrift">Tidsskrifter</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="https://hjelp.lovdata.no/article/170-sokeoppdrag-og-utskrifter">Søkeoppdrag</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="http://hjelp.lovdata.no/article/97-kursinformasjon">Kurs</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/eksamen">Eksamen</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/landslov">Landsloven</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/22juli">22. juli-saken</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/advokater">Advokatoversikt</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/lenker">Lenker</a>
+								</div>
+							</li>
+						</ul>
+					</li>
+					<li class="infIcon top-level">
+						<div class="gmi-container leftIcon">
+							<button class="gliding-menu-item menuTgl">Om Lovdata</button>
+						</div>
+						<ul class="second-level-menu hiddenSubMenu" aria-hidden="true">
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/om_lovdata">Generell informasjon</a></div>
+							</li>
+							<li>
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/brukeravtale">Brukeravtale</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/redaktoransvar">Redaktøransvar</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/kontakt">Kontakt oss</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/milopolicy">Miljøpolicy</a></div>
+							</li>
+						</ul>
+					</li>
+				</ul>
+
+				<ul class="top-level-menu">
+					<li class="menuItm grlIcon top-level btmIcon">
+						<div class="gmi-container leftIcon"><a class="gliding-menu-item grl" href="https://grunnloven.lovdata.no">Grunnloven</a></div>
+					</li>
+					<li class="menuItm cookIcon top-level btmIcon">
+						<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/info/personvern">Personvern</a></div>
+					</li>
+					<li class="menuItm linkedinIcon top-level btmIcon">
+						<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="https://www.linkedin.com/company/lovdata/">Linkedin</a></div>
+					</li>
+				</ul>
+			</div>
+		</div>
+		</div>
+	</nav>
+
+<main id="main-content" class="docMain">
+
+
+	<script type="text/javascript">
+		var documentURL = "/dokument/LTI/forskrift/2023-12-19-2158";
+	</script>
+
+	<section aria-labelledby="toolHeader">
+		<h1 class="sr-only" id="toolHeader">Verktøylinje</h1>
+		<div class="fixed-header">
+			<div class="dropdown-wrap">
+				<div class="bgcDoc">
+					<p aria-hidden="true">Forskrift om endring i forskrift om rapportering, registrering og merking av luftfartshinder</p>
+				</div>
+			</div>
+			<a class="open-meta-list open-meta-list-dropdown"><i class="ss-icon  ss-symbolicons-block">&#xEE00;</i></a>
+			<ul class="meta-list">
+				<li>
+					<a role="button" aria-label="Skriv ut" href="javascript:print()" class="tooltip-parent" data-toggle="tooltip" data-placement="bottom" title="Skriv ut"><i aria-hidden="true" class="ss-icon ss-symbolicons-block">&#x2399;</i></a>
+				</li>
+						<li>
+							<a role="button" tabindex="0" aria-label="Del dokument" class="tooltip-parent share-dokument" data-toggle="tooltip" data-placement="bottom" title="Del dokument" data-id="https://lovdata.no/LTI/forskrift/2023-12-19-2158"><i aria-hidden="true" class="ss-icon  ss-symbolicons-block">&#xF601;</i></a>
+						</li>
+			</ul>
+			<ul class="meta-list-dropdown">
+				<li class="mobile-only"><a><i class="ss-icon ss-symbolicons-block">&#x2399;</i>Skriv ut</a></li>
+						<li><a tabindex="0" role="button" class="share-dokument" data-id="https://lovdata.no/LTI/forskrift/2023-12-19-2158"><i aria-hidden="true" class="ss-icon  ss-symbolicons-block">&#xF601;</i>Del dokument</a></li>
+			</ul>
+		</div>
+
+	</section>
+
+
+	<div class="outer-main-content specialDoc gazetteBorder ">
+				<div class="docStatusBanner gazette"><p>Opprinnelig kunngjort versjon</p></div>
+				<div class="printDocStatusBanner gazette"><p>Opprinnelig kunngjort versjon</p></div>
+		<div class="lt-inner-main-content main-content" > 
+			<div class="header inner-max-width">
+				<p class="hjemmel small gray"></p>
+			</div>
+
+			<div id="map" class="map"></div>
+
+<div id="maincolOneColumn"><div id="lovdataDocument" class=" commentWidget desktop"><div class="lt-ajour-varsel"><a href="/static/lovtidend/ltavd1/2023/sf-20231219-2158.pdf" target="blank" role="button" class="btn btn-default docView"><img src="/resources/images/blue-document-pdf.png" alt="PDF-ikon" class="freeBtnIcon"/>PDF-versjon</a><a href="/static/lovtidend/ltavd1/2023/sf-20231219-2158.pdf.asc" target="blank" role="button" class="btn btn-default docView"><img src="/resources/images/lock.png" alt="Hengelås-ikon" class="freeBtnIcon"/>Signatur</a><a href="/xml/LTI/sf-20231219-2158.xml" target="blank" role="button" class="btn btn-default docView"><img src="/resources/images/blue-document-node.png" alt="Dokument-ikon" class="freeBtnIcon"/>XML-versjon</a></div><div class=" metaWrapper" id="documentMeta"><table style="width:100%" class="metaTitle"><tr><td class="metaTitleEmblem mediumIcons lightgray"><img width="40" style="background-size: 100%" src="/resources/images/document/lovtidend-skjold.png" alt="Norsk Lovtidend logo"/></td><td class="metaTitleText"><h1 aria-labelledby="docStatus">Forskrift om endring i forskrift om rapportering, registrering og merking av luftfartshinder</h1></td></tr></table><table class=" meta" style="width:100%"><tbody><tr class="odd"><th class=" metafieldLabel">Dato</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_dato">FOR-2023-12-19-2158</td></tr><tr class="even"><th class=" metafieldLabel">Departement</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_departement">Samferdselsdepartementet</td></tr><tr class="odd"><th class=" metafieldLabel">Ikrafttredelse</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_ikraft">01.01.2024</td></tr><tr class="even"><th class=" metafieldLabel">Endrer</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_endrer"><a data-id="forskrift/2014-07-15-980" class=" reference" href="/forskrift/2014-07-15-980">FOR-2014-07-15-980</a></td></tr><tr class="odd"><th class=" metafieldLabel">Hjemmel</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_hjemmel"><a data-id="forskrift/1999-12-10-1265" class=" reference" href="/forskrift/1999-12-10-1265">FOR-1999-12-10-1265</a>, <a data-id="forskrift/1999-12-10-1273" class=" reference" href="/forskrift/1999-12-10-1273">FOR-1999-12-10-1273</a>, <a data-id="lov/1993-06-11-101/§7-22" class=" reference" href="/lov/1993-06-11-101/%C2%A77-22">LOV-1993-06-11-101-§7-22</a>, <a data-id="lov/1993-06-11-101/§13a-5" class=" reference" href="/lov/1993-06-11-101/%C2%A713a-5">LOV-1993-06-11-101-§13a-5</a>, <a data-id="lov/1993-06-11-101/§15-4" class=" reference" href="/lov/1993-06-11-101/%C2%A715-4">LOV-1993-06-11-101-§15-4</a></td></tr><tr class="even"><th class=" metafieldLabel">Kunngjort</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_kunngjort">20.12.2023   kl. 16.45</td></tr><tr class="odd"><th class=" metafieldLabel">Rettet</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_rettet">09.01.2024 (se nederst)</td></tr><tr class="even"><th class=" metafieldLabel">Journalnr</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_journalfoert">2023-1457</td></tr></tbody></table></div><div class="metaBottom"></div><hr class="red"/><div id="documentBody"><p data-uid="0" class="morTag_mf small no-text-indent marg"><strong class=" ">Hjemmel:</strong> Fastsatt av Luftfartstilsynet 19. desember 2023 med hjemmel i <a data-id="lov/1993-06-11-101/§7-22" class=" reference" href="/lov/1993-06-11-101/%C2%A77-22">lov 11. juni 1993 nr. 101 om luftfart (luftfartsloven) § 7-22</a>, <a data-id="lov/1993-06-11-101/§13a-5" class=" reference" href="/lov/1993-06-11-101/%C2%A713a-5">§ 13a-5</a> og <a data-id="lov/1993-06-11-101/§15-4" class=" reference" href="/lov/1993-06-11-101/%C2%A715-4">§ 15-4</a>, jf. <a data-id="forskrift/1999-12-10-1265" class=" reference" href="/forskrift/1999-12-10-1265">delegeringsvedtak 10. desember 1999 nr. 1265</a> og <a data-id="forskrift/1999-12-10-1273" class=" reference" href="/forskrift/1999-12-10-1273">delegeringsvedtak 10. desember 1999 nr. 1273</a>.</p><a class="namedAnchor" name="kapI"></a><a class="namedAnchor" name="kapi"></a><div data-level="1" data-id="KAPITTEL_1" data-refID="kapI" class="morTag_bz center kapittel" id="KAPITTEL_1"><h2 class="  ">I</h2><p data-uid="0" class="morTag_am no-text-indent avsnitt">I <a data-id="forskrift/2014-07-15-980" class=" reference" href="/forskrift/2014-07-15-980">forskrift 15. juli 2014 nr. 980 om rapportering, registrering og merking av luftfartshinder</a> gjøres følgende endringer:<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2014-07-15-980/§2" class=" reference" href="/forskrift/2014-07-15-980/%C2%A72">§ 2 (1) bokstav b</a> skal lyde:</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">b.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">signalførende og strømførende luftspenn, uansett høyde.<span class="break">&nbsp;</span></td></tr></table><p data-uid="0" class="morTag_am no-text-indent avsnitt">Ny <a data-id="forskrift/2014-07-15-980/§3" class=" reference" href="/forskrift/2014-07-15-980/%C2%A73">§ 3 bokstav q</a> skal lyde:</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">q.</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><em class=" ">NIR:</em> Near Infrared. Lys med en bølgelengde mellom 760 og 2500 nanometer (nm).<span class="break">&nbsp;</span></td></tr></table><p data-uid="0" class="morTag_am no-text-indent avsnitt">Nytt siste punktum i <a data-id="forskrift/2014-07-15-980/§4" class=" reference" href="/forskrift/2014-07-15-980/%C2%A74">§ 4 (1)</a> skal lyde:</p><p data-uid="0" class="morTag_a avsnitt">Opplysninger om endringer i juridisk eierskap skal innrapporteres fortløpende av den som er eier av luftfartshinderet, før endringen skjer.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2014-07-15-980/§5" class=" reference" href="/forskrift/2014-07-15-980/%C2%A75">§ 5 (2)</a> og <a data-id="forskrift/2014-07-15-980/§5" class=" reference" href="/forskrift/2014-07-15-980/%C2%A75">(3)</a> oppheves.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt">Ny § 7a skal lyde:</p><a class="documentPart_scrollMargin" name="§7a"></a><a name="PARAGRAF_7a"></a><div data-id="PARAGRAF_7a" class="morTag_xp display-only paragraf" id="PARAGRAF_7a"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 7a.</span><span class=" paragrafTittel "><em class=" ">System for behovsstyrt tenning av hinderlys</em></span></span></h3><a class="namedAnchor" name="a1"></a><a class="namedAnchor" name="AVSNITT_1"></a><table data-id="AVSNITT_1" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(1)</span> Luftfartstilsynet kan godkjenne søknad om system for behovsstyrt tenning av hinderlys. Følgende krav gjelder:</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">a.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Hinderlysene må styres ved bruk av transponder Mode A og C, sekundærradarsystem (SSR), og primærradarsystem (PSR).</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">b.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Sekundærradarsystem må detektere luftfartøyer slik at hinderlysene tennes på minimum 6000 meters avstand fra nærmeste luftfartshinder.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">c.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Primærradarsystem må detektere luftfartøyer slik at hinderlysene tennes på minimum 1500 meters avstand fra nærmeste luftfartshinder.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">d.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Systemene for tenning av hinderlys må detektere luftfartøyer fra 100 fot over bakken til 2000 fot over høyeste luftfartshinder i alle sektorer.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">e.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Hinderlysene må være tent så lenge luftfartøyet er innenfor området for krav til systemenes detektering av luftfartøy.</td></tr></table><a class="namedAnchor" name="a2"></a><a class="namedAnchor" name="AVSNITT_2"></a><table data-id="AVSNITT_2" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(2)</span> Eier av et luftfartshinder med system for behovsstyrt tenning av hinderlys;</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">a.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">må før idriftsettelse samt i hele driftsfasen kunne dokumentere at systemet for behovsstyrt tenning av hinderlys ikke har negativ innvirkning på luftfarten og luftfartens systemer.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">b.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">må foreta testflyging og utarbeide ytelsesrapporter for systemet i samsvar med fastsatte ytelseskrav i alle sektorer, i henhold til § 7a (1).</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">c.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">skal installere statusmonitorering. Systemet skal ha feiltilstandsstyring for å sikre at hinderlysene slåes automatisk på ved redusert ytelse eller feiltilstand.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">d.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">har ansvar for at kontraktsparter oppfyller krav til installering, drift og vedlikehold i henhold til forordning <a data-id="eu/32017r0373" class=" reference" href="/eu/32017r0373">(EU) 2017/373</a> Vedlegg VIII (Part-CNS, CNS.TR.100), og krav til kompetanse i henhold til forordning <a data-id="eu/32017r0373" class=" reference" href="/eu/32017r0373">(EU) 2017/373</a> Vedlegg XIII (Part-PERS), som gjennomført i <a data-id="forskrift/2022-06-16-1029/§1-3" class=" reference" href="/forskrift/2022-06-16-1029/%C2%A71-3">forskrift 16. juni 2022 nr. 1029 om krav til lufttrafikktjenester og ytere av lufttrafikkstyrings- og flysikringstjenester (ATM/ANS) m.m. § 1-3</a>.<span class="break">&nbsp;</span></td></tr></table><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2014-07-15-980/§8" class=" reference" href="/forskrift/2014-07-15-980/%C2%A78">§ 8</a> skal lyde:</p></div><a class="documentPart_scrollMargin" name="§8"></a><a name="PARAGRAF_8"></a><div data-id="PARAGRAF_8" class="morTag_xp display-only paragraf" id="PARAGRAF_8"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 8.</span><span class=" paragrafTittel "><em class=" ">Merking av punktobjekter, midlertidige luftfartshinder og kraner</em></span></span></h3><a class="namedAnchor" name="a1"></a><a class="namedAnchor" name="AVSNITT_1"></a><table data-id="AVSNITT_1" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(1)</span> Punktobjekter og midlertidige luftfartshinder skal merkes med hinderlys. Dersom hinderet er kvadratisk eller rektangulært skal lysene plasseres på hinderets hjørner eller sider. Flammetårn og lignende kan merkes ved at toppen belyses med lyskastere som konvergerer sine lysstråler på toppen av tårnet når flammen eller pilotflammen er slukket.</td></tr></table><a class="namedAnchor" name="a2"></a><a class="namedAnchor" name="AVSNITT_2"></a><table data-id="AVSNITT_2" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(2)</span> Punktobjekter, herunder vindturbiner, skal merkes med to magebelter med reflekterende farge på mellomliggende nivå, i samsvar med vedlegg 1.</td></tr></table><a class="namedAnchor" name="a3"></a><a class="namedAnchor" name="AVSNITT_3"></a><table data-id="AVSNITT_3" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(3)</span> Mobilkraner skal ha hinderlys montert i bomspiss, i samsvar med vedlegg 4.</td></tr></table><a class="namedAnchor" name="a4"></a><a class="namedAnchor" name="AVSNITT_4"></a><table data-id="AVSNITT_4" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(4)</span> Tårnkran skal merkes på ytterpunktene, i samsvar med vedlegg 4. Tårnkran skal ha hinderlys på utliggerspiss og enden av bakbro. Der tårnkran har en kongetopp, skal denne merkes med hinderlys.<span class="break">&nbsp;</span></td></tr></table><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2014-07-15-980/§9" class=" reference" href="/forskrift/2014-07-15-980/%C2%A79">§ 9 (2)</a> skal lyde:</p><a class="namedAnchor" name="a2"></a><a class="namedAnchor" name="AVSNITT_2"></a><table data-id="AVSNITT_2" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(2)</span> Merkepliktige luftspenn med høyde på 150 meter eller mer skal merkes med markører på luftspennet, samt med farge og lys på endemastene.<span class="break">&nbsp;</span></td></tr></table><p data-uid="0" class="morTag_am no-text-indent avsnitt">Ny <a data-id="forskrift/2014-07-15-980/§9" class=" reference" href="/forskrift/2014-07-15-980/%C2%A79">§ 9 (7)</a> skal lyde:</p><a class="namedAnchor" name="a7"></a><a class="namedAnchor" name="AVSNITT_7"></a><table data-id="AVSNITT_7" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(7)</span> Luftspenn underlagt krav til linjebefaring etter <a data-id="forskrift/2005-12-20-1626/kap6" class=" reference" href="/forskrift/2005-12-20-1626/kap6">forskrift 20. desember 2005 nr. 1626 om elektriske forsyningsanlegg, kapittel 6</a>. Høyspenningsluftlinjer, som skal befares med bemannet eller ubemannet luftfartøy og som krysser under overliggende luftspenn, skal merkes. Merkingen skal utføres på de tre siste stolper, master eller fagverkskonstruksjoner tilhørende underliggende luftspenn, før kryssende overliggende luftspenn. Merking skal utføres med skilt, maling eller annet materiale med reflekterende overflate. Merkingen skal være godt synlig for luftfartøy ved linjebefaring for å varsle at man ved flyging langs luftspennet nærmer seg kryssende overliggende luftspenn. Merking skal gjøres på hver side av det kryssende overliggende luftspennet, og i samsvar med vedlegg 3. Kravet til merking gjelder også når selve kryssingen under overliggende luftspenn er utført som jordkabel.<span class="break">&nbsp;</span></td></tr></table><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2014-07-15-980/§10" class=" reference" href="/forskrift/2014-07-15-980/%C2%A710">§ 10</a> skal lyde:</p></div><a class="documentPart_scrollMargin" name="§10"></a><a name="PARAGRAF_10"></a><div data-id="PARAGRAF_10" class="morTag_xp display-only paragraf" id="PARAGRAF_10"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 10.</span><span class=" paragrafTittel "><em class=" ">Merking av vindturbiner og vindkraftverk</em></span></span></h3><a class="namedAnchor" name="a1"></a><a class="namedAnchor" name="AVSNITT_1"></a><table data-id="AVSNITT_1" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(1)</span> Vindturbiner skal merkes med farge og hinderlys. Hver merkepliktig vindturbin skal ha to hinderlys, plassert på toppen av nacellen, jf. § 16 og § 17. Merking skal være med lys farge, for eksempel grå, gråhvit eller andre nyanser av hvit. Snøhvit farge skal ikke benyttes. Merkekravet gjelder ikke den nederste tredjedel av tårnet.</td></tr></table><a class="namedAnchor" name="a2"></a><a class="namedAnchor" name="AVSNITT_2"></a><table data-id="AVSNITT_2" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(2)</span> I vindkraftverk der det er krav om mellomintensitetslys, skal lysene på toppen av hinderet ha maksimum individuell avstand på 900 meter.</td></tr></table><a class="namedAnchor" name="a3"></a><a class="namedAnchor" name="AVSNITT_3"></a><table data-id="AVSNITT_3" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(3)</span> I vindkraftverk der det er krav om høyintensitetslys, skal lysene på toppen av hinderet ha maksimum individuell avstand på 1500 meter.</td></tr></table><a class="namedAnchor" name="a4"></a><a class="namedAnchor" name="AVSNITT_4"></a><table data-id="AVSNITT_4" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(4)</span> For vindkraftverk som består av fem eller flere vindturbiner, kan Luftfartstilsynet godkjenne at kun vindturbinene som utgjør vindkraftverkets perimeter merkes, dersom den individuelle avstanden mellom merkede vindturbiner ikke er større enn at hensynet til flysikkerheten ivaretas. Luftfartstilsynet kan fastsette at også sentrum eller høyeste vindturbin i vindkraftverket skal merkes. Dersom det benyttes blinkende hinderlys i et vindkraftverk skal disse blinke samtidig.<span class="break">&nbsp;</span></td></tr></table><p data-uid="0" class="morTag_am no-text-indent avsnitt">Overskriften til <a data-id="forskrift/2014-07-15-980/§13" class=" reference" href="/forskrift/2014-07-15-980/%C2%A713">§ 13</a> skal lyde:</p></div><a class="documentPart_scrollMargin" name="§13"></a><a name="PARAGRAF_13"></a><div data-id="PARAGRAF_13" class="morTag_xp display-only paragraf" id="PARAGRAF_13"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 13.</span><span class=" paragrafTittel "><em class=" ">Merking av forankrede ballonger, draker og ubemannede luftfartøy</em><span class="break">&nbsp;</span></span></span></h3><p data-uid="0" class="morTag_am no-text-indent avsnitt">Ny <a data-id="forskrift/2014-07-15-980/§13" class=" reference" href="/forskrift/2014-07-15-980/%C2%A713">§ 13 (3)</a> skal lyde:</p><a class="namedAnchor" name="a3"></a><a class="namedAnchor" name="AVSNITT_3"></a><table data-id="AVSNITT_3" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(3)</span> Luftfartshinder som er forankret med line, herunder forankrede ubemannede luftfartøy, skal merkes på følgende måte:</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">a.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Luftfartshinder med høyde fra 60 til og med 100 meter: Linen og luftfartshinderet skal ha fargemerking samt være merket med lavintensitetslys i toppen.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">b.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Luftfartshinder med høyde fra 100 meter til og med 150 meter: Linen og luftfartshinderet skal ha fargemerking samt være merket med mellomintensitetslys i toppen.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">c.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Luftfartshinder med høyde over 150 meter: Linen og luftfartshinderet skal ha fargemerking samt være merket med høyintensitetslys i toppen.<span class="break">&nbsp;</span></td></tr></table><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2014-07-15-980/§14" class=" reference" href="/forskrift/2014-07-15-980/%C2%A714">§ 14 (2)</a> skal lyde:</p><p data-uid="0" class="morTag_a avsnitt">Markører på luftspenn kan fordeles på flere parallelle faser av luftspennet, men slik at maksimumsavstanden, jf. første ledd, ikke overskrides. Markører kan også festes ved siden av eller over luftspenn.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2014-07-15-980/§14" class=" reference" href="/forskrift/2014-07-15-980/%C2%A714">§ 14 (3)</a> utgår.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2014-07-15-980/§15" class=" reference" href="/forskrift/2014-07-15-980/%C2%A715">§ 15 (5)</a> skal lyde:</p><a class="namedAnchor" name="a5"></a><a class="namedAnchor" name="AVSNITT_5"></a><table data-id="AVSNITT_5" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(5)</span> Fargefeltene må stå vinkelrett på objektets lengdeakse. Fargene oransje og hvit eller rød og hvit skal primært brukes. På endene av merkingen, skal feltene ha den mørkere fargen. Fargefeltene kan lages gjennom en rekke smale underfelt og avstanden mellom disse kan ikke overstige underfeltets bredde. Mellomrommet må imidlertid aldri være større enn 0,4 meter. Eksempel på design finnes i vedlegg 6. Hvis luftfartshinderet er en fagverkskonstruksjon skal samtlige konstruksjonsdeler ha samme farge i samme horisontale fargefelt.<span class="break">&nbsp;</span></td></tr></table><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2014-07-15-980/§16" class=" reference" href="/forskrift/2014-07-15-980/%C2%A716">§ 16</a> (11) skal lyde:</p><a class="namedAnchor" name="a11"></a><a class="namedAnchor" name="AVSNITT_11"></a><table data-id="AVSNITT_11" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(11)</span> Hinderlys som benytter Light Emitting Diodes (LED) skal utstråle lys med en bølgelengde som gjør hinderlysene synlige for piloter som benytter Night Vision Imaging System (NVIS). Luftfartshinder som skal merkes med LED-lys skal ha kontinuerlig NIR belysning på mellomliggende nivå, og skal være synlig med NVIS.<span class="break">&nbsp;</span></td></tr></table><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2014-07-15-980/§17" class=" reference" href="/forskrift/2014-07-15-980/%C2%A717">§ 17</a> skal lyde:</p><a class="namedAnchor" name="a1"></a><a class="namedAnchor" name="AVSNITT_1"></a><table data-id="AVSNITT_1" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(1)</span> Punktobjekt med høyde inntil 100 meter skal merkes med lavintensitets hinderlys type B på toppen av hinderet.</td></tr></table><a class="namedAnchor" name="a2"></a><a class="namedAnchor" name="AVSNITT_2"></a><table data-id="AVSNITT_2" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(2)</span> Punktobjekt med høyde fra og med 100 meter og inntil 150 meter, skal merkes med mellomintensitets hinderlys type C på toppen av hinderet. Hinderlys kan være fast eller blinkende. Punktobjekt skal i tillegg merkes med lavintensitets hinderlys type B på mellomliggende nivå, i samsvar med vedlegg 4.</td></tr></table><a class="namedAnchor" name="a3"></a><a class="namedAnchor" name="AVSNITT_3"></a><table data-id="AVSNITT_3" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(3)</span> Vindturbiner med høyde inntil 150 meter skal merkes med mellomintensitets hinderlys type B eller C.</td></tr></table><a class="namedAnchor" name="a4"></a><a class="namedAnchor" name="AVSNITT_4"></a><table data-id="AVSNITT_4" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(4)</span> Punktobjekt med høyde fra og med 150 meter og høyere, skal merkes med høyintensitets hinderlys type B på toppen av hinderet og lavintensitets hinderlys type B på mellomliggende nivåer, i samsvar med vedlegg 4. Den vertikale avstanden mellom lysene skal ikke overstige 75 meter.</td></tr></table><a class="namedAnchor" name="a5"></a><a class="namedAnchor" name="AVSNITT_5"></a><table data-id="AVSNITT_5" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(5)</span> Luftspenn med høyde på 150 meter eller mer skal merkes med mellomintensitets hinderlys type B.<span class="break">&nbsp;</span></td></tr></table><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2014-07-15-980/§18" class=" reference" href="/forskrift/2014-07-15-980/%C2%A718">§ 18 (4)</a> skal lyde:</p><a class="namedAnchor" name="a4"></a><a class="namedAnchor" name="AVSNITT_4"></a><table data-id="AVSNITT_4" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(4)</span> Feil på hinderlys skal rettes uten ugrunnet opphold. Dersom feil på hinderlys ikke kan rettes innen 24 timer fra feilen er oppdaget, skal det umiddelbart sendes melding til utpekt yter av luftfartsinformasjonstjenester for kunngjøring på NOTAM. Melding skal sendes</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">a.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">ved feil på hinderlys plassert på toppen av hinderet,</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">b.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">ved feil på hinderlys plassert rundt toppen av hinderet dersom mer enn halvparten av lysene er slukket,</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">c.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">ved feil på hinderlys på underliggende nivå dersom mer enn halvparten av lysene er slukket, og</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">d.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">når feilen som var skyld i meldingen er utbedret.<span class="break">&nbsp;</span></td></tr></table><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2014-07-15-980/§18" class=" reference" href="/forskrift/2014-07-15-980/%C2%A718">§ 18 (5)</a> skal lyde:</p><a class="namedAnchor" name="a5"></a><a class="namedAnchor" name="AVSNITT_5"></a><table data-id="AVSNITT_5" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(5)</span> Videre skal det sendes melding til utpekt yter av luftfartsinformasjonstjenester for kunngjøring av NOTAM ved</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">a.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">planlagt utkobling av hinderlys</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">b.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">vedlikeholdsarbeid eller ombygging av rapporteringspliktige luftspenn</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">c.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">bygging og strekking av nye rapporteringspliktige luftspenn.<span class="break">&nbsp;</span></td></tr></table><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2014-07-15-980/§22" class=" reference" href="/forskrift/2014-07-15-980/%C2%A722">§ 22 (1) bokstav b</a> skal lyde:</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">b.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">til å merke luftfartshinder i medhold av § 7 og § 8,<span class="break">&nbsp;</span></td></tr></table><p data-uid="0" class="morTag_am no-text-indent avsnitt">Ny <a data-id="forskrift/2014-07-15-980/§22" class=" reference" href="/forskrift/2014-07-15-980/%C2%A722">§ 22 (1) bokstav e</a> skal lyde:</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">e.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">til å merke luftfartshinder i medhold av § 9 (7),<span class="break">&nbsp;</span></td></tr></table><p data-uid="0" class="morTag_am no-text-indent avsnitt">Ny <a data-id="forskrift/2014-07-15-980/§24" class=" reference" href="/forskrift/2014-07-15-980/%C2%A724">§ 24</a> (10) og (11) skal lyde:</p><a class="namedAnchor" name="a10"></a><a class="namedAnchor" name="AVSNITT_10"></a><table data-id="AVSNITT_10" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(10)</span> Luftspenn omfattet av forskriftens § 9 (7) skal merkes innen 31. desember 2025.</td></tr></table><a class="namedAnchor" name="a11"></a><a class="namedAnchor" name="AVSNITT_11"></a><table data-id="AVSNITT_11" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(11)</span> Punktobjekter omfattet av forskriftens § 8 (2) skal merkes innen 31. desember 2025.<span class="break">&nbsp;</span></td></tr></table><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2014-07-15-980/vedlegg1" class=" reference" href="/forskrift/2014-07-15-980/vedlegg1">Vedlegg 1</a> til forskriften skal lyde:</p></div><div data-level="1" data-id="KAPITTEL_1-1" class="morTag_xb display-only kapittel" id="KAPITTEL_1-1"><h2 class="  ">Vedlegg 1. Fargekoder luftfartshinder</h2><p data-uid="0" class="morTag_am no-text-indent avsnitt"><em class=" ">Preaksepterte fargekoder for fargemerking av luftfartshinder</em></p><div class="lovdataDocumentTable  margin_1 border_1  body_margin_1 body_border_1 font_  tabell"><table class="lovdataDocumentTable  margin_1 border_1  body_margin_1 body_border_1 font_  morTableWidthPercent95"><colgroup><col class="morTableWidthPercent25" span="2"/><col class="morTableWidthPercent26" span="1"/></colgroup><thead><tr><th class="  morTableVerticalAlignTop morTableAlignLeft"><em class=" ">RAL-kode</em></th><th class="  morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Betegnelse</em></th><th class="  morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Type luftfartshinder</em></th></tr></thead><tbody><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">RAL 1016</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Sulfur yellow</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Alle typer hinder</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">RAL 2010</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Signal orange</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Alle typer hinder</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">RAL 3001</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Signal red</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Alle typer hinder</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">RAL 3020</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Traffic red</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Alle typer hinder</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">RAL 3024</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Luminous red</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Alle typer hinder</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">RAL 7035</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Light grey</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Vindturbiner</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">RAL 7038</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Agate grey</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Vindturbiner</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">RAL 9003</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Signal white</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Alle typer hinder</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">RAL 9010</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Pure white</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Alle typer unntatt vindturbiner</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">RAL 9016</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Traffic white</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Alle typer unntatt vindturbiner</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">Reflecting Sheeting</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Diamond Grade 4090<sup class=" fotnoteref"><a href="#fotnote_1" class="supAnchor fotnoteref" id="fotnoteref_1">​*</a></sup> (Signal white)</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Alle typer hinder</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">Reflecting Sheeting</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Diamond Grade 4092<sup class=" fotnoteref"><a href="#fotnote_1" class="supAnchor fotnoteref">​*</a></sup> (Signal red)</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Alle typer hinder</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">Reflecting Sheeting</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Fluorscent Yellow Green 4083<sup class=" fotnoteref"><a href="#fotnote_1" class="supAnchor fotnoteref">​*</a></sup></td><td class="  morTableVerticalAlignTop morTableAlignLeft">Alle typer hinder</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">Reflecting Sheeting</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Fluorscent Orange 4084<sup class=" fotnoteref"><a href="#fotnote_1" class="supAnchor fotnoteref">​*</a></sup></td><td class="  morTableVerticalAlignTop morTableAlignLeft">Alle typer hinder</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">Reflecting Sheeting</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Diamond Grade Fluorescent Yellow 4081<sup class=" fotnoteref"><a href="#fotnote_1" class="supAnchor fotnoteref">​*</a></sup></td><td class="  morTableVerticalAlignTop morTableAlignLeft">Alle typer hinder</td></tr></tbody></table></div><table class="textList fotnote avsnitt liste" style="width:100%"><tr><td data-id="fotnote_*" class="morTag_fn fotnoteNummer"><span class="namedAnchor" data-id="fotnoteNummer_1"></span><a href="#fotnoteref_1" id="fotnote_1">*</a></td><td class="fotnote" data-id="fotnoteContent_1"><span class="namedAnchor" data-id="fotnoteContent_1"></span>Eller tilsvarende fra annen leverandør.</td></tr></table><span class="break">&nbsp;</span><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2014-07-15-980/vedlegg2" class=" reference" href="/forskrift/2014-07-15-980/vedlegg2">Vedlegg 2</a> til forskriften skal lyde:</p></div><div data-level="1" data-id="KAPITTEL_1-2" class="morTag_xb display-only kapittel" id="KAPITTEL_1-2"><h2 class="  ">Vedlegg 2. Hinderlys luftfartshinder</h2><p data-uid="0" class="morTag_am no-text-indent avsnitt">Oversikt over hinderlys til bruk ved merking av luftfartshinder</p><div class="lovdataDocumentTable  margin_1 border_1  body_margin_1 body_border_1 font_0  tabell"><table class="lovdataDocumentTable  margin_1 border_1  body_margin_1 body_border_1 font_0  morTableWidthPercent83"><colgroup><col class="morTableWidthPercent7" span="1"/><col class="morTableWidthPercent5" span="12"/></colgroup><thead><tr><th class="  morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Lystype</em></th><th class="  morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Farge</em></th><th class="  morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Signaltype</em></th><th class="  morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Blink per minutt</em></th><th class="  morTableVerticalAlignTop morTableAlignLeft"><em class=" ">A</em></th><th class="  morTableVerticalAlignTop morTableAlignLeft"><em class=" ">B</em></th><th class="  morTableVerticalAlignTop morTableAlignLeft"><em class=" ">C</em></th><th class="  morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Vertikal spredning</em></th><th class="  morTableVerticalAlignTop morTableAlignLeft"><em class=" ">-10 grader</em></th><th class="  morTableVerticalAlignTop morTableAlignLeft"><em class=" ">-1 grad (f)</em></th><th class="  morTableVerticalAlignTop morTableAlignLeft"><em class=" ">+/- 0 grad</em></th><th class="  morTableVerticalAlignTop morTableAlignLeft"><em class=" ">+ 6 grader (g)</em></th><th class="  morTableVerticalAlignTop morTableAlignLeft"><em class=" ">+ 10 Grader (g)</em></th></tr></thead><tbody><tr><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">Lavintensitet, type A</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">Rødt</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">Fast eller blinkende</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">N/A</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">N/A</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">10 cd mnm</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">10 cd mnm</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">10 grader</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">–</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">–</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">–</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">10 mnm</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">10mnm</td></tr><tr><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">Lavintensitet, type B</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">Rødt</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">Fast eller blinkende</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">N/A</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">N/A</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">32 cd mnm</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">32 cd mnm</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">10 grader</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">–</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">–</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">–</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">32 mnm</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">32 mnm</td></tr><tr><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">Mellomintensitet, type A</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">Hvitt</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">Fast eller blinkende</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">20–60</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">20&nbsp;000 cd +/- 25&nbsp;%</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">20&nbsp;000 cd +/- 25&nbsp;%</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">2&nbsp;000 cd +/- 25&nbsp;%</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">3 grader mnm</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">3&nbsp;% max</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">50&nbsp;% mnm 75&nbsp;% max</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">100&nbsp;% mnm</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">–</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">–</td></tr><tr><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">Mellomintensitet, type B</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">Rødt</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">Fast eller blinkende</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">20–60</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">N/A</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">N/A</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">2&nbsp;000 cd +/- 25&nbsp;%</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">3 grader mnm</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">–</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">50&nbsp;% mnm 75&nbsp;% max</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">100&nbsp;% mnm</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">–</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">–</td></tr><tr><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">Mellomintensitet, type C</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">Rødt</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">Fast eller blinkende</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">N/A</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">N/A</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">N/A</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">2&nbsp;000 cd +/- 25&nbsp;%</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">3 grader mnm</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">–</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">50&nbsp;% mnm 75&nbsp;% max</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">100&nbsp;% mnm</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">–</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">–</td></tr><tr><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">Høyintensitet, type A</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">Hvitt</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">Blinkende</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">40–60</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">200&nbsp;000 candela +/- 25&nbsp;%</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">20&nbsp;000 candela +/- 25&nbsp;%</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">2&nbsp;000 candela +/- 25&nbsp;%</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">3–7 grader</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">3&nbsp;% max</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">50&nbsp;% mnm 75&nbsp;% max</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">100&nbsp;% mnm</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">–</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">–</td></tr><tr><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">Høyintensitet, type B</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">Hvitt</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">Blinkende</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">40–60</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">100&nbsp;000 candela +/- 25&nbsp;%</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">20&nbsp;000 candela +/- 25&nbsp;%</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">2&nbsp;000 candela +/- 25&nbsp;%</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">3–7 grader</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">3&nbsp;% max</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">50&nbsp;% mnm 75&nbsp;% max</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">100&nbsp;% mnm</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">–</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">–</td></tr></tbody></table></div><span class="break">&nbsp;</span><p data-uid="0" class="morTag_am no-text-indent avsnitt">Teksten til «Kolonne C» under tabellen skal lyde:</p><p data-uid="0" class="morTag_am no-text-indent avsnitt">Kolonne C: maksimal lysintensitet (toppverdi i hvert blink oppgitt i candela = cd) med bakgrunnsbelysning under 50 candela per kvadratmeter.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt">Nytt vedlegg 3 til forskriften skal lyde:</p></div><div data-level="1" data-id="KAPITTEL_1-3" class="morTag_xb display-only kapittel" id="KAPITTEL_1-3"><h2 class="  ">Vedlegg 3. Merking av kryssende luftspenn</h2><p data-uid="0" class="morTag_am no-text-indent avsnitt"><em class=" ">Til forskriftens <a data-id="forskrift/2014-07-15-980/§9" class=" reference" href="/forskrift/2014-07-15-980/%C2%A79">§ 9 (7)</a>.</em></p><p data-uid="0" class="morTag_am no-text-indent avsnitt">Kravet til merking i <a data-id="forskrift/2014-07-15-980/§9" class=" reference" href="/forskrift/2014-07-15-980/%C2%A79">§ 9 (7)</a> kan oppfylles ved bruk av <em class=" ">skilt, maling eller annet materiale med reflekterende overflate.</em> I vedlegg 3 er begrepet «stolper/master» brukt som samlebetegnelse på alle stolper, master eller andre fagverkskonstruksjoner som faller inn under kravet i <a data-id="forskrift/2014-07-15-980/§9" class=" reference" href="/forskrift/2014-07-15-980/%C2%A79">§ 9 (7)</a>.</p><p data-uid="0" class="morTag_am no-text-indent avsnitt">Bestemmelsen er utformet for at linjeeiere skal kunne utføre merkingen hvor HMS-krav til personell som skal klatre i stolper/master, egenskaper ved stolpene/mastene og/eller lokale forhold gjør det mest hensiktsmessig med én form for merking fremfor en annen.</p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><em class=" ">Hovedsaken er at merkingen skal være godt synlig for luftfartøy ved linjebefaring, for å varsle om at man ved flyging langs luftspennet nærmer seg kryssende overliggende luftspenn.</em></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><em class=" ">A) Dersom kryssende luftspenn merkes ved å male på stolper/master gjelder følgende:</em></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><em class=" ">Tekniske spesifikasjoner, krav til maling:</em></p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">•</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Det skal brukes fargene <em class=" ">signalrød</em> og <em class=" ">signalgul</em>, iht. vedlegg 1 – Preaksepterte fargekoder for fargemerking av luftfartshinder.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">•</td><td class=" morTableVerticalAlignTop morTableAlignLeft">All fargemerking skal ha <em class=" ">reflekterende</em> egenskaper, iht § 15 og vedlegg 1.</td></tr></table><p data-uid="0" class="morTag_am no-text-indent avsnitt">Stolpene/mastene skal males så høyt oppe som mulig. Stolpene/mastene males med annenhver rød og gul farge i et sammenhengende fargefelt, som vist på figur 1. Merkingen skal som et minimum utføres på den siden/halvdelen av stolpen/masten som vender mot helikopterpiloten/fører av luftfartøyet, ved flyging i forbindelse med linjebefaring.</p><p data-uid="0" class="morTag_am no-text-indent avsnitt">Stolpene/mastene males for å angi en nedtelling før det kryssende luftspennet, slik at tredje siste stolpe/mast males med <em class=" ">tre</em> røde felt, nest siste stolpe/mast males med <em class=" ">to</em> røde felt, og siste stolpe/mast før det kryssende luftspennet males med <em class=" ">ett</em> rødt felt.</p><p data-uid="0" class="morTag_am no-text-indent avsnitt">Hvert av de malte fargefeltene, rødt og gult, skal ha en minstehøyde på 20 cm, slik at stolpene/mastene får følgende totale minimumshøyde på fargefeltene:</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">•</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Stolpene/mastene med <em class=" ">tre</em> røde felt får et fargefelt på minimum: 7 felt x 0,20 m = 1,40 meter</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">•</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Stolpene/mastene med <em class=" ">to</em> røde felt får et fargefelt på minimum: 5 felt x 0,20 m = 1,00 meter.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">•</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Stolpene/mastene med <em class=" ">ett</em> rødt felt får et fargefelt på minimum: 3 felt x 0,20 m = 0,60 meter.</td></tr></table><p data-uid="0" class="morTag_am no-text-indent avsnitt"><em class=" ">Figur 1.</em></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a href="/static/LTI/sf-20231219-2158-01.png?timestamp=1773100923836"><img src="/static/LTI/sf-20231219-2158-01.png?timestamp=1773100923836" height="271.0" width="600.0" alt="3 store og 6 små stolper med 4 gule og 3 røde felt på hver stolpe. Overliggende ledning tegnet som sorte linjer. Illustrasjon"/></a></p><p data-uid="0" class="morTag_am no-text-indent avsnitt">B) <em class=" ">Dersom kryssende luftspenn fargemerkes ved bruk av annet reflekterende materiale gjelder følgende:</em></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><em class=" ">Tekniske spesifikasjoner, krav til annen fargemerking:</em></p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">•</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Det skal brukes fargene <em class=" ">signalrød</em> og <em class=" ">signalgul</em>, iht. vedlegg 1 – Preaksepterte fargekoder for fargemerking av luftfartshinder.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">•</td><td class=" morTableVerticalAlignTop morTableAlignLeft">All fargemerking skal ha <em class=" ">reflekterende</em> egenskaper, iht. § 15 og vedlegg 1.</td></tr></table><p data-uid="0" class="morTag_am no-text-indent avsnitt">Stolpene/mastene skal fargemerkes så høyt oppe som mulig. Stolpene/mastene fargemerkes med annenhver rød og gul farge i et sammenhengende felt, som vist på figur 1. Merkingen skal som et minimum utføres på den siden/halvdelen av stolpen/masten som vender mot helikopterpiloten/ fører av luftfartøyet, ved flyging i forbindelse med linjebefaring.</p><p data-uid="0" class="morTag_am no-text-indent avsnitt">Stolpene/mastene fargemerkes for å angi en nedtelling før det kryssende luftspennet, slik at tredje siste stolpe/mast merkes med <em class=" ">tre</em> røde felt, nest siste stolpe/mast merkes med <em class=" ">to</em> røde felt, siste stolpe/mast før det kryssende luftspennet merkes med <em class=" ">ett</em> rødt felt.</p><p data-uid="0" class="morTag_am no-text-indent avsnitt">Hvert av fargefeltene, rødt og gult, skal ha en minstehøyde på 20 cm, slik at stolpene/mastene får følgende totale minimumshøyde på fargefeltene:</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">•</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Stolpene/mastene med tre røde felt får et fargefelt på minimum: 7 felt x 0,20 m = 1,40 meter</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">•</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Stolpene/mastene med to røde felt får et fargefelt på minimum: 5 felt x 0,20 m = 1,00 meter.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">•</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Stolpene/mastene med ett rødt felt får et fargefelt på minimum: 3 felt x 0,20 m = 0,60 meter.</td></tr></table><div class="lovdataDocumentTable  margin_1 border_1  body_margin_1 body_border_1 font_2  tabell"><table class="lovdataDocumentTable  margin_1 border_1  body_margin_1 body_border_1 font_2  morTableWidthPercent96"><colgroup><col class="morTableWidthPercent77" span="1"/></colgroup><tbody><tr><td class="  morTableVerticalAlignTop morTableAlignCenter"><em class=" ">Fargemerkingen utføres tilsvarende som for de malte feltene i figur 1 ovenfor.</em></td></tr></tbody></table></div><p data-uid="0" class="morTag_am no-text-indent avsnitt"><em class=" ">C) Dersom kryssende luftspenn merkes ved bruk av skilt gjelder følgende:</em></p><p data-uid="0" class="morTag_am no-text-indent avsnitt">Varselskilt skal monteres <em class=" ">vertikalt høyt oppe</em> eller <em class=" ">horisontalt på toppen</em> av de <em class=" ">tre siste stolpene eller mastene</em> tilhørende det underliggende luftspennet, før møtende kryssende overliggende luftspenn. Merkingen skal utføres fra hver side av det kryssende overliggende luftspennet.</p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><em class=" ">Følgende spesifikasjoner gjelder for varselskiltene:</em></p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">1.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Varselskiltene kan være enkeltstående skilt, eller en sammenhengende plate med skilt. Skiltene angir en nedtelling før det kryssende luftspennet, slik at skilt på tredje siste stolpe/mast har <em class=" ">tre</em> røde felt, skilt på nest siste stolpe/mast har <em class=" ">to</em> røde felt, skilt på siste stolpe/mast før det kryssende luftspennet merkes har <em class=" ">ett</em> rødt felt.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">2.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Varselskiltene skal ha rød og gul reflekterende farge, og være laget i aluminium, eller annet hensiktsmessig solid materiale.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">3.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Varselskiltene skal være i fargene <em class=" ">signalrød</em> og <em class=" ">signalgul</em>, iht. vedlegg 1 – Preaksepterte fargekoder for fargemerking av luftfartshinder. All fargemerking skal ha reflekterende egenskaper, iht. § 15 og vedlegg 1.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">4.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Varselskiltene skal ha en størrelse som gjør disse godt synlig for piloter i luftfartøy ved linjebefaring, og skal ha minimumsmål 315 (L) x 200 (H) millimeter.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">5.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Varselskilt som monteres vertikalt, monteres på høyre eller venstre side av stolpen/masten, slik at disse er godt synlige for piloter i luftfartøy som flyr langs luftspennet ved linjebefaring.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">6.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">For å ivareta krav til helse, miljø og sikkerhet for personell ved klatring i stolper og master, kan varselskiltene monteres direkte med flaten mot stolpen eller masten. Varselskiltene må i så fall monteres med flaten på den siden som vender mot den retningen luftfartøy har ved linjebefaring.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">7.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Kravet om merking gjelder selv om selve kryssingen er kabel i jorden.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">8.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Figur 2 angir visuelt merking ved bruk av skilt.</td></tr></table><p data-uid="0" class="morTag_am no-text-indent avsnitt"><em class=" ">Ved bruk av skilt for å varsle om møtende kryssende overliggende luftspenn, skal følgende skilt monteres:</em></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><em class=" ">Figur 2.</em></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a href="/static/LTI/sf-20231219-2158-02.png?timestamp=1773100923836"><img src="/static/LTI/sf-20231219-2158-02.png?timestamp=1773100923836" height="223.0" width="416.0" alt="3 store og 6 små stolper med skilt som er gule med rødt inni. Overliggende ledning tegnet som sorte linjer. Illustrasjon"/></a> Eller <a href="/static/LTI/sf-20231219-2158-03.png?timestamp=1773100923836"><img src="/static/LTI/sf-20231219-2158-03.png?timestamp=1773100923836" height="135.0" width="139.0" alt="3 gule, stående rektangler, med henholdsvis 3, 2, og 1 røde felt inni. Illustrasjon"/></a></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><em class=" ">For å varsle om møtende nærføring av høyereliggende linje/luftspenn, skal stolper eller master tilhørende luftspenn som er gjenstand for linjebefaring med luftfartøy, og der den horisontale avstanden til høyere linje/luftspenn er 100 meter eller mindre, merkes på følgende måte:</em></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><em class=" ">Figur 3.</em></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a href="/static/LTI/sf-20231219-2158-04.png?timestamp=1773100923836"><img src="/static/LTI/sf-20231219-2158-04.png?timestamp=1773100923836" height="218.0" width="392.0" alt="Gult skilt med rødt inni. 3 stolper med skilt. Linje/luftspenn tegnet som sorte linjer. Illustrasjon"/></a> Eller <a href="/static/LTI/sf-20231219-2158-05.png?timestamp=1773100923836"><img src="/static/LTI/sf-20231219-2158-05.png?timestamp=1773100923836" height="135.0" width="139.0" alt="3 gule, stående rektangler, med henholdsvis 3, 2, og 1 røde felt inni. Illustrasjon"/></a></p><div class="lovdataDocumentTable  margin_1 border_1  body_margin_1 body_border_1 font_2  tabell"><table class="lovdataDocumentTable  margin_1 border_1  body_margin_1 body_border_1 font_2  morTableWidthPercent96"><colgroup><col class="morTableWidthPercent77" span="1"/></colgroup><tbody><tr><td class="  morTableVerticalAlignTop morTableAlignLeft"><em class=" ">For å varsle om møtende nærføring av høyereliggende linje/luftspenn, kan stolper eller master også merkes ved bruk av maling eller annet reflekterende materiale, på den måte som angitt i punkt A) og B).</em></td></tr></tbody></table></div><span class="break">&nbsp;</span><p data-uid="0" class="morTag_am no-text-indent avsnitt">Nytt vedlegg 4 skal lyde:</p></div><div data-level="1" data-id="KAPITTEL_1-4" class="morTag_xb display-only kapittel" id="KAPITTEL_1-4"><h2 class="  ">Vedlegg 4. Merking av kraner</h2><p data-uid="0" class="morTag_am no-text-indent avsnitt"><em class=" ">Til forskriftens <a data-id="forskrift/2014-07-15-980/§8" class=" reference" href="/forskrift/2014-07-15-980/%C2%A78">§ 8</a>.</em></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><em class=" ">Figur 1.</em></p><p data-uid="0" class="morTag_am no-text-indent avsnitt">Kran med flat utforming på toppen. Ytterpunkter markeres med hinderlys. Dersom kranen har en høyde på 100 meter eller mer skal det og monteres lys på mellomliggende nivå. Den vertikale avstand mellom lysene skal ikke overstige 75 meter, ref. <a data-id="forskrift/2014-07-15-980/§16" class=" reference" href="/forskrift/2014-07-15-980/%C2%A716">§ 16 (3)</a>.</p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a href="/static/LTI/sf-20231219-2158-06.png?timestamp=1773100923836"><img src="/static/LTI/sf-20231219-2158-06.png?timestamp=1773100923836" height="246.0" width="572.0" alt="Kran med 5 røde prikker som markerer der det skal være lys. Illustrasjon"/></a></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><em class=" ">Figur 2.</em></p><p data-uid="0" class="morTag_am no-text-indent avsnitt">Kran med kongetopp. Ytterpunkter og kongetopp er markert med hinderlys. Dersom kranen har en høyde på 100 meter eller mer skal det og monteres lys på mellomliggende nivå (som vist i illustrasjon for kran med flat topp):</p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a href="/static/LTI/sf-20231219-2158-07.png?timestamp=1773100923836"><img src="/static/LTI/sf-20231219-2158-07.png?timestamp=1773100923836" height="246.0" width="597.0" alt="Kran med kongetopp, 3 røde prikker som markerer der det skal være lys. Illustrasjon"/></a></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><em class=" ">Figur 3.</em></p><p data-uid="0" class="morTag_am no-text-indent avsnitt">Mobilkran skal merkes med hinderlys øverst i bomspiss:</p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a href="/static/LTI/sf-20231219-2158-08.png?timestamp=1773100923836"><img src="/static/LTI/sf-20231219-2158-08.png?timestamp=1773100923836" height="235.0" width="288.0" alt="Mobilkran, en rød prikk som markerer der det skal være lys. Illustrasjon"/></a><span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt">Nytt vedlegg 5 skal lyde:</p></div><div data-level="1" data-id="KAPITTEL_1-5" class="morTag_xb display-only kapittel" id="KAPITTEL_1-5"><h2 class="  ">Vedlegg 5. Merking med hinderlys</h2><p data-uid="0" class="morTag_am no-text-indent avsnitt"><em class=" ">Til forskriftens <a data-id="forskrift/2014-07-15-980/§16" class=" reference" href="/forskrift/2014-07-15-980/%C2%A716">§ 16 (3)</a>.</em></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><em class=" ">Figur 1.</em></p><p data-uid="0" class="morTag_am no-text-indent avsnitt">Hinder fra og med 100 meter høyde skal ha hinderlys på topp- og mellomliggende nivå:</p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a href="/static/LTI/sf-20231219-2158-09.png?timestamp=1773100923836"><img src="/static/LTI/sf-20231219-2158-09.png?timestamp=1773100923836" height="240.0" width="305.0" alt="Trekant kuttet i to på midten. Markeringer for der det skal være lys. Illustrasjon"/></a><span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt">Nytt vedlegg 6 skal lyde:</p></div><div data-level="1" data-id="KAPITTEL_1-6" class="morTag_xb display-only kapittel" id="KAPITTEL_1-6"><h2 class="  ">Vedlegg 6. Merking med farger</h2><p data-uid="0" class="morTag_am no-text-indent avsnitt"><em class=" ">Til forskriftens <a data-id="forskrift/2014-07-15-980/§15" class=" reference" href="/forskrift/2014-07-15-980/%C2%A715">§ 15 (3)</a>.</em></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a href="/static/LTI/sf-20231219-2158-10.png?timestamp=1773100923836"><img src="/static/LTI/sf-20231219-2158-10.png?timestamp=1773100923836" height="255.0" width="450.0" alt="Rektangel med røde og hvite striper. Figur med felt med røde og hvite striper. Illustrasjon"/></a></p></div></div><a class="namedAnchor" name="kapII"></a><a class="namedAnchor" name="kapii"></a><div data-level="1" data-id="KAPITTEL_2" data-refID="kapII" class="morTag_bz center kapittel" id="KAPITTEL_2"><h2 class="  ">II</h2><p data-uid="0" class="morTag_a avsnitt">Forskriften trer i kraft 1. januar 2024.</p></div><a class="namedAnchor" name=""></a><div data-level="1" data-id="KAPITTEL_3" data-refID="" class="morTag_b kapittel" id="KAPITTEL_3"><h2 class="  ">Rettelser</h2><p data-container="true" type="rettelse" dato="2024-01-09" data-uid="0" class="morTag_ltnote avsnitt"><p data-uid="0" class="morTag_am no-text-indent avsnitt">I <a data-id="forskrift/2014-07-15-980/vedlegg3" class=" reference" href="/forskrift/2014-07-15-980/vedlegg3">vedlegg 3</a> skal overskriftene til pkt. A, B og C ha uthevet skrift i stedet for kursiv:</p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><strong class=" ">A) Dersom kryssende luftspenn merkes ved å male på stolper/master gjelder følgende:</strong></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><strong class=" ">B) Dersom kryssende luftspenn fargemerkes ved bruk av annet reflekterende materiale gjelder følgende:</strong></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><strong class=" ">C) Dersom kryssende luftspenn merkes ved bruk av skilt gjelder følgende:</strong></p></p></div></div></div></div>
+		</div>
+	</div>
+	<ul class="pager">
+
+		<li class="previous">
+        
+		</li>
+				<li class="complete">
+
+				</li>
+		<li class="next ">
+
+		</li>
+	</ul>
+
+
+	</div> <!-- / Wrapper-->
+
+	<div class="modal fade" id="deleModal" tabindex="-1" role="dialog" aria-labelledby="del" aria-hidden="true">
+		<div class="modal-dialog">
+			<div class="modal-content">
+				<div class="modal-header">
+					<button type="button" class="close" data-dismiss="modal" aria-hidden="true">&times;</button>
+					<p id="del" class="modal-title">Del dokument</p>
+				</div>
+						<div class="modal-body">
+							<input id="urlTextInput" aria-label="Lenken som fører til denne siden" class="form-control dele-url" value="https://lovdata.no/LTI/forskrift/2023-12-19-2158" autoselect/>
+							<a class="btn btn-primary btn-block URL" tabindex="0" role="button">Kopier URL</a>
+							<a class="btn btn-primary btn-block twitter" href="" target="_blank" role="button">Del på X</a>
+							<a class="btn btn-primary btn-block facebook" href="" target="_blank" role="button">Del på Facebook</a>
+							<a class="btn btn-primary btn-block linkedin" href="" target="_blank" role="button">Del på LinkedIn</a>
+							<a class="btn btn-primary btn-block email" href="" role="button">Del på e-post</a>
+						</div>
+			</div>
+			<!-- /.modal-content -->
+		</div>
+		<!-- /.modal-dialog -->
+	</div><!-- /.modal -->
+
+</main>
+
+	<script type="text/javascript">
+		$('.btn.btn-primary.btn-block.URL').click(function () {
+			$(".btn.btn-primary.btn-block.URL").select();
+			// Copy text to clipboard
+			document.execCommand('copy');
+		});
+		$(document).ready(function () {
+			var isSafari = /Safari/.test(navigator.userAgent) && /Apple Computer/.test(navigator.vendor);
+			if (navigator.userAgent.match(/(iPhone|iPod|iPad)/i) || isSafari) { // iOS + Safari does not like to have this decoded
+			} else if (location.hash != '' && decodeURIComponent(location.hash) != location.hash) {
+				location.hash = decodeURIComponent(location.hash);
+			} else if (window.location.hash == '') {
+			}
+		});
+	</script>
+
+
+
+<aside role="region" aria-labelledby="faq" class="help closed hidden-xs">
+	<h1 class="sr-only" id="faq">Brukerveiledning</h1>
+	<div class="open-help">
+		<button aria-label="Åpne informasjon om brukerveiledning" aria-expanded="false">
+			<span aria-hidden="true" class="toggle-open ss-icon ss-symbolicons-block">&#x2753;</span>
+			<span aria-hidden="true" class="toggle-close ss-icon ss-symbolicons-block">&#x2421;</span>
+		</button>
+		<noscript>
+			<a aria-label="Gå til hjelpeside" class="open-help-noscript" href="/info/faq"></a>
+		</noscript>
+	</div>
+	<div class="help-container hiddenSidePanel" aria-hidden="true">
+		<h2>Trenger du brukerveiledning?</h2>
+		<p><a class="infolink" href="/info/faq">Få svar på ofte stilte spørsmål her (FAQ)</a></p>
+		<p>Lovdata kan dessverre ikke svare på spørsmål angående juridiske problemer. Lovdata kan heller ikke bidra med å tolke regelverket eller finne frem til rettsregler som passer i et bestemt tilfelle. Kontakt den offentlige etaten spørsmålet gjelder, eventuelt advokat eller rettshjelper hvis du har behov for slik bistand.</p>
+
+		<h2>Fant du ikke det du lette etter?</h2>
+		<p>Send en e-post til <a class="infolink" href="mailto:support@lovdata.no">support@lovdata.no</a></p>
+	</div>
+</aside>
+<footer class="footer">
+	<a href="/info/personvern#cookies" class="cookieInfo" aria-hidden="true"><i class="ss-icon ss-symbolicons-line">&#x1F36A;</i><span class="cookie-label">Om informasjonskapsler</span></a>
+	<ul class="footer-nav">
+		<li><a lang="en" href="/info/information_in_english">Information in English</a></li>
+		<li class="ld-hidden-xs"><p tabindex="0" class="popover-parent" data-placement="top" data-toggle="popover" data-trigger="focus hover" title="" data-content="Hold inne Ctrl-tasten (Cmd-tasten på Mac). Trykk samtidig på + for å forstørre eller - for å forminske.">Juster tekststørrelse<span class="sr-only">Hold inne Ctrl-tasten (Cmd-tasten på Mac). Trykk samtidig på + for å forstørre eller - for å forminske.</span></p></li>
+		<li class="visible-xs"><a href="/info/faq">Hjelp</a></li>
+		<li><a href="/info/kontakt">Kontakt</a></li>
+		<li><a href="/info/brukeravtale">Brukeravtale</a></li>
+	</ul>
+</footer>
+
+	</body>
+</html>
+

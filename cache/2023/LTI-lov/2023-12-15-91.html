@@ -1,0 +1,472 @@
+
+<!DOCTYPE html
+>
+<html lang="no" class="no-js">
+
+<head>
+	
+	<!-- Le styles --><link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Caveat">
+	<!-- Modaal -->
+	<link rel="stylesheet" href="/resources/css/modaal.min.css"><!--[if lt IE 9]><![endif]--><!-- Le scripts --><script>
+			var dev = false;
+		</script>
+		<!-- Plausible -->
+		<script defer data-domain="lovdata.no" src="https://plausible.io/js/plausible.js"></script>
+		<!-- End Plausible --><!-- Modaal --><link rel="icon" href="/resources/img/logo/new/lovdata-logosymbol-stortingsrod.svg" type="image/svg+xml" sizes="16x16 32x32 48x48 64x64">
+	<link rel="apple-touch-icon-precomposed" href="/resources/img/logo/new/lovdata-logosymbol-stortingsrod.svg" type="image/svg+xml" sizes="152x152">
+	<link rel="apple-touch-icon" href="/resources/img/logo/new/lovdata-logosymbol-stortingsrod.svg" type="image/svg+xml" sizes="152x152">
+
+	<meta charset="utf-8">
+	<title>Lov om endringer i klimakvoteloven (endret virkeområde m.m.) - Lovdata</title>
+	<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5">
+	<meta name="google-site-verification" content="ENJVlOsNC5zBiaC_PChgiRbBrUBjN6P-Owo6nwS9--Q"/>
+	<meta name="application-name" content="Lovdata"/>
+	<meta property="fb:admins" content="711945576, 714678011"/>
+		<meta name="robots" content="noodp">
+		<meta name="description" content="Endringslov til klimakvoteloven">
+		<meta name="twitter:card" content="summary"/>
+		<meta name="twitter:description" content="Endringslov til klimakvoteloven">
+		<meta name="twitter:site" content="@lovdata"/>
+		<meta name="twitter:title" content="Lov om endringer i klimakvoteloven (endret virkeområde m.m.)"/>
+</head>
+
+	<body class="template-document">
+
+	<div aria-hidden="true" class="print-logo">
+		<img src="/resources/img/logo/new/lovdata-logo-primaer.svg" alt="Lovdata-logo"/>
+	</div>
+
+	<div id="skiplinks">
+		<a href="#main-content">Til hovedinnhold</a>
+	</div>
+
+<header>
+	<div class="ld-navbar" id="ld-navbar">
+
+		<a class="logo" href="/" aria-label="Til forsiden"></a>
+
+				<button class="open-search" aria-label="Åpne søk">
+			<i class="ss-icon ss-symbolicons-block" aria-hidden="true">&#x1F50D;</i>
+		</button>
+
+		<div class="middleContainer">
+			<a tabindex="0" role="button" aria-label="Åpne/lukk meny" class="menu_toggler" aria-expanded="false">
+				<span></span>
+			</a>
+
+			<form class="mainSearch" role="search" id="sok" action="/sok" METHOD="get">
+
+
+				<script>
+					document.addEventListener("DOMContentLoaded", function () {
+						const searchInput = document.getElementById("globSearch");
+						const form = document.querySelector("form");
+
+						form.addEventListener("submit", function () {
+							searchInput.classList.add("loading");
+						});
+
+						searchInput.addEventListener('keydown', event => { //Turn textarea into input.
+							if (event.code === 'Enter') {
+								event.preventDefault();
+								form.submit();
+								searchInput.classList.add("loading");
+							}
+						});
+					});
+
+					var searchInDocumentPlaceholder = '';
+					var searchInDocument = '';
+
+					// JavaScript function to monitor input and apply changes
+					document.addEventListener("DOMContentLoaded", function () {
+						const searchInput = document.getElementById("globSearch");
+						const form = document.getElementById("sok");
+						const wordCounter = document.getElementById("word-counter");
+						const freeSearchHelpText = document.getElementById("freesearch-help-text");
+						const bottomInfo = document.getElementById("search-bottom-info");
+
+						searchInput.placeholder = 'Søk med opp til fem søkeord eller skriv lengre for å gjøre et frisøk'
+
+						// Handle changes to the form class and action
+						searchInput.addEventListener("input", function () {
+							var startsWithQuote = (searchInput.value.startsWith("\"") || searchInput.value.startsWith("\'") || searchInput.value.startsWith("«"));
+							var blankSpaceCount = (searchInput.value.match(/ ./g) || []).length;
+							if (blankSpaceCount !== 0) {
+								blankSpaceCount += 1;
+							}
+
+							if (blankSpaceCount > 5 && !startsWithQuote) {
+								wordCounter.style.visibility = "visible"
+								searchInput.classList.add("expanded");
+
+								// Change the form action to "/frisok"
+								form.setAttribute("action", "/frisok");
+								form.setAttribute("method", "POST");
+								wordCounter.innerHTML = searchInput.value.length + "/500";
+								freeSearchHelpText.innerHTML = 'Nå gjør du et frisøk. Du kan stille et spørsmål, forklare en situasjon eller beskrive hva du leter etter.'
+								searchInput.classList.add("frisok-icon")
+							} else {
+								if (blankSpaceCount === 0) {
+									bottomInfo.style.display = "none"
+								} else {
+									bottomInfo.style.display = "flex"
+									wordCounter.innerHTML = blankSpaceCount + "/5";
+									freeSearchHelpText.innerHTML = 'Bruk mer enn fem søkeord for å gjøre et frisøk.'
+								}
+
+								searchInput.classList.remove("expanded");
+								searchInput.classList.remove("frisok-icon")
+
+								form.setAttribute("action", "/sok"); // Set the form action back to "/sok"
+								form.setAttribute("method", "GET");
+							}
+						});
+
+						const updateHeightOfSearchBox = () => {
+							var expandedSearchField = 0
+							searchInput.style.height = 'auto';
+							const newHeightOfInput = expandedSearchField + searchInput.scrollHeight;
+							searchInput.style.height = newHeightOfInput + 'px';
+						};
+						searchInput.addEventListener('input', updateHeightOfSearchBox);
+					});
+				</script>
+
+				<div class="search">
+					<label class="sr-only" for="globSearch">Søketekst</label>
+					<span class="search-box-container">
+						<div class="search-box-container-absolute">
+							<textarea class="search-input" type="text" id="globSearch" name="q"
+							
+							placeholder="Søk med opp til fem søkeord eller skriv lengre for å gjøre et frisøk"></textarea>
+							<div class="search-bottom-info" id="search-bottom-info">
+								<div class="freesearch-help-text" id="freesearch-help-text"></div>
+								<div class="word-counter" id="word-counter" title="Dersom du bruker mer enn fem søkeord vil du utføre et frisøk"></div>
+							</div>
+						</div>
+					</span>
+					<input type="submit" class="submit" value="Søk">
+					<div class="close-mobile-search">Avbryt</div>
+				</div>
+			</form>
+		</div>
+		<a class="pro-login" href="/pro&#x2f;LTI&#x2f;lov&#x2f;2023-12-15-91" title="Logg inn"><span>Logg inn</span><i class="ss-icon ss-symbolicons-block">&#x1F512;</i></a>
+	</div>
+</header>
+	<nav aria-labelledby="menuHeader">
+		<h1 class="sr-only" id="menuHeader">Hovedmeny</h1>
+		<!-- Menu content -->
+		<div class="leftPanel">
+		<div class="left-menu" aria-hidden="true">
+			<div class="menu-item-container hidden">
+				<ul class="top-level-menu">
+					<li class="resIcon top-level">
+						<div class="gmi-container leftIcon">
+							<button class="gliding-menu-item menuTgl" aria-expanded="false">Rettskilder</button>
+						</div>
+						<ul class="second-level-menu hiddenSubMenu" aria-hidden="true">
+							<li class="lovIcon second-level-icon resources">
+								<div class="gmi-container leftIcon">
+									<a class="gliding-menu-item" href="/register/lover">Lover</a>
+								</div>
+							</li>
+							<li class="sntForIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/forskrifter">Sentrale forskrifter mv.</a></div>
+							</li>
+							<li class="lokForIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/lokaleForskrifter">Lokale forskrifter</a></div>
+							</li>
+							<li class="ltIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/lovtidend">Norsk Lovtidend</a></div>
+							</li>
+							<li class="storVedIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/stortingsvedtak">Stortingsvedtak</a></div>
+							</li>
+							<li class="eosIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/eosAvtalen">EØS-avtalen</a></div>
+							</li>
+							<li class="traIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/traktater">Norges traktater</a></div>
+							</li>
+							<li class="decIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/avgjørelser">Rettsavgjørelser</a></div>
+							</li>
+							<li class="trrIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/trygderetten">Trygderettssaker</a></div>
+							</li>
+							<li class="tarIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/tariffavtaler">Tariffavtaler</a></div>
+							</li>
+							<li class="forarbeidIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/husleietvistutvalget">Husleietvistutvalget</a></div>
+							</li>
+							<li class="forarbeidIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/personvernnemnda">Personvernnemnda</a></div>
+							</li>
+							<li class="sphIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/sph">Statens Personalhåndbok</a></div>
+							</li>
+							<li class="lovIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/loverEngelsk">Translated acts</a></div>
+							</li>
+							<li class="sntForIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/forskrifterEngelsk">Translated regulations</a></div>
+							</li>
+							<li class="decIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/avgjørelserEngelsk">Translated decisions</a></div>
+							</li>
+						</ul>
+					</li>
+					<li class="servIcon top-level">
+						<div class="gmi-container leftIcon">
+							<button class="gliding-menu-item menuTgl">Tjenester</button>
+						</div>
+						<ul class="second-level-menu hiddenSubMenu" aria-hidden="true">
+							<li class="proIcon second-level-icon">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="https://pro.lovdata.no">Lovdata Pro</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="https://www.europalov.no">Europalov.no</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/api">API</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/rss">RSS-feed</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/eli">ELI (beta)</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/publikasjoner">E-publikasjoner</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/tjenester/tidsskrift">Tidsskrifter</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="https://hjelp.lovdata.no/article/170-sokeoppdrag-og-utskrifter">Søkeoppdrag</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="http://hjelp.lovdata.no/article/97-kursinformasjon">Kurs</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/eksamen">Eksamen</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/landslov">Landsloven</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/22juli">22. juli-saken</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/advokater">Advokatoversikt</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/lenker">Lenker</a>
+								</div>
+							</li>
+						</ul>
+					</li>
+					<li class="infIcon top-level">
+						<div class="gmi-container leftIcon">
+							<button class="gliding-menu-item menuTgl">Om Lovdata</button>
+						</div>
+						<ul class="second-level-menu hiddenSubMenu" aria-hidden="true">
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/om_lovdata">Generell informasjon</a></div>
+							</li>
+							<li>
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/brukeravtale">Brukeravtale</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/redaktoransvar">Redaktøransvar</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/kontakt">Kontakt oss</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/milopolicy">Miljøpolicy</a></div>
+							</li>
+						</ul>
+					</li>
+				</ul>
+
+				<ul class="top-level-menu">
+					<li class="menuItm grlIcon top-level btmIcon">
+						<div class="gmi-container leftIcon"><a class="gliding-menu-item grl" href="https://grunnloven.lovdata.no">Grunnloven</a></div>
+					</li>
+					<li class="menuItm cookIcon top-level btmIcon">
+						<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/info/personvern">Personvern</a></div>
+					</li>
+					<li class="menuItm linkedinIcon top-level btmIcon">
+						<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="https://www.linkedin.com/company/lovdata/">Linkedin</a></div>
+					</li>
+				</ul>
+			</div>
+		</div>
+		</div>
+	</nav>
+
+<main id="main-content" class="docMain">
+
+
+	<script type="text/javascript">
+		var documentURL = "/dokument/LTI/lov/2023-12-15-91";
+	</script>
+
+	<section aria-labelledby="toolHeader">
+		<h1 class="sr-only" id="toolHeader">Verktøylinje</h1>
+		<div class="fixed-header">
+			<div class="dropdown-wrap">
+				<div class="bgcDoc">
+					<p aria-hidden="true">Lov om endringer i klimakvoteloven (endret virkeområde m.m.)</p>
+				</div>
+			</div>
+			<a class="open-meta-list open-meta-list-dropdown"><i class="ss-icon  ss-symbolicons-block">&#xEE00;</i></a>
+			<ul class="meta-list">
+				<li>
+					<a role="button" aria-label="Skriv ut" href="javascript:print()" class="tooltip-parent" data-toggle="tooltip" data-placement="bottom" title="Skriv ut"><i aria-hidden="true" class="ss-icon ss-symbolicons-block">&#x2399;</i></a>
+				</li>
+						<li>
+							<a role="button" tabindex="0" aria-label="Del dokument" class="tooltip-parent share-dokument" data-toggle="tooltip" data-placement="bottom" title="Del dokument" data-id="https://lovdata.no/LTI/lov/2023-12-15-91"><i aria-hidden="true" class="ss-icon  ss-symbolicons-block">&#xF601;</i></a>
+						</li>
+			</ul>
+			<ul class="meta-list-dropdown">
+				<li class="mobile-only"><a><i class="ss-icon ss-symbolicons-block">&#x2399;</i>Skriv ut</a></li>
+						<li><a tabindex="0" role="button" class="share-dokument" data-id="https://lovdata.no/LTI/lov/2023-12-15-91"><i aria-hidden="true" class="ss-icon  ss-symbolicons-block">&#xF601;</i>Del dokument</a></li>
+			</ul>
+		</div>
+
+	</section>
+
+
+	<div class="outer-main-content specialDoc gazetteBorder ">
+				<div class="docStatusBanner gazette"><p>Opprinnelig kunngjort versjon</p></div>
+				<div class="printDocStatusBanner gazette"><p>Opprinnelig kunngjort versjon</p></div>
+		<div class="lt-inner-main-content main-content" > 
+			<div class="header inner-max-width">
+				<p class="hjemmel small gray"></p>
+			</div>
+
+			<div id="map" class="map"></div>
+
+<div id="maincolOneColumn"><div id="lovdataDocument" class=" commentWidget desktop"><div class="lt-ajour-varsel"><a href="/static/lovtidend/ltavd1/2023/nl-20231215-091.pdf" target="blank" role="button" class="btn btn-default docView"><img src="/resources/images/blue-document-pdf.png" alt="PDF-ikon" class="freeBtnIcon"/>PDF-versjon</a><a href="/static/lovtidend/ltavd1/2023/nl-20231215-091.pdf.asc" target="blank" role="button" class="btn btn-default docView"><img src="/resources/images/lock.png" alt="Hengelås-ikon" class="freeBtnIcon"/>Signatur</a><a href="/xml/LTI/nl-20231215-091.xml" target="blank" role="button" class="btn btn-default docView"><img src="/resources/images/blue-document-node.png" alt="Dokument-ikon" class="freeBtnIcon"/>XML-versjon</a></div><div class=" metaWrapper" id="documentMeta"><table style="width:100%" class="metaTitle"><tr><td class="metaTitleEmblem mediumIcons lightgray"><img width="40" style="background-size: 100%" src="/resources/images/document/lovtidend-skjold.png" alt="Norsk Lovtidend logo"/></td><td class="metaTitleText"><h1 aria-labelledby="docStatus">Lov om endringer i klimakvoteloven (endret virkeområde m.m.)</h1></td></tr></table><table class=" meta" style="width:100%"><tbody><tr class="odd"><th class=" metafieldLabel">Dato</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_dato">LOV-2023-12-15-91</td></tr><tr class="even"><th class=" metafieldLabel">Departement</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_departement">Klima- og miljødepartementet</td></tr><tr class="odd"><th class=" metafieldLabel">Ikrafttredelse</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_ikraft">01.01.2024</td></tr><tr class="even"><th class=" metafieldLabel">Endrer</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_endrer"><a data-id="lov/2004-12-17-99" class=" reference" href="/lov/2004-12-17-99">LOV-2004-12-17-99</a></td></tr><tr class="odd"><th class=" metafieldLabel">Kunngjort</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_kunngjort">15.12.2023   kl. 12.50</td></tr><tr class="even"><th class=" metafieldLabel">Journalnr</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_journalfoert">2023-1355</td></tr><tr class="odd"><th class=" metafieldLabel">Korttittel</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_korttittel">Endringslov til klimakvoteloven</td></tr><tr class="even"><th class=" metafieldLabel">EØS/EU/Schengen</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_eoshenvisning"><a data-id="avtale/avt-1992-05-02-1-v20" class=" reference" href="/avtale/avt-1992-05-02-1-v20">EØS-avtalen vedlegg XX</a><br/>forordning <a data-id="eu/32023r0957" class=" reference" href="/eu/32023r0957">(EU) 2023/957</a>,<br/>direktiv <a data-id="eu/32023l0959" class=" reference" href="/eu/32023l0959">(EU) 2023/959</a>.</td></tr></tbody></table></div><div class="metaBottom"></div><hr class="red"/><div id="documentBody"><p data-uid="0" class="morTag_mf small no-text-indent marg"><a data-id="forarbeid/prop-3-ls-202324" class=" reference" href="/forarbeid/prop-3-ls-202324">Prop.3 LS (2023–2024)</a>, <a data-id="forarbeid/inns-83-l-202324" class=" reference" href="/forarbeid/inns-83-l-202324">Innst.83 L (2023–2024)</a>, <a data-id="forarbeid/lovvedtak-12-202324" class=" reference" href="/forarbeid/lovvedtak-12-202324">Lovvedtak 12 (2023–2024)</a>. Stortingets første og andre gangs behandling hhv. 5. og 12. desember 2023. Fremmet av Klima- og miljødepartementet.</p><p data-uid="0" class="morTag_amf small no-text-indent avsnitt">Endringer i følgende lov:</p><table data-level="1" class="morTag_nf small leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_nf small leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5"></td><td class=" morTableVerticalAlignTop morTableAlignLeft"><a data-id="lov/2004-12-17-99" class=" reference" href="/lov/2004-12-17-99">Lov 17. desember 2004 nr. 99 om kvoteplikt og handel med kvoter for utslipp av klimagasser (klimakvoteloven)</a>.</td></tr></table><a class="namedAnchor" name="kapI"></a><a class="namedAnchor" name="kapi"></a><div data-level="1" data-id="KAPITTEL_1" data-refID="kapI" class="morTag_bz center kapittel" id="KAPITTEL_1"><h2 class="  ">I</h2><div classid="" container="true" class="morTag_dokumentendring" data-document="lov/2004-12-17-99"><p data-uid="0" class="morTag_am no-text-indent avsnitt">I <a data-id="lov/2004-12-17-99" class=" reference" href="/lov/2004-12-17-99">lov 17. desember 2004 nr. 99 om kvoteplikt og handel med kvoter for utslipp av klimagasser</a> gjøres følgende endringer:<span class="break">&nbsp;</span></p><div classid="" container="true" class="morTag_endring" data-change-part="lov/2004-12-17-99/§1/ledd/1"><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/2004-12-17-99/§1" class=" reference" href="/lov/2004-12-17-99/%C2%A71">§ 1 første ledd</a> skal lyde:</p><p data-uid="0" class="morTag_a avsnitt">Formålet med denne loven er å begrense utslippene av klimagasser på en kostnadseffektiv måte gjennom å overvåke og rapportere klimagassutslipp og å delta i internasjonale systemer for utslippsreduksjoner.</p></div><span class="break">&nbsp;</span><div classid="" container="true" class="morTag_endring" data-change-part="lov/2004-12-17-99/§2/ledd/1 lov/2004-12-17-99/§2/ledd/2"><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/2004-12-17-99/§2" class=" reference" href="/lov/2004-12-17-99/%C2%A72">§ 2 første</a> og <a data-id="lov/2004-12-17-99/§2" class=" reference" href="/lov/2004-12-17-99/%C2%A72">andre ledd</a> skal lyde:</p><p data-uid="0" class="morTag_a avsnitt">Loven gjelder i riket, unntatt på Svalbard, og på Norges kontinentalsokkel.</p><p data-uid="0" class="morTag_a avsnitt">Loven gjelder også for følgende aktiviteter:</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">a.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">luftfartsaktiviteter innen EØS-området</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">b.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">luftfartsaktiviteter til og fra EØS-området</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">c.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">øvrige internasjonale luftfartsaktiviteter</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">d.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">maritim transportaktivitet innen EØS-området</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">e.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">maritim transportaktivitet til og fra EØS-området.</td></tr></table></div><span class="break">&nbsp;</span><div classid="" container="true" class="morTag_endring" data-add-new-part="lov/2004-12-17-99/§2a"><p data-uid="0" class="morTag_am no-text-indent avsnitt">Ny § 2 a skal lyde:</p><a class="documentPart_scrollMargin" name="§2a"></a><a name="PARAGRAF_2a"></a><div data-id="PARAGRAF_2a" class="morTag_xp display-only paragraf" id="PARAGRAF_2a"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 2 a.</span><span class=" paragrafTittel "><em class=" ">(definisjoner)</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Med anleggsoperatør menes den som drifter eller kontrollerer et anlegg med aktiviteter som nevnt i forskrift gitt i medhold av <a data-id="lov/2004-12-17-99/§3" class=" reference" href="/lov/2004-12-17-99/%C2%A73">§ 3</a>, eller den som etter norsk rett har avgjørende økonomisk innflytelse på den tekniske driften av anlegget.</p><p data-uid="0" class="morTag_a avsnitt">Med luftfartøyoperatør menes den som drifter et luftfartøy hvor det utføres luftfartsaktiviteter som nevnt i forskrift gitt i medhold av <a data-id="lov/2004-12-17-99/§3" class=" reference" href="/lov/2004-12-17-99/%C2%A73">§§ 3</a> eller <a data-id="lov/2004-12-17-99/§3a" class=" reference" href="/lov/2004-12-17-99/%C2%A73a">3 a</a>, eller eieren av luftfartøyet hvis den som drifter fartøyet, er ukjent eller ikke identifisert av eieren.</p><p data-uid="0" class="morTag_a avsnitt">Med skipsoperatør menes eier av skip med aktivitet som nevnt i forskrift gitt i medhold av <a data-id="lov/2004-12-17-99/§3" class=" reference" href="/lov/2004-12-17-99/%C2%A73">§§ 3</a> eller <a data-id="lov/2004-12-17-99/§3a" class=" reference" href="/lov/2004-12-17-99/%C2%A73a">3 a</a>, eller enhver annen organisasjon eller person som har overtatt ansvaret for den tekniske driften av skipet fra eieren, og som er opplyst å være driftsansvarlig i skipets sikkerhetsstyringssertifikat, jf. <a data-id="lov/2007-02-16-9/§7" class=" reference" href="/lov/2007-02-16-9/%C2%A77">skipssikkerhetsloven § 7 tredje ledd bokstav b</a>.</p><p data-uid="0" class="morTag_a avsnitt">Med operatør menes anleggsoperatør, luftfartøyoperatør og skipsoperatør.<span class="break">&nbsp;</span></p></div></div><div classid="" container="true" class="morTag_endring" data-change-part="lov/2004-12-17-99/§3"><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/2004-12-17-99/§3" class=" reference" href="/lov/2004-12-17-99/%C2%A73">§ 3</a> skal lyde:</p><a class="documentPart_scrollMargin" name="§3"></a><a name="PARAGRAF_3"></a><div data-id="PARAGRAF_3" class="morTag_xp display-only paragraf" id="PARAGRAF_3"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 3.</span><span class=" paragrafTittel "><em class=" ">(aktiviteter og utslipp som omfattes av EUs klimakvotesystem)</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Loven gjelder aktiviteter i anlegg, luftfart og maritim transport som er omfattet av EUs klimakvotesystem. Kongen kan gi forskrift om hvilke aktiviteter, utslipp av klimagasser og aktører som helt eller delvis er omfattet av loven.</p><p data-uid="0" class="morTag_a avsnitt">Kongen kan gi forskrift om</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">a.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">at utslipp av klimagasser fra produksjonsenheter med kapasitet under en fastsatt grense skal være unntatt fra loven</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">b.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">at flere produksjonsenheter som ligger på samme sted og står i nær driftsmessig sammenheng, eller som ikke ligger på samme sted, men som står i nær driftsmessig og fysisk sammenheng, skal vurderes under ett ved beregningen av kapasiteten</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">c.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">at visse transportaktiviteter, som transportaktiviteter som ikke overstiger visse aktivitets- eller utslippsgrenser, skal være unntatt fra loven.</td></tr></table><p data-uid="0" class="morTag_a avsnitt">Kongen kan gi forskrift om hvilke luftfartøyoperatører og skipsoperatører som skal forholde seg til norske administrerende myndigheter.<span class="break">&nbsp;</span></p></div></div><div classid="" container="true" class="morTag_endring" data-change-part="lov/2004-12-17-99/§3a"><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/2004-12-17-99/§3a" class=" reference" href="/lov/2004-12-17-99/%C2%A73a">§ 3 a</a> skal lyde:</p><a class="documentPart_scrollMargin" name="§3a"></a><a name="PARAGRAF_3a"></a><div data-id="PARAGRAF_3a" class="morTag_xp display-only paragraf" id="PARAGRAF_3a"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 3 a.</span><span class=" paragrafTittel "><em class=" ">(utslipp fra luftfartsaktiviteter og maritim transportaktivitet som ikke er omfattet av EUs klimakvotesystem)</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Kongen kan gi forskrift om overvåking og rapportering av utslipp av klimagasser fra internasjonale luftfartsaktiviteter som ikke er omfattet av kvoteplikt etter <a data-id="lov/2004-12-17-99/§4" class=" reference" href="/lov/2004-12-17-99/%C2%A74">§ 4</a>, blant annet om klimakvotemyndighetens saksbehandling og kontroll, samt krav til tredjepartsverifikasjon.</p><p data-uid="0" class="morTag_a avsnitt">Kongen kan gi forskrift om kompensasjon for økte utslipp av klimagasser fra internasjonale luftfartsaktiviteter som ikke er omfattet av kvoteplikt etter <a data-id="lov/2004-12-17-99/§4" class=" reference" href="/lov/2004-12-17-99/%C2%A74">§ 4</a>.</p><p data-uid="0" class="morTag_a avsnitt">Kongen kan gi forskrift om overvåking og rapportering av utslipp av klimagasser fra maritime transportaktiviteter som ikke er omfattet av kvoteplikt etter <a data-id="lov/2004-12-17-99/§4" class=" reference" href="/lov/2004-12-17-99/%C2%A74">§ 4</a>, blant annet om godkjenning av overvåkingsplan, saksbehandling og kontroll med utslippsrapport, krav til tredjepartsverifikasjon og om hvilke skipsoperatører som skal forholde seg til norske administrerende myndigheter.</p><p data-uid="0" class="morTag_a avsnitt">For aktiviteter som omfattes av denne paragrafen, gjelder i tillegg bestemmelsene i kapittel 4 A og <a data-id="lov/2004-12-17-99/§18" class=" reference" href="/lov/2004-12-17-99/%C2%A718">§ 18</a>.</p><p data-uid="0" class="morTag_a avsnitt">Kongen kan gi forskrift om gebyrer for saksbehandling og kontroll utført av klimakvotemyndigheten etter forskrifter gitt i medhold av denne paragrafen.<span class="break">&nbsp;</span></p></div></div><div classid="" container="true" class="morTag_endring" data-change-part="lov/2004-12-17-99/§4"><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/2004-12-17-99/§4" class=" reference" href="/lov/2004-12-17-99/%C2%A74">§ 4</a> skal lyde:</p><a class="documentPart_scrollMargin" name="§4"></a><a name="PARAGRAF_4"></a><div data-id="PARAGRAF_4" class="morTag_xp display-only paragraf" id="PARAGRAF_4"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 4.</span><span class=" paragrafTittel "><em class=" ">(kvoteplikt)</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Operatører med ansvar for kvotepliktige utslipp fra aktiviteter som nevnt i forskrift gitt i medhold av <a data-id="lov/2004-12-17-99/§3" class=" reference" href="/lov/2004-12-17-99/%C2%A73">§ 3</a>, må innlevere kvoter tilsvarende sine kvotepliktige utslipp i samsvar med bestemmelsene i <a data-id="lov/2004-12-17-99/§12" class=" reference" href="/lov/2004-12-17-99/%C2%A712">§ 12</a>. Antallet kvoter som skal innleveres, skal tilsvare utslippstallet for det foregående rapporteringsåret. Kongen kan gi forskrift om omfanget av kvoteplikten.<span class="break">&nbsp;</span></p></div></div><div classid="" container="true" class="morTag_endring" data-add-new-part="lov/2004-12-17-99/§4a"><p data-uid="0" class="morTag_am no-text-indent avsnitt">Ny § 4 a skal lyde:</p><a class="documentPart_scrollMargin" name="§4a"></a><a name="PARAGRAF_4a"></a><div data-id="PARAGRAF_4a" class="morTag_xp display-only paragraf" id="PARAGRAF_4a"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 4 a.</span><span class=" paragrafTittel "><em class=" ">(tillatelse og krav til godkjent overvåkingsplan)</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">For anlegg som omfattes av <a data-id="lov/1981-03-13-6" class=" reference" href="/lov/1981-03-13-6">forurensningsloven</a>, kreves tillatelse etter <a data-id="lov/1981-03-13-6/§11" class=" reference" href="/lov/1981-03-13-6/%C2%A711">forurensningsloven § 11</a>. For luftfartøyoperatører og skipsoperatører som har kvotepliktige utslipp, kreves en plan for overvåking av utslipps- og aktivitetsdata som er godkjent av klimakvotemyndigheten.<span class="break">&nbsp;</span></p></div></div><div classid="" container="true" class="morTag_endring" data-change-part="lov/2004-12-17-99/§5/ledd/1"><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/2004-12-17-99/§5" class=" reference" href="/lov/2004-12-17-99/%C2%A75">§ 5 første ledd</a> skal lyde:</p><p data-uid="0" class="morTag_a avsnitt">Kongen kan gi forskrift om søknader om tillatelse til kvotepliktige utslipp etter <a data-id="lov/1981-03-13-6/§11" class=" reference" href="/lov/1981-03-13-6/%C2%A711">forurensningsloven § 11 annet ledd</a> og om søknader om tildeling av vederlagsfrie kvoter. Klimakvotemyndigheten kan i det enkelte tilfellet fastsette hvilke opplysninger eller undersøkelser søkeren må sørge for.</p></div><span class="break">&nbsp;</span><div classid="" container="true" class="morTag_endring" data-change-part="lov/2004-12-17-99/§5/ledd/2/setning/1"><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/2004-12-17-99/§5" class=" reference" href="/lov/2004-12-17-99/%C2%A75">§ 5 annet ledd første punktum</a> skal lyde:</p><p data-uid="0" class="morTag_a avsnitt">Departementet kan gi forskrift om saksbehandlingsregler til utfylling av reglene i <a data-id="lov/2009-06-19-103" class=" reference" href="/lov/2009-06-19-103">tjenesteloven</a> for søknad om tildeling av vederlagsfrie kvoter og for kontroll av rapporterte klimagassutslipp etter <a data-id="lov/2004-12-17-99/§15" class=" reference" href="/lov/2004-12-17-99/%C2%A715">§ 15</a>, blant annet om saksbehandlingsfrist og rettsvirkninger av fristoverskridelse.</p></div><span class="break">&nbsp;</span><div classid="" container="true" class="morTag_endring" data-change-part="lov/2004-12-17-99/§6 lov/2004-12-17-99/§7 lov/2004-12-17-99/§8"><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/2004-12-17-99/§6" class=" reference" href="/lov/2004-12-17-99/%C2%A76">§§ 6</a> til <a data-id="lov/2004-12-17-99/§8" class=" reference" href="/lov/2004-12-17-99/%C2%A78">8</a> skal lyde:</p><a class="documentPart_scrollMargin" name="§6"></a><a name="PARAGRAF_6"></a><div data-id="PARAGRAF_6" class="morTag_xp display-only paragraf" id="PARAGRAF_6"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 6.</span><span class=" paragrafTittel "><em class=" ">(ansvar for kostnader fra kvoteplikt for maritim transportaktivitet)</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Dersom en annen enn skipsoperatøren etter kontrakt er gitt bestemmende innflytelse over beslutninger som påvirker skipets kvotepliktige utslipp, har skipsoperatøren rett til å kreve tilbakebetalt kostnadene med oppfyllelsen av kvoteplikten fra denne.</p></div><a class="documentPart_scrollMargin" name="§7"></a><a name="PARAGRAF_7"></a><div data-id="PARAGRAF_7" class="morTag_xp display-only paragraf" id="PARAGRAF_7"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 7.</span><span class=" paragrafTittel "><em class=" ">(gebyr og omkostninger)</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Kongen kan gi forskrift om betaling av gebyr for opprettelse og drift av konto, vedtak om tildeling av kvoter, utstedelse av kvoter, kontrolltiltak som gjennomføres for å sikre at loven eller vedtak i medhold av loven blir fulgt, og for godkjenning av overvåkingsplaner. Slikt gebyr er tvangsgrunnlag for utlegg. Kongen kan gi forskrift om at omkostninger i forbindelse med klimakvotemyndighetens kontroll med utslippsrapport og rapport med tildelingsdata skal dekkes av operatøren.</p></div><a class="documentPart_scrollMargin" name="§8"></a><a name="PARAGRAF_8"></a><div data-id="PARAGRAF_8" class="morTag_xp display-only paragraf" id="PARAGRAF_8"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 8.</span><span class=" paragrafTittel "><em class=" ">(meldeplikt)</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Kongen kan gi forskrift om at operatører har plikt til å gi melding til klimakvotemyndigheten om planlagte endringer i drift, eierskap og aktivitet og informasjon om gjennomføring av slike endringer.<span class="break">&nbsp;</span></p></div></div><div classid="" container="true" class="morTag_endring" data-change-part="lov/2004-12-17-99/§10"><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/2004-12-17-99/§10" class=" reference" href="/lov/2004-12-17-99/%C2%A710">§ 10</a> skal lyde:</p><a class="documentPart_scrollMargin" name="§10"></a><a name="PARAGRAF_10"></a><div data-id="PARAGRAF_10" class="morTag_xp display-only paragraf" id="PARAGRAF_10"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 10.</span><span class=" paragrafTittel "><em class=" ">(tildeling av kvoter vederlagsfritt)</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Kongen kan gi forskrift om tildeling av vederlagsfrie kvoter, herunder bestemmelser om omgjøring av vedtak om tildeling på bakgrunn av våre folkerettslige forpliktelser eller på bakgrunn av endringer i aktivitetsnivå eller drift som har innvirkning på grunnlaget for tildelingen.<span class="break">&nbsp;</span></p></div></div><div classid="" container="true" class="morTag_endring" data-change-part="lov/2004-12-17-99/§11/ledd/2/setning/2"><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/2004-12-17-99/§11" class=" reference" href="/lov/2004-12-17-99/%C2%A711">§ 11 annet ledd annet punktum</a> skal lyde:</p><p data-uid="0" class="morTag_a avsnitt">Kongen kan gi forskrift om utformingen og driften av registeret. Dette omfatter bestemmelser som innskrenker adgangen til å overføre kvoter, dersom dette er nødvendig i henhold til Norges folkerettslige forpliktelser.</p></div><span class="break">&nbsp;</span><div classid="" container="true" class="morTag_endring" data-change-part="lov/2004-12-17-99/§12/ledd/1"><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/2004-12-17-99/§12" class=" reference" href="/lov/2004-12-17-99/%C2%A712">§ 12 første ledd</a> skal lyde:</p><p data-uid="0" class="morTag_a avsnitt">En operatør med ansvar for kvotepliktige utslipp skal innen 30. september hvert år overføre et antall kvoter som svarer til kvoteplikten etter <a data-id="lov/2004-12-17-99/§4" class=" reference" href="/lov/2004-12-17-99/%C2%A74">§ 4</a>, til en nærmere angitt oppgjørskonto i registeret.</p></div><span class="break">&nbsp;</span><div classid="" container="true" class="morTag_endring" data-change-part="lov/2004-12-17-99/§12/ledd/3/setning/1"><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/2004-12-17-99/§12" class=" reference" href="/lov/2004-12-17-99/%C2%A712">§ 12 tredje ledd første punktum</a> skal lyde:</p><p data-uid="0" class="morTag_a avsnitt">Dersom den kvotepliktige ikke innen fristen etter første ledd har satt inn et tilstrekkelig antall kvoter på oppgjørskontoen, skal den kvotepliktige innen 1. oktober året etter at oppgjøret skulle ha funnet sted, plassere kvoter på den angitte oppgjørskontoen svarende til underskuddet fra det tidligere året.</p></div><span class="break">&nbsp;</span><div classid="" container="true" class="morTag_endring" data-change-part="lov/2004-12-17-99/kap4"><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/2004-12-17-99/kap4" class=" reference" href="/lov/2004-12-17-99/kap4">Kapittel 4</a> kapitteloverskriften skal lyde:</p><div data-level="1" data-id="KAPITTEL_1-1" class="morTag_xb display-only kapittel" id="KAPITTEL_1-1"><h2 class="  ">Kapittel 4. Overvåking og rapportering av utslipp<span class="break">&nbsp;</span></h2></div></div><div classid="" container="true" class="morTag_endring" data-change-part="lov/2004-12-17-99/§14"><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/2004-12-17-99/§14" class=" reference" href="/lov/2004-12-17-99/%C2%A714">§ 14</a> skal lyde:</p><a class="documentPart_scrollMargin" name="§14"></a><a name="PARAGRAF_14"></a><div data-id="PARAGRAF_14" class="morTag_xp display-only paragraf" id="PARAGRAF_14"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 14.</span><span class=" paragrafTittel "><em class=" ">(overvåking og utslippsrapportering)</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Operatøren skal hvert år innen en frist fastsatt av klimakvotemyndigheten rapportere foregående års utslipp av klimagasser til klimakvotemyndigheten.</p><p data-uid="0" class="morTag_a avsnitt">Kongen kan gi forskrift om eller treffe enkeltvedtak om overvåking og rapportering, blant annet om hva som skal rapporteres, og hvordan utslippene skal beregnes eller måles.<span class="break">&nbsp;</span></p></div></div><div classid="" container="true" class="morTag_endring" data-change-part="lov/2004-12-17-99/§15"><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/2004-12-17-99/§15" class=" reference" href="/lov/2004-12-17-99/%C2%A715">§ 15</a> skal lyde:</p><a class="documentPart_scrollMargin" name="§15"></a><a name="PARAGRAF_15"></a><div data-id="PARAGRAF_15" class="morTag_xp display-only paragraf" id="PARAGRAF_15"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 15.</span><span class=" paragrafTittel "><em class=" ">(klimakvotemyndighetens kontroll av utslippsrapporter)</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Klimakvotemyndigheten skal kontrollere rapportering av klimagassutslipp etter <a data-id="lov/2004-12-17-99/§14" class=" reference" href="/lov/2004-12-17-99/%C2%A714">§ 14</a>. Kongen kan gi forskrift om klimakvotemyndighetens kontroll og saksbehandling av utslippsrapportene.</p><p data-uid="0" class="morTag_a avsnitt">Kongen kan gi forskrift eller treffe enkeltvedtak om at operatørens utslippsrapportering skal verifiseres av en uavhengig tredjepart før innlevering. Kongen kan gi forskrift om krav til og akkreditering av verifikasjonsinstans, herunder om utarbeidelsen og innholdet av verifikasjonserklæringer.<span class="break">&nbsp;</span></p></div></div><div classid="" container="true" class="morTag_endring" data-add-new-part="lov/2004-12-17-99/kap4A lov/2004-12-17-99/§16a lov/2004-12-17-99/§16b lov/2004-12-17-99/§16c lov/2004-12-17-99/§16d endrer=lov/2004-12-17-99/§16"><p data-uid="0" class="morTag_am no-text-indent avsnitt">Nytt kapittel 4 A med <a data-id="lov/2004-12-17-99/§16" class=" reference" href="/lov/2004-12-17-99/%C2%A716">§§ 16</a> til 16 d skal lyde:</p><div data-level="1" data-id="KAPITTEL_1-1-1" class="morTag_xb display-only kapittel" id="KAPITTEL_1-1-1"><h2 class="  ">Kapittel 4 A. Tilsyn</h2><a class="documentPart_scrollMargin" name="§16"></a><a name="PARAGRAF_16"></a><div data-id="PARAGRAF_16" class="morTag_xp display-only paragraf" id="PARAGRAF_16"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 16.</span><span class=" paragrafTittel "><em class=" ">(klimakvotemyndighetens tilsynsoppgaver)</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Klimakvotemyndigheten skal føre tilsyn med at loven og vedtak gjort i medhold av loven blir fulgt, og gjennom kontroll og veiledning arbeide for å fremme formålet med loven.</p></div><a class="documentPart_scrollMargin" name="§16a"></a><a name="PARAGRAF_16a"></a><div data-id="PARAGRAF_16a" class="morTag_xp display-only paragraf" id="PARAGRAF_16a"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 16 a.</span><span class=" paragrafTittel "><em class=" ">(opplysninger og undersøkelser)</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Klimakvotemyndigheten kan gi forskrift eller pålegg om at operatører eller offentlige myndigheter uten hinder av taushetsplikt skal gi klimakvotemyndigheten eller andre offentlige organer nødvendige opplysninger for gjennomføring av gjøremål etter loven her. Klimakvotemyndigheten kan bestemme i hvilken form opplysningene skal gis.</p><p data-uid="0" class="morTag_a avsnitt">Når særlige grunner tilsier det, kan klimakvotemyndigheten gi forskrift eller pålegg om at opplysninger som nevnt i første ledd også skal gis av andre som utfører tjeneste eller arbeid innenfor de aktivitetene som omfattes av loven. Klimakvotemyndigheten kan pålegge operatører å sørge for eller bekoste undersøkelser eller lignende tiltak som med rimelighet kan kreves for å slå fast om krav til beregning eller måling, overvåking eller rapportering av utslipp eller tildelingsdata er overholdt.</p></div><a class="documentPart_scrollMargin" name="§16b"></a><a name="PARAGRAF_16b"></a><div data-id="PARAGRAF_16b" class="morTag_xp display-only paragraf" id="PARAGRAF_16b"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 16 b.</span><span class=" paragrafTittel "><em class=" ">(rett til gransking)</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Klimakvotemyndigheten skal ha uhindret adgang til eiendom der det foregår eller kan foregå aktiviteter som omfattes av loven her. Myndigheten skal også ha tilgang til operatørens forretningslokaler når det er nødvendig for gjøremål etter loven her.</p><p data-uid="0" class="morTag_a avsnitt">Klimakvotemyndigheten kan foreta nødvendig prøvetaking av kilder til rapporteringspliktige utslipp og kontroll med blant annet måleinstrumenter og utstyr som er regulert i medhold av loven her.</p><p data-uid="0" class="morTag_a avsnitt">Klimakvotemyndigheten kan kreve å få lagt fram og granske dokumenter og annet materiale som kan ha betydning for myndighetens gjøremål etter loven her.</p><p data-uid="0" class="morTag_a avsnitt">Ved stedlig tilsyn skal klimakvotemyndigheten først ta kontakt med representanter for ledelsen i virksomheten som drifter aktiviteten. Dersom noen andre har ansvaret for å svare kvoter for denne aktiviteten, skal denne samtidig få varsel om tilsynet.</p><p data-uid="0" class="morTag_a avsnitt">Med mindre tungtveiende hensyn tilsier noe annet, skal klimakvotemyndigheten gi skriftlig rapport til virksomheten om resultatet av kontrollen.</p></div><a class="documentPart_scrollMargin" name="§16c"></a><a name="PARAGRAF_16c"></a><div data-id="PARAGRAF_16c" class="morTag_xp display-only paragraf" id="PARAGRAF_16c"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 16 c.</span><span class=" paragrafTittel "><em class=" ">(bistands- og opplysningsplikt)</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Under klimakvotemyndighetens utøvelse av tilsynet skal den det føres tilsyn med, gi nødvendig bistand og opplysninger. Kongen kan gi forskrift om nærmere krav til bistands- og opplysningsplikten.</p><p data-uid="0" class="morTag_a avsnitt">Kongen kan gi forskrift om at bistands- og opplysningsplikt som nevnt i første ledd også skal gjelde overfor utenlandske og internasjonale tilsynsmyndigheter, og om nærmere krav til slik bistands- og opplysningsplikt.</p></div><a class="documentPart_scrollMargin" name="§16d"></a><a name="PARAGRAF_16d"></a><div data-id="PARAGRAF_16d" class="morTag_xp display-only paragraf" id="PARAGRAF_16d"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 16 d.</span><span class=" paragrafTittel "><em class=" ">(internkontroll)</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Klimakvotemyndigheten kan gi forskrift om internkontroll og internkontrollsystemer for å sikre at krav fastsatt i eller i medhold av loven her overholdes.<span class="break">&nbsp;</span></p></div></div></div><div classid="" container="true" class="morTag_endring" data-change-part="lov/2004-12-17-99/kap5"><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/2004-12-17-99/kap5" class=" reference" href="/lov/2004-12-17-99/kap5">Kapittel 5</a> kapitteloverskriften skal lyde:</p><div data-level="1" data-id="KAPITTEL_1-1-2" class="morTag_xb display-only kapittel" id="KAPITTEL_1-1-2"><h2 class="  ">Kapittel 5. Forvaltningstiltak og sanksjoner<span class="break">&nbsp;</span></h2></div></div><div classid="" container="true" class="morTag_endring" data-change-part="lov/2004-12-17-99/§17"><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/2004-12-17-99/§17" class=" reference" href="/lov/2004-12-17-99/%C2%A717">§ 17</a> skal lyde:</p><a class="documentPart_scrollMargin" name="§17"></a><a name="PARAGRAF_17"></a><div data-id="PARAGRAF_17" class="morTag_xp display-only paragraf" id="PARAGRAF_17"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 17.</span><span class=" paragrafTittel "><em class=" ">(suspensjon av retten til å overføre kvoter)</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Dersom en operatør ikke innen 1. april det enkelte år har rapportert sine utslipp i henhold til bestemmelsene gitt i eller i medhold av <a data-id="lov/2004-12-17-99/§14" class=" reference" href="/lov/2004-12-17-99/%C2%A714">§ 14</a>, skal klimakvotemyndigheten suspendere vedkommende fra retten til å overføre kvoter i kvoteregisteret fram til tilfredsstillende rapportering foreligger.<span class="break">&nbsp;</span></p></div></div><div classid="" container="true" class="morTag_endring" data-add-new-part="lov/2004-12-17-99/§17a"><p data-uid="0" class="morTag_am no-text-indent avsnitt">Ny § 17 a skal lyde:</p><a class="documentPart_scrollMargin" name="§17a"></a><a name="PARAGRAF_17a"></a><div data-id="PARAGRAF_17a" class="morTag_xp display-only paragraf" id="PARAGRAF_17a"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 17 a.</span><span class=" paragrafTittel "><em class=" ">(pålegg om retting)</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Dersom en operatør handler i strid med bestemmelser gitt i eller i medhold av loven her eller vedtak fattet med hjemmel i loven, kan klimakvotemyndigheten pålegge operatøren å rette forholdet innen en bestemt frist.<span class="break">&nbsp;</span></p></div></div><div classid="" container="true" class="morTag_endring" data-change-part="lov/2004-12-17-99/§18"><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/2004-12-17-99/§18" class=" reference" href="/lov/2004-12-17-99/%C2%A718">§ 18</a> skal lyde:</p><a class="documentPart_scrollMargin" name="§18"></a><a name="PARAGRAF_18"></a><div data-id="PARAGRAF_18" class="morTag_xp display-only paragraf" id="PARAGRAF_18"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 18.</span><span class=" paragrafTittel "><em class=" ">(tvangsmulkt)</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">For å sikre at bestemmelsene i loven her eller vedtak i medhold av loven blir gjennomført, kan klimakvotemyndigheten fatte vedtak om tvangsmulkt til staten. Tvangsmulkten begynner å løpe dersom fristen som klimakvotemyndigheten har fastsatt for å rette forholdet, oversittes. Det kan fastsettes at tvangsmulkten løper så lenge det ulovlige forholdet varer, eller at den forfaller ved hver overtredelse.</p><p data-uid="0" class="morTag_a avsnitt">Tvangsmulkten skal ilegges operatøren.<span class="break">&nbsp;</span></p></div></div><div classid="" container="true" class="morTag_endring" data-change-part="lov/2004-12-17-99/§19/ledd/1/setning/1"><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/2004-12-17-99/§19" class=" reference" href="/lov/2004-12-17-99/%C2%A719">§ 19 første ledd første punktum</a> skal lyde:</p><p data-uid="0" class="morTag_a avsnitt">Dersom operatøren ikke har overholdt sine forpliktelser etter <a data-id="lov/2004-12-17-99/§12" class=" reference" href="/lov/2004-12-17-99/%C2%A712">§ 12</a> første ledd, ilegger klimakvotemyndigheten et overtredelsesgebyr til statskassen.</p></div><span class="break">&nbsp;</span><div classid="" container="true" class="morTag_endring" data-change-part="lov/2004-12-17-99/§20"><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/2004-12-17-99/§20" class=" reference" href="/lov/2004-12-17-99/%C2%A720">§ 20</a> skal lyde:</p><a class="documentPart_scrollMargin" name="§20"></a><a name="PARAGRAF_20"></a><div data-id="PARAGRAF_20" class="morTag_xp display-only paragraf" id="PARAGRAF_20"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 20.</span><span class=" paragrafTittel "><em class=" ">(tvangstiltak overfor maritim transportaktivitet)</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Når en skipsoperatør i de foregående to rapporteringsårene ikke har overholdt plikten til å overføre kvoter til oppgjør etter <a data-id="lov/2004-12-17-99/§12" class=" reference" href="/lov/2004-12-17-99/%C2%A712">§ 12</a> eller til å rapportere etter <a data-id="lov/2004-12-17-99/§14" class=" reference" href="/lov/2004-12-17-99/%C2%A714">§ 14</a>, kan klimakvotemyndigheten ved enkeltvedtak</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">a.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">bortvise utenlandske skip under skipsoperatørens ansvar fra norsk havn</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">b.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">tilbakeholde norske skip under skiperoperatørens ansvar i norsk havn</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">c.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">nekte utenlandske skip under skipsoperatørens ansvar adgang til norsk havn.</td></tr></table><p data-uid="0" class="morTag_a avsnitt">Vedtak etter første ledd gjelder fram til skipsoperatøren har overholdt sine forpliktelser etter <a data-id="lov/2004-12-17-99/§12" class=" reference" href="/lov/2004-12-17-99/%C2%A712">§§ 12</a> og <a data-id="lov/2004-12-17-99/§14" class=" reference" href="/lov/2004-12-17-99/%C2%A714">14</a>.</p><p data-uid="0" class="morTag_a avsnitt">Kongen kan gi forskrift om tvangstiltak overfor maritim transportaktivitet.<span class="break">&nbsp;</span></p></div></div><div classid="" container="true" class="morTag_endring" data-add-new-part="lov/2004-12-17-99/§21a"><p data-uid="0" class="morTag_am no-text-indent avsnitt">Ny § 21 a i <a data-id="lov/2004-12-17-99/kap6" class=" reference" href="/lov/2004-12-17-99/kap6">kapittel 6</a> skal lyde:</p><a class="documentPart_scrollMargin" name="§21a"></a><a name="PARAGRAF_21a"></a><div data-id="PARAGRAF_21a" class="morTag_xp display-only paragraf" id="PARAGRAF_21a"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 21 a.</span><span class=" paragrafTittel "><em class=" ">(klimakvotemyndigheten)</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Kongen bestemmer hvem som er myndighet etter loven her. Departementet kan bestemme i enkelttilfeller og gi forskrift om at private rettssubjekter, utenlandske og internasjonale myndigheter kan utøve tilsynsmyndighet etter loven.</p></div></div></div></div><a class="namedAnchor" name="kapII"></a><a class="namedAnchor" name="kapii"></a><div data-level="1" data-id="KAPITTEL_2" data-refID="kapII" class="morTag_bz center kapittel" id="KAPITTEL_2"><h2 class="  ">II</h2><p data-uid="0" class="morTag_a avsnitt">Loven gjelder fra 1. januar 2024.</p></div></div></div></div>
+		</div>
+	</div>
+	<ul class="pager">
+
+		<li class="previous">
+        
+		</li>
+				<li class="complete">
+
+				</li>
+		<li class="next ">
+
+		</li>
+	</ul>
+
+
+	</div> <!-- / Wrapper-->
+
+	<div class="modal fade" id="deleModal" tabindex="-1" role="dialog" aria-labelledby="del" aria-hidden="true">
+		<div class="modal-dialog">
+			<div class="modal-content">
+				<div class="modal-header">
+					<button type="button" class="close" data-dismiss="modal" aria-hidden="true">&times;</button>
+					<p id="del" class="modal-title">Del dokument</p>
+				</div>
+						<div class="modal-body">
+							<input id="urlTextInput" aria-label="Lenken som fører til denne siden" class="form-control dele-url" value="https://lovdata.no/LTI/lov/2023-12-15-91" autoselect/>
+							<a class="btn btn-primary btn-block URL" tabindex="0" role="button">Kopier URL</a>
+							<a class="btn btn-primary btn-block twitter" href="" target="_blank" role="button">Del på X</a>
+							<a class="btn btn-primary btn-block facebook" href="" target="_blank" role="button">Del på Facebook</a>
+							<a class="btn btn-primary btn-block linkedin" href="" target="_blank" role="button">Del på LinkedIn</a>
+							<a class="btn btn-primary btn-block email" href="" role="button">Del på e-post</a>
+						</div>
+			</div>
+			<!-- /.modal-content -->
+		</div>
+		<!-- /.modal-dialog -->
+	</div><!-- /.modal -->
+
+</main>
+
+	<script type="text/javascript">
+		$('.btn.btn-primary.btn-block.URL').click(function () {
+			$(".btn.btn-primary.btn-block.URL").select();
+			// Copy text to clipboard
+			document.execCommand('copy');
+		});
+		$(document).ready(function () {
+			var isSafari = /Safari/.test(navigator.userAgent) && /Apple Computer/.test(navigator.vendor);
+			if (navigator.userAgent.match(/(iPhone|iPod|iPad)/i) || isSafari) { // iOS + Safari does not like to have this decoded
+			} else if (location.hash != '' && decodeURIComponent(location.hash) != location.hash) {
+				location.hash = decodeURIComponent(location.hash);
+			} else if (window.location.hash == '') {
+			}
+		});
+	</script>
+
+
+
+<aside role="region" aria-labelledby="faq" class="help closed hidden-xs">
+	<h1 class="sr-only" id="faq">Brukerveiledning</h1>
+	<div class="open-help">
+		<button aria-label="Åpne informasjon om brukerveiledning" aria-expanded="false">
+			<span aria-hidden="true" class="toggle-open ss-icon ss-symbolicons-block">&#x2753;</span>
+			<span aria-hidden="true" class="toggle-close ss-icon ss-symbolicons-block">&#x2421;</span>
+		</button>
+		<noscript>
+			<a aria-label="Gå til hjelpeside" class="open-help-noscript" href="/info/faq"></a>
+		</noscript>
+	</div>
+	<div class="help-container hiddenSidePanel" aria-hidden="true">
+		<h2>Trenger du brukerveiledning?</h2>
+		<p><a class="infolink" href="/info/faq">Få svar på ofte stilte spørsmål her (FAQ)</a></p>
+		<p>Lovdata kan dessverre ikke svare på spørsmål angående juridiske problemer. Lovdata kan heller ikke bidra med å tolke regelverket eller finne frem til rettsregler som passer i et bestemt tilfelle. Kontakt den offentlige etaten spørsmålet gjelder, eventuelt advokat eller rettshjelper hvis du har behov for slik bistand.</p>
+
+		<h2>Fant du ikke det du lette etter?</h2>
+		<p>Send en e-post til <a class="infolink" href="mailto:support@lovdata.no">support@lovdata.no</a></p>
+	</div>
+</aside>
+<footer class="footer">
+	<a href="/info/personvern#cookies" class="cookieInfo" aria-hidden="true"><i class="ss-icon ss-symbolicons-line">&#x1F36A;</i><span class="cookie-label">Om informasjonskapsler</span></a>
+	<ul class="footer-nav">
+		<li><a lang="en" href="/info/information_in_english">Information in English</a></li>
+		<li class="ld-hidden-xs"><p tabindex="0" class="popover-parent" data-placement="top" data-toggle="popover" data-trigger="focus hover" title="" data-content="Hold inne Ctrl-tasten (Cmd-tasten på Mac). Trykk samtidig på + for å forstørre eller - for å forminske.">Juster tekststørrelse<span class="sr-only">Hold inne Ctrl-tasten (Cmd-tasten på Mac). Trykk samtidig på + for å forstørre eller - for å forminske.</span></p></li>
+		<li class="visible-xs"><a href="/info/faq">Hjelp</a></li>
+		<li><a href="/info/kontakt">Kontakt</a></li>
+		<li><a href="/info/brukeravtale">Brukeravtale</a></li>
+	</ul>
+</footer>
+
+	</body>
+</html>
+

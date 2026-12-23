@@ -1,0 +1,472 @@
+
+<!DOCTYPE html
+>
+<html lang="no" class="no-js">
+
+<head>
+	
+	<!-- Le styles --><link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Caveat">
+	<!-- Modaal -->
+	<link rel="stylesheet" href="/resources/css/modaal.min.css"><!--[if lt IE 9]><![endif]--><!-- Le scripts --><script>
+			var dev = false;
+		</script>
+		<!-- Plausible -->
+		<script defer data-domain="lovdata.no" src="https://plausible.io/js/plausible.js"></script>
+		<!-- End Plausible --><!-- Modaal --><link rel="icon" href="/resources/img/logo/new/lovdata-logosymbol-stortingsrod.svg" type="image/svg+xml" sizes="16x16 32x32 48x48 64x64">
+	<link rel="apple-touch-icon-precomposed" href="/resources/img/logo/new/lovdata-logosymbol-stortingsrod.svg" type="image/svg+xml" sizes="152x152">
+	<link rel="apple-touch-icon" href="/resources/img/logo/new/lovdata-logosymbol-stortingsrod.svg" type="image/svg+xml" sizes="152x152">
+
+	<meta charset="utf-8">
+	<title>Forskrift om endring i forskrift om studier og eksamen ved Universitetet i Stavanger - Lovdata</title>
+	<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5">
+	<meta name="google-site-verification" content="ENJVlOsNC5zBiaC_PChgiRbBrUBjN6P-Owo6nwS9--Q"/>
+	<meta name="application-name" content="Lovdata"/>
+	<meta property="fb:admins" content="711945576, 714678011"/>
+		<meta name="robots" content="noodp">
+		<meta name="description" content="Forskrift om endring i forskrift om studier og eksamen ved Universitetet i Stavanger">
+		<meta name="twitter:card" content="summary"/>
+		<meta name="twitter:description" content="Forskrift om endring i forskrift om studier og eksamen ved Universitetet i Stavanger">
+		<meta name="twitter:site" content="@lovdata"/>
+		<meta name="twitter:title" content="Forskrift om endring i forskrift om studier og eksamen ved Universitetet i Stavanger"/>
+</head>
+
+	<body class="template-document">
+
+	<div aria-hidden="true" class="print-logo">
+		<img src="/resources/img/logo/new/lovdata-logo-primaer.svg" alt="Lovdata-logo"/>
+	</div>
+
+	<div id="skiplinks">
+		<a href="#main-content">Til hovedinnhold</a>
+	</div>
+
+<header>
+	<div class="ld-navbar" id="ld-navbar">
+
+		<a class="logo" href="/" aria-label="Til forsiden"></a>
+
+				<button class="open-search" aria-label="Åpne søk">
+			<i class="ss-icon ss-symbolicons-block" aria-hidden="true">&#x1F50D;</i>
+		</button>
+
+		<div class="middleContainer">
+			<a tabindex="0" role="button" aria-label="Åpne/lukk meny" class="menu_toggler" aria-expanded="false">
+				<span></span>
+			</a>
+
+			<form class="mainSearch" role="search" id="sok" action="/sok" METHOD="get">
+
+
+				<script>
+					document.addEventListener("DOMContentLoaded", function () {
+						const searchInput = document.getElementById("globSearch");
+						const form = document.querySelector("form");
+
+						form.addEventListener("submit", function () {
+							searchInput.classList.add("loading");
+						});
+
+						searchInput.addEventListener('keydown', event => { //Turn textarea into input.
+							if (event.code === 'Enter') {
+								event.preventDefault();
+								form.submit();
+								searchInput.classList.add("loading");
+							}
+						});
+					});
+
+					var searchInDocumentPlaceholder = '';
+					var searchInDocument = '';
+
+					// JavaScript function to monitor input and apply changes
+					document.addEventListener("DOMContentLoaded", function () {
+						const searchInput = document.getElementById("globSearch");
+						const form = document.getElementById("sok");
+						const wordCounter = document.getElementById("word-counter");
+						const freeSearchHelpText = document.getElementById("freesearch-help-text");
+						const bottomInfo = document.getElementById("search-bottom-info");
+
+						searchInput.placeholder = 'Søk med opp til fem søkeord eller skriv lengre for å gjøre et frisøk'
+
+						// Handle changes to the form class and action
+						searchInput.addEventListener("input", function () {
+							var startsWithQuote = (searchInput.value.startsWith("\"") || searchInput.value.startsWith("\'") || searchInput.value.startsWith("«"));
+							var blankSpaceCount = (searchInput.value.match(/ ./g) || []).length;
+							if (blankSpaceCount !== 0) {
+								blankSpaceCount += 1;
+							}
+
+							if (blankSpaceCount > 5 && !startsWithQuote) {
+								wordCounter.style.visibility = "visible"
+								searchInput.classList.add("expanded");
+
+								// Change the form action to "/frisok"
+								form.setAttribute("action", "/frisok");
+								form.setAttribute("method", "POST");
+								wordCounter.innerHTML = searchInput.value.length + "/500";
+								freeSearchHelpText.innerHTML = 'Nå gjør du et frisøk. Du kan stille et spørsmål, forklare en situasjon eller beskrive hva du leter etter.'
+								searchInput.classList.add("frisok-icon")
+							} else {
+								if (blankSpaceCount === 0) {
+									bottomInfo.style.display = "none"
+								} else {
+									bottomInfo.style.display = "flex"
+									wordCounter.innerHTML = blankSpaceCount + "/5";
+									freeSearchHelpText.innerHTML = 'Bruk mer enn fem søkeord for å gjøre et frisøk.'
+								}
+
+								searchInput.classList.remove("expanded");
+								searchInput.classList.remove("frisok-icon")
+
+								form.setAttribute("action", "/sok"); // Set the form action back to "/sok"
+								form.setAttribute("method", "GET");
+							}
+						});
+
+						const updateHeightOfSearchBox = () => {
+							var expandedSearchField = 0
+							searchInput.style.height = 'auto';
+							const newHeightOfInput = expandedSearchField + searchInput.scrollHeight;
+							searchInput.style.height = newHeightOfInput + 'px';
+						};
+						searchInput.addEventListener('input', updateHeightOfSearchBox);
+					});
+				</script>
+
+				<div class="search">
+					<label class="sr-only" for="globSearch">Søketekst</label>
+					<span class="search-box-container">
+						<div class="search-box-container-absolute">
+							<textarea class="search-input" type="text" id="globSearch" name="q"
+							
+							placeholder="Søk med opp til fem søkeord eller skriv lengre for å gjøre et frisøk"></textarea>
+							<div class="search-bottom-info" id="search-bottom-info">
+								<div class="freesearch-help-text" id="freesearch-help-text"></div>
+								<div class="word-counter" id="word-counter" title="Dersom du bruker mer enn fem søkeord vil du utføre et frisøk"></div>
+							</div>
+						</div>
+					</span>
+					<input type="submit" class="submit" value="Søk">
+					<div class="close-mobile-search">Avbryt</div>
+				</div>
+			</form>
+		</div>
+		<a class="pro-login" href="/pro&#x2f;LTI&#x2f;forskrift&#x2f;2026-11-11-3157" title="Logg inn"><span>Logg inn</span><i class="ss-icon ss-symbolicons-block">&#x1F512;</i></a>
+	</div>
+</header>
+	<nav aria-labelledby="menuHeader">
+		<h1 class="sr-only" id="menuHeader">Hovedmeny</h1>
+		<!-- Menu content -->
+		<div class="leftPanel">
+		<div class="left-menu" aria-hidden="true">
+			<div class="menu-item-container hidden">
+				<ul class="top-level-menu">
+					<li class="resIcon top-level">
+						<div class="gmi-container leftIcon">
+							<button class="gliding-menu-item menuTgl" aria-expanded="false">Rettskilder</button>
+						</div>
+						<ul class="second-level-menu hiddenSubMenu" aria-hidden="true">
+							<li class="lovIcon second-level-icon resources">
+								<div class="gmi-container leftIcon">
+									<a class="gliding-menu-item" href="/register/lover">Lover</a>
+								</div>
+							</li>
+							<li class="sntForIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/forskrifter">Sentrale forskrifter mv.</a></div>
+							</li>
+							<li class="lokForIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/lokaleForskrifter">Lokale forskrifter</a></div>
+							</li>
+							<li class="ltIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/lovtidend">Norsk Lovtidend</a></div>
+							</li>
+							<li class="storVedIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/stortingsvedtak">Stortingsvedtak</a></div>
+							</li>
+							<li class="eosIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/eosAvtalen">EØS-avtalen</a></div>
+							</li>
+							<li class="traIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/traktater">Norges traktater</a></div>
+							</li>
+							<li class="decIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/avgjørelser">Rettsavgjørelser</a></div>
+							</li>
+							<li class="trrIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/trygderetten">Trygderettssaker</a></div>
+							</li>
+							<li class="tarIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/tariffavtaler">Tariffavtaler</a></div>
+							</li>
+							<li class="forarbeidIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/husleietvistutvalget">Husleietvistutvalget</a></div>
+							</li>
+							<li class="forarbeidIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/personvernnemnda">Personvernnemnda</a></div>
+							</li>
+							<li class="sphIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/sph">Statens Personalhåndbok</a></div>
+							</li>
+							<li class="lovIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/loverEngelsk">Translated acts</a></div>
+							</li>
+							<li class="sntForIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/forskrifterEngelsk">Translated regulations</a></div>
+							</li>
+							<li class="decIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/avgjørelserEngelsk">Translated decisions</a></div>
+							</li>
+						</ul>
+					</li>
+					<li class="servIcon top-level">
+						<div class="gmi-container leftIcon">
+							<button class="gliding-menu-item menuTgl">Tjenester</button>
+						</div>
+						<ul class="second-level-menu hiddenSubMenu" aria-hidden="true">
+							<li class="proIcon second-level-icon">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="https://pro.lovdata.no">Lovdata Pro</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="https://www.europalov.no">Europalov.no</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/api">API</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/rss">RSS-feed</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/eli">ELI (beta)</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/publikasjoner">E-publikasjoner</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/tjenester/tidsskrift">Tidsskrifter</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="https://hjelp.lovdata.no/article/170-sokeoppdrag-og-utskrifter">Søkeoppdrag</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="http://hjelp.lovdata.no/article/97-kursinformasjon">Kurs</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/eksamen">Eksamen</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/landslov">Landsloven</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/22juli">22. juli-saken</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/advokater">Advokatoversikt</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/lenker">Lenker</a>
+								</div>
+							</li>
+						</ul>
+					</li>
+					<li class="infIcon top-level">
+						<div class="gmi-container leftIcon">
+							<button class="gliding-menu-item menuTgl">Om Lovdata</button>
+						</div>
+						<ul class="second-level-menu hiddenSubMenu" aria-hidden="true">
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/om_lovdata">Generell informasjon</a></div>
+							</li>
+							<li>
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/brukeravtale">Brukeravtale</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/redaktoransvar">Redaktøransvar</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/kontakt">Kontakt oss</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/milopolicy">Miljøpolicy</a></div>
+							</li>
+						</ul>
+					</li>
+				</ul>
+
+				<ul class="top-level-menu">
+					<li class="menuItm grlIcon top-level btmIcon">
+						<div class="gmi-container leftIcon"><a class="gliding-menu-item grl" href="https://grunnloven.lovdata.no">Grunnloven</a></div>
+					</li>
+					<li class="menuItm cookIcon top-level btmIcon">
+						<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/info/personvern">Personvern</a></div>
+					</li>
+					<li class="menuItm linkedinIcon top-level btmIcon">
+						<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="https://www.linkedin.com/company/lovdata/">Linkedin</a></div>
+					</li>
+				</ul>
+			</div>
+		</div>
+		</div>
+	</nav>
+
+<main id="main-content" class="docMain">
+
+
+	<script type="text/javascript">
+		var documentURL = "/dokument/LTI/forskrift/2026-11-11-3157";
+	</script>
+
+	<section aria-labelledby="toolHeader">
+		<h1 class="sr-only" id="toolHeader">Verktøylinje</h1>
+		<div class="fixed-header">
+			<div class="dropdown-wrap">
+				<div class="bgcDoc">
+					<p aria-hidden="true">Forskrift om endring i forskrift om studier og eksamen ved Universitetet i Stavanger</p>
+				</div>
+			</div>
+			<a class="open-meta-list open-meta-list-dropdown"><i class="ss-icon  ss-symbolicons-block">&#xEE00;</i></a>
+			<ul class="meta-list">
+				<li>
+					<a role="button" aria-label="Skriv ut" href="javascript:print()" class="tooltip-parent" data-toggle="tooltip" data-placement="bottom" title="Skriv ut"><i aria-hidden="true" class="ss-icon ss-symbolicons-block">&#x2399;</i></a>
+				</li>
+						<li>
+							<a role="button" tabindex="0" aria-label="Del dokument" class="tooltip-parent share-dokument" data-toggle="tooltip" data-placement="bottom" title="Del dokument" data-id="https://lovdata.no/LTI/forskrift/2026-11-11-3157"><i aria-hidden="true" class="ss-icon  ss-symbolicons-block">&#xF601;</i></a>
+						</li>
+			</ul>
+			<ul class="meta-list-dropdown">
+				<li class="mobile-only"><a><i class="ss-icon ss-symbolicons-block">&#x2399;</i>Skriv ut</a></li>
+						<li><a tabindex="0" role="button" class="share-dokument" data-id="https://lovdata.no/LTI/forskrift/2026-11-11-3157"><i aria-hidden="true" class="ss-icon  ss-symbolicons-block">&#xF601;</i>Del dokument</a></li>
+			</ul>
+		</div>
+
+	</section>
+
+
+	<div class="outer-main-content specialDoc gazetteBorder ">
+				<div class="docStatusBanner gazette"><p>Opprinnelig kunngjort versjon</p></div>
+				<div class="printDocStatusBanner gazette"><p>Opprinnelig kunngjort versjon</p></div>
+		<div class="lt-inner-main-content main-content" > 
+			<div class="header inner-max-width">
+				<p class="hjemmel small gray"></p>
+			</div>
+
+			<div id="map" class="map"></div>
+
+<div id="maincolOneColumn"><div id="lovdataDocument" class=" commentWidget desktop"><div class="lt-ajour-varsel"><a href="/xml/LTI/sf-20261111-3157.xml" target="blank" role="button" class="btn btn-default docView"><img src="/resources/images/blue-document-node.png" alt="Dokument-ikon" class="freeBtnIcon"/>XML-versjon</a></div><div class=" metaWrapper" id="documentMeta"><table style="width:100%" class="metaTitle"><tr><td class="metaTitleEmblem mediumIcons lightgray"><img width="40" style="background-size: 100%" src="/resources/images/document/lovtidend-skjold.png" alt="Norsk Lovtidend logo"/></td><td class="metaTitleText"><h1 aria-labelledby="docStatus">Forskrift om endring i forskrift om studier og eksamen ved Universitetet i Stavanger</h1></td></tr></table><table class=" meta" style="width:100%"><tbody><tr class="odd"><th class=" metafieldLabel">Dato</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_dato">FOR-2026-11-11-3157</td></tr><tr class="even"><th class=" metafieldLabel">Departement</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_departement">Kunnskapsdepartementet</td></tr><tr class="odd"><th class=" metafieldLabel">Ikrafttredelse</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_ikraft">01.01.2027</td></tr><tr class="even"><th class=" metafieldLabel">Endrer</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_endrer"><a data-id="forskrift/2025-06-12-1278" class=" reference" href="/forskrift/2025-06-12-1278">FOR-2025-06-12-1278</a></td></tr><tr class="odd"><th class=" metafieldLabel">Hjemmel</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_hjemmel"><a data-id="lov/2024-03-08-9/§10-6" class=" reference" href="/lov/2024-03-08-9/%C2%A710-6">LOV-2024-03-08-9-§10-6</a>, <a data-id="lov/2024-03-08-9/§10-7" class=" reference" href="/lov/2024-03-08-9/%C2%A710-7">LOV-2024-03-08-9-§10-7</a>, <a data-id="lov/2024-03-08-9/§11-1" class=" reference" href="/lov/2024-03-08-9/%C2%A711-1">LOV-2024-03-08-9-§11-1</a>, <a data-id="lov/2024-03-08-9/§11-4" class=" reference" href="/lov/2024-03-08-9/%C2%A711-4">LOV-2024-03-08-9-§11-4</a>, <a data-id="lov/2024-03-08-9/§11-6" class=" reference" href="/lov/2024-03-08-9/%C2%A711-6">LOV-2024-03-08-9-§11-6</a>, <a data-id="lov/2024-03-08-9/§11-7" class=" reference" href="/lov/2024-03-08-9/%C2%A711-7">LOV-2024-03-08-9-§11-7</a></td></tr><tr class="even"><th class=" metafieldLabel">Kunngjort</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_kunngjort">23.12.2026   kl. 14.25</td></tr><tr class="odd"><th class=" metafieldLabel">Journalnr</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_journalfoert">2026-1582</td></tr></tbody></table></div><div class="metaBottom"></div><hr class="red"/><div id="documentBody"><p data-uid="0" class="morTag_mf small no-text-indent marg"><strong class=" ">Hjemmel:</strong> Fastsatt av utdanningsutvalget på fullmakt fra styret ved Universitetet i Stavanger 11. november 2026 med hjemmel i <a data-id="lov/2024-03-08-9/§10-6" class=" reference" href="/lov/2024-03-08-9/%C2%A710-6">lov 8. mars 2024 nr. 9 om universiteter og høyskoler (universitets- og høyskoleloven) § 10-6</a>, <a data-id="lov/2024-03-08-9/§10-7" class=" reference" href="/lov/2024-03-08-9/%C2%A710-7">§ 10-7</a>, <a data-id="lov/2024-03-08-9/§11-1" class=" reference" href="/lov/2024-03-08-9/%C2%A711-1">§ 11-1</a>, <a data-id="lov/2024-03-08-9/§11-4" class=" reference" href="/lov/2024-03-08-9/%C2%A711-4">§ 11-4</a>, <a data-id="lov/2024-03-08-9/§11-6" class=" reference" href="/lov/2024-03-08-9/%C2%A711-6">§ 11-6</a> og <a data-id="lov/2024-03-08-9/§11-7" class=" reference" href="/lov/2024-03-08-9/%C2%A711-7">§ 11-7</a>.</p><a class="namedAnchor" name="kapI"></a><a class="namedAnchor" name="kapi"></a><div data-level="1" data-id="KAPITTEL_1" data-refID="kapI" class="morTag_bz center kapittel" id="KAPITTEL_1"><h2 class="  ">I</h2><p data-uid="0" class="morTag_am no-text-indent avsnitt">I <a data-id="forskrift/2025-06-12-1278" class=" reference" href="/forskrift/2025-06-12-1278">forskrift 12. juni 2025 nr. 1278 om studier og eksamen ved Universitetet i Stavanger</a> gjøres følgende endringer:<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2025-06-12-1278/§2-5" class=" reference" href="/forskrift/2025-06-12-1278/%C2%A72-5">§ 2-5</a> skal lyde:</p><a class="namedAnchor" name="a1"></a><a class="namedAnchor" name="AVSNITT_1"></a><table data-id="AVSNITT_1" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(1)</span> Studieprogrammets navn, grad og tilleggsbetegnelse fastsettes av styret og skal fremgå av studieplanen.</td></tr></table><a class="namedAnchor" name="a2"></a><a class="namedAnchor" name="AVSNITT_2"></a><table data-id="AVSNITT_2" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(2)</span> Bachelorgrad oppnådd på grunnlag av fullført studieprogram ved Universitetet i Stavanger, gis normalt betegnelsen «Bachelor i [studieprogrammets navn]», engelsk «Bachelor of [programme name]».</td></tr></table><a class="namedAnchor" name="a3"></a><a class="namedAnchor" name="AVSNITT_3"></a><table data-id="AVSNITT_3" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(3)</span> Bachelorgrad oppnådd på annet grunnlag gis normalt graden «Bachelor» uten tilleggsbetegnelse.</td></tr></table><a class="namedAnchor" name="a4"></a><a class="namedAnchor" name="AVSNITT_4"></a><table data-id="AVSNITT_4" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(4)</span> Grad oppnådd på grunnlag av fullført masterprogram, gis normalt betegnelsen «Master i [studieprogrammets navn]», engelsk «Master in/of [programme name]».<span class="break">&nbsp;</span></td></tr></table><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2025-06-12-1278/§3-3" class=" reference" href="/forskrift/2025-06-12-1278/%C2%A73-3">§ 3-3</a> skal lyde:</p><a class="namedAnchor" name="a1"></a><a class="namedAnchor" name="AVSNITT_1"></a><table data-id="AVSNITT_1" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(1)</span> Studieretten kan være regulert ved særskilte krav for hvert enkelt studieprogram. Slike krav skal fremgå av emnebeskrivelsen og/eller fag- eller studieplan.</td></tr></table><a class="namedAnchor" name="a2"></a><a class="namedAnchor" name="AVSNITT_2"></a><table data-id="AVSNITT_2" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(2)</span> Følgende gjelder for studierett til de ulike studieprogram:</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">a.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">For studenter som tas opp til årsstudier med en normert studietid på ett år, tildeles en studierett på inntil to år</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">b.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">For studenter som tas opp til et studieprogram med en normert studietid på tre år, tildeles en studierett på inntil fire år</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">c.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">For studenter som tas opp til et studieprogram med en normert studietid på fire år, tildeles en studierett på inntil fem år</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">d.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">For studenter som tas opp til et masterprogram på 90 eller 120 studiepoeng, tildeles en studierett på inntil tre år</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">e.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">For studenter som tas opp til en videreutdanning på 90 studiepoeng på fulltid, tildeles en studierett på inntil tre år</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">f.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">For studenter som tas opp til et studieprogram med en normert studietid på fem år, tildeles en studierett på inntil syv år</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">g.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">For studenten som tas opp til et studieprogram med en normert studietid på seks år, tildeles en studierett på inntil åtte år</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">h.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">For studenter som er tatt opp på definerte deltidsstudier, tildeles en studierett på inntil ett år utover normert tid for deltidsstudier</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">i.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">For studenter som får innvilget forlenget studieløp i henhold til <a data-id="forskrift/2025-06-12-1278/§3-5" class=" reference" href="/forskrift/2025-06-12-1278/%C2%A73-5">§ 3-5 nr. 3</a>, tildeles en studierett i henhold til den individuelle utdanningsplanen</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">j.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">For studenter ved Fakultet for utøvende kunstfag tildeles et gitt antall hovedinstrumenttimer på det studieprogrammet de har studierett på. Dersom studieretten forlenges, har ikke studenten krav på hovedinstrumenttimer utover dette.</td></tr></table><a class="namedAnchor" name="a3"></a><a class="namedAnchor" name="AVSNITT_3"></a><table data-id="AVSNITT_3" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(3)</span> Dekan kan etter søknad innvilge forlengelse av studieretten i inntil ett år dersom studiet nærmer seg fullførelse, eller det foreligger særlige omstendigheter.<span class="break">&nbsp;</span></td></tr></table><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2025-06-12-1278/§4-3" class=" reference" href="/forskrift/2025-06-12-1278/%C2%A74-3">§ 4-3</a> skal lyde:</p><a class="namedAnchor" name="a1"></a><a class="namedAnchor" name="AVSNITT_1"></a><table data-id="AVSNITT_1" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(1)</span> Studenter med nedsatt funksjonsevne eller særskilt behov har rett til egnet individuell tilrettelegging av lærested, undervisning, praksis, læremidler og eksamen etter <a data-id="lov/2024-03-08-9/§10-5" class=" reference" href="/lov/2024-03-08-9/%C2%A710-5">universitets- og høyskoleloven § 10-5</a>.</td></tr></table><a class="namedAnchor" name="a2"></a><a class="namedAnchor" name="AVSNITT_2"></a><table data-id="AVSNITT_2" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(2)</span> Tilretteleggingen kan ikke innebære en uforholdsmessig byrde for universitetet.</td></tr></table><a class="namedAnchor" name="a3"></a><a class="namedAnchor" name="AVSNITT_3"></a><table data-id="AVSNITT_3" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(3)</span> For å bestå utdanningen må studentene oppnå det læringsutbyttet som kreves. Tilrettelegging kan derfor ikke føre til en reduksjon av faglige krav.</td></tr></table><a class="namedAnchor" name="a4"></a><a class="namedAnchor" name="AVSNITT_4"></a><table data-id="AVSNITT_4" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(4)</span> Studentene kan søke om tilrettelegging innen fastsatte frister. Tilretteleggingsbehovet må dokumenteres ved legeerklæring eller annen dokumentasjon fra fagkyndig.<span class="break">&nbsp;</span></td></tr></table><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2025-06-12-1278/§5-1" class=" reference" href="/forskrift/2025-06-12-1278/%C2%A75-1">§ 5-1</a> skal lyde:</p><a class="namedAnchor" name="a1"></a><a class="namedAnchor" name="AVSNITT_1"></a><table data-id="AVSNITT_1" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(1)</span> Med eksamen menes all prøving som virker inn på karakteren i emnet. Formålet med eksamen er å måle studentenes oppnåelse av læringsutbyttene i emnet.</td></tr></table><a class="namedAnchor" name="a2"></a><a class="namedAnchor" name="AVSNITT_2"></a><table data-id="AVSNITT_2" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(2)</span> Eksamensform og vurderingsuttrykk skal fremgå av emnebeskrivelsen og kan ikke endres i inneværende semester. Rektor kan likevel foreta endringer dersom dette er tvingende nødvendig.</td></tr></table><a class="namedAnchor" name="a3"></a><a class="namedAnchor" name="AVSNITT_3"></a><table data-id="AVSNITT_3" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(3)</span> Eksamen skal normalt skje i individuell form, og slik individuell eksamen skal utgjøre minst halvparten av vurderingsgrunnlaget i det enkelte studieprogram.</td></tr></table><a class="namedAnchor" name="a4"></a><a class="namedAnchor" name="AVSNITT_4"></a><table data-id="AVSNITT_4" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(4)</span> Eksamen kan bestå av én eller flere deler. Dersom eksamen består av flere deler, skal beregning av endelig karakter fremgå av emnebeskrivelsen.</td></tr></table><a class="namedAnchor" name="a5"></a><a class="namedAnchor" name="AVSNITT_5"></a><table data-id="AVSNITT_5" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(5)</span> Ved hjemmeeksamen eller innlevering skal det fremgå av emnebeskrivelsen dersom samarbeid mellom studenter er tillatt.</td></tr></table><a class="namedAnchor" name="a6"></a><a class="namedAnchor" name="AVSNITT_6"></a><table data-id="AVSNITT_6" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(6)</span> Muntlig og utøvende eksamen skal være offentlig. Dekan kan gjøre unntak dersom gjennomføring av eksamen, personvernet til tredjepersoner, eller hensyn til studenten tilsier dette.</td></tr></table><a class="namedAnchor" name="a7"></a><a class="namedAnchor" name="AVSNITT_7"></a><table data-id="AVSNITT_7" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(7)</span> Løpende vurdering er en eksamensform der endelig karakter i et emne fastsettes på bakgrunn av flere deleksamener som arrangeres i løpet av semesteret. Det gis delkarakter for hver enkelt eksamensdel og endelig karakter i emnet fastsettes på bakgrunn av vekting av eksamensdelene. Vekting av eksamensdelene skal fremgå av emnebeskrivelsen. Tidspunktet for den enkelte deleksamen skal kunngjøres senest tre uker før eksamensdato.</td></tr></table><a class="namedAnchor" name="a8"></a><a class="namedAnchor" name="AVSNITT_8"></a><table data-id="AVSNITT_8" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(8)</span> Mappevurdering er en eksamensform sammensatt av flere arbeid. Mappen vurderes samlet, i samsvar med emnebeskrivelsen, og etter at alle arbeid er innlevert. Det gis én felles karakter ved sensur av mappen. Det er bare etterprøvbare arbeid som kan inngå i mappevurdering. Skriftlig skoleeksamen kan likevel ikke inngå i mappevurdering.</td></tr></table><a class="namedAnchor" name="a9"></a><a class="namedAnchor" name="AVSNITT_9"></a><table data-id="AVSNITT_9" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(9)</span> Justerende muntlig eksamen gjennomføres i etterkant av skriftlig eksamen og innebærer at studentene blir prøvd muntlig etter at en foreløpig karakter på skriftlig del er satt og kunngjort. Justerende muntlig eksamen kan som hovedregel justere den foreløpige karakteren opp eller ned én karakter. Studenter med gyldig fravær fra justerende muntlig eksamen skal få anledning til å gjennomføre justerende muntlig eksamen innen rimelig tid. Dette gjelder likevel ikke dersom det fremgår av emnebeskrivelsen at hele eksamen må gjennomføres på nytt for å sikre en faglig betryggende vurdering.<span class="break">&nbsp;</span></td></tr></table><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2025-06-12-1278/§6-2" class=" reference" href="/forskrift/2025-06-12-1278/%C2%A76-2">§ 6-2</a> skal lyde:</p><a class="namedAnchor" name="a1"></a><a class="namedAnchor" name="AVSNITT_1"></a><table data-id="AVSNITT_1" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(1)</span> Studentene er selv ansvarlig for å melde seg opp til eksamen innen fastsatte frister. Studentene skal kontrollere at de er oppmeldt til eksamen, og må melde fra til fakultetsadministrasjonen dersom oppmeldingen ikke er korrekt.</td></tr></table><a class="namedAnchor" name="a2"></a><a class="namedAnchor" name="AVSNITT_2"></a><table data-id="AVSNITT_2" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(2)</span> Etter skriftlig begrunnet søknad fra studenten, kan utdanningsavdelingen innvilge utsatt oppmelding til eksamen i inntil én uke etter fristens utløp. Etter dette tidspunktet skal søknader om oppmelding til eksamen kun unntaksvis innvilges. Forholdet som ligger til grunn for søknaden skal dokumenteres.</td></tr></table><a class="namedAnchor" name="a3"></a><a class="namedAnchor" name="AVSNITT_3"></a><table data-id="AVSNITT_3" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(3)</span> Ved ny ordinær eksamen gjelder det pensum og den eksamensform som er fastsatt for den aktuelle eksamen. I særlige tilfeller kan dekan, etter søknad, gi tillatelse til at studenten benytter samme pensum som ved forrige ordinære eksamen. Søknad om dette skal foreligge senest samtidig med studentens oppmelding til eksamen.<span class="break">&nbsp;</span></td></tr></table><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2025-06-12-1278/§6-3" class=" reference" href="/forskrift/2025-06-12-1278/%C2%A76-3">§ 6-3</a> skal lyde:</p><a class="namedAnchor" name="a1"></a><a class="namedAnchor" name="AVSNITT_1"></a><table data-id="AVSNITT_1" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(1)</span> Eksamensdato kunngjøres i Studentweb innen fastsatte frister. Ved Fakultetet for utøvende kunstfag kunngjøres utøvende eksamener i timeplansystemet.</td></tr></table><a class="namedAnchor" name="a2"></a><a class="namedAnchor" name="AVSNITT_2"></a><table data-id="AVSNITT_2" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(2)</span> Eksamensdato kan kun endres ved særlige tilfeller og senest tre uker før eksamen skal gjennomføres.</td></tr></table><a class="namedAnchor" name="a3"></a><a class="namedAnchor" name="AVSNITT_3"></a><table data-id="AVSNITT_3" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(3)</span> Frist for innlevering av bachelor- og masteroppgaver fastsettes av dekan selv og kunngjøres senest seks måneder før innlevering.</td></tr></table><a class="namedAnchor" name="a4"></a><a class="namedAnchor" name="AVSNITT_4"></a><table data-id="AVSNITT_4" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(4)</span> Opplysning om dato og sted for eksamen kunngjøres på Studentweb senest én uke før eksamen. Klokkeslett for eksamen kunngjøres i Studentweb eller på læringsplattform senest én uke før eksamen. Studenten er selv ansvarlig for å orientere seg om tidspunkt og sted for eksamen.</td></tr></table><a class="namedAnchor" name="a5"></a><a class="namedAnchor" name="AVSNITT_5"></a><table data-id="AVSNITT_5" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(5)</span> Eksamen skal gjennomføres innenfor undervisningsterminen for emnet.</td></tr></table><a class="namedAnchor" name="a6"></a><a class="namedAnchor" name="AVSNITT_6"></a><table data-id="AVSNITT_6" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(6)</span> Eksamensplanen fastsettes på grunnlag av det studieprogrammet studenten er tatt opp til. Universitetet er ikke ansvarlig for eventuelle kollisjoner mellom eksamener for studenter som velger et annet løp enn det ordinære.</td></tr></table><a class="namedAnchor" name="a7"></a><a class="namedAnchor" name="AVSNITT_7"></a><table data-id="AVSNITT_7" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(7)</span> Fristene i denne bestemmelsen kan fravikes for kontinuasjonseksamen etter <a data-id="forskrift/2025-06-12-1278/§6-7" class=" reference" href="/forskrift/2025-06-12-1278/%C2%A76-7">§ 6-7</a>, eksamen som gjennomføres eller endres som følge av utsatt innleveringsfrist etter <a data-id="forskrift/2025-06-12-1278/§6-4" class=" reference" href="/forskrift/2025-06-12-1278/%C2%A76-4">§ 6-4</a>, gyldig fravær etter <a data-id="forskrift/2025-06-12-1278/§6-6" class=" reference" href="/forskrift/2025-06-12-1278/%C2%A76-6">§ 6-6</a>, og formelle feil etter <a data-id="forskrift/2025-06-12-1278/§7-9" class=" reference" href="/forskrift/2025-06-12-1278/%C2%A77-9">§ 7-9</a>.<span class="break">&nbsp;</span></td></tr></table><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2025-06-12-1278/§6-6" class=" reference" href="/forskrift/2025-06-12-1278/%C2%A76-6">§ 6-6</a> skal lyde:</p><a class="namedAnchor" name="a1"></a><a class="namedAnchor" name="AVSNITT_1"></a><table data-id="AVSNITT_1" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(1)</span> Som gyldig fravær regnes:</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">a.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">egen sykdom, eller</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">b.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">annen tvingende fraværsgrunn.</td></tr></table><a class="namedAnchor" name="a2"></a><a class="namedAnchor" name="AVSNITT_2"></a><table data-id="AVSNITT_2" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(2)</span> Grunnlaget for fraværet skal dokumenteres og mottas av administrasjonen innen fem virkedager etter dato for eksamenen eller den obligatoriske aktiviteten. Dersom dokumentert søknad ikke er mottatt innen fristen, vil studenten bli registrert med et eksamensforsøk.</td></tr></table><a class="namedAnchor" name="a3"></a><a class="namedAnchor" name="AVSNITT_3"></a><table data-id="AVSNITT_3" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(3)</span> Utdanningsutvalget fastsetter regler og vilkår for godkjenning av gyldig fravær.<span class="break">&nbsp;</span></td></tr></table><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2025-06-12-1278/§6-7" class=" reference" href="/forskrift/2025-06-12-1278/%C2%A76-7">§ 6-7</a> skal lyde:</p><a class="namedAnchor" name="a1"></a><a class="namedAnchor" name="AVSNITT_1"></a><table data-id="AVSNITT_1" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(1)</span> Kontinuasjonseksamen er en eksamen som arrangeres for studenter som ikke har bestått, trukket seg under eksamen, eller som har gyldig fravær ved ordinær eksamen. Studenter som ikke oppfyller vilkårene etter denne bestemmelsen, har ikke adgang til kontinuasjonseksamen. Dekan kan gjøre unntak fra denne bestemmelsen dersom kontinuasjonseksamen allerede arrangeres.</td></tr></table><a class="namedAnchor" name="a2"></a><a class="namedAnchor" name="AVSNITT_2"></a><table data-id="AVSNITT_2" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(2)</span> Kontinuasjonseksamen arrangeres senest innen utgangen av første påfølgende semester etter ordinær eksamen, hovedsakelig i august for våremner og i februar for høstemner. Opplysning om dato, tidspunkt og sted kunngjøres på Studentweb senest én uke før eksamen. Det skal fremkomme av emnebeskrivelsen om og eventuelt hvordan det gjennomføres kontinuasjonseksamen ved løpende vurdering og mappevurdering.</td></tr></table><a class="namedAnchor" name="a3"></a><a class="namedAnchor" name="AVSNITT_3"></a><table data-id="AVSNITT_3" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(3)</span> Studenter har ikke krav på kontinuasjonseksamen for de enkelte deleksamener som arrangeres i løpet av semesteret. Dette gjelder også for de enkelte arbeid i en mappevurdering. Dekan selv fastsetter regler om muligheten for kontinuasjonseksamen for studenter som har gyldig fravær, ikke består, eller trekker seg fra deleksamen eller arbeid som inngår i mappevurdering.</td></tr></table><a class="namedAnchor" name="a4"></a><a class="namedAnchor" name="AVSNITT_4"></a><table data-id="AVSNITT_4" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(4)</span> Det gjennomføres ikke kontinuasjonseksamen for:</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">a.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">bachelor- og masteroppgaver. Ved gyldig fravær kan det søkes om utsatt frist etter <a data-id="forskrift/2025-06-12-1278/§6-4" class=" reference" href="/forskrift/2025-06-12-1278/%C2%A76-4">§ 6-4</a></td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">b.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">studenter som ikke gjennomfører, eller gjennomfører, men ikke består kontinuasjonseksamen</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">c.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">ekstraordinær eksamen.</td></tr></table><a class="namedAnchor" name="a5"></a><a class="namedAnchor" name="AVSNITT_5"></a><table data-id="AVSNITT_5" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(5)</span> Studenten er selv ansvarlig for å melde seg opp til kontinuasjonseksamen og bærer risikoen for eventuell kollisjon mellom obligatoriske aktiviteter og gjennomføring av kontinuasjonseksamen.</td></tr></table><a class="namedAnchor" name="a6"></a><a class="namedAnchor" name="AVSNITT_6"></a><table data-id="AVSNITT_6" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(6)</span> Ved Fakultet for utøvende kunstfag kan dekan selv fastsette regler for kontinuasjonseksamen ved utøvende eksamen.<span class="break">&nbsp;</span></td></tr></table><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2025-06-12-1278/§6-8" class=" reference" href="/forskrift/2025-06-12-1278/%C2%A76-8">§ 6-8</a> skal lyde:</p><p data-uid="0" class="morTag_a avsnitt">Med tellende eksamensforsøk menes at studenten:</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">a.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">har bestått eksamen</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">b.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">trekker seg under eksamen, uten gyldig fravær</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">c.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">ikke har møtt til eksamen, uten gyldig fravær</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">d.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">ikke har levert skriftlig eksamen, bachelor- eller masteroppgave innen angitt frist</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">e.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">ikke har bestått eksamen / karakter F</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">f.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">får eksamen annullert på grunn av fusk eller forsøk på fusk.<span class="break">&nbsp;</span></td></tr></table><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2025-06-12-1278/§6-10" class=" reference" href="/forskrift/2025-06-12-1278/%C2%A76-10">§ 6-10</a> skal lyde:</p><a class="namedAnchor" name="a1"></a><a class="namedAnchor" name="AVSNITT_1"></a><table data-id="AVSNITT_1" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(1)</span> Ekstraordinær eksamen er en eksamen som kan arrangeres ved behov; enten når det går mer enn ett år mellom to ordinære eksamener, når et emne opphører, eller i helt spesielle tilfeller. Ekstraordinær eksamen skal arrangeres innen ett studieår etter siste ordinære eksamen.</td></tr></table><a class="namedAnchor" name="a2"></a><a class="namedAnchor" name="AVSNITT_2"></a><table data-id="AVSNITT_2" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(2)</span> Studenter som tidligere har vært oppmeldt til eksamen i emnet og oppfyller eventuelle vilkår for å gå opp til eksamen i henhold til sist vedtatte emnebeskrivelse, har adgang til ekstraordinær eksamen.</td></tr></table><a class="namedAnchor" name="a3"></a><a class="namedAnchor" name="AVSNITT_3"></a><table data-id="AVSNITT_3" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(3)</span> Dersom ekstraordinær eksamen arrangeres, gjelder de samme regler for oppmelding som ved ordinær eksamen, så langt det er praktisk mulig.</td></tr></table><a class="namedAnchor" name="a4"></a><a class="namedAnchor" name="AVSNITT_4"></a><table data-id="AVSNITT_4" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(4)</span> Dersom eksamensformene mappevurdering eller deleksamen benyttes i emnet, kan dekan selv beslutte at ekstraordinær eksamen skal gjennomføres og at denne skal gjennomføres med annen vurderingsform.<span class="break">&nbsp;</span></td></tr></table><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2025-06-12-1278/§6-12" class=" reference" href="/forskrift/2025-06-12-1278/%C2%A76-12">§ 6-12</a> skal lyde:</p><a class="documentPart_scrollMargin" name="§6-12"></a><a name="PARAGRAF_6-12"></a><div data-id="PARAGRAF_6-12" class="morTag_xp display-only paragraf" id="PARAGRAF_6-12"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 6-12.</span><span class=" paragrafTittel "><em class=" ">Undervisningsspråk</em></span></span></h3><a class="namedAnchor" name="a1"></a><a class="namedAnchor" name="AVSNITT_1"></a><table data-id="AVSNITT_1" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(1)</span> Undervisningsspråket skal være norsk. Unntak må være faglig begrunnet.</td></tr></table><a class="namedAnchor" name="a2"></a><a class="namedAnchor" name="AVSNITT_2"></a><table data-id="AVSNITT_2" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(2)</span> Undervisningsspråk fastsettes i og skal fremgå av emnebeskrivelsen.<span class="break">&nbsp;</span></td></tr></table><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2025-06-12-1278/§6-13" class=" reference" href="/forskrift/2025-06-12-1278/%C2%A76-13">§ 6-13</a> skal lyde:</p></div><a class="documentPart_scrollMargin" name="§6-13"></a><a name="PARAGRAF_6-13"></a><div data-id="PARAGRAF_6-13" class="morTag_xp display-only paragraf" id="PARAGRAF_6-13"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 6-13.</span><span class=" paragrafTittel "><em class=" ">Eksamen og målform</em></span></span></h3><a class="namedAnchor" name="a1"></a><a class="namedAnchor" name="AVSNITT_1"></a><table data-id="AVSNITT_1" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(1)</span> Eksamen skal utformes på undervisningsspråket. Dersom undervisningsspråket er:</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">a.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">norsk, kan besvarelser også gis på svensk eller dansk,</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">b.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">norsk og engelsk, kan besvarelser gis på begge språk.</td></tr></table><a class="namedAnchor" name="a2"></a><a class="namedAnchor" name="AVSNITT_2"></a><table data-id="AVSNITT_2" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(2)</span> Studenter har rett til å levere eksamensbesvarelser på norsk.</td></tr></table><a class="namedAnchor" name="a3"></a><a class="namedAnchor" name="AVSNITT_3"></a><table data-id="AVSNITT_3" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(3)</span> Studenten kan kreve at skriftlige eksamensoppgaver på norsk gis på bokmål eller nynorsk. Unntak kan gjøres når det er nødvendig for å prøve fagspesifikke ferdigheter i nynorsk og bokmål.</td></tr></table><a class="namedAnchor" name="a4"></a><a class="namedAnchor" name="AVSNITT_4"></a><table data-id="AVSNITT_4" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(4)</span> Unntak fra første og andre ledd må være faglig begrunnet.</td></tr></table><a class="namedAnchor" name="a5"></a><a class="namedAnchor" name="AVSNITT_5"></a><table data-id="AVSNITT_5" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(5)</span> Besvarelser avgitt i strid med denne bestemmelsen vurderes til ikke bestått.<span class="break">&nbsp;</span></td></tr></table><p data-uid="0" class="morTag_am no-text-indent avsnitt">Ny § 6-14 skal lyde:</p></div><a class="documentPart_scrollMargin" name="§6-14"></a><a name="PARAGRAF_6-14"></a><div data-id="PARAGRAF_6-14" class="morTag_xp display-only paragraf" id="PARAGRAF_6-14"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 6-14.</span><span class=" paragrafTittel "><em class=" ">Hjelpemidler</em></span></span></h3><a class="namedAnchor" name="a1"></a><a class="namedAnchor" name="AVSNITT_1"></a><table data-id="AVSNITT_1" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(1)</span> Det fakultet som har ansvar for emnet, avgjør hvilke hjelpemidler som er tillatt. Oversikt over tillatte hjelpemidler ved eksamen skal fremgå av emnebeskrivelsen.</td></tr></table><a class="namedAnchor" name="a2"></a><a class="namedAnchor" name="AVSNITT_2"></a><table data-id="AVSNITT_2" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(2)</span> Hjelpemidler ved skriftlig skoleeksamen kan omfatte skrevne og trykte hjelpemidler, kalkulator, tegneutstyr og annet hjelpeutstyr. Kommuniserbare enheter tillates ikke, med mindre dette fremgår spesifikt, eller er innvilget som individuell tilrettelegging. Dersom kalkulator tillates brukt, skal den utgjøre en enkelt gjenstand. Programmerbar kalkulator er ikke tillatt med mindre dette er spesifikt angitt i oppgaveteksten. Det kan settes andre begrensninger for bruk av kalkulator i emnebeskrivelsen.</td></tr></table><a class="namedAnchor" name="a3"></a><a class="namedAnchor" name="AVSNITT_3"></a><table data-id="AVSNITT_3" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(3)</span> Ved hjemmeeksamen er normalt alle hjelpemidler tillatt, med mindre annet fremgår av emnebeskrivelsen. Det skal fremgå av emnebeskrivelsen hvorvidt samarbeid er tillatt.</td></tr></table><a class="namedAnchor" name="a4"></a><a class="namedAnchor" name="AVSNITT_4"></a><table data-id="AVSNITT_4" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(4)</span> Bruk eller besittelse av ulovlige hjelpemidler i forbindelse med gjennomføring av eksamen, betraktes som fusk eller forsøk på fusk etter <a data-id="forskrift/2025-06-12-1278/§7-11" class=" reference" href="/forskrift/2025-06-12-1278/%C2%A77-11">§ 7-11</a>.<span class="break">&nbsp;</span></td></tr></table><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2025-06-12-1278/§7-1" class=" reference" href="/forskrift/2025-06-12-1278/%C2%A77-1">§ 7-1</a> skal lyde:</p><a class="namedAnchor" name="a1"></a><a class="namedAnchor" name="AVSNITT_1"></a><table data-id="AVSNITT_1" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(1)</span> Det skal benyttes sensor ved vurdering av eksamen. I følgende tilfeller kreves det minst to sensorer:</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">a.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">sensur av eksamen som alene utgjør minst 15 studiepoeng</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">b.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">sensur av eksamen som ikke lar seg etterprøve</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">c.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">sensur av bacheloroppgave</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">d.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">sensur av masteroppgave, der minst en av sensorene skal være ekstern</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">e.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">klagesensur etter <a data-id="forskrift/2025-06-12-1278/§7-8" class=" reference" href="/forskrift/2025-06-12-1278/%C2%A77-8">§§ 7-8</a> og <a data-id="forskrift/2025-06-12-1278/§7-9" class=" reference" href="/forskrift/2025-06-12-1278/%C2%A77-9">7-9</a>, der minst én av sensorene skal være ekstern.</td></tr></table><a class="namedAnchor" name="a2"></a><a class="namedAnchor" name="AVSNITT_2"></a><table data-id="AVSNITT_2" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(2)</span> Sensor kan være faglærer, annen intern sensor, eller ekstern sensor. Ekstern sensor skal oppnevnes av dekan, normalt for en periode på tre år.</td></tr></table><a class="namedAnchor" name="a3"></a><a class="namedAnchor" name="AVSNITT_3"></a><table data-id="AVSNITT_3" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(3)</span> Ekstern sensor kan ikke være ansatt i hovedstilling eller bistilling ved Universitetet i Stavanger og heller ikke hatt engasjement som timelærer i det aktuelle emnet for eksamenskullet, eller en nær tilknytning til det fagmiljøet som har undervisning i emnet. Ekstern sensor må ha minst én av følgende kvalifikasjoner:</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">a.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">være ansatt som universitetslektor-/høgskolelektor-/amanuensisnivå eller høyere ved universitet, høgskole eller annen forskningsinstitusjon</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">b.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">på annen måte ha dokumentert vitenskapelig kompetanse på samme nivå</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">c.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">ha erfaring som sensor i vedkommende fag/emne ved universitet eller høyskole</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">d.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">gjennom yrkespraksis være særlig kvalifisert innen vedkommende fag/emne.</td></tr></table><a class="namedAnchor" name="a4"></a><a class="namedAnchor" name="AVSNITT_4"></a><table data-id="AVSNITT_4" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(4)</span> Ved sensur av bearbeidet bachelor- eller masteroppgave kan samme sensurkommisjon som ved førstegangsvurdering benyttes.<span class="break">&nbsp;</span></td></tr></table><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2025-06-12-1278/§7-2" class=" reference" href="/forskrift/2025-06-12-1278/%C2%A77-2">§ 7-2</a> skal lyde:</p></div><a class="documentPart_scrollMargin" name="§7-2"></a><a name="PARAGRAF_7-2"></a><div data-id="PARAGRAF_7-2" class="morTag_xp display-only paragraf" id="PARAGRAF_7-2"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 7-2.</span><span class=" paragrafTittel "><em class=" ">Sensorordninger</em></span></span></h3><a class="namedAnchor" name="a1"></a><a class="namedAnchor" name="AVSNITT_1"></a><table data-id="AVSNITT_1" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(1)</span> Det skal enten være ekstern sensor ved sensur av den enkelte eksamen eller ekstern evaluering av eksamens- og sensurordningen, jf. universitetets- og <a data-id="lov/2024-03-08-9/§11-6" class=" reference" href="/lov/2024-03-08-9/%C2%A711-6">høyskoleloven § 11-6 første ledd</a>.</td></tr></table><a class="namedAnchor" name="a2"></a><a class="namedAnchor" name="AVSNITT_2"></a><table data-id="AVSNITT_2" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(2)</span> Ved sensur av masteroppgave og ved klagesensur etter <a data-id="forskrift/2025-06-12-1278/§7-8" class=" reference" href="/forskrift/2025-06-12-1278/%C2%A77-8">§§ 7-8</a> og <a data-id="forskrift/2025-06-12-1278/§7-9" class=" reference" href="/forskrift/2025-06-12-1278/%C2%A77-9">7-9</a> er det krav om ekstern sensor i tillegg til intern sensor.</td></tr></table><a class="namedAnchor" name="a3"></a><a class="namedAnchor" name="AVSNITT_3"></a><table data-id="AVSNITT_3" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(3)</span> Ved eksamener hvor det ikke er krav om ekstern sensor etter annet ledd, skal ekstern sensor benyttes rullerende slik at alle emner har ekstern sensor minst én gang i løpet av en treårsperiode. For store kull kan ekstern sensor benyttes på en fastsatt del av besvarelsene, som danner grunnlag for vurdering av de øvrige besvarelsene. Dekan kan gjøre unntak for ekstern sensor ved flervalgseksamen.</td></tr></table><a class="namedAnchor" name="a4"></a><a class="namedAnchor" name="AVSNITT_4"></a><table data-id="AVSNITT_4" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(4)</span> I de tilfeller det ikke benyttes ekstern sensor ved den enkelte eksamen etter tredje ledd, skal kvalitetssikring skje gjennom ekstern evaluering på en av følgende måter:</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">a.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">ekstern deltakelse ved oppgaveutforming og fastsetting av eksamenskriterier</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">b.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">ekstern stikkprøvekontroll av sensur foretatt av intern sensor, gjennomført etter avsluttet sensur</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">c.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">ekstern evaluering av eksamener som inngår i endelig karakter.</td></tr></table><a class="namedAnchor" name="a5"></a><a class="namedAnchor" name="AVSNITT_5"></a><table data-id="AVSNITT_5" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(5)</span> Den som gjennomfører ekstern evaluering, skal oppfylle vilkårene for ekstern sensor etter <a data-id="forskrift/2025-06-12-1278/§7-1" class=" reference" href="/forskrift/2025-06-12-1278/%C2%A77-1">§ 7-1 (2)</a>.</td></tr></table><a class="namedAnchor" name="a6"></a><a class="namedAnchor" name="AVSNITT_6"></a><table data-id="AVSNITT_6" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(6)</span> Fakultetet kan i utfyllende regler fastsette strengere krav til sensur enn det som følger av denne bestemmelsen.<span class="break">&nbsp;</span></td></tr></table><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2025-06-12-1278/§7-6" class=" reference" href="/forskrift/2025-06-12-1278/%C2%A77-6">§ 7-6</a> skal lyde:</p><a class="namedAnchor" name="a1"></a><a class="namedAnchor" name="AVSNITT_1"></a><table data-id="AVSNITT_1" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(1)</span> Sensur skal kunngjøres på Studentweb innen 15 virkedager fra eksamen er gjennomført, hvis ikke særlige grunner gjør det nødvendig å bruke mer tid. Dersom saksbehandlingsfristen løper ut på en lørdag, helligdag eller dag som etter lovgivningen er likestilt med helligdag, forlenges fristen til nærmeste virkedag, jf. <a data-id="forskrift/2006-12-15-1456/§41" class=" reference" href="/forskrift/2006-12-15-1456/%C2%A741">forvaltningslovforskriften § 41</a>. Styret kan gjøre unntak fra sensurfristen etter <a data-id="lov/2024-03-08-9/§11-7" class=" reference" href="/lov/2024-03-08-9/%C2%A711-7">universitets- og høyskoleloven § 11-7 (4)</a>.</td></tr></table><a class="namedAnchor" name="a2"></a><a class="namedAnchor" name="AVSNITT_2"></a><table data-id="AVSNITT_2" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(2)</span> Etter at klagefristen er utløpt, skal klagesensur kunngjøres uten ugrunnet opphold.</td></tr></table><a class="namedAnchor" name="a3"></a><a class="namedAnchor" name="AVSNITT_3"></a><table data-id="AVSNITT_3" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(3)</span> Dersom endelig karakter fastsettes etter justerende muntlig eksamen, skal foreløpig karakter på den skriftlige delen kunngjøres før tidspunktet for justerende muntlig eksamen.</td></tr></table><a class="namedAnchor" name="a4"></a><a class="namedAnchor" name="AVSNITT_4"></a><table data-id="AVSNITT_4" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(4)</span> Dekan selv er ansvarlig for at sensurfristen overholdes. Dersom sensurfristen ikke kan overholdes, skal fakultetet snarest mulig informere de berørte studentene om dette, og opplyse ny dato for kunngjøring av sensur.</td></tr></table><a class="namedAnchor" name="a5"></a><a class="namedAnchor" name="AVSNITT_5"></a><table data-id="AVSNITT_5" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(5)</span> Sensurfristen for oppgaver på mer enn 15 studiepoeng er senest 25 virkedager fra innleveringsfristen. For masteroppgaver og andre større skriftlige arbeid med et omfang på 30 studiepoeng eller mer, er sensurfristen senest 40 virkedager fra innleveringsfristen.<span class="break">&nbsp;</span></td></tr></table><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2025-06-12-1278/§8-2" class=" reference" href="/forskrift/2025-06-12-1278/%C2%A78-2">§ 8-2</a> skal lyde:</p><p data-uid="0" class="morTag_a avsnitt">Vedtaksmyndighet følger av universitetets delegeringsreglement.</p></div></div><a class="namedAnchor" name="kapII"></a><a class="namedAnchor" name="kapii"></a><div data-level="1" data-id="KAPITTEL_2" data-refID="kapII" class="morTag_bz center kapittel" id="KAPITTEL_2"><h2 class="  ">II</h2><p data-uid="0" class="morTag_a avsnitt">Forskriften trer i kraft 1. januar 2027.</p></div></div></div></div>
+		</div>
+	</div>
+	<ul class="pager">
+
+		<li class="previous">
+        
+		</li>
+				<li class="complete">
+
+				</li>
+		<li class="next ">
+
+		</li>
+	</ul>
+
+
+	</div> <!-- / Wrapper-->
+
+	<div class="modal fade" id="deleModal" tabindex="-1" role="dialog" aria-labelledby="del" aria-hidden="true">
+		<div class="modal-dialog">
+			<div class="modal-content">
+				<div class="modal-header">
+					<button type="button" class="close" data-dismiss="modal" aria-hidden="true">&times;</button>
+					<p id="del" class="modal-title">Del dokument</p>
+				</div>
+						<div class="modal-body">
+							<input id="urlTextInput" aria-label="Lenken som fører til denne siden" class="form-control dele-url" value="https://lovdata.no/LTI/forskrift/2026-11-11-3157" autoselect/>
+							<a class="btn btn-primary btn-block URL" tabindex="0" role="button">Kopier URL</a>
+							<a class="btn btn-primary btn-block twitter" href="" target="_blank" role="button">Del på X</a>
+							<a class="btn btn-primary btn-block facebook" href="" target="_blank" role="button">Del på Facebook</a>
+							<a class="btn btn-primary btn-block linkedin" href="" target="_blank" role="button">Del på LinkedIn</a>
+							<a class="btn btn-primary btn-block email" href="" role="button">Del på e-post</a>
+						</div>
+			</div>
+			<!-- /.modal-content -->
+		</div>
+		<!-- /.modal-dialog -->
+	</div><!-- /.modal -->
+
+</main>
+
+	<script type="text/javascript">
+		$('.btn.btn-primary.btn-block.URL').click(function () {
+			$(".btn.btn-primary.btn-block.URL").select();
+			// Copy text to clipboard
+			document.execCommand('copy');
+		});
+		$(document).ready(function () {
+			var isSafari = /Safari/.test(navigator.userAgent) && /Apple Computer/.test(navigator.vendor);
+			if (navigator.userAgent.match(/(iPhone|iPod|iPad)/i) || isSafari) { // iOS + Safari does not like to have this decoded
+			} else if (location.hash != '' && decodeURIComponent(location.hash) != location.hash) {
+				location.hash = decodeURIComponent(location.hash);
+			} else if (window.location.hash == '') {
+			}
+		});
+	</script>
+
+
+
+<aside role="region" aria-labelledby="faq" class="help closed hidden-xs">
+	<h1 class="sr-only" id="faq">Brukerveiledning</h1>
+	<div class="open-help">
+		<button aria-label="Åpne informasjon om brukerveiledning" aria-expanded="false">
+			<span aria-hidden="true" class="toggle-open ss-icon ss-symbolicons-block">&#x2753;</span>
+			<span aria-hidden="true" class="toggle-close ss-icon ss-symbolicons-block">&#x2421;</span>
+		</button>
+		<noscript>
+			<a aria-label="Gå til hjelpeside" class="open-help-noscript" href="/info/faq"></a>
+		</noscript>
+	</div>
+	<div class="help-container hiddenSidePanel" aria-hidden="true">
+		<h2>Trenger du brukerveiledning?</h2>
+		<p><a class="infolink" href="/info/faq">Få svar på ofte stilte spørsmål her (FAQ)</a></p>
+		<p>Lovdata kan dessverre ikke svare på spørsmål angående juridiske problemer. Lovdata kan heller ikke bidra med å tolke regelverket eller finne frem til rettsregler som passer i et bestemt tilfelle. Kontakt den offentlige etaten spørsmålet gjelder, eventuelt advokat eller rettshjelper hvis du har behov for slik bistand.</p>
+
+		<h2>Fant du ikke det du lette etter?</h2>
+		<p>Send en e-post til <a class="infolink" href="mailto:support@lovdata.no">support@lovdata.no</a></p>
+	</div>
+</aside>
+<footer class="footer">
+	<a href="/info/personvern#cookies" class="cookieInfo" aria-hidden="true"><i class="ss-icon ss-symbolicons-line">&#x1F36A;</i><span class="cookie-label">Om informasjonskapsler</span></a>
+	<ul class="footer-nav">
+		<li><a lang="en" href="/info/information_in_english">Information in English</a></li>
+		<li class="ld-hidden-xs"><p tabindex="0" class="popover-parent" data-placement="top" data-toggle="popover" data-trigger="focus hover" title="" data-content="Hold inne Ctrl-tasten (Cmd-tasten på Mac). Trykk samtidig på + for å forstørre eller - for å forminske.">Juster tekststørrelse<span class="sr-only">Hold inne Ctrl-tasten (Cmd-tasten på Mac). Trykk samtidig på + for å forstørre eller - for å forminske.</span></p></li>
+		<li class="visible-xs"><a href="/info/faq">Hjelp</a></li>
+		<li><a href="/info/kontakt">Kontakt</a></li>
+		<li><a href="/info/brukeravtale">Brukeravtale</a></li>
+	</ul>
+</footer>
+
+	</body>
+</html>
+

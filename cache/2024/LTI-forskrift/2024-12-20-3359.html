@@ -1,0 +1,472 @@
+
+<!DOCTYPE html
+>
+<html lang="no" class="no-js">
+
+<head>
+	
+	<!-- Le styles --><link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Caveat">
+	<!-- Modaal -->
+	<link rel="stylesheet" href="/resources/css/modaal.min.css"><!--[if lt IE 9]><![endif]--><!-- Le scripts --><script>
+			var dev = false;
+		</script>
+		<!-- Plausible -->
+		<script defer data-domain="lovdata.no" src="https://plausible.io/js/plausible.js"></script>
+		<!-- End Plausible --><!-- Modaal --><link rel="icon" href="/resources/img/logo/new/lovdata-logosymbol-stortingsrod.svg" type="image/svg+xml" sizes="16x16 32x32 48x48 64x64">
+	<link rel="apple-touch-icon-precomposed" href="/resources/img/logo/new/lovdata-logosymbol-stortingsrod.svg" type="image/svg+xml" sizes="152x152">
+	<link rel="apple-touch-icon" href="/resources/img/logo/new/lovdata-logosymbol-stortingsrod.svg" type="image/svg+xml" sizes="152x152">
+
+	<meta charset="utf-8">
+	<title>Statlige planretningslinjer for klima og energi - Lovdata</title>
+	<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5">
+	<meta name="google-site-verification" content="ENJVlOsNC5zBiaC_PChgiRbBrUBjN6P-Owo6nwS9--Q"/>
+	<meta name="application-name" content="Lovdata"/>
+	<meta property="fb:admins" content="711945576, 714678011"/>
+		<meta name="robots" content="noodp">
+		<meta name="description" content="Statlige planretningslinjer for klima og energi">
+		<meta name="twitter:card" content="summary"/>
+		<meta name="twitter:description" content="Statlige planretningslinjer for klima og energi">
+		<meta name="twitter:site" content="@lovdata"/>
+		<meta name="twitter:title" content="Statlige planretningslinjer for klima og energi"/>
+</head>
+
+	<body class="template-document">
+
+	<div aria-hidden="true" class="print-logo">
+		<img src="/resources/img/logo/new/lovdata-logo-primaer.svg" alt="Lovdata-logo"/>
+	</div>
+
+	<div id="skiplinks">
+		<a href="#main-content">Til hovedinnhold</a>
+	</div>
+
+<header>
+	<div class="ld-navbar" id="ld-navbar">
+
+		<a class="logo" href="/" aria-label="Til forsiden"></a>
+
+				<button class="open-search" aria-label="Åpne søk">
+			<i class="ss-icon ss-symbolicons-block" aria-hidden="true">&#x1F50D;</i>
+		</button>
+
+		<div class="middleContainer">
+			<a tabindex="0" role="button" aria-label="Åpne/lukk meny" class="menu_toggler" aria-expanded="false">
+				<span></span>
+			</a>
+
+			<form class="mainSearch" role="search" id="sok" action="/sok" METHOD="get">
+
+
+				<script>
+					document.addEventListener("DOMContentLoaded", function () {
+						const searchInput = document.getElementById("globSearch");
+						const form = document.querySelector("form");
+
+						form.addEventListener("submit", function () {
+							searchInput.classList.add("loading");
+						});
+
+						searchInput.addEventListener('keydown', event => { //Turn textarea into input.
+							if (event.code === 'Enter') {
+								event.preventDefault();
+								form.submit();
+								searchInput.classList.add("loading");
+							}
+						});
+					});
+
+					var searchInDocumentPlaceholder = '';
+					var searchInDocument = '';
+
+					// JavaScript function to monitor input and apply changes
+					document.addEventListener("DOMContentLoaded", function () {
+						const searchInput = document.getElementById("globSearch");
+						const form = document.getElementById("sok");
+						const wordCounter = document.getElementById("word-counter");
+						const freeSearchHelpText = document.getElementById("freesearch-help-text");
+						const bottomInfo = document.getElementById("search-bottom-info");
+
+						searchInput.placeholder = 'Søk med opp til fem søkeord eller skriv lengre for å gjøre et frisøk'
+
+						// Handle changes to the form class and action
+						searchInput.addEventListener("input", function () {
+							var startsWithQuote = (searchInput.value.startsWith("\"") || searchInput.value.startsWith("\'") || searchInput.value.startsWith("«"));
+							var blankSpaceCount = (searchInput.value.match(/ ./g) || []).length;
+							if (blankSpaceCount !== 0) {
+								blankSpaceCount += 1;
+							}
+
+							if (blankSpaceCount > 5 && !startsWithQuote) {
+								wordCounter.style.visibility = "visible"
+								searchInput.classList.add("expanded");
+
+								// Change the form action to "/frisok"
+								form.setAttribute("action", "/frisok");
+								form.setAttribute("method", "POST");
+								wordCounter.innerHTML = searchInput.value.length + "/500";
+								freeSearchHelpText.innerHTML = 'Nå gjør du et frisøk. Du kan stille et spørsmål, forklare en situasjon eller beskrive hva du leter etter.'
+								searchInput.classList.add("frisok-icon")
+							} else {
+								if (blankSpaceCount === 0) {
+									bottomInfo.style.display = "none"
+								} else {
+									bottomInfo.style.display = "flex"
+									wordCounter.innerHTML = blankSpaceCount + "/5";
+									freeSearchHelpText.innerHTML = 'Bruk mer enn fem søkeord for å gjøre et frisøk.'
+								}
+
+								searchInput.classList.remove("expanded");
+								searchInput.classList.remove("frisok-icon")
+
+								form.setAttribute("action", "/sok"); // Set the form action back to "/sok"
+								form.setAttribute("method", "GET");
+							}
+						});
+
+						const updateHeightOfSearchBox = () => {
+							var expandedSearchField = 0
+							searchInput.style.height = 'auto';
+							const newHeightOfInput = expandedSearchField + searchInput.scrollHeight;
+							searchInput.style.height = newHeightOfInput + 'px';
+						};
+						searchInput.addEventListener('input', updateHeightOfSearchBox);
+					});
+				</script>
+
+				<div class="search">
+					<label class="sr-only" for="globSearch">Søketekst</label>
+					<span class="search-box-container">
+						<div class="search-box-container-absolute">
+							<textarea class="search-input" type="text" id="globSearch" name="q"
+							
+							placeholder="Søk med opp til fem søkeord eller skriv lengre for å gjøre et frisøk"></textarea>
+							<div class="search-bottom-info" id="search-bottom-info">
+								<div class="freesearch-help-text" id="freesearch-help-text"></div>
+								<div class="word-counter" id="word-counter" title="Dersom du bruker mer enn fem søkeord vil du utføre et frisøk"></div>
+							</div>
+						</div>
+					</span>
+					<input type="submit" class="submit" value="Søk">
+					<div class="close-mobile-search">Avbryt</div>
+				</div>
+			</form>
+		</div>
+		<a class="pro-login" href="/pro&#x2f;LTI&#x2f;forskrift&#x2f;2024-12-20-3359" title="Logg inn"><span>Logg inn</span><i class="ss-icon ss-symbolicons-block">&#x1F512;</i></a>
+	</div>
+</header>
+	<nav aria-labelledby="menuHeader">
+		<h1 class="sr-only" id="menuHeader">Hovedmeny</h1>
+		<!-- Menu content -->
+		<div class="leftPanel">
+		<div class="left-menu" aria-hidden="true">
+			<div class="menu-item-container hidden">
+				<ul class="top-level-menu">
+					<li class="resIcon top-level">
+						<div class="gmi-container leftIcon">
+							<button class="gliding-menu-item menuTgl" aria-expanded="false">Rettskilder</button>
+						</div>
+						<ul class="second-level-menu hiddenSubMenu" aria-hidden="true">
+							<li class="lovIcon second-level-icon resources">
+								<div class="gmi-container leftIcon">
+									<a class="gliding-menu-item" href="/register/lover">Lover</a>
+								</div>
+							</li>
+							<li class="sntForIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/forskrifter">Sentrale forskrifter mv.</a></div>
+							</li>
+							<li class="lokForIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/lokaleForskrifter">Lokale forskrifter</a></div>
+							</li>
+							<li class="ltIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/lovtidend">Norsk Lovtidend</a></div>
+							</li>
+							<li class="storVedIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/stortingsvedtak">Stortingsvedtak</a></div>
+							</li>
+							<li class="eosIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/eosAvtalen">EØS-avtalen</a></div>
+							</li>
+							<li class="traIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/traktater">Norges traktater</a></div>
+							</li>
+							<li class="decIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/avgjørelser">Rettsavgjørelser</a></div>
+							</li>
+							<li class="trrIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/trygderetten">Trygderettssaker</a></div>
+							</li>
+							<li class="tarIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/tariffavtaler">Tariffavtaler</a></div>
+							</li>
+							<li class="forarbeidIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/husleietvistutvalget">Husleietvistutvalget</a></div>
+							</li>
+							<li class="forarbeidIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/personvernnemnda">Personvernnemnda</a></div>
+							</li>
+							<li class="sphIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/sph">Statens Personalhåndbok</a></div>
+							</li>
+							<li class="lovIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/loverEngelsk">Translated acts</a></div>
+							</li>
+							<li class="sntForIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/forskrifterEngelsk">Translated regulations</a></div>
+							</li>
+							<li class="decIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/avgjørelserEngelsk">Translated decisions</a></div>
+							</li>
+						</ul>
+					</li>
+					<li class="servIcon top-level">
+						<div class="gmi-container leftIcon">
+							<button class="gliding-menu-item menuTgl">Tjenester</button>
+						</div>
+						<ul class="second-level-menu hiddenSubMenu" aria-hidden="true">
+							<li class="proIcon second-level-icon">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="https://pro.lovdata.no">Lovdata Pro</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="https://www.europalov.no">Europalov.no</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/api">API</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/rss">RSS-feed</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/eli">ELI (beta)</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/publikasjoner">E-publikasjoner</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/tjenester/tidsskrift">Tidsskrifter</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="https://hjelp.lovdata.no/article/170-sokeoppdrag-og-utskrifter">Søkeoppdrag</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="http://hjelp.lovdata.no/article/97-kursinformasjon">Kurs</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/eksamen">Eksamen</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/landslov">Landsloven</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/22juli">22. juli-saken</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/advokater">Advokatoversikt</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/lenker">Lenker</a>
+								</div>
+							</li>
+						</ul>
+					</li>
+					<li class="infIcon top-level">
+						<div class="gmi-container leftIcon">
+							<button class="gliding-menu-item menuTgl">Om Lovdata</button>
+						</div>
+						<ul class="second-level-menu hiddenSubMenu" aria-hidden="true">
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/om_lovdata">Generell informasjon</a></div>
+							</li>
+							<li>
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/brukeravtale">Brukeravtale</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/redaktoransvar">Redaktøransvar</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/kontakt">Kontakt oss</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/milopolicy">Miljøpolicy</a></div>
+							</li>
+						</ul>
+					</li>
+				</ul>
+
+				<ul class="top-level-menu">
+					<li class="menuItm grlIcon top-level btmIcon">
+						<div class="gmi-container leftIcon"><a class="gliding-menu-item grl" href="https://grunnloven.lovdata.no">Grunnloven</a></div>
+					</li>
+					<li class="menuItm cookIcon top-level btmIcon">
+						<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/info/personvern">Personvern</a></div>
+					</li>
+					<li class="menuItm linkedinIcon top-level btmIcon">
+						<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="https://www.linkedin.com/company/lovdata/">Linkedin</a></div>
+					</li>
+				</ul>
+			</div>
+		</div>
+		</div>
+	</nav>
+
+<main id="main-content" class="docMain">
+
+
+	<script type="text/javascript">
+		var documentURL = "/dokument/LTI/forskrift/2024-12-20-3359";
+	</script>
+
+	<section aria-labelledby="toolHeader">
+		<h1 class="sr-only" id="toolHeader">Verktøylinje</h1>
+		<div class="fixed-header">
+			<div class="dropdown-wrap">
+				<div class="bgcDoc">
+					<p aria-hidden="true">Statlige planretningslinjer for klima og energi</p>
+				</div>
+			</div>
+			<a class="open-meta-list open-meta-list-dropdown"><i class="ss-icon  ss-symbolicons-block">&#xEE00;</i></a>
+			<ul class="meta-list">
+				<li>
+					<a role="button" aria-label="Skriv ut" href="javascript:print()" class="tooltip-parent" data-toggle="tooltip" data-placement="bottom" title="Skriv ut"><i aria-hidden="true" class="ss-icon ss-symbolicons-block">&#x2399;</i></a>
+				</li>
+						<li>
+							<a role="button" tabindex="0" aria-label="Del dokument" class="tooltip-parent share-dokument" data-toggle="tooltip" data-placement="bottom" title="Del dokument" data-id="https://lovdata.no/LTI/forskrift/2024-12-20-3359"><i aria-hidden="true" class="ss-icon  ss-symbolicons-block">&#xF601;</i></a>
+						</li>
+			</ul>
+			<ul class="meta-list-dropdown">
+				<li class="mobile-only"><a><i class="ss-icon ss-symbolicons-block">&#x2399;</i>Skriv ut</a></li>
+						<li><a tabindex="0" role="button" class="share-dokument" data-id="https://lovdata.no/LTI/forskrift/2024-12-20-3359"><i aria-hidden="true" class="ss-icon  ss-symbolicons-block">&#xF601;</i>Del dokument</a></li>
+			</ul>
+		</div>
+
+	</section>
+
+
+	<div class="outer-main-content specialDoc gazetteBorder ">
+				<div class="docStatusBanner gazette"><p>Opprinnelig kunngjort versjon</p></div>
+				<div class="printDocStatusBanner gazette"><p>Opprinnelig kunngjort versjon</p></div>
+		<div class="lt-inner-main-content main-content" > 
+			<div class="header inner-max-width">
+				<p class="hjemmel small gray"></p>
+			</div>
+
+			<div id="map" class="map"></div>
+
+<div id="maincolOneColumn"><div id="lovdataDocument" class=" commentWidget desktop"><div class="lt-ajour-varsel"><a href="/static/lovtidend/ltavd1/2024/sf-20241220-3359.pdf" target="blank" role="button" class="btn btn-default docView"><img src="/resources/images/blue-document-pdf.png" alt="PDF-ikon" class="freeBtnIcon"/>PDF-versjon</a><a href="/static/lovtidend/ltavd1/2024/sf-20241220-3359.pdf.asc" target="blank" role="button" class="btn btn-default docView"><img src="/resources/images/lock.png" alt="Hengelås-ikon" class="freeBtnIcon"/>Signatur</a><a href="/xml/LTI/sf-20241220-3359.xml" target="blank" role="button" class="btn btn-default docView"><img src="/resources/images/blue-document-node.png" alt="Dokument-ikon" class="freeBtnIcon"/>XML-versjon</a><a class="reference btn btn-default docView" href="/SF/forskrift/2024-12-20-3359">➦ Gå til ajourført versjon</a></div><div class=" metaWrapper" id="documentMeta"><table style="width:100%" class="metaTitle"><tr><td class="metaTitleEmblem mediumIcons lightgray"><img width="40" style="background-size: 100%" src="/resources/images/document/lovtidend-skjold.png" alt="Norsk Lovtidend logo"/></td><td class="metaTitleText"><h1 aria-labelledby="docStatus">Statlige planretningslinjer for klima og energi</h1></td></tr></table><table class=" meta" style="width:100%"><tbody><tr class="odd"><th class=" metafieldLabel">Dato</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_dato">FOR-2024-12-20-3359</td></tr><tr class="even"><th class=" metafieldLabel">Departement</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_departement">Kommunal- og distriktsdepartementet</td></tr><tr class="odd"><th class=" metafieldLabel">Ikrafttredelse</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_ikraft">20.12.2024</td></tr><tr class="even"><th class=" metafieldLabel">Endrer</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_endrer"><a data-id="forskrift/2018-09-28-1469" class=" reference" href="/forskrift/2018-09-28-1469">FOR-2018-09-28-1469</a></td></tr><tr class="odd"><th class=" metafieldLabel">Hjemmel</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_hjemmel"><a data-id="lov/2008-06-27-71/§6-2" class=" reference" href="/lov/2008-06-27-71/%C2%A76-2">LOV-2008-06-27-71-§6-2</a></td></tr><tr class="even"><th class=" metafieldLabel">Kunngjort</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_kunngjort">23.12.2024   kl. 10.10</td></tr><tr class="odd"><th class=" metafieldLabel">Rettet</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_rettet">24.01.2025 (rettelse ved protokolltilførsel, se nederst).</td></tr><tr class="even"><th class=" metafieldLabel">Journalnr</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_journalfoert">2024-1671</td></tr></tbody></table></div><div class="metaBottom"></div><hr class="red"/><div id="documentBody"><p data-uid="0" class="morTag_mf small no-text-indent marg"><strong class=" ">Hjemmel:</strong> Fastsatt ved kgl.res. 20. desember 2024 med hjemmel i <a data-id="lov/2008-06-27-71/§6-2" class=" reference" href="/lov/2008-06-27-71/%C2%A76-2">lov 27. juni 2008 nr. 71 om planlegging og byggesaksbehandling (plan- og bygningsloven) § 6-2 første ledd</a>. Fremmet av Kommunal- og distriktsdepartementet.</p><a class="namedAnchor" name="kap1"></a><div data-level="1" data-id="KAPITTEL_1" data-refID="kap1" class="morTag_b kapittel" id="KAPITTEL_1"><h2 class="  ">1. Formål</h2><p data-uid="0" class="morTag_a avsnitt">Formålet med retningslinjene er å sikre at klima og energi vektlegges i planleggingen etter <a data-id="lov/2008-06-27-71" class=" reference" href="/lov/2008-06-27-71">plan- og bygningsloven</a> og øvrig myndighetsutøvelse og virksomhet i staten, kommunene og fylkeskommunene. Klima omfatter både reduksjon av klimagassutslipp, karbonopptak og -lagring og tilpasning til forventede klimaendringer. Retningslinjene tydeliggjør statens forventninger til hvordan dette skal gjøres, og statens bidrag til kunnskapsgrunnlag og veiledning.</p><p data-uid="0" class="morTag_a avsnitt">Retningslinjene skal bidra til at:</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">a)</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Norge når sine nasjonale klimamål som fastsatt i <a data-id="lov/2017-06-16-60" class=" reference" href="/lov/2017-06-16-60">klimaloven</a></td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">b)</td><td class=" morTableVerticalAlignTop morTableAlignLeft">livsgrunnlaget og naturmangfoldet sikres for dagens og framtidige generasjoner</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">c)</td><td class=" morTableVerticalAlignTop morTableAlignLeft">god forsyningssikkerhet for energi opprettholdes</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">d)</td><td class=" morTableVerticalAlignTop morTableAlignLeft">samfunnet og økosystemene forberedes på og tilpasses klimaendringene</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">e)</td><td class=" morTableVerticalAlignTop morTableAlignLeft">arbeidet med å redusere klimagassutslipp, mer effektiv og fleksibel energibruk, bedre klimatilpasning og andre miljømål ses i sammenheng</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">f)</td><td class=" morTableVerticalAlignTop morTableAlignLeft">stat, fylkeskommuner og kommuner får klargjort sine roller og ansvar</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">g)</td><td class=" morTableVerticalAlignTop morTableAlignLeft">kommuner og fylkeskommuner prioriterer klima- og energihensyn i sin myndighetsutøvelse, og kommunene i sin virksomhet.</td></tr></table></div><a class="namedAnchor" name="kap2"></a><div data-level="1" data-id="KAPITTEL_2" data-refID="kap2" class="morTag_b kapittel" id="KAPITTEL_2"><h2 class="  ">2. Virkeområde</h2><p data-uid="0" class="morTag_a avsnitt">Retningslinjene gjelder for hele landet.</p><p data-uid="0" class="morTag_a avsnitt">Retningslinjene skal legges til grunn ved kommunal, regional og statlig planlegging etter <a data-id="lov/2008-06-27-71" class=" reference" href="/lov/2008-06-27-71">plan- og bygningsloven</a>, og kommunal virksomhet.</p><p data-uid="0" class="morTag_a avsnitt">Retningslinjene skal legges til grunn i enkeltvedtak som kommunale, regionale og statlige organer treffer etter <a data-id="lov/2008-06-27-71" class=" reference" href="/lov/2008-06-27-71">plan- og bygningsloven</a> og annen lovgivning.</p><p data-uid="0" class="morTag_a avsnitt">Statsforvalteren, statlige sektormyndigheter og fylkeskommunene skal legge retningslinjene til grunn for sin veiledning, samordning, og øvrig medvirkning i planprosesser.</p></div><a class="namedAnchor" name="kap3"></a><div data-level="1" data-id="KAPITTEL_3" data-refID="kap3" class="morTag_b kapittel" id="KAPITTEL_3"><h2 class="  ">3. Generelle retningslinjer</h2><p data-uid="0" class="morTag_a avsnitt">Hensynet til klima, natur og energi skal ha høy prioritet i sektorenes arbeid, og sees i sammenheng. Det skal også tas hensyn til effektiv ressursbruk for samfunnet.</p><p data-uid="0" class="morTag_a avsnitt">Statlige, regionale og kommunale organer skal i sin planlegging og enkeltvedtak etter <a data-id="lov/2008-06-27-71" class=" reference" href="/lov/2008-06-27-71">plan- og bygningsloven</a> eller annen lovgivning legge til rette for:</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">a.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">arealbruk og løsninger som reduserer klimagassutslippene, opprettholder arealenes evne til karbonopptak- og lagring og støtter omstilling til et lavutslippssamfunn</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">b.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">effektiv og fleksibel energibruk</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">c.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">utbygging av fornybar energi</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">d.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">en sirkulær økonomi</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">e.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">at samfunnet og økosystemene forberedes på og tilpasses et klima i endring.</td></tr></table><p data-uid="0" class="morTag_a avsnitt">Kommunene skal også legge til rette for dette i sin øvrige virksomhet, og fylkeskommunene bør gjøre det samme så langt de finner det formålstjenlig.</p><p data-uid="0" class="morTag_a avsnitt">Arbeidet med utslippsreduksjoner og klimatilpasning skal støtte opp om arbeidet med å nå FNs bærekraftsmål.</p><p data-uid="0" class="morTag_a avsnitt">Kommunene, fylkeskommunene og staten skal samarbeide slik at hensynet til reduksjon av klimagassutslipp, tilpasning til et klima i endring, og effektiv og fleksibel energibruk er godt samordnet på tvers av sektorer og forvaltningsnivåer.</p><p data-uid="0" class="morTag_a avsnitt">Statlige instanser og fylkeskommunen skal bistå kommunene i arbeidet med å finne lokale løsninger som ivaretar hensynet til både lokalsamfunnsutvikling, energisystemet, klimagassutslipp og klimatilpasning.</p><p data-uid="0" class="morTag_a avsnitt">Planer i strid med retningslinjene kan gi grunnlag for innsigelse eller innvending. Innsigelse eller innvending skal avgrenses til konflikter med nasjonale eller vesentlige regionale interesser.</p></div><a class="namedAnchor" name="kap4"></a><div data-level="1" data-id="KAPITTEL_4" data-refID="kap4" class="morTag_b kapittel" id="KAPITTEL_4"><h2 class="  ">4. Retningslinjer for klimagassreduksjon og energiplanlegging</h2><a class="namedAnchor" name="kap4.1"></a><div data-level="2" data-id="KAPITTEL_4-1" data-refID="kap4.1" class="morTag_o kapittel" id="KAPITTEL_4-1"><h3 class="  ">4.1 Staten, fylkeskommunene og kommunene sitt ansvar for å skaffe og bruke kunnskap</h3><p data-uid="0" class="morTag_a avsnitt">Staten skal levere følgende oppdaterte kunnskap til bruk i omstillingsarbeidet:</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">a.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">regnskap for direkte utslipp i kommunene</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">b.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">regnskap for utslipp og opptak fra skog- og arealbrukssektoren i kommunene</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">c.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">kommunefordelt energiregnskap</td></tr></table><p data-uid="0" class="morTag_a avsnitt">Staten skal gi veiledning og informasjon om:</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">d.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">aktuelle klimatiltak og virkemidler</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">e.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">karbonrike arealer</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">f.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">hvordan kommunen kan få en overordnet oversikt over direkte klimagassutslipp fra kommunenes egen virksomhet</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">g.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">effektiv og fleksibel energibruk</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">h.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">hvordan sirkulær økonomi kan bidra til å redusere klimagassutslipp</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">i.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">relevante verktøy</td></tr></table><p data-uid="0" class="morTag_a avsnitt">Fylkeskommunene skal ta oppdatert kunnskap i bruk i regional planlegging, herunder:</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">j.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">bruke kunnskap omtalt i punkt 4.1 bokstav a–i</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">k.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">i sitt planarbeid ha oversikt over regionale aktiviteter og utviklingstrekk som kan medføre betydelige endringer i klimagassutslipp og energibruk</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">l.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">bruke kunnskapen i punkt 4.1 bokstav a–k i sin rolle som veileder for kommunene</td></tr></table><p data-uid="0" class="morTag_a avsnitt">Fylkeskommunene og statsforvalterne bør ta initiativ til samarbeid og læring om klimaomstilling på tvers av kommunegrenser og regioner, og spesielt rette sitt arbeid mot kommuner som vil ha særlig stor nytte av det. Det samme gjelder for effektiv og fleksibel energibruk.</p><p data-uid="0" class="morTag_a avsnitt">Kommunene skal ta oppdatert kunnskap i bruk i egen samfunns- og arealplanlegging, annen myndighetsutøvelse og i kommunens øvrige virksomhet, herunder:</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">m.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">bruke kunnskap omtalt i punkt 4.1 bokstav a–i</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">n.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">ha en overordnet oversikt over direkte klimagassutslipp fra kommunens egen virksomhet</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">o.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">ha oppdatert oversikt over energibruk, relevante energieffektiviseringstiltak og muligheten for lokal energiproduksjon i kommunens egen virksomhet</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">p.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">ha oppdatert oversikt over muligheten for forsyning av varme og kjøling basert på lokale energikilder, herunder overskuddsvarme</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">q.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">ha oversikt over lokale aktiviteter og utviklingstrekk som kan medføre betydelige endringer i klimagassutslipp og energibruk</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">r.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">innhente informasjon fra lokale nettkonsesjonærer om kraftnett og søke å innhente informasjon fra fjernvarmeaktører om fjernvarmenett</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">s.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">samarbeide med nettselskapene i deres utredningsprosesser, blant annet for å avdekke behov for utvidelser i kraftnettkapasitet og alternativer til dette</td></tr></table><p data-uid="0" class="morTag_a avsnitt">Ved planlegging der samiske rettighetshavere og interesser blir berørt skal kommuner og fylkeskommuner gjennomføre konsultasjoner med representanter for berørte samiske interesser, dersom de ønsker dette.</p></div><a class="namedAnchor" name="kap4.2"></a><div data-level="2" data-id="KAPITTEL_4-2" data-refID="kap4.2" class="morTag_o kapittel" id="KAPITTEL_4-2"><h3 class="  ">4.2 Retningslinjer for overordnet kommunal og regional klima- og energiplanlegging</h3><p data-uid="0" class="morTag_a avsnitt">Fastsetting og oppfølging av mål og tiltak i styringsdokumenter:</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">a.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Kommunene skal i sin samfunnsplanlegging innarbeide ambisiøse og konkrete mål, tiltak og virkemidler for klimaomstilling, og effektiv og fleksibel energibruk, i egen virksomhet og innen sitt geografiske område, i tråd med punkt 4.1 bokstav m–s.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">b.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Kommunen skal i sitt arbeid med mål, tiltak og virkemidler legge til rette for innspill og medvirkning fra innbyggere, næringsliv og sivilsamfunn.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">c.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Målene skal knyttes til konkrete tiltak og virkemidler, og innarbeides i styringsdokumenter som revideres regelmessig, minst hvert fjerde år.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">d.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Kommunene bør prioritere tiltak og virkemidler som er kostnadseffektive sammenlignet med andre tiltak og virkemidler som kan gjennomføres for å nå målene kommunene fastsetter.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">e.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Styringsdokumentene skal vise en tydelig fordeling av ansvar for oppfølging, og ha tidsfrister for gjennomføring av tiltak.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">f.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Fylkeskommunene skal i sin regionale planstrategi sette ambisiøse og konkrete klima- og energimål, og vurdere hvordan klima- og energihensyn skal tas opp gjennom videre regional planlegging. Dersom konkrete klima- og energimål er forankret i en vedtatt regional plan, trenger det ikke å inngå i planstrategien.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">g.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Fylkeskommunen skal i sitt arbeid med klima- og energimål jf. punkt 4.2 bokstav f legge til rette for innspill fra kommunene.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">h.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Fylkeskommunene bør utarbeide mål, tiltak og virkemidler for klima og energi i egen virksomhet i den grad de finner det formålstjenlig. Mål og eventuelle tiltak bør følge samme retningslinjer for klima- og energiarbeidet som gjelder for kommunene.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">i.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Kommunene og fylkeskommunene skal jevnlig evaluere sin måloppnåelse. Evalueringen skal legges til grunn i den regelmessige revideringen jf. punkt 4.2 bokstav c, og offentliggjøres.</td></tr></table><p data-uid="0" class="morTag_a avsnitt">Retningslinjer for klima- og energiarbeidet:</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">j.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Kommunene skal arbeide for lavest mulig utslipp og strekke seg mot nullutslipp i hele sin virksomhet.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">k.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Kommunene skal ta i bruk og fremme klimavennlige og energieffektive løsninger i egen virksomhet, og i sine innkjøp av varer og tjenester etter regelverket om offentlige anskaffelser.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">l.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Kommunene skal redusere energibruken i egen drift, og gjennomføre tiltak som øker energifleksibiliteten der dette er relevant. Dette skal skje på en måte som hensyntar klima.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">m.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Kommunene og fylkeskommunene skal i sin rolle som samfunnsutvikler, aktivt legge til rette for at næringslivet og innbyggerne kutter sine utslipp, sin energibruk, og omstiller seg til lavutslippssamfunnet og en sirkulær økonomi. Dette bør skje i dialog med relevante aktører innenfor blant annet renovasjon og ombruk.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">n.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Kommunene skal samarbeide med fjernvarmekonsesjonærer for å utnytte lokale varmeressurser på en god måte.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">o.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Kommunene skal samarbeide med nettselskapene i deres utredningsprosesser, herunder i å avdekke behov for utvidelser i kraftnettkapasitet og alternativer til dette.</td></tr></table></div><a class="namedAnchor" name="kap4.3"></a><div data-level="2" data-id="KAPITTEL_4-3" data-refID="kap4.3" class="morTag_o kapittel" id="KAPITTEL_4-3"><h3 class="  ">4.3 Retningslinjer for hvordan energi, opptak og utslipp av klimagasser skal ivaretas i arealplanlegging</h3><p data-uid="0" class="morTag_a avsnitt">For å nå nasjonale klimamål, må arealplanleggingen legge til rette for utslippsfrie, arealeffektive, energieffektive og ressurseffektive løsninger.</p><p data-uid="0" class="morTag_a avsnitt">Følgende gjelder for hvordan klima- og energihensyn skal ivaretas i arealplanleggingen:</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">a.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Reduksjon av klimagassutslipp skal vektlegges i arealplanleggingen</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">b.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Ved revisjon av kommuneplanens arealdel skal kommunen vurdere om tidligere vedtatt arealbruk svarer til gjeldende nasjonale klimamål. Det skal vurderes å ta ut eller redusere omfanget av utbyggingsarealer som ikke lenger bør bygges ut.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">c.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Planmyndigheten skal vurdere om tiltak som har negativ klimaeffekt kan unngås, flyttes eller forbedres (UFF-rammeverket).</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">d.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">For å nå lavutslippssamfunnet skal planmyndigheten aktivt legge til rette for at transport, bosetting og næringsaktiviteter kan skje med så lave utslipp som mulig og at det tilrettelegges for effektiv og fleksibel energibruk.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">e.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Planmyndigheten skal ha oversikt over hvilke arealer som er betydelige karbonlagre, på land og i sjø. Omdisponering og nedbygging av karbonrike arealer, inkludert myr, tidevannssump og andre typer våtmark og skog, skal unngås så langt som mulig, slik at arealenes evne til lagring og opptak av karbon opprettholdes. Alternative arealer skal vurderes, og konsekvenser skal belyses.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">f.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Det bør utarbeides arealregnskap som del av kunnskapsgrunnlaget i kommuneplanarbeidet. Naturregnskap bør vurderes.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">g.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Kommunene bør legge til rette for mer fornybar energiproduksjon og avklare behovet for areal til vindkraft og solkraft.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">h.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Når det planlegges større utbyggingsområder skal det vurderes om det kan produseres fornybar energi på området. For å begrense den totale nedbyggingen av landbruks- ognaturområder må energitiltaket løses på allerede nedbygde arealer eller i kombinasjon med andre utbyggingsformål.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">i.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Kommunene skal legge til rette for utnyttelse av lokale varme- og kjølekilder, herunder overskuddsvarme. Kommunene skal også legge til rette for fjernvarme eller andre felles løsninger for varme- og kjøleforsyning der det er hensiktsmessig.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">j.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Ved planlegging av nye områder for utbygging, fortetting eller transformasjon, skal planmyndigheten vurdere hvordan tilrettelegging for sirkulære løsninger kan bidra til reduserte klimagassutslipp og klimatilpasning, f.eks. samlokalisering, massehåndtering og god infrastruktur for ombruk og avfall.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">k.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Kommunene skal vurdere og ha dialog med utbyggere om rehabilitering og gjenbruk av bygninger samlet sett er en mer bærekraftig løsning for å redusere klimagassutslipp og ressursbruk enn regulering til riving.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">l.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Kommunene skal sette av tilstrekkelig areal på egnede steder til hurtigladestasjoner og fyllestasjoner for hydrogen og biodrivstoff for kjøretøy og fartøy, og søke å koordinere dette slik at det er en god lokal og regional spredning på ladestasjonene. Kommunene skal vurdere mulighetene for å sette av tilstrekkelig areal til alternative drivstoff og landstrøm til større fartøy. Fylkeskommunen bør i sin planlegging vurdere hensiktsmessig plassering av ladeinfrastruktur i et regionalt perspektiv, i dialog med relevante aktører.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">m.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Planbeskrivelsen og saksframlegget skal vise hvordan nasjonale hensyn til klimagassreduksjon, klimatilpasning og energi er ivaretatt jf. <a data-id="lov/2008-06-27-71/§4-2" class=" reference" href="/lov/2008-06-27-71/%C2%A74-2">plan- og bygningsloven §§ 4-2 første ledd</a> og <a data-id="lov/2008-06-27-71/§11-14" class=" reference" href="/lov/2008-06-27-71/%C2%A711-14">11-14 andre ledd</a> og <a data-id="lov/2008-06-27-71/§12-12" class=" reference" href="/lov/2008-06-27-71/%C2%A712-12">12-12 første ledd</a>.</td></tr></table></div></div><a class="namedAnchor" name="kap5"></a><div data-level="1" data-id="KAPITTEL_5" data-refID="kap5" class="morTag_b kapittel" id="KAPITTEL_5"><h2 class="  ">5. Retningslinjer for klimatilpasning</h2><a class="namedAnchor" name="kap5.1"></a><div data-level="2" data-id="KAPITTEL_5-1" data-refID="kap5.1" class="morTag_o kapittel" id="KAPITTEL_5-1"><h3 class="  ">5.1 Generelt</h3><p data-uid="0" class="morTag_a avsnitt">Arbeidet med klimatilpasning skal bidra til at samfunnet blir bedre rustet til å møte klimaendringene, gjennom å sikre at kommuner og fylkeskommuner unngår eller begrenser risiko, sårbarhet og ulemper, og drar nytte av eventuelle fordeler som følge av endringer i klimaet.</p><p data-uid="0" class="morTag_a avsnitt">Klimatilpasning handler om å ta hensyn til dagens og framtidens klima. Klimaendringer vil påvirke natur og samfunn både på kort og lang sikt. Å ta hensyn til klimaet og endringer i dette, sammen med øvrige endringer i samfunnet, er avgjørende for å sikre en bærekraftig utvikling. Et livskraftig og variert naturmiljø er mindre sårbart for endringer, og kan medvirke til samfunnets tilpasning. Hensynet til klimatilpasning virker sammen med andre overordnede og tverrsektorielle mål for samfunns- og arealutvikling.</p></div><a class="namedAnchor" name="kap5.2"></a><div data-level="2" data-id="KAPITTEL_5-2" data-refID="kap5.2" class="morTag_o kapittel" id="KAPITTEL_5-2"><h3 class="  ">5.2 Samarbeid og ansvar for gjennomføring</h3><p data-uid="0" class="morTag_a avsnitt">Klimatilpasning er et sektorovergripende hensyn som krever samordning og samarbeid på tvers av sektorer, og mellom kommunale, fylkeskommunale og statlige organer.</p><p data-uid="0" class="morTag_a avsnitt">Kommunene har etter <a data-id="lov/2008-06-27-71" class=" reference" href="/lov/2008-06-27-71">plan- og bygningsloven</a> en særlig viktig rolle som planmyndighet, og skal i sine planprosesser legge til rette for at berørte myndigheter deltar og bidrar aktivt. Fylkeskommunene bør ta initiativ til samarbeid og læring om klimatilpasning i nettverk, herunder regionalt planforum, på tvers av kommunale og regionale grenser. Sektormyndigheter med overlappende eller tilgrensende ansvarsområder skal vurdere behovet for samarbeid og samordning i forbindelse med veiledning og deltakelse i planprosesser.</p><p data-uid="0" class="morTag_a avsnitt">Kommunale, fylkeskommunale og statlige organer skal innenfor sine ansvarsområder anvende tilgjengelig kunnskap om klima, ventede endringer og konsekvenser av disse, i tillegg til kunnskap om tiltak for tilpasning. Nasjonale organer vil, med bistand fra fylkeskommunen, statsforvalteren og andre statlige organer på regionalt nivå, innhente, systematisere og tilrettelegge kunnskapen for bruk i planlegging, og gjøre den tilgjengelig for aktuelle brukere.</p></div><a class="namedAnchor" name="kap5.3"></a><div data-level="2" data-id="KAPITTEL_5-3" data-refID="kap5.3" class="morTag_o kapittel" id="KAPITTEL_5-3"><h3 class="  ">5.3 Krav til planprosess og beslutningsgrunnlag</h3><p data-uid="0" class="morTag_a avsnitt">Det skal i alle planer etter <a data-id="lov/2008-06-27-71" class=" reference" href="/lov/2008-06-27-71">plan- og bygningsloven</a> gjøres rede for hvilket kunnskapsgrunnlag som legges til grunn for planleggingen. Dersom det er usikkerhet knyttet til tilgjengelig kunnskapsgrunnlag som har betydning for utfallet av planen, skal dette tydelig framgå.</p><p data-uid="0" class="morTag_a avsnitt">Når konsekvensene av klimaendringene vurderes, skal høye alternativer fra nasjonale klimaframskrivninger legges til grunn. Dette er nærmere forklart i veiledere og i de fylkesvise klimaprofilene som er utarbeidet. Klimaprofilene vil være en viktig del av kunnskapsgrunnlaget. Planmyndigheten må selv vurdere behovet for å supplere nasjonal og regional informasjon med kunnskap om lokale forhold, herunder tidligere uønskede naturhendelser.</p><p data-uid="0" class="morTag_a avsnitt">Kommunal og regional planstrategi skal omtale behovet for oppdatering av eksisterende eller utarbeiding av nye planer, i lys av forventede klimaendringer og tidligere uønskede naturhendelser. I planstrategien skal det gjøres en vurdering av om hensynet til et endret klima innebærer et behov for oppheving eller revisjon av gjeldende planer.</p><p data-uid="0" class="morTag_a avsnitt">Fylkeskommunene bør i sine regionale planer vurdere hvordan fylket kan legge til rette for klimatilpasning på alle samfunnsområder, i tråd med <a data-id="lov/2008-06-27-71" class=" reference" href="/lov/2008-06-27-71">plan- og bygningslovens</a> formål.</p><p data-uid="0" class="morTag_a avsnitt">Kommuneplanens samfunnsdel skal inkludere en overordnet vurdering av om klimaendringer vil påvirke langsiktige utfordringer, mål og strategier. Vurderingen skal skille mellom forhold av betydning for arbeidet med kommuneplanens arealdel, og forhold av betydning for kommunesamfunnet som helhet og kommunen som organisasjon. Samtidig bør kommunen kartlegge økosystemer og arealbruk med betydning for klimatilpasning. Spesielt våtmarker, myrer, elvebredder og skog som kan dempe effektene av klimaendringer er viktige å ivareta i arealplanleggingen. Forvaltningen av skog og jord kan også bidra med forsynende og opprettholdende tjenester som er viktige å ivareta.</p><p data-uid="0" class="morTag_a avsnitt">I kommuneplanens samfunns- og handlingsdel, samt andre relevante planer, bør kommunen basert på lokale forhold, vurdere hvordan endringer i klima kan påvirke blant annet samfunnssikkerhet, kritisk infrastruktur, natur og kulturmiljø, befolkningens helse, samt forutsetninger for berørte næringer, og hvordan dette skal følges opp.</p><p data-uid="0" class="morTag_a avsnitt">Kommuneplanens arealdel må brukes aktivt for å oppnå en samlet arealdisponering som ivaretar hensynet til et klima i endring. I planprogrammet skal det gjøres en vurdering av om hensynet til et endret klima innebærer behov for oppheving eller revisjon av gjeldende reguleringsplaner.</p><p data-uid="0" class="morTag_a avsnitt">Arealer som vurderes tatt i bruk til utbyggingsformål i kommune- og reguleringsplaner kan være utsatt for farer, som for eksempel flom og skred. Utbygging kan også øke påkjenningen for nedenforliggende arealer. For å kunne forebygge tap av liv, helse, kritisk infrastruktur og andre materielle verdier er det nødvendig at det, gjennom risiko- og sårbarhetsanalyser tidlig i planprosessen, vurderes om klimaendringer gir et endret risiko- og sårbarhetsbilde.</p><p data-uid="0" class="morTag_a avsnitt">Ved planlegging av nye områder for utbygging, fortetting eller transformasjon, skal det vurderes hvordan hensynet til et endret klima kan ivaretas. Det bør legges vekt på gode helhetlige løsninger og ivaretakelse av økosystemer og arealbruk med betydning for klimatilpasning, som også kan bidra til økt kvalitet i uteområder. Planer skal ta hensyn til behovet for åpne vannveier, overordnede blågrønne strukturer, og forsvarlig overvannshåndtering.</p><p data-uid="0" class="morTag_a avsnitt">Bevaring, restaurering eller etablering av naturbaserte løsninger (slik som eksisterende våtmarker og naturlige bekker eller nye grønne tak og vegger, kunstige bekker og basseng mv.) bør vurderes. Dersom andre løsninger velges, skal det begrunnes hvorfor naturbaserte løsninger er valgt bort.</p></div></div><a class="namedAnchor" name="kap6"></a><div data-level="1" data-id="KAPITTEL_6" data-refID="kap6" class="morTag_b kapittel" id="KAPITTEL_6"><h2 class="  ">6. Ikrafttredelse</h2><p data-uid="0" class="morTag_a avsnitt">Retningslinjene trer i kraft straks. Retningslinjene erstatter <a data-id="forskrift/2018-09-28-1469" class=" reference" href="/forskrift/2018-09-28-1469">Statlig planretningslinje 28. september 2018 nr. 1469 for klima- og energiplanlegging og klimatilpasning</a>.</p></div><a class="namedAnchor" name=""></a><div data-level="1" data-id="KAPITTEL_7" data-refID="" class="morTag_b kapittel" id="KAPITTEL_7"><h2 class="  ">Rettelser</h2><p data-uid="0" class="morTag_amf small no-text-indent avsnitt">Det som er rettet er satt i kursiv.<span class="break">&nbsp;</span></p><p data-container="true" type="rettelse" dato="2025-01-24" data-uid="0" class="morTag_ltnote avsnitt"><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2024-12-20-3359/KAPITTEL_4-3" class=" reference" href="/forskrift/2024-12-20-3359/KAPITTEL_4-3">Pkt. 4.3 andre ledd bokstav h andre punktum</a> skal lyde:</p><p data-uid="0" class="morTag_a avsnitt">For å begrense den totale nedbyggingen av landbruks- <em class=" ">og naturområder</em> må energitiltaket løses på allerede nedbygde arealer eller i kombinasjon med andre utbyggingsformål.</p></p></div></div></div></div>
+		</div>
+	</div>
+	<ul class="pager">
+
+		<li class="previous">
+        
+		</li>
+				<li class="complete">
+
+				</li>
+		<li class="next ">
+
+		</li>
+	</ul>
+
+
+	</div> <!-- / Wrapper-->
+
+	<div class="modal fade" id="deleModal" tabindex="-1" role="dialog" aria-labelledby="del" aria-hidden="true">
+		<div class="modal-dialog">
+			<div class="modal-content">
+				<div class="modal-header">
+					<button type="button" class="close" data-dismiss="modal" aria-hidden="true">&times;</button>
+					<p id="del" class="modal-title">Del dokument</p>
+				</div>
+						<div class="modal-body">
+							<input id="urlTextInput" aria-label="Lenken som fører til denne siden" class="form-control dele-url" value="https://lovdata.no/LTI/forskrift/2024-12-20-3359" autoselect/>
+							<a class="btn btn-primary btn-block URL" tabindex="0" role="button">Kopier URL</a>
+							<a class="btn btn-primary btn-block twitter" href="" target="_blank" role="button">Del på X</a>
+							<a class="btn btn-primary btn-block facebook" href="" target="_blank" role="button">Del på Facebook</a>
+							<a class="btn btn-primary btn-block linkedin" href="" target="_blank" role="button">Del på LinkedIn</a>
+							<a class="btn btn-primary btn-block email" href="" role="button">Del på e-post</a>
+						</div>
+			</div>
+			<!-- /.modal-content -->
+		</div>
+		<!-- /.modal-dialog -->
+	</div><!-- /.modal -->
+
+</main>
+
+	<script type="text/javascript">
+		$('.btn.btn-primary.btn-block.URL').click(function () {
+			$(".btn.btn-primary.btn-block.URL").select();
+			// Copy text to clipboard
+			document.execCommand('copy');
+		});
+		$(document).ready(function () {
+			var isSafari = /Safari/.test(navigator.userAgent) && /Apple Computer/.test(navigator.vendor);
+			if (navigator.userAgent.match(/(iPhone|iPod|iPad)/i) || isSafari) { // iOS + Safari does not like to have this decoded
+			} else if (location.hash != '' && decodeURIComponent(location.hash) != location.hash) {
+				location.hash = decodeURIComponent(location.hash);
+			} else if (window.location.hash == '') {
+			}
+		});
+	</script>
+
+
+
+<aside role="region" aria-labelledby="faq" class="help closed hidden-xs">
+	<h1 class="sr-only" id="faq">Brukerveiledning</h1>
+	<div class="open-help">
+		<button aria-label="Åpne informasjon om brukerveiledning" aria-expanded="false">
+			<span aria-hidden="true" class="toggle-open ss-icon ss-symbolicons-block">&#x2753;</span>
+			<span aria-hidden="true" class="toggle-close ss-icon ss-symbolicons-block">&#x2421;</span>
+		</button>
+		<noscript>
+			<a aria-label="Gå til hjelpeside" class="open-help-noscript" href="/info/faq"></a>
+		</noscript>
+	</div>
+	<div class="help-container hiddenSidePanel" aria-hidden="true">
+		<h2>Trenger du brukerveiledning?</h2>
+		<p><a class="infolink" href="/info/faq">Få svar på ofte stilte spørsmål her (FAQ)</a></p>
+		<p>Lovdata kan dessverre ikke svare på spørsmål angående juridiske problemer. Lovdata kan heller ikke bidra med å tolke regelverket eller finne frem til rettsregler som passer i et bestemt tilfelle. Kontakt den offentlige etaten spørsmålet gjelder, eventuelt advokat eller rettshjelper hvis du har behov for slik bistand.</p>
+
+		<h2>Fant du ikke det du lette etter?</h2>
+		<p>Send en e-post til <a class="infolink" href="mailto:support@lovdata.no">support@lovdata.no</a></p>
+	</div>
+</aside>
+<footer class="footer">
+	<a href="/info/personvern#cookies" class="cookieInfo" aria-hidden="true"><i class="ss-icon ss-symbolicons-line">&#x1F36A;</i><span class="cookie-label">Om informasjonskapsler</span></a>
+	<ul class="footer-nav">
+		<li><a lang="en" href="/info/information_in_english">Information in English</a></li>
+		<li class="ld-hidden-xs"><p tabindex="0" class="popover-parent" data-placement="top" data-toggle="popover" data-trigger="focus hover" title="" data-content="Hold inne Ctrl-tasten (Cmd-tasten på Mac). Trykk samtidig på + for å forstørre eller - for å forminske.">Juster tekststørrelse<span class="sr-only">Hold inne Ctrl-tasten (Cmd-tasten på Mac). Trykk samtidig på + for å forstørre eller - for å forminske.</span></p></li>
+		<li class="visible-xs"><a href="/info/faq">Hjelp</a></li>
+		<li><a href="/info/kontakt">Kontakt</a></li>
+		<li><a href="/info/brukeravtale">Brukeravtale</a></li>
+	</ul>
+</footer>
+
+	</body>
+</html>
+

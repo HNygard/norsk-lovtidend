@@ -1,0 +1,472 @@
+
+<!DOCTYPE html
+>
+<html lang="no" class="no-js">
+
+<head>
+	
+	<!-- Le styles --><link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Caveat">
+	<!-- Modaal -->
+	<link rel="stylesheet" href="/resources/css/modaal.min.css"><!--[if lt IE 9]><![endif]--><!-- Le scripts --><script>
+			var dev = false;
+		</script>
+		<!-- Plausible -->
+		<script defer data-domain="lovdata.no" src="https://plausible.io/js/plausible.js"></script>
+		<!-- End Plausible --><!-- Modaal --><link rel="icon" href="/resources/img/logo/new/lovdata-logosymbol-stortingsrod.svg" type="image/svg+xml" sizes="16x16 32x32 48x48 64x64">
+	<link rel="apple-touch-icon-precomposed" href="/resources/img/logo/new/lovdata-logosymbol-stortingsrod.svg" type="image/svg+xml" sizes="152x152">
+	<link rel="apple-touch-icon" href="/resources/img/logo/new/lovdata-logosymbol-stortingsrod.svg" type="image/svg+xml" sizes="152x152">
+
+	<meta charset="utf-8">
+	<title>Forskrift for forskerlinjen i medisin ved Norges teknisk-naturvitenskapelige universitet (NTNU) - Lovdata</title>
+	<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5">
+	<meta name="google-site-verification" content="ENJVlOsNC5zBiaC_PChgiRbBrUBjN6P-Owo6nwS9--Q"/>
+	<meta name="application-name" content="Lovdata"/>
+	<meta property="fb:admins" content="711945576, 714678011"/>
+		<meta name="robots" content="noodp">
+		<meta name="description" content="Forskrift for forskerlinjen i medisin ved Norges teknisk-naturvitenskapelige universitet (NTNU)">
+		<meta name="twitter:card" content="summary"/>
+		<meta name="twitter:description" content="Forskrift for forskerlinjen i medisin ved Norges teknisk-naturvitenskapelige universitet (NTNU)">
+		<meta name="twitter:site" content="@lovdata"/>
+		<meta name="twitter:title" content="Forskrift for forskerlinjen i medisin ved Norges teknisk-naturvitenskapelige universitet (NTNU)"/>
+</head>
+
+	<body class="template-document">
+
+	<div aria-hidden="true" class="print-logo">
+		<img src="/resources/img/logo/new/lovdata-logo-primaer.svg" alt="Lovdata-logo"/>
+	</div>
+
+	<div id="skiplinks">
+		<a href="#main-content">Til hovedinnhold</a>
+	</div>
+
+<header>
+	<div class="ld-navbar" id="ld-navbar">
+
+		<a class="logo" href="/" aria-label="Til forsiden"></a>
+
+				<button class="open-search" aria-label="Åpne søk">
+			<i class="ss-icon ss-symbolicons-block" aria-hidden="true">&#x1F50D;</i>
+		</button>
+
+		<div class="middleContainer">
+			<a tabindex="0" role="button" aria-label="Åpne/lukk meny" class="menu_toggler" aria-expanded="false">
+				<span></span>
+			</a>
+
+			<form class="mainSearch" role="search" id="sok" action="/sok" METHOD="get">
+
+
+				<script>
+					document.addEventListener("DOMContentLoaded", function () {
+						const searchInput = document.getElementById("globSearch");
+						const form = document.querySelector("form");
+
+						form.addEventListener("submit", function () {
+							searchInput.classList.add("loading");
+						});
+
+						searchInput.addEventListener('keydown', event => { //Turn textarea into input.
+							if (event.code === 'Enter') {
+								event.preventDefault();
+								form.submit();
+								searchInput.classList.add("loading");
+							}
+						});
+					});
+
+					var searchInDocumentPlaceholder = '';
+					var searchInDocument = '';
+
+					// JavaScript function to monitor input and apply changes
+					document.addEventListener("DOMContentLoaded", function () {
+						const searchInput = document.getElementById("globSearch");
+						const form = document.getElementById("sok");
+						const wordCounter = document.getElementById("word-counter");
+						const freeSearchHelpText = document.getElementById("freesearch-help-text");
+						const bottomInfo = document.getElementById("search-bottom-info");
+
+						searchInput.placeholder = 'Søk med opp til fem søkeord eller skriv lengre for å gjøre et frisøk'
+
+						// Handle changes to the form class and action
+						searchInput.addEventListener("input", function () {
+							var startsWithQuote = (searchInput.value.startsWith("\"") || searchInput.value.startsWith("\'") || searchInput.value.startsWith("«"));
+							var blankSpaceCount = (searchInput.value.match(/ ./g) || []).length;
+							if (blankSpaceCount !== 0) {
+								blankSpaceCount += 1;
+							}
+
+							if (blankSpaceCount > 5 && !startsWithQuote) {
+								wordCounter.style.visibility = "visible"
+								searchInput.classList.add("expanded");
+
+								// Change the form action to "/frisok"
+								form.setAttribute("action", "/frisok");
+								form.setAttribute("method", "POST");
+								wordCounter.innerHTML = searchInput.value.length + "/500";
+								freeSearchHelpText.innerHTML = 'Nå gjør du et frisøk. Du kan stille et spørsmål, forklare en situasjon eller beskrive hva du leter etter.'
+								searchInput.classList.add("frisok-icon")
+							} else {
+								if (blankSpaceCount === 0) {
+									bottomInfo.style.display = "none"
+								} else {
+									bottomInfo.style.display = "flex"
+									wordCounter.innerHTML = blankSpaceCount + "/5";
+									freeSearchHelpText.innerHTML = 'Bruk mer enn fem søkeord for å gjøre et frisøk.'
+								}
+
+								searchInput.classList.remove("expanded");
+								searchInput.classList.remove("frisok-icon")
+
+								form.setAttribute("action", "/sok"); // Set the form action back to "/sok"
+								form.setAttribute("method", "GET");
+							}
+						});
+
+						const updateHeightOfSearchBox = () => {
+							var expandedSearchField = 0
+							searchInput.style.height = 'auto';
+							const newHeightOfInput = expandedSearchField + searchInput.scrollHeight;
+							searchInput.style.height = newHeightOfInput + 'px';
+						};
+						searchInput.addEventListener('input', updateHeightOfSearchBox);
+					});
+				</script>
+
+				<div class="search">
+					<label class="sr-only" for="globSearch">Søketekst</label>
+					<span class="search-box-container">
+						<div class="search-box-container-absolute">
+							<textarea class="search-input" type="text" id="globSearch" name="q"
+							
+							placeholder="Søk med opp til fem søkeord eller skriv lengre for å gjøre et frisøk"></textarea>
+							<div class="search-bottom-info" id="search-bottom-info">
+								<div class="freesearch-help-text" id="freesearch-help-text"></div>
+								<div class="word-counter" id="word-counter" title="Dersom du bruker mer enn fem søkeord vil du utføre et frisøk"></div>
+							</div>
+						</div>
+					</span>
+					<input type="submit" class="submit" value="Søk">
+					<div class="close-mobile-search">Avbryt</div>
+				</div>
+			</form>
+		</div>
+		<a class="pro-login" href="/pro&#x2f;LTI&#x2f;forskrift&#x2f;2023-11-29-1935" title="Logg inn"><span>Logg inn</span><i class="ss-icon ss-symbolicons-block">&#x1F512;</i></a>
+	</div>
+</header>
+	<nav aria-labelledby="menuHeader">
+		<h1 class="sr-only" id="menuHeader">Hovedmeny</h1>
+		<!-- Menu content -->
+		<div class="leftPanel">
+		<div class="left-menu" aria-hidden="true">
+			<div class="menu-item-container hidden">
+				<ul class="top-level-menu">
+					<li class="resIcon top-level">
+						<div class="gmi-container leftIcon">
+							<button class="gliding-menu-item menuTgl" aria-expanded="false">Rettskilder</button>
+						</div>
+						<ul class="second-level-menu hiddenSubMenu" aria-hidden="true">
+							<li class="lovIcon second-level-icon resources">
+								<div class="gmi-container leftIcon">
+									<a class="gliding-menu-item" href="/register/lover">Lover</a>
+								</div>
+							</li>
+							<li class="sntForIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/forskrifter">Sentrale forskrifter mv.</a></div>
+							</li>
+							<li class="lokForIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/lokaleForskrifter">Lokale forskrifter</a></div>
+							</li>
+							<li class="ltIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/lovtidend">Norsk Lovtidend</a></div>
+							</li>
+							<li class="storVedIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/stortingsvedtak">Stortingsvedtak</a></div>
+							</li>
+							<li class="eosIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/eosAvtalen">EØS-avtalen</a></div>
+							</li>
+							<li class="traIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/traktater">Norges traktater</a></div>
+							</li>
+							<li class="decIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/avgjørelser">Rettsavgjørelser</a></div>
+							</li>
+							<li class="trrIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/trygderetten">Trygderettssaker</a></div>
+							</li>
+							<li class="tarIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/tariffavtaler">Tariffavtaler</a></div>
+							</li>
+							<li class="forarbeidIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/husleietvistutvalget">Husleietvistutvalget</a></div>
+							</li>
+							<li class="forarbeidIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/personvernnemnda">Personvernnemnda</a></div>
+							</li>
+							<li class="sphIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/sph">Statens Personalhåndbok</a></div>
+							</li>
+							<li class="lovIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/loverEngelsk">Translated acts</a></div>
+							</li>
+							<li class="sntForIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/forskrifterEngelsk">Translated regulations</a></div>
+							</li>
+							<li class="decIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/avgjørelserEngelsk">Translated decisions</a></div>
+							</li>
+						</ul>
+					</li>
+					<li class="servIcon top-level">
+						<div class="gmi-container leftIcon">
+							<button class="gliding-menu-item menuTgl">Tjenester</button>
+						</div>
+						<ul class="second-level-menu hiddenSubMenu" aria-hidden="true">
+							<li class="proIcon second-level-icon">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="https://pro.lovdata.no">Lovdata Pro</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="https://www.europalov.no">Europalov.no</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/api">API</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/rss">RSS-feed</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/eli">ELI (beta)</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/publikasjoner">E-publikasjoner</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/tjenester/tidsskrift">Tidsskrifter</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="https://hjelp.lovdata.no/article/170-sokeoppdrag-og-utskrifter">Søkeoppdrag</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="http://hjelp.lovdata.no/article/97-kursinformasjon">Kurs</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/eksamen">Eksamen</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/landslov">Landsloven</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/22juli">22. juli-saken</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/advokater">Advokatoversikt</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/lenker">Lenker</a>
+								</div>
+							</li>
+						</ul>
+					</li>
+					<li class="infIcon top-level">
+						<div class="gmi-container leftIcon">
+							<button class="gliding-menu-item menuTgl">Om Lovdata</button>
+						</div>
+						<ul class="second-level-menu hiddenSubMenu" aria-hidden="true">
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/om_lovdata">Generell informasjon</a></div>
+							</li>
+							<li>
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/brukeravtale">Brukeravtale</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/redaktoransvar">Redaktøransvar</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/kontakt">Kontakt oss</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/milopolicy">Miljøpolicy</a></div>
+							</li>
+						</ul>
+					</li>
+				</ul>
+
+				<ul class="top-level-menu">
+					<li class="menuItm grlIcon top-level btmIcon">
+						<div class="gmi-container leftIcon"><a class="gliding-menu-item grl" href="https://grunnloven.lovdata.no">Grunnloven</a></div>
+					</li>
+					<li class="menuItm cookIcon top-level btmIcon">
+						<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/info/personvern">Personvern</a></div>
+					</li>
+					<li class="menuItm linkedinIcon top-level btmIcon">
+						<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="https://www.linkedin.com/company/lovdata/">Linkedin</a></div>
+					</li>
+				</ul>
+			</div>
+		</div>
+		</div>
+	</nav>
+
+<main id="main-content" class="docMain">
+
+
+	<script type="text/javascript">
+		var documentURL = "/dokument/LTI/forskrift/2023-11-29-1935";
+	</script>
+
+	<section aria-labelledby="toolHeader">
+		<h1 class="sr-only" id="toolHeader">Verktøylinje</h1>
+		<div class="fixed-header">
+			<div class="dropdown-wrap">
+				<div class="bgcDoc">
+					<p aria-hidden="true">Forskrift for forskerlinjen i medisin ved Norges teknisk-naturvitenskapelige universitet (NTNU)</p>
+				</div>
+			</div>
+			<a class="open-meta-list open-meta-list-dropdown"><i class="ss-icon  ss-symbolicons-block">&#xEE00;</i></a>
+			<ul class="meta-list">
+				<li>
+					<a role="button" aria-label="Skriv ut" href="javascript:print()" class="tooltip-parent" data-toggle="tooltip" data-placement="bottom" title="Skriv ut"><i aria-hidden="true" class="ss-icon ss-symbolicons-block">&#x2399;</i></a>
+				</li>
+						<li>
+							<a role="button" tabindex="0" aria-label="Del dokument" class="tooltip-parent share-dokument" data-toggle="tooltip" data-placement="bottom" title="Del dokument" data-id="https://lovdata.no/LTI/forskrift/2023-11-29-1935"><i aria-hidden="true" class="ss-icon  ss-symbolicons-block">&#xF601;</i></a>
+						</li>
+			</ul>
+			<ul class="meta-list-dropdown">
+				<li class="mobile-only"><a><i class="ss-icon ss-symbolicons-block">&#x2399;</i>Skriv ut</a></li>
+						<li><a tabindex="0" role="button" class="share-dokument" data-id="https://lovdata.no/LTI/forskrift/2023-11-29-1935"><i aria-hidden="true" class="ss-icon  ss-symbolicons-block">&#xF601;</i>Del dokument</a></li>
+			</ul>
+		</div>
+
+	</section>
+
+
+	<div class="outer-main-content specialDoc gazetteBorder ">
+				<div class="docStatusBanner gazette"><p>Opprinnelig kunngjort versjon</p></div>
+				<div class="printDocStatusBanner gazette"><p>Opprinnelig kunngjort versjon</p></div>
+		<div class="lt-inner-main-content main-content" > 
+			<div class="header inner-max-width">
+				<p class="hjemmel small gray"></p>
+			</div>
+
+			<div id="map" class="map"></div>
+
+<div id="maincolOneColumn"><div id="lovdataDocument" class=" commentWidget desktop"><div class="lt-ajour-varsel"><a href="/static/lovtidend/ltavd1/2023/sf-20231129-1935.pdf" target="blank" role="button" class="btn btn-default docView"><img src="/resources/images/blue-document-pdf.png" alt="PDF-ikon" class="freeBtnIcon"/>PDF-versjon</a><a href="/static/lovtidend/ltavd1/2023/sf-20231129-1935.pdf.asc" target="blank" role="button" class="btn btn-default docView"><img src="/resources/images/lock.png" alt="Hengelås-ikon" class="freeBtnIcon"/>Signatur</a><a href="/xml/LTI/sf-20231129-1935.xml" target="blank" role="button" class="btn btn-default docView"><img src="/resources/images/blue-document-node.png" alt="Dokument-ikon" class="freeBtnIcon"/>XML-versjon</a><a class="reference btn btn-default docView" href="/SF/forskrift/2023-11-29-1935">➦ Gå til ajourført versjon</a></div><div class=" metaWrapper" id="documentMeta"><table style="width:100%" class="metaTitle"><tr><td class="metaTitleEmblem mediumIcons lightgray"><img width="40" style="background-size: 100%" src="/resources/images/document/lovtidend-skjold.png" alt="Norsk Lovtidend logo"/></td><td class="metaTitleText"><h1 aria-labelledby="docStatus">Forskrift for forskerlinjen i medisin ved Norges teknisk-naturvitenskapelige universitet (NTNU)</h1></td></tr></table><table class=" meta" style="width:100%"><tbody><tr class="odd"><th class=" metafieldLabel">Dato</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_dato">FOR-2023-11-29-1935</td></tr><tr class="even"><th class=" metafieldLabel">Departement</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_departement">Kunnskapsdepartementet</td></tr><tr class="odd"><th class=" metafieldLabel">Ikrafttredelse</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_ikraft">01.01.2024</td></tr><tr class="even"><th class=" metafieldLabel">Hjemmel</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_hjemmel"><a data-id="lov/2005-04-01-15/§3-9" class=" reference" href="/lov/2005-04-01-15/%C2%A73-9">LOV-2005-04-01-15-§3-9</a></td></tr><tr class="odd"><th class=" metafieldLabel">Kunngjort</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_kunngjort">01.12.2023   kl. 13.50</td></tr><tr class="even"><th class=" metafieldLabel">Journalnr</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_journalfoert">2023-1292</td></tr></tbody></table></div><div class="metaBottom"></div><hr class="red"/><div id="documentBody"><p data-uid="0" class="morTag_mf small no-text-indent marg"><strong class=" ">Hjemmel:</strong> Fastsatt av styret ved Norges teknisk-naturvitenskapelige universitet (NTNU) 29. november 2023 med hjemmel i <a data-id="lov/2005-04-01-15/§3-9" class=" reference" href="/lov/2005-04-01-15/%C2%A73-9">lov 1. april 2005 nr. 15 om universiteter og høyskoler (universitets- og høyskoleloven) § 3-9 syvende ledd</a>.</p><a class="namedAnchor" name="kap1"></a><div data-level="1" data-id="KAPITTEL_1" data-refID="kap1" class="morTag_b kapittel" id="KAPITTEL_1"><h2 class="  ">Kapittel 1. Innledende bestemmelser</h2><a class="documentPart_scrollMargin" name="§1"></a><a name="PARAGRAF_1"></a><div data-id="PARAGRAF_1" class="morTag_p paragraf" id="PARAGRAF_1"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 1.</span><span class=" paragrafTittel "><em class=" ">Forskriftens virkeområde</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Forskriften gjelder utdanning som fører fram til vitnemålstillegget cand.med. med forskerlinjen i medisin (heretter kalt forskerlinjen). Forskriften gir regler om opptak, gjennomføring og avslutning av forskerlinjen.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2023-11-29-1935/§1" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§2"></a><a name="PARAGRAF_2"></a><div data-id="PARAGRAF_2" class="morTag_p paragraf" id="PARAGRAF_2"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 2.</span><span class=" paragrafTittel "><em class=" ">Formål, omfang og innhold for forskerlinjen</em></span></span></h3><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2023-11-29-1935/§2" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§2-1"></a><a name="PARAGRAF_2-1"></a><div data-id="PARAGRAF_2-1" class="morTag_p paragraf" id="PARAGRAF_2-1"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 2-1.</span><span class=" paragrafTittel "><em class=" ">Formål med forskerlinjen</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Forskerlinjens formål er å legge til rette for at flere medisinstudenter skal kunne delta i medisinsk forskning, oppnå forståelse av medisinsk vitenskap og dermed øke den vitenskapelige kompetansen hos nyutdannede leger. Forskerlinjen skal bidra til å fremme studentens forskningsinteresse ved å gi den enkelte student mulighet til å fordype seg i et selvvalgt fagfelt.</p><p data-uid="0" class="morTag_a avsnitt">Studenten skal kunne gjennomføre et selvstendig, avgrenset forskningsprosjekt, under veiledning og i tråd med gjeldende forskningsetiske normer.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2023-11-29-1935/§2-1" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§2-2"></a><a name="PARAGRAF_2-2"></a><div data-id="PARAGRAF_2-2" class="morTag_p paragraf" id="PARAGRAF_2-2"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 2-2.</span><span class=" paragrafTittel "><em class=" ">Innhold</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Forskerlinjens omfang er på 120 studiepoeng og består av tre deler:</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">1.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">En forskningsdel som krediteres med 60 studiepoeng som består av 2 forskningssemestre og 2 sommerperioder.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">2.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">En avsluttende forskerlinjeoppgave som krediteres med 30 studiepoeng.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">3.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">En opplæringsdel for ph.d. i medisin og helsevitenskap tilsvarende 30 studiepoeng.</td></tr></table><p data-uid="0" class="morTag_a avsnitt">Studenten skal delta aktivt i et forskningsmiljø og få grunnleggende innføring i metodene som er nødvendig for å kunne arbeide med forskningsprosjektet. Studenten skal arbeide med eget forskningsprosjekt som utarbeides sammen med hovedveileder. Prosjektet må kunne lede fram til forskningsspørsmål som vil gi grunnlag for publiserbare resultater.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2023-11-29-1935/§2-2" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§2-3"></a><a name="PARAGRAF_2-3"></a><div data-id="PARAGRAF_2-3" class="morTag_p paragraf" id="PARAGRAF_2-3"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 2-3.</span><span class=" paragrafTittel "><em class=" ">Kunnskaps-, ferdighet- og kompetansemål</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Fakultetet fastsetter læringsutbyttebeskrivelsene for forskerlinjen. Disse vil bli beskrevet på en egen bevitnelse etter fullført forskerlinje.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2023-11-29-1935/§2-3" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§3"></a><a name="PARAGRAF_3"></a><div data-id="PARAGRAF_3" class="morTag_p paragraf" id="PARAGRAF_3"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 3.</span><span class=" paragrafTittel "><em class=" ">Fullført forskerlinje i medisin</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Fullført og bestått forskerlinje vil gi studenten utvidet karakterutskrift «cand.med. med forskerlinjen i medisin» og tildeles samtidig med vitnemålet for medisinstudiet. Forskerlinjen fører ikke til en egen grad. Arbeidet nedlagt i forskerlinjen inngår heller ikke i cand.med.-graden. Opplæringsdelen og arbeidet som er gjennomført ved forskerlinjen, kan vurderes å inngå i en ph.d.-grad dersom man velger å søke opptak til ph.d.-utdanningen.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2023-11-29-1935/§3" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§4"></a><a name="PARAGRAF_4"></a><div data-id="PARAGRAF_4" class="morTag_p paragraf" id="PARAGRAF_4"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 4.</span><span class=" paragrafTittel "><em class=" ">Avslutning før avtalt tid</em></span></span></h3><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2023-11-29-1935/§4" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§4-1"></a><a name="PARAGRAF_4-1"></a><div data-id="PARAGRAF_4-1" class="morTag_p paragraf" id="PARAGRAF_4-1"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 4-1.</span><span class=" paragrafTittel "><em class=" ">Avslutning av medisinstudiet</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Avslutning av medisinstudiet, uansett årsak, fører alltid til avslutning av forskerlinjen.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2023-11-29-1935/§4-1" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§4-2"></a><a name="PARAGRAF_4-2"></a><div data-id="PARAGRAF_4-2" class="morTag_p paragraf" id="PARAGRAF_4-2"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 4-2.</span><span class=" paragrafTittel "><em class=" ">Frivillig avslutning</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Studenten og fakultetet kan avtale at studenten avbryter forskerlinjen før avtalt tid. Ved slik avslutning skal det fastsettes skriftlig hvordan forhold knyttet til rettigheter til forskningsresultater skal ivaretas. I tillegg skal fakultetet i samråd med veileder og student avklare praktiske og økonomiske forhold knyttet til den frivillige avslutningen.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2023-11-29-1935/§4-2" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§4-3"></a><a name="PARAGRAF_4-3"></a><div data-id="PARAGRAF_4-3" class="morTag_p paragraf" id="PARAGRAF_4-3"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 4-3.</span><span class=" paragrafTittel "><em class=" ">Tvungen avslutning</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Fakultetet selv kan vedta tvungen avslutning av forskerlinjen for studenten før avtalt tid. Grunnlag for beslutning om tvungen avslutning kan være ett eller flere av følgende forhold:</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">•</td><td class=" morTableVerticalAlignTop morTableAlignLeft">vesentlig forsinkelse i gjennomføringen av opplæringsdelen grunnet forhold som studenten selv rår over</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">•</td><td class=" morTableVerticalAlignTop morTableAlignLeft">gjentatte eller vesentlige brudd fra studentens side på informasjons-, oppfølgings- eller rapporteringsplikt</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">•</td><td class=" morTableVerticalAlignTop morTableAlignLeft">gjentatte eller vesentlige brudd på tilstedeværelse knyttet til forskerlinjesemestrene</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">•</td><td class=" morTableVerticalAlignTop morTableAlignLeft">forsinkelse i fremdriften av forskningsprosjektet som er av en slik art at det skaper begrunnet tvil om studenten vil kunne fullføre prosjektet innenfor avtalt tid. For å danne grunnlag for tvungen avslutning må forsinkelsen skyldes forhold som studenten selv rår over.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">•</td><td class=" morTableVerticalAlignTop morTableAlignLeft">brudd på de forskningsetiske retningslinjer som gjelder for fagområdet, herunder fusk</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">•</td><td class=" morTableVerticalAlignTop morTableAlignLeft">opptreden fra en student som bryter med den tillit som må foreligge mellom universitet og student under gjennomføringen, herunder straffbare forhold knyttet til gjennomføringen av medisinstudiet og/eller forskerlinjen.</td></tr></table><p data-uid="0" class="morTag_a avsnitt">Studenten skal varsles, og ha anledning til å uttale seg innen en gitt frist på minst to uker, før fakultetet fatter vedtak om tvungen avslutning. Vedtak om tvungen avslutning kan påklages etter <a data-id="lov/1967-02-10/§28" class=" reference" href="/lov/1967-02-10/%C2%A728">forvaltningsloven § 28</a> flg. Grunngitt klage sendes fakultetet. Blir avslaget opprettholdt, sendes klagen til NTNUs nemnd for studentsaker til endelig avgjørelse.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2023-11-29-1935/§4-3" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div></div><a class="namedAnchor" name="kap2"></a><div data-level="1" data-id="KAPITTEL_2" data-refID="kap2" class="morTag_b kapittel" id="KAPITTEL_2"><h2 class="  ">Kapittel 2. Opptak</h2><a class="documentPart_scrollMargin" name="§5"></a><a name="PARAGRAF_5"></a><div data-id="PARAGRAF_5" class="morTag_p paragraf" id="PARAGRAF_5"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 5.</span><span class=" paragrafTittel "><em class=" ">Opptak</em></span></span></h3><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2023-11-29-1935/§5" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§5-1"></a><a name="PARAGRAF_5-1"></a><div data-id="PARAGRAF_5-1" class="morTag_p paragraf" id="PARAGRAF_5-1"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 5-1.</span><span class=" paragrafTittel "><em class=" ">Vilkår for opptak</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Studenter i 2. eller 3. studieår på medisinstudiet ved NTNU kan søke opptak til forskerlinjen. Opptak skjer i vårsemesteret. Informasjon om opptaket til forskerlinjen skjer i henhold til kunngjorte retningslinjer på forskerlinjens nettsider. Oppstart for forskerlinjen er første høsttermin etter opptak og forutsetter at studenten har bestått ordinær eksamen eller første mulige kontinuasjonseksamen<strong class=" ">. </strong></p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2023-11-29-1935/§5-1" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§5-2"></a><a name="PARAGRAF_5-2"></a><div data-id="PARAGRAF_5-2" class="morTag_p paragraf" id="PARAGRAF_5-2"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 5-2.</span><span class=" paragrafTittel "><em class=" ">Søknad og søknadsfrist</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Fakultetet selv fastsetter søknadskjema og søknadsfrist. Søknadsskjema og mal for prosjektbeskrivelse skal benyttes.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2023-11-29-1935/§5-2" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§5-3"></a><a name="PARAGRAF_5-3"></a><div data-id="PARAGRAF_5-3" class="morTag_p paragraf" id="PARAGRAF_5-3"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">5-3.</span><span class=" paragrafTittel "><em class=" ">Opptaksvedtak</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Vedtak om opptak fattes av fakultetet selv og baseres på en samlet vurdering av søknaden. Fakultetet fastsetter kriterier for rangering mellom kvalifiserte søkere og begrensning av opptak når antallet søkere overstiger kapasiteten. Vurdering og rangering av søkere baseres på:</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">•</td><td class=" morTableVerticalAlignTop morTableAlignLeft">den skriftlige søknaden med eventuelle vedlegg</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">•</td><td class=" morTableVerticalAlignTop morTableAlignLeft">prosjektbeskrivelsen</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">•</td><td class=" morTableVerticalAlignTop morTableAlignLeft">intervju av søkeren.</td></tr></table><p data-uid="0" class="morTag_a avsnitt">Avtaleperioden fastsettes med startdato og sluttdato.</p><p data-uid="0" class="morTag_a avsnitt">Avslag på opptak kan påklages etter reglene i <a data-id="lov/1967-02-10/§28" class=" reference" href="/lov/1967-02-10/%C2%A728">forvaltningslovens § 28</a> flg. Blir avslaget opprettholdt, sendes klagen til NTNUs nemnd for studentsaker til endelig avgjørelse.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2023-11-29-1935/§5-3" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§6"></a><a name="PARAGRAF_6"></a><div data-id="PARAGRAF_6" class="morTag_p paragraf" id="PARAGRAF_6"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 6.</span><span class=" paragrafTittel "><em class=" ">Forskerlinjeavtale</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Opptak til forskerlinjen i medisin formaliseres ved at det inngås en skriftlig avtale mellom student, veiledere og institutt/fakultet. Avtalen regulerer partenes rettigheter og plikter i tillegg til alminnelig gjeldende lov- og regelverk.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2023-11-29-1935/§6" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div></div><a class="namedAnchor" name="kap3"></a><div data-level="1" data-id="KAPITTEL_3" data-refID="kap3" class="morTag_b kapittel" id="KAPITTEL_3"><h2 class="  ">Kapittel 3. Gjennomføring</h2><a class="documentPart_scrollMargin" name="§7"></a><a name="PARAGRAF_7"></a><div data-id="PARAGRAF_7" class="morTag_p paragraf" id="PARAGRAF_7"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 7.</span><span class=" paragrafTittel "><em class=" ">Veiledning</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Arbeidet i forskerlinjen skal foregå under individuell veiledning. Fakultetet selv oppnevner veiledere. Forskerlinjestudenten skal alltid ha minst to veiledere; en hovedveileder og minst en medveileder. Alle veiledere skal oppnevnes i opptaksvedtaket. Normalt bør ikke veilederteamet bestå av flere enn tre personer.</p><p data-uid="0" class="morTag_a avsnitt">Habilitetsreglene i <a data-id="lov/1967-02-10" class=" reference" href="/lov/1967-02-10">forvaltningsloven</a> gjelder også mellom veilederne. Nære relasjoner i veilederteamet godkjennes derfor ikke<em class=" ">.</em> Medveiledere er fagpersoner som gir veiledning og som deler det faglige ansvaret for studenten med hovedveileder.</p><p data-uid="0" class="morTag_a avsnitt">Dersom fakultetet oppnevner ekstern hovedveileder, skal det oppnevnes en medveileder som er vitenskapelig ansatt ved NTNU. Alle veilederne skal være angitt i opptakssøknaden. Tvister om veileders og studentens faglige rettigheter og plikter kan bringes inn av partene til behandling og avgjørelse ved fakultetet.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2023-11-29-1935/§7" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§8"></a><a name="PARAGRAF_8"></a><div data-id="PARAGRAF_8" class="morTag_p paragraf" id="PARAGRAF_8"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 8.</span><span class=" paragrafTittel "><em class=" ">Opplæringsdel</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Opplæringsdelen skal godkjennes av fakultetet.</p><p data-uid="0" class="morTag_a avsnitt">Opplæringsdelen skal inneholde fakultetets obligatoriske ph.d.-emner for ph.d.-studiet i medisin og helsevitenskap, samt metodiske og tematiske emner som er tilpasset studentens prosjekt. Studenten skal sammen med veileder utarbeide et forslag til tilpasset opplæringsdel tilsvarende 30 studiepoeng. Opplæringsdelen bør ikke overstige 30 studiepoeng vesentlig. Regler for hvordan opplæringsdelen kan settes sammen av obligatoriske og valgfrie emner samt andre elementer enn ph.d.-emner reguleres i NTNUs ph.d.-forskrift § 9. Dette er også gjeldende for forskerlinjen.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2023-11-29-1935/§8" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§9"></a><a name="PARAGRAF_9"></a><div data-id="PARAGRAF_9" class="morTag_p paragraf" id="PARAGRAF_9"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 9.</span><span class=" paragrafTittel "><em class=" ">Forskerlinjeprosjektet</em></span></span></h3><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2023-11-29-1935/§9" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§9-1"></a><a name="PARAGRAF_9-1"></a><div data-id="PARAGRAF_9-1" class="morTag_p paragraf" id="PARAGRAF_9-1"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 9-1.</span><span class=" paragrafTittel "><em class=" ">Utføring av forskerlinjeprosjekt</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Forskerlinjeprosjektet utføres som avtalt i prosjektbeskrivelsen og skal følge normen i forskningsfeltet.</p><p data-uid="0" class="morTag_a avsnitt">Arbeid eller deler av et arbeid studenten har fått godkjent som grunnlag for sine tidligere avlagte eksamener eller grader, kan ikke benyttes. Data, analyser eller metoder fra tidligere grader kan likevel benyttes som grunnlag for arbeid med prosjektet.</p><p data-uid="0" class="morTag_a avsnitt">Bytte av prosjekt underveis i forskerlinjen tillates ikke.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2023-11-29-1935/§9-1" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§9-2"></a><a name="PARAGRAF_9-2"></a><div data-id="PARAGRAF_9-2" class="morTag_p paragraf" id="PARAGRAF_9-2"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 9-2.</span><span class=" paragrafTittel "><em class=" ">Forskerlinjeoppgaves innhold og omfang</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Selve forskerlinjeoppgaven skal inneholde 1–2 publiserte og/eller ikke-publiserte vitenskapelige manuskript i tillegg til en samlet presentasjon av oppnådde vitenskapelige resultater med en sammenstillende diskusjon. Den samlede fremstillingen skal være et selvstendig vitenskapelig og oppdatert dokument, der studenten har mulighet for å utdype og eventuelt korrigere aspekter i manuskriptene.</p><p data-uid="0" class="morTag_a avsnitt">Det forventes at studenten er førsteforfatter på minst en av artiklene. Ikke-publiserte monografier kan også godtas. Ikke-publiserte monografier skal bedømmes etter samme kriterier som en samling publiserte artikler med sammenskrivning. Det betyr at kravene til vitenskapelig kvalitet er identiske.</p><p data-uid="0" class="morTag_a avsnitt">Oppgaven skal være studentens eget arbeid og skal bidra til å utvikle ny faglig kunnskap i fagfeltet.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2023-11-29-1935/§9-2" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§9-3"></a><a name="PARAGRAF_9-3"></a><div data-id="PARAGRAF_9-3" class="morTag_p paragraf" id="PARAGRAF_9-3"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 9-3.</span><span class=" paragrafTittel "><em class=" ">Fellesarbeid</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Fakultetet avgjør om et arbeid som er produsert av flere i fellesskap, kan innleveres til bedømmelse dersom de individuelle bidragene kan identifiseres.</p><p data-uid="0" class="morTag_a avsnitt">For arbeider som er blitt til i samarbeid med flere skal kandidaten følge de normer for kreditering av medvirkning som er allment akseptert i fagmiljøet, i samsvar med internasjonale standarder.</p><p data-uid="0" class="morTag_a avsnitt">Med arbeid hvor det inngår bidrag fra flere, skal det følge en underskrevet erklæring som beskriver kandidatens innsats i hvert enkelt arbeid. Både kandidat og andre bidragsytere skal skrive under.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2023-11-29-1935/§9-3" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§10"></a><a name="PARAGRAF_10"></a><div data-id="PARAGRAF_10" class="morTag_p paragraf" id="PARAGRAF_10"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 10.</span><span class=" paragrafTittel "><em class=" ">Stipend</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Studenten mottar et personlig stipend fra fakultetet for hver av de fire forskningsperiodene. Størrelsen på stipendet følger Forskningsrådets satser. Stipendet utbetales når fakultetet har godkjent søknaden. Utbetaling av stipend er betinget av at:</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">•</td><td class=" morTableVerticalAlignTop morTableAlignLeft">studenten har sendt inn og fått godkjent rapporter fra tidligere forskerlinjesemestre</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">•</td><td class=" morTableVerticalAlignTop morTableAlignLeft">framdriftsplan (den opprinnelige eller en revidert versjon) er godkjent av fakultetet</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">•</td><td class=" morTableVerticalAlignTop morTableAlignLeft">konklusjon fra midtveisevaluering godkjenner videre framdrift (gjelder for stipendsøknader etter gjennomført midtveisevaluering)</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">•</td><td class=" morTableVerticalAlignTop morTableAlignLeft">hovedveileder anbefaler forskningssemesteret som ligger til grunn for søknaden.</td></tr></table><p data-uid="0" class="morTag_a avsnitt">Søknadsskjema og frister for å søke ligger tilgjengelig på fakultetets nettsider. Ved avslutning før avtalt tid, skal studentstipend for gjeldende semester beholdes av studenten uavhengig av årsak til avslutning.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2023-11-29-1935/§10" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§11"></a><a name="PARAGRAF_11"></a><div data-id="PARAGRAF_11" class="morTag_p paragraf" id="PARAGRAF_11"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 11.</span><span class=" paragrafTittel "><em class=" ">Driftsmidler</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Ved oppstart av forskerlinjeprosjektet tildeles driftsmidler til forskningsprosjektet. Fakultet fastsetter satsen på driftsmidlene. Driftsmidlene skal benyttes til forskerlinjeprosjektets driftskostnader, inkludert formidlingskostnader. Studenten skal ha hovedveileders tillatelse til å bruke driftsmidler.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2023-11-29-1935/§11" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§12"></a><a name="PARAGRAF_12"></a><div data-id="PARAGRAF_12" class="morTag_p paragraf" id="PARAGRAF_12"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 12.</span><span class=" paragrafTittel "><em class=" ">Forskningssemestrene</em></span></span></h3><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2023-11-29-1935/§12" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§12-1"></a><a name="PARAGRAF_12-1"></a><div data-id="PARAGRAF_12-1" class="morTag_p paragraf" id="PARAGRAF_12-1"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 12-1.</span><span class=" paragrafTittel "><em class=" ">Arbeidssted og arbeidstid</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Studenten skal primært være til stede ved fakultetet i de fire forskningssemestrene, med unntak av avtalte forskningsopphold ved andre institusjoner eller ved deltakelse på avtalte kurs og konferanser utenfor fakultetet. Arbeidstid og arbeidssted avtales med veileder. Vi viser til statens regulering av arbeidstid.</p><p data-uid="0" class="morTag_a avsnitt">Semestrene følger den til enhver tid gjeldende semesterperioden som vedtas av NTNU.</p><p data-uid="0" class="morTag_a avsnitt">Kortere fritak fra kravet om tilstedeværelse må godkjennes av forskerlinjeledelsen i samråd med hovedveileder. Endret tidsperiode for semestrene skal avtales mellom hovedveileder, student og forskerlinjeledelse.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2023-11-29-1935/§12-1" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§12-2"></a><a name="PARAGRAF_12-2"></a><div data-id="PARAGRAF_12-2" class="morTag_p paragraf" id="PARAGRAF_12-2"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 12-2.</span><span class=" paragrafTittel "><em class=" ">Rapportering</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Etter hvert av de fire forskningssemestrene skal studenten levere en semesterrapport, der studenten gjør rede for forskningsaktivitetene som er utført i løpet av semesteret. Semesterrapporten må godkjennes før studiepoengene kan registreres.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2023-11-29-1935/§12-2" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§13"></a><a name="PARAGRAF_13"></a><div data-id="PARAGRAF_13" class="morTag_p paragraf" id="PARAGRAF_13"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 13.</span><span class=" paragrafTittel "><em class=" ">Permisjon</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Lovfestet permisjon fra medisinstudiet gir normalt tilsvarende permisjon fra forskerlinjen. Søknad om permisjon sendes til, og behandles av fakultetet. Andre velferdsgrunner/ubegrunnet permisjon fra medisinstudiet gir ikke automatisk permisjon fra forskerlinjen.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2023-11-29-1935/§13" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div></div><a class="namedAnchor" name="kap4"></a><div data-level="1" data-id="KAPITTEL_4" data-refID="kap4" class="morTag_b kapittel" id="KAPITTEL_4"><h2 class="  ">Kapittel 4. Fullføring</h2><a class="documentPart_scrollMargin" name="§14"></a><a name="PARAGRAF_14"></a><div data-id="PARAGRAF_14" class="morTag_p paragraf" id="PARAGRAF_14"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 14.</span><span class=" paragrafTittel "><em class=" ">Innlevering av forskerlinjeoppgave</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Forskerlinjeoppgaven skal leveres inn etter at studenten har gjennomført og bestått de fire forskerlinjesemestrene samt gjennomført opplæringsdel for ph.d.-programmet i medisin og helsevitenskap. Oppgaven leveres i henhold til fastsatt frist. Det er et absolutt vilkår for å få innlevere oppgave at opplæringsdelen er fullført. Oppgaven innleveres digitalt. Sammen med oppgaven skal studenten levere:</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">•</td><td class=" morTableVerticalAlignTop morTableAlignLeft">uttalelse fra hovedveileder</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">•</td><td class=" morTableVerticalAlignTop morTableAlignLeft">kopi av nødvendige tillatelser fra Regional komité for medisinsk og helsefaglig forskningsetikk (REK) og/eller andre myndigheter</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">•</td><td class=" morTableVerticalAlignTop morTableAlignLeft">erklæring om at arbeidet ikke er benyttet i studentens egen, eller andres, bachelor-, master-, hoved-, eller ph.d.-oppgave (for fellesarbeid, se § 9-3).</td></tr></table><p data-uid="0" class="morTag_a avsnitt">Studenten mister retten til å levere forskerlinjeoppgaven dersom innleveringsfristen oversittes. Forskerlinjeoppgaver som leveres før fristen blir ikke vurdert før etter den ordinære fristen.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2023-11-29-1935/§14" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§15"></a><a name="PARAGRAF_15"></a><div data-id="PARAGRAF_15" class="morTag_p paragraf" id="PARAGRAF_15"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 15.</span><span class=" paragrafTittel "><em class=" ">Utsatt innlevering og 2. gangs innlevering av forskerlinjeoppgave</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Fakultetet kan innvilge utsatt innlevering dersom det dokumenteres særlige grunner. Utsatt frist skal stå i forhold til lengden på hendelsen som ligger til grunn for utsettelsen. Dersom innlevert oppgave ikke blir godkjent, kan studenten levere revidert oppgave én gang med en frist som normalt ikke er lengre enn tre måneder.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2023-11-29-1935/§15" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§16"></a><a name="PARAGRAF_16"></a><div data-id="PARAGRAF_16" class="morTag_p paragraf" id="PARAGRAF_16"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 16.</span><span class=" paragrafTittel "><em class=" ">Vurdering av forskerlinjeoppgave</em></span></span></h3><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2023-11-29-1935/§16" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§16-1"></a><a name="PARAGRAF_16-1"></a><div data-id="PARAGRAF_16-1" class="morTag_p paragraf" id="PARAGRAF_16-1"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 16-1.</span><span class=" paragrafTittel "><em class=" ">Oppnevning av vurderingskomité</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Vurderingen av forskerlinjeoppgaven gjøres av en vitenskapelig komité bestående av minst to vitenskapelig kvalifiserte og habile personer som fakultetet utpeker. Vurderingen består av en bedømmelse av den skriftlige oppgaven og den muntlige presentasjonen av denne. Habilitetsreglene i <a data-id="lov/1967-02-10/§6" class=" reference" href="/lov/1967-02-10/%C2%A76">forvaltningslovens § 6</a> gjelder. Medlemmene i vurderingskomiteen skal ikke ha sampublisert med studenten eller med noen av veilederne i den tiden studenten har gått på forskerlinjen.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2023-11-29-1935/§16-1" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§16-2"></a><a name="PARAGRAF_16-2"></a><div data-id="PARAGRAF_16-2" class="morTag_p paragraf" id="PARAGRAF_16-2"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 16-2.</span><span class=" paragrafTittel "><em class=" ">Vurdering av den skriftlige forskerlinjeoppgaven</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Vurderingskomiteens bedømmelse skal normalt foreligge senest innen en måned etter at komiteen har mottatt forskerlinjeoppgaven til vurdering. Vurderingskomiteen kan kreve fremlagt studentens grunnlagsmateriale og utfyllende eller oppklarende tilleggsinformasjon. Komiteen utarbeider en felles utfyllende tilbakemelding på oppgaven som består av en samlet vurdering av innholdet som leveres før den muntlige presentasjonen.</p><p data-uid="0" class="morTag_a avsnitt">Fakultetet fastsetter tidspunkt for den muntlige presentasjonen av forskerlinjeoppgaven. Presentasjonen skal gjennomføres 1–3 uker etter at studenten har mottatt vurderingen av oppgaven. Tidspunktet skal tilpasses ordinær eksamen samme semester og normalt ikke være nærmere ordinære eksamener enn tre uker.</p><p data-uid="0" class="morTag_a avsnitt">Forskerlinjeoppgaven blir bedømt bestått eller ikke bestått på bakgrunn av en samlet vurdering av den skriftlige oppgaven og den muntlige presentasjonen av den.</p><p data-uid="0" class="morTag_a avsnitt">En ikke bestått forskerlinjeoppgave kan likevel anbefales innlevert i omarbeidet versjon for ny vurdering én gang dersom komiteen mener at en omarbeiding vil kunne gi tilfredsstillende resultat.</p><p data-uid="0" class="morTag_a avsnitt">Vedtak om ikke bestått forskerlinjeoppgave kan påklages etter <a data-id="lov/2005-04-01-15/§5-3" class=" reference" href="/lov/2005-04-01-15/%C2%A75-3">lov 1. april 2005 nr. 15 om universiteter og høyskoler § 5-3</a> (klage på karakter) og <a data-id="lov/2005-04-01-15/§5-2" class=" reference" href="/lov/2005-04-01-15/%C2%A75-2">§ 5-2</a> (klage på formelle feil ved eksamen).</p><p data-uid="0" class="morTag_a avsnitt">Behandling av mistanke om fusk eller forsøk på fusk følger NTNUs fastsatte rutiner for dette.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2023-11-29-1935/§16-2" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§16-3"></a><a name="PARAGRAF_16-3"></a><div data-id="PARAGRAF_16-3" class="morTag_p paragraf" id="PARAGRAF_16-3"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 16-3.</span><span class=" paragrafTittel "><em class=" ">Muntlig presentasjon og diskusjon av forskerlinjearbeidet</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Komiteen, som evaluerte den skriftlige oppgaven, skal også evaluere studentens muntlige presentasjon og gjennomføre diskusjonen med studenten. Muntlig presentasjon og diskusjon gjøres digitalt og er åpen for publikum og bekjentgjøres ved fakultetet på forhånd.</p><p data-uid="0" class="morTag_a avsnitt">Dersom muntlig presentasjon og diskusjon avdekker manglende kunnskap hos studenten, vil muntlig presentasjon ikke gi bestått. Ny presentasjon og diskusjon kan gjennomføres én gang. Tidspunkt for dette avtales særskilt med studenten.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2023-11-29-1935/§16-3" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§17"></a><a name="PARAGRAF_17"></a><div data-id="PARAGRAF_17" class="morTag_p paragraf" id="PARAGRAF_17"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 17.</span><span class=" paragrafTittel "><em class=" ">Godkjenning av forskerlinjen</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Godkjenning av forskerlinjen gjøres på bakgrunn av:</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">•</td><td class=" morTableVerticalAlignTop morTableAlignLeft">fullført og godkjent forskningsdel, jf. § 2-2, 1</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">•</td><td class=" morTableVerticalAlignTop morTableAlignLeft">fullført opplæringsdel for ph.d. etter godkjent plan, jf. § 8</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">•</td><td class=" morTableVerticalAlignTop morTableAlignLeft">godkjent skriftlig forskerlinjeoppgave, jf. § 16</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">•</td><td class=" morTableVerticalAlignTop morTableAlignLeft">godkjent muntlig presentasjon og etterfølgende diskusjon av forskningsarbeidet jf. § 16.</td></tr></table><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2023-11-29-1935/§17" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§18"></a><a name="PARAGRAF_18"></a><div data-id="PARAGRAF_18" class="morTag_p paragraf" id="PARAGRAF_18"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 18.</span><span class=" paragrafTittel "><em class=" ">Ikrafttredelse</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Forskriften trer i kraft 1. januar 2024.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2023-11-29-1935/§18" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div></div></div></div></div>
+		</div>
+	</div>
+	<ul class="pager">
+
+		<li class="previous">
+        
+		</li>
+				<li class="complete">
+
+				</li>
+		<li class="next ">
+
+		</li>
+	</ul>
+
+
+	</div> <!-- / Wrapper-->
+
+	<div class="modal fade" id="deleModal" tabindex="-1" role="dialog" aria-labelledby="del" aria-hidden="true">
+		<div class="modal-dialog">
+			<div class="modal-content">
+				<div class="modal-header">
+					<button type="button" class="close" data-dismiss="modal" aria-hidden="true">&times;</button>
+					<p id="del" class="modal-title">Del dokument</p>
+				</div>
+						<div class="modal-body">
+							<input id="urlTextInput" aria-label="Lenken som fører til denne siden" class="form-control dele-url" value="https://lovdata.no/LTI/forskrift/2023-11-29-1935" autoselect/>
+							<a class="btn btn-primary btn-block URL" tabindex="0" role="button">Kopier URL</a>
+							<a class="btn btn-primary btn-block twitter" href="" target="_blank" role="button">Del på X</a>
+							<a class="btn btn-primary btn-block facebook" href="" target="_blank" role="button">Del på Facebook</a>
+							<a class="btn btn-primary btn-block linkedin" href="" target="_blank" role="button">Del på LinkedIn</a>
+							<a class="btn btn-primary btn-block email" href="" role="button">Del på e-post</a>
+						</div>
+			</div>
+			<!-- /.modal-content -->
+		</div>
+		<!-- /.modal-dialog -->
+	</div><!-- /.modal -->
+
+</main>
+
+	<script type="text/javascript">
+		$('.btn.btn-primary.btn-block.URL').click(function () {
+			$(".btn.btn-primary.btn-block.URL").select();
+			// Copy text to clipboard
+			document.execCommand('copy');
+		});
+		$(document).ready(function () {
+			var isSafari = /Safari/.test(navigator.userAgent) && /Apple Computer/.test(navigator.vendor);
+			if (navigator.userAgent.match(/(iPhone|iPod|iPad)/i) || isSafari) { // iOS + Safari does not like to have this decoded
+			} else if (location.hash != '' && decodeURIComponent(location.hash) != location.hash) {
+				location.hash = decodeURIComponent(location.hash);
+			} else if (window.location.hash == '') {
+			}
+		});
+	</script>
+
+
+
+<aside role="region" aria-labelledby="faq" class="help closed hidden-xs">
+	<h1 class="sr-only" id="faq">Brukerveiledning</h1>
+	<div class="open-help">
+		<button aria-label="Åpne informasjon om brukerveiledning" aria-expanded="false">
+			<span aria-hidden="true" class="toggle-open ss-icon ss-symbolicons-block">&#x2753;</span>
+			<span aria-hidden="true" class="toggle-close ss-icon ss-symbolicons-block">&#x2421;</span>
+		</button>
+		<noscript>
+			<a aria-label="Gå til hjelpeside" class="open-help-noscript" href="/info/faq"></a>
+		</noscript>
+	</div>
+	<div class="help-container hiddenSidePanel" aria-hidden="true">
+		<h2>Trenger du brukerveiledning?</h2>
+		<p><a class="infolink" href="/info/faq">Få svar på ofte stilte spørsmål her (FAQ)</a></p>
+		<p>Lovdata kan dessverre ikke svare på spørsmål angående juridiske problemer. Lovdata kan heller ikke bidra med å tolke regelverket eller finne frem til rettsregler som passer i et bestemt tilfelle. Kontakt den offentlige etaten spørsmålet gjelder, eventuelt advokat eller rettshjelper hvis du har behov for slik bistand.</p>
+
+		<h2>Fant du ikke det du lette etter?</h2>
+		<p>Send en e-post til <a class="infolink" href="mailto:support@lovdata.no">support@lovdata.no</a></p>
+	</div>
+</aside>
+<footer class="footer">
+	<a href="/info/personvern#cookies" class="cookieInfo" aria-hidden="true"><i class="ss-icon ss-symbolicons-line">&#x1F36A;</i><span class="cookie-label">Om informasjonskapsler</span></a>
+	<ul class="footer-nav">
+		<li><a lang="en" href="/info/information_in_english">Information in English</a></li>
+		<li class="ld-hidden-xs"><p tabindex="0" class="popover-parent" data-placement="top" data-toggle="popover" data-trigger="focus hover" title="" data-content="Hold inne Ctrl-tasten (Cmd-tasten på Mac). Trykk samtidig på + for å forstørre eller - for å forminske.">Juster tekststørrelse<span class="sr-only">Hold inne Ctrl-tasten (Cmd-tasten på Mac). Trykk samtidig på + for å forstørre eller - for å forminske.</span></p></li>
+		<li class="visible-xs"><a href="/info/faq">Hjelp</a></li>
+		<li><a href="/info/kontakt">Kontakt</a></li>
+		<li><a href="/info/brukeravtale">Brukeravtale</a></li>
+	</ul>
+</footer>
+
+	</body>
+</html>
+

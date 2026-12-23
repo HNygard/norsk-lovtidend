@@ -1,0 +1,472 @@
+
+<!DOCTYPE html
+>
+<html lang="no" class="no-js">
+
+<head>
+	
+	<!-- Le styles --><link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Caveat">
+	<!-- Modaal -->
+	<link rel="stylesheet" href="/resources/css/modaal.min.css"><!--[if lt IE 9]><![endif]--><!-- Le scripts --><script>
+			var dev = false;
+		</script>
+		<!-- Plausible -->
+		<script defer data-domain="lovdata.no" src="https://plausible.io/js/plausible.js"></script>
+		<!-- End Plausible --><!-- Modaal --><link rel="icon" href="/resources/img/logo/new/lovdata-logosymbol-stortingsrod.svg" type="image/svg+xml" sizes="16x16 32x32 48x48 64x64">
+	<link rel="apple-touch-icon-precomposed" href="/resources/img/logo/new/lovdata-logosymbol-stortingsrod.svg" type="image/svg+xml" sizes="152x152">
+	<link rel="apple-touch-icon" href="/resources/img/logo/new/lovdata-logosymbol-stortingsrod.svg" type="image/svg+xml" sizes="152x152">
+
+	<meta charset="utf-8">
+	<title>Lov om Riksrevisjonen (riksrevisjonsloven) - Lovdata</title>
+	<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5">
+	<meta name="google-site-verification" content="ENJVlOsNC5zBiaC_PChgiRbBrUBjN6P-Owo6nwS9--Q"/>
+	<meta name="application-name" content="Lovdata"/>
+	<meta property="fb:admins" content="711945576, 714678011"/>
+		<meta name="robots" content="noodp">
+		<meta name="description" content="Riksrevisjonsloven">
+		<meta name="twitter:card" content="summary"/>
+		<meta name="twitter:description" content="Riksrevisjonsloven">
+		<meta name="twitter:site" content="@lovdata"/>
+		<meta name="twitter:title" content="Lov om Riksrevisjonen (riksrevisjonsloven)"/>
+</head>
+
+	<body class="template-document">
+
+	<div aria-hidden="true" class="print-logo">
+		<img src="/resources/img/logo/new/lovdata-logo-primaer.svg" alt="Lovdata-logo"/>
+	</div>
+
+	<div id="skiplinks">
+		<a href="#main-content">Til hovedinnhold</a>
+	</div>
+
+<header>
+	<div class="ld-navbar" id="ld-navbar">
+
+		<a class="logo" href="/" aria-label="Til forsiden"></a>
+
+				<button class="open-search" aria-label="Åpne søk">
+			<i class="ss-icon ss-symbolicons-block" aria-hidden="true">&#x1F50D;</i>
+		</button>
+
+		<div class="middleContainer">
+			<a tabindex="0" role="button" aria-label="Åpne/lukk meny" class="menu_toggler" aria-expanded="false">
+				<span></span>
+			</a>
+
+			<form class="mainSearch" role="search" id="sok" action="/sok" METHOD="get">
+
+
+				<script>
+					document.addEventListener("DOMContentLoaded", function () {
+						const searchInput = document.getElementById("globSearch");
+						const form = document.querySelector("form");
+
+						form.addEventListener("submit", function () {
+							searchInput.classList.add("loading");
+						});
+
+						searchInput.addEventListener('keydown', event => { //Turn textarea into input.
+							if (event.code === 'Enter') {
+								event.preventDefault();
+								form.submit();
+								searchInput.classList.add("loading");
+							}
+						});
+					});
+
+					var searchInDocumentPlaceholder = '';
+					var searchInDocument = '';
+
+					// JavaScript function to monitor input and apply changes
+					document.addEventListener("DOMContentLoaded", function () {
+						const searchInput = document.getElementById("globSearch");
+						const form = document.getElementById("sok");
+						const wordCounter = document.getElementById("word-counter");
+						const freeSearchHelpText = document.getElementById("freesearch-help-text");
+						const bottomInfo = document.getElementById("search-bottom-info");
+
+						searchInput.placeholder = 'Søk med opp til fem søkeord eller skriv lengre for å gjøre et frisøk'
+
+						// Handle changes to the form class and action
+						searchInput.addEventListener("input", function () {
+							var startsWithQuote = (searchInput.value.startsWith("\"") || searchInput.value.startsWith("\'") || searchInput.value.startsWith("«"));
+							var blankSpaceCount = (searchInput.value.match(/ ./g) || []).length;
+							if (blankSpaceCount !== 0) {
+								blankSpaceCount += 1;
+							}
+
+							if (blankSpaceCount > 5 && !startsWithQuote) {
+								wordCounter.style.visibility = "visible"
+								searchInput.classList.add("expanded");
+
+								// Change the form action to "/frisok"
+								form.setAttribute("action", "/frisok");
+								form.setAttribute("method", "POST");
+								wordCounter.innerHTML = searchInput.value.length + "/500";
+								freeSearchHelpText.innerHTML = 'Nå gjør du et frisøk. Du kan stille et spørsmål, forklare en situasjon eller beskrive hva du leter etter.'
+								searchInput.classList.add("frisok-icon")
+							} else {
+								if (blankSpaceCount === 0) {
+									bottomInfo.style.display = "none"
+								} else {
+									bottomInfo.style.display = "flex"
+									wordCounter.innerHTML = blankSpaceCount + "/5";
+									freeSearchHelpText.innerHTML = 'Bruk mer enn fem søkeord for å gjøre et frisøk.'
+								}
+
+								searchInput.classList.remove("expanded");
+								searchInput.classList.remove("frisok-icon")
+
+								form.setAttribute("action", "/sok"); // Set the form action back to "/sok"
+								form.setAttribute("method", "GET");
+							}
+						});
+
+						const updateHeightOfSearchBox = () => {
+							var expandedSearchField = 0
+							searchInput.style.height = 'auto';
+							const newHeightOfInput = expandedSearchField + searchInput.scrollHeight;
+							searchInput.style.height = newHeightOfInput + 'px';
+						};
+						searchInput.addEventListener('input', updateHeightOfSearchBox);
+					});
+				</script>
+
+				<div class="search">
+					<label class="sr-only" for="globSearch">Søketekst</label>
+					<span class="search-box-container">
+						<div class="search-box-container-absolute">
+							<textarea class="search-input" type="text" id="globSearch" name="q"
+							
+							placeholder="Søk med opp til fem søkeord eller skriv lengre for å gjøre et frisøk"></textarea>
+							<div class="search-bottom-info" id="search-bottom-info">
+								<div class="freesearch-help-text" id="freesearch-help-text"></div>
+								<div class="word-counter" id="word-counter" title="Dersom du bruker mer enn fem søkeord vil du utføre et frisøk"></div>
+							</div>
+						</div>
+					</span>
+					<input type="submit" class="submit" value="Søk">
+					<div class="close-mobile-search">Avbryt</div>
+				</div>
+			</form>
+		</div>
+		<a class="pro-login" href="/pro&#x2f;LTI&#x2f;lov&#x2f;2024-12-13-77" title="Logg inn"><span>Logg inn</span><i class="ss-icon ss-symbolicons-block">&#x1F512;</i></a>
+	</div>
+</header>
+	<nav aria-labelledby="menuHeader">
+		<h1 class="sr-only" id="menuHeader">Hovedmeny</h1>
+		<!-- Menu content -->
+		<div class="leftPanel">
+		<div class="left-menu" aria-hidden="true">
+			<div class="menu-item-container hidden">
+				<ul class="top-level-menu">
+					<li class="resIcon top-level">
+						<div class="gmi-container leftIcon">
+							<button class="gliding-menu-item menuTgl" aria-expanded="false">Rettskilder</button>
+						</div>
+						<ul class="second-level-menu hiddenSubMenu" aria-hidden="true">
+							<li class="lovIcon second-level-icon resources">
+								<div class="gmi-container leftIcon">
+									<a class="gliding-menu-item" href="/register/lover">Lover</a>
+								</div>
+							</li>
+							<li class="sntForIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/forskrifter">Sentrale forskrifter mv.</a></div>
+							</li>
+							<li class="lokForIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/lokaleForskrifter">Lokale forskrifter</a></div>
+							</li>
+							<li class="ltIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/lovtidend">Norsk Lovtidend</a></div>
+							</li>
+							<li class="storVedIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/stortingsvedtak">Stortingsvedtak</a></div>
+							</li>
+							<li class="eosIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/eosAvtalen">EØS-avtalen</a></div>
+							</li>
+							<li class="traIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/traktater">Norges traktater</a></div>
+							</li>
+							<li class="decIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/avgjørelser">Rettsavgjørelser</a></div>
+							</li>
+							<li class="trrIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/trygderetten">Trygderettssaker</a></div>
+							</li>
+							<li class="tarIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/tariffavtaler">Tariffavtaler</a></div>
+							</li>
+							<li class="forarbeidIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/husleietvistutvalget">Husleietvistutvalget</a></div>
+							</li>
+							<li class="forarbeidIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/personvernnemnda">Personvernnemnda</a></div>
+							</li>
+							<li class="sphIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/sph">Statens Personalhåndbok</a></div>
+							</li>
+							<li class="lovIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/loverEngelsk">Translated acts</a></div>
+							</li>
+							<li class="sntForIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/forskrifterEngelsk">Translated regulations</a></div>
+							</li>
+							<li class="decIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/avgjørelserEngelsk">Translated decisions</a></div>
+							</li>
+						</ul>
+					</li>
+					<li class="servIcon top-level">
+						<div class="gmi-container leftIcon">
+							<button class="gliding-menu-item menuTgl">Tjenester</button>
+						</div>
+						<ul class="second-level-menu hiddenSubMenu" aria-hidden="true">
+							<li class="proIcon second-level-icon">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="https://pro.lovdata.no">Lovdata Pro</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="https://www.europalov.no">Europalov.no</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/api">API</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/rss">RSS-feed</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/eli">ELI (beta)</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/publikasjoner">E-publikasjoner</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/tjenester/tidsskrift">Tidsskrifter</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="https://hjelp.lovdata.no/article/170-sokeoppdrag-og-utskrifter">Søkeoppdrag</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="http://hjelp.lovdata.no/article/97-kursinformasjon">Kurs</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/eksamen">Eksamen</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/landslov">Landsloven</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/22juli">22. juli-saken</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/advokater">Advokatoversikt</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/lenker">Lenker</a>
+								</div>
+							</li>
+						</ul>
+					</li>
+					<li class="infIcon top-level">
+						<div class="gmi-container leftIcon">
+							<button class="gliding-menu-item menuTgl">Om Lovdata</button>
+						</div>
+						<ul class="second-level-menu hiddenSubMenu" aria-hidden="true">
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/om_lovdata">Generell informasjon</a></div>
+							</li>
+							<li>
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/brukeravtale">Brukeravtale</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/redaktoransvar">Redaktøransvar</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/kontakt">Kontakt oss</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/milopolicy">Miljøpolicy</a></div>
+							</li>
+						</ul>
+					</li>
+				</ul>
+
+				<ul class="top-level-menu">
+					<li class="menuItm grlIcon top-level btmIcon">
+						<div class="gmi-container leftIcon"><a class="gliding-menu-item grl" href="https://grunnloven.lovdata.no">Grunnloven</a></div>
+					</li>
+					<li class="menuItm cookIcon top-level btmIcon">
+						<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/info/personvern">Personvern</a></div>
+					</li>
+					<li class="menuItm linkedinIcon top-level btmIcon">
+						<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="https://www.linkedin.com/company/lovdata/">Linkedin</a></div>
+					</li>
+				</ul>
+			</div>
+		</div>
+		</div>
+	</nav>
+
+<main id="main-content" class="docMain">
+
+
+	<script type="text/javascript">
+		var documentURL = "/dokument/LTI/lov/2024-12-13-77";
+	</script>
+
+	<section aria-labelledby="toolHeader">
+		<h1 class="sr-only" id="toolHeader">Verktøylinje</h1>
+		<div class="fixed-header">
+			<div class="dropdown-wrap">
+				<div class="bgcDoc">
+					<p aria-hidden="true">Lov om Riksrevisjonen (riksrevisjonsloven)</p>
+				</div>
+			</div>
+			<a class="open-meta-list open-meta-list-dropdown"><i class="ss-icon  ss-symbolicons-block">&#xEE00;</i></a>
+			<ul class="meta-list">
+				<li>
+					<a role="button" aria-label="Skriv ut" href="javascript:print()" class="tooltip-parent" data-toggle="tooltip" data-placement="bottom" title="Skriv ut"><i aria-hidden="true" class="ss-icon ss-symbolicons-block">&#x2399;</i></a>
+				</li>
+						<li>
+							<a role="button" tabindex="0" aria-label="Del dokument" class="tooltip-parent share-dokument" data-toggle="tooltip" data-placement="bottom" title="Del dokument" data-id="https://lovdata.no/LTI/lov/2024-12-13-77"><i aria-hidden="true" class="ss-icon  ss-symbolicons-block">&#xF601;</i></a>
+						</li>
+			</ul>
+			<ul class="meta-list-dropdown">
+				<li class="mobile-only"><a><i class="ss-icon ss-symbolicons-block">&#x2399;</i>Skriv ut</a></li>
+						<li><a tabindex="0" role="button" class="share-dokument" data-id="https://lovdata.no/LTI/lov/2024-12-13-77"><i aria-hidden="true" class="ss-icon  ss-symbolicons-block">&#xF601;</i>Del dokument</a></li>
+			</ul>
+		</div>
+
+	</section>
+
+
+	<div class="outer-main-content specialDoc gazetteBorder ">
+				<div class="docStatusBanner gazette"><p>Opprinnelig kunngjort versjon</p></div>
+				<div class="printDocStatusBanner gazette"><p>Opprinnelig kunngjort versjon</p></div>
+		<div class="lt-inner-main-content main-content" > 
+			<div class="header inner-max-width">
+				<p class="hjemmel small gray"></p>
+			</div>
+
+			<div id="map" class="map"></div>
+
+<div id="maincolOneColumn"><div id="lovdataDocument" class=" commentWidget desktop"><div class="lt-ajour-varsel"><a href="/static/lovtidend/ltavd1/2024/nl-20241213-077.pdf" target="blank" role="button" class="btn btn-default docView"><img src="/resources/images/blue-document-pdf.png" alt="PDF-ikon" class="freeBtnIcon"/>PDF-versjon</a><a href="/static/lovtidend/ltavd1/2024/nl-20241213-077.pdf.asc" target="blank" role="button" class="btn btn-default docView"><img src="/resources/images/lock.png" alt="Hengelås-ikon" class="freeBtnIcon"/>Signatur</a><a href="/xml/LTI/nl-20241213-077.xml" target="blank" role="button" class="btn btn-default docView"><img src="/resources/images/blue-document-node.png" alt="Dokument-ikon" class="freeBtnIcon"/>XML-versjon</a><a class="reference btn btn-default docView" href="/NL/lov/2024-12-13-77">➦ Gå til ajourført versjon</a></div><div class=" metaWrapper" id="documentMeta"><table style="width:100%" class="metaTitle"><tr><td class="metaTitleEmblem mediumIcons lightgray"><img width="40" style="background-size: 100%" src="/resources/images/document/lovtidend-skjold.png" alt="Norsk Lovtidend logo"/></td><td class="metaTitleText"><h1 aria-labelledby="docStatus">Lov om Riksrevisjonen (riksrevisjonsloven)</h1></td></tr></table><table class=" meta" style="width:100%"><tbody><tr class="odd"><th class=" metafieldLabel">Dato</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_dato">LOV-2024-12-13-77</td></tr><tr class="even"><th class=" metafieldLabel">Departement</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_departement">Finansdepartementet</td></tr><tr class="odd"><th class=" metafieldLabel">Ikrafttredelse</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_ikraft">01.01.2025, 01.10.2025, 01.01.2026</td></tr><tr class="even"><th class=" metafieldLabel">Endrer</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_endrer"><a data-id="lov/2004-05-07-21" class=" reference" href="/lov/2004-05-07-21">LOV-2004-05-07-21</a>, <a data-id="forskrift/2004-03-11-700" class=" reference" href="/forskrift/2004-03-11-700">FOR-2004-03-11-700</a></td></tr><tr class="odd"><th class=" metafieldLabel">Kunngjort</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_kunngjort">13.12.2024   kl. 12.50</td></tr><tr class="even"><th class=" metafieldLabel">Journalnr</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_journalfoert">2024-1271</td></tr><tr class="odd"><th class=" metafieldLabel">Korttittel</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_korttittel">Riksrevisjonsloven</td></tr></tbody></table></div><div class="metaBottom"></div><hr class="red"/><div id="documentBody"><p data-uid="0" class="morTag_mf small no-text-indent marg"><a data-id="forarbeid/dok19-202324" class=" reference" href="/forarbeid/dok19-202324">Dokument 19 (2023–2024)</a>, <a data-id="forarbeid/inns-41-l-202425" class=" reference" href="/forarbeid/inns-41-l-202425">Innst. 41 L (2024–2025)</a>, <a data-id="forarbeid/lovvedtak-6-202425" class=" reference" href="/forarbeid/lovvedtak-6-202425">Lovvedtak 6 (2024–2025)</a>. Stortingets første og andre gangs behandling hhv. 21. og 26. november 2024. Fremmet av Finansdepartementet.</p><p data-uid="0" class="morTag_amf small no-text-indent avsnitt">Følgende lov oppheves:</p><table data-level="1" class="morTag_nf small leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_nf small leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5"></td><td class=" morTableVerticalAlignTop morTableAlignLeft"><a data-id="lov/2004-05-07-21" class=" reference" href="/lov/2004-05-07-21">Lov 7. mai 2004 nr. 21 om Riksrevisjonen (riksrevisjonsloven)</a>.</td></tr></table><p data-uid="0" class="morTag_amf small no-text-indent avsnitt">Følgende instruks oppheves:</p><table data-level="1" class="morTag_nf small leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_nf small leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5"></td><td class=" morTableVerticalAlignTop morTableAlignLeft"><a data-id="forskrift/2004-03-11-700" class=" reference" href="/forskrift/2004-03-11-700">Instruks 11. mars 2004 nr. 700 om Riksrevisjonens virksomhet</a>.</td></tr></table><a class="namedAnchor" name="kap1"></a><div data-level="1" data-id="KAPITTEL_1" data-refID="kap1" class="morTag_b kapittel" id="KAPITTEL_1"><h2 class="  ">Kapittel 1 Riksrevisjonens mandat og uavhengighet</h2><a class="documentPart_scrollMargin" name="§1-1"></a><a name="PARAGRAF_1-1"></a><div data-id="PARAGRAF_1-1" class="morTag_p paragraf" id="PARAGRAF_1-1"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 1-1.</span><span class=" paragrafTittel "><em class=" ">Riksrevisjonens formål</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Riksrevisjonen er Stortingets revisjons- og kontrollorgan, og skal bidra til den demokratiske kontrollen med at statens ressurser forvaltes forsvarlig og effektivt og i samsvar med Stortingets vedtak og forutsetninger.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/lov/2024-12-13-77/§1-1" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§1-2"></a><a name="PARAGRAF_1-2"></a><div data-id="PARAGRAF_1-2" class="morTag_p paragraf" id="PARAGRAF_1-2"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 1-2.</span><span class=" paragrafTittel "><em class=" ">Riksrevisjonens ansvarsområde og oppgaver</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Riksrevisjonens ansvarsområde omfatter alle statens midler og verdier. Ansvarsområdet omfatter alle deler av staten. I tillegg omfattes rettssubjekter utenfor staten så langt det følger av denne loven.</p><p data-uid="0" class="morTag_a avsnitt">Riksrevisjonen skal utføre revisjon etter denne loven, herunder bidra til å forebygge og avdekke misligheter. Riksrevisjonen kan yte veiledning innenfor det som er forenlig med Riksrevisjonens uavhengighet og objektivitet.</p><p data-uid="0" class="morTag_a avsnitt">Riksrevisjonen kan påta seg å revidere internasjonale organisasjoner og delta i internasjonal bistandsvirksomhet.</p><p data-uid="0" class="morTag_a avsnitt">Riksrevisjonens ansvarsområde omfatter ikke forhold som faller inn under kontrollområdet til Stortingets kontrollutvalg for etterretnings-, overvåkings- og sikkerhetstjeneste i tråd med <a data-id="lov/1995-02-03-7" class=" reference" href="/lov/1995-02-03-7">EOS-kontrolloven</a>.</p><p data-uid="0" class="morTag_a avsnitt">Riksrevisjonens revisjon omfatter ikke forhold som faller inn under kontrollområdet til Norges Banks representantskap, jf. <a data-id="lov/2019-06-21-31/§2-17" class=" reference" href="/lov/2019-06-21-31/%C2%A72-17">sentralbankloven § 2-17</a>.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/lov/2024-12-13-77/§1-2" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§1-3"></a><a name="PARAGRAF_1-3"></a><div data-id="PARAGRAF_1-3" class="morTag_p paragraf" id="PARAGRAF_1-3"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 1-3.</span><span class=" paragrafTittel "><em class=" ">Riksrevisjonens uavhengighet</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Riksrevisjonen skal utføre sine oppgaver uavhengig og selvstendig, og bestemmer selv hvordan arbeidet skal innrettes og organiseres.</p><p data-uid="0" class="morTag_a avsnitt">Stortinget kan i særlige tilfeller pålegge Riksrevisjonen å sette i gang bestemte revisjoner. Stortinget kan ikke instruere om hvordan, eller etter hvilke kriterier, revisjonen skal utføres.</p><p data-uid="0" class="morTag_a avsnitt">Forvaltningen kan ikke utøve myndighet overfor Riksrevisjonen som kan påvirke den uavhengige og objektive utøvelsen av Riksrevisjonens revisjon.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/lov/2024-12-13-77/§1-3" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div></div><a class="namedAnchor" name="kap2"></a><div data-level="1" data-id="KAPITTEL_2" data-refID="kap2" class="morTag_b kapittel" id="KAPITTEL_2"><h2 class="  ">Kapittel 2 Riksrevisjonens ledelse</h2><a class="documentPart_scrollMargin" name="§2-1"></a><a name="PARAGRAF_2-1"></a><div data-id="PARAGRAF_2-1" class="morTag_p paragraf" id="PARAGRAF_2-1"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 2-1.</span><span class=" paragrafTittel "><em class=" ">Riksrevisjonens ledelse</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Kollegiet er Riksrevisjonens øverste ledelse. Kollegiet består av fem riksrevisorer. Den daglige ledelsen av Riksrevisjonen ivaretas av en revisjonsdirektør.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/lov/2024-12-13-77/§2-1" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§2-2"></a><a name="PARAGRAF_2-2"></a><div data-id="PARAGRAF_2-2" class="morTag_p paragraf" id="PARAGRAF_2-2"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 2-2.</span><span class=" paragrafTittel "><em class=" ">Kollegiets oppnevning og sammensetning mv.</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Stortinget velger fem riksrevisorer med personlige varamedlemmer etter innstilling fra Stortingets presidentskap. Stortinget utpeker leder og nestleder blant de fem riksrevisorene.</p><p data-uid="0" class="morTag_a avsnitt">Til verv som riksrevisor kan ikke velges:</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">a.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Stortingets representanter og vararepresentanter</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">b.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">statsrådets medlemmer, statssekretærer og statsrådenes politiske rådgivere.</td></tr></table><p data-uid="0" class="morTag_a avsnitt">Riksrevisorene og varamedlemmene for disse velges for fire år og tiltrer 1. januar året etter stortingsvalget. De kan gjenoppnevnes for ytterligere én periode. Dersom et sittende eller tidligere medlem av Riksrevisjonens kollegium velges til vervet som leder av kollegiet, kan vedkommende likevel velges for en periode på fire år med adgang til gjenoppnevning én gang. Samlet oppnevningsperiode kan likevel ikke utgjøre mer enn tolv år.</p><p data-uid="0" class="morTag_a avsnitt">Ved valg av riksrevisorer bør det legges vekt på politisk erfaring, personlig egnethet og at kollegiet samlet bør ha kunnskap om virksomhetsstyring og offentlig forvaltning. Det bør legges til rette for at allmennheten kan fremme forslag til kandidater til vervene som riksrevisor.</p><p data-uid="0" class="morTag_a avsnitt">Vervet som leder av kollegiet er på heltid. Stortingets presidentskap fastsetter godtgjørelse til riksrevisorene og varamedlemmene. Leder av kollegiet skal være medlem av Statens pensjonskasse med rettigheter og plikter etter <a data-id="lov/1949-07-28-26" class=" reference" href="/lov/1949-07-28-26">Statens pensjonskasseloven</a>.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/lov/2024-12-13-77/§2-2" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§2-3"></a><a name="PARAGRAF_2-3"></a><div data-id="PARAGRAF_2-3" class="morTag_p paragraf" id="PARAGRAF_2-3"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 2-3.</span><span class=" paragrafTittel "><em class=" ">Avsetting av riksrevisor</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">En riksrevisor kan ikke avsettes med mindre riksrevisoren grovt forsømmer sitt verv eller gjennom sin atferd viser seg klart uskikket til vervet. En beslutning om å avsette en riksrevisor må skje med minst tre fjerdedels flertall i Stortinget.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/lov/2024-12-13-77/§2-3" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§2-4"></a><a name="PARAGRAF_2-4"></a><div data-id="PARAGRAF_2-4" class="morTag_p paragraf" id="PARAGRAF_2-4"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 2-4.</span><span class=" paragrafTittel "><em class=" ">Kollegiets ansvar</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Kollegiet har det øverste ansvaret for Riksrevisjonens virksomhet og skal behandle viktige saker og saker av prinsipiell betydning. Kollegiet har ansvaret for revisjonsvirksomheten og den overordnede styringen av Riksrevisjonen, inkludert de administrative oppgavene nevnt i § 8-1.</p><p data-uid="0" class="morTag_a avsnitt">Alle saker som Riksrevisjonen sender til Stortinget, skal være behandlet av kollegiet. Den enkelte riksrevisor har rett til å la egne merknader følge sakene som sendes til Stortinget.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/lov/2024-12-13-77/§2-4" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§2-5"></a><a name="PARAGRAF_2-5"></a><div data-id="PARAGRAF_2-5" class="morTag_p paragraf" id="PARAGRAF_2-5"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 2-5.</span><span class=" paragrafTittel "><em class=" ">Kollegiets saksbehandling</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Kollegiets beslutninger krever at minst tre riksrevisorer er enige.</p><p data-uid="0" class="morTag_a avsnitt">Kollegiets leder skal innkalle de øvrige riksrevisorene til møter så ofte det er nødvendig, eller dersom en riksrevisor ber om det. Leder i kollegiet leder møtene. Leder av kollegiet opptrer på vegne av kollegiet mellom møtene.</p><p data-uid="0" class="morTag_a avsnitt">Kollegiets nestleder overtar leders oppgaver når leder er fraværende.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/lov/2024-12-13-77/§2-5" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§2-6"></a><a name="PARAGRAF_2-6"></a><div data-id="PARAGRAF_2-6" class="morTag_p paragraf" id="PARAGRAF_2-6"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 2-6.</span><span class=" paragrafTittel "><em class=" ">Revisjonsdirektøren</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Revisjonsdirektøren har det daglige administrative, økonomiske, personalmessige og faglige ansvaret for Riksrevisjonen. Kollegiet kan gi nærmere retningslinjer for arbeidsdelingen mellom kollegiet og revisjonsdirektøren.</p><p data-uid="0" class="morTag_a avsnitt">Revisjonsdirektøren er sekretær for kollegiet, forbereder og gir sin anbefaling i saker som legges fram for kollegiet, og er ansvarlig for å iverksette kollegiets vedtak.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/lov/2024-12-13-77/§2-6" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div></div><a class="namedAnchor" name="kap3"></a><div data-level="1" data-id="KAPITTEL_3" data-refID="kap3" class="morTag_b kapittel" id="KAPITTEL_3"><h2 class="  ">Kapittel 3 Riksrevisjonens oppgaveutførelse</h2><a class="documentPart_scrollMargin" name="§3-1"></a><a name="PARAGRAF_3-1"></a><div data-id="PARAGRAF_3-1" class="morTag_p paragraf" id="PARAGRAF_3-1"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 3-1.</span><span class=" paragrafTittel "><em class=" ">Generelle krav til oppgaveutførelsen</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Riksrevisjonens oppgaver skal utføres med integritet, objektivitet, aktsomhet og profesjonell skepsis.</p><p data-uid="0" class="morTag_a avsnitt">Riksrevisjonen skal planlegge, gjennomføre, dokumentere og rapportere sitt arbeid, og følge opp revisjoner i samsvar med god statlig revisjonsskikk.</p><p data-uid="0" class="morTag_a avsnitt">Riksrevisjonen kan innhente ekstern bistand for å utføre oppgaver. I så fall gjelder kravene i denne loven også for eksterne bidragsytere.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/lov/2024-12-13-77/§3-1" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§3-2"></a><a name="PARAGRAF_3-2"></a><div data-id="PARAGRAF_3-2" class="morTag_p paragraf" id="PARAGRAF_3-2"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 3-2.</span><span class=" paragrafTittel "><em class=" ">Habilitet</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Enhver som utfører tjeneste eller arbeid for Riksrevisjonen, er inhabil til å delta i utførelsen av Riksrevisjonens revisjonsoppgaver dersom det foreligger særegne forhold som er egnet til å svekke tilliten til at oppgaven vil bli utført på en uavhengig og objektiv måte.</p><p data-uid="0" class="morTag_a avsnitt">I vurderingen etter første ledd skal det legges vekt på om oppgaveutførelsen kan innebære særlig fordel eller ulempe for vedkommende eller noen som han eller hun har en nær personlig tilknytning til. <a data-id="lov/1967-02-10/§8" class=" reference" href="/lov/1967-02-10/%C2%A78">Forvaltningsloven § 8</a> gjelder tilsvarende ved avgjørelse av habilitetsspørsmål.</p><p data-uid="0" class="morTag_a avsnitt">For behandling av administrative saker for Riksrevisjonen gjelder <a data-id="lov/1967-02-10/§6" class=" reference" href="/lov/1967-02-10/%C2%A76">forvaltningsloven §§ 6</a> til <a data-id="lov/1967-02-10/§9" class=" reference" href="/lov/1967-02-10/%C2%A79">9 første ledd</a>.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/lov/2024-12-13-77/§3-2" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§3-3"></a><a name="PARAGRAF_3-3"></a><div data-id="PARAGRAF_3-3" class="morTag_p paragraf" id="PARAGRAF_3-3"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 3-3.</span><span class=" paragrafTittel "><em class=" ">Forbud mot gaver i tjenesten. Registrering av verv og økonomiske interesser og bierverv</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt"><a data-id="lov/2017-06-16-67/§39" class=" reference" href="/lov/2017-06-16-67/%C2%A739">Statsansatteloven § 39</a> om forbud mot å motta gaver i tjenesten gjelder for enhver som utfører tjeneste eller arbeid for Riksrevisjonen.</p><p data-uid="0" class="morTag_a avsnitt"><a data-id="lov/2017-06-16-67/§39a" class=" reference" href="/lov/2017-06-16-67/%C2%A739a">Statsansatteloven § 39 a</a> om hjemmel for registrering av verv og økonomiske interesser gjelder for kollegiets medlemmer og varamedlemmer.</p><p data-uid="0" class="morTag_a avsnitt">Leder av kollegiet må ikke uten samtykke fra Stortinget eller den det gir fullmakt, ha eller påta seg stilling eller verv i offentlig eller privat virksomhet, unntatt når det følger av vervet som riksrevisor.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/lov/2024-12-13-77/§3-3" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div></div><a class="namedAnchor" name="kap4"></a><div data-level="1" data-id="KAPITTEL_4" data-refID="kap4" class="morTag_b kapittel" id="KAPITTEL_4"><h2 class="  ">Kapittel 4 Regnskapsrevisjon</h2><a class="documentPart_scrollMargin" name="§4-1"></a><a name="PARAGRAF_4-1"></a><div data-id="PARAGRAF_4-1" class="morTag_p paragraf" id="PARAGRAF_4-1"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 4-1.</span><span class=" paragrafTittel "><em class=" ">Regnskapsrevisjon</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Riksrevisjonen skal revidere statens regnskaper, med mindre annet er fastsatt av Stortinget. Riksrevisjonen skal revidere regnskaper til andre virksomheter der dette er hjemlet i lov. Revisjonen omfatter statsregnskapet, alle årsregnskap og disposisjonene som ligger direkte til grunn for regnskapene.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/lov/2024-12-13-77/§4-1" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§4-2"></a><a name="PARAGRAF_4-2"></a><div data-id="PARAGRAF_4-2" class="morTag_p paragraf" id="PARAGRAF_4-2"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 4-2.</span><span class=" paragrafTittel "><em class=" ">Revisjon av statsregnskapet og disposisjonene</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Riksrevisjonen skal revidere om statsregnskapet er utarbeidet, presentert og avlagt i samsvar med gjeldende regler om statsregnskapet.</p><p data-uid="0" class="morTag_a avsnitt">Riksrevisjonen skal revidere om det er gitt forklaringer om ikke uvesentlige avvik mellom bevilgnings- og regnskapstall, om bevilgningsreglementets prinsipper er ivaretatt, at det rapporterte mer- eller mindreforbruk i forhold til statsbudsjettet er korrekt, og at eventuelle overføringer til neste budsjettår er i henhold til bevilgningsreglementets krav.</p><p data-uid="0" class="morTag_a avsnitt">Riksrevisjonen skal revidere om disposisjonene som ligger direkte til grunn for statsregnskapet, er i samsvar med Stortingets vedtak og forutsetninger, herunder med gjeldende regler for statlig økonomistyring.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/lov/2024-12-13-77/§4-2" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§4-3"></a><a name="PARAGRAF_4-3"></a><div data-id="PARAGRAF_4-3" class="morTag_p paragraf" id="PARAGRAF_4-3"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 4-3.</span><span class=" paragrafTittel "><em class=" ">Revisjon av årsregnskapet og disposisjonene</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Riksrevisjonen skal revidere om årsregnskapet gir et dekkende bilde og er i samsvar med gjeldende regler, og være oppmerksom på muligheten for vesentlig feilinformasjon i årsregnskapet enten det skyldes utilsiktede feil eller misligheter.</p><p data-uid="0" class="morTag_a avsnitt">Riksrevisjonen skal i tilknytning til revisjon av årsregnskapet vurdere om virksomhetens årsrapport er konsistent med årsregnskapet og om årsrapporten inneholder de opplysninger som skal gis i henhold til gjeldende regler.</p><p data-uid="0" class="morTag_a avsnitt">Riksrevisjonen skal revidere om disposisjonene som ligger direkte til grunn for årsregnskapet, er i samsvar med Stortingets vedtak og forutsetninger, herunder med gjeldende regler for statlig økonomistyring.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/lov/2024-12-13-77/§4-3" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§4-4"></a><a name="PARAGRAF_4-4"></a><div data-id="PARAGRAF_4-4" class="morTag_p paragraf" id="PARAGRAF_4-4"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 4-4.</span><span class=" paragrafTittel "><em class=" ">Riksrevisjonens plikt til skriftlig kommunikasjon ved revisjon av årsregnskapet</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Riksrevisjonen skal skriftlig ta opp alle forhold som revisjonen har avdekket, og som den ansvarlige bør gjøres kjent med for å kunne ivareta sitt ansvar.</p><p data-uid="0" class="morTag_a avsnitt">Riksrevisjonen skal angi hva forholdet gjelder, og hvilke konsekvenser det vil ha for revisjonen hvis forholdet ikke følges opp.</p><p data-uid="0" class="morTag_a avsnitt">Det skal fremgå av den skriftlige kommunikasjonen at den er gitt etter denne bestemmelsen.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/lov/2024-12-13-77/§4-4" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§4-5"></a><a name="PARAGRAF_4-5"></a><div data-id="PARAGRAF_4-5" class="morTag_p paragraf" id="PARAGRAF_4-5"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 4-5.</span><span class=" paragrafTittel "><em class=" ">Riksrevisjonens plikter ved avgivelse av revisjonsberetning</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Riksrevisjonen skal i samsvar med god statlig revisjonsskikk avgi en revisjonsberetning til den ansvarlige som viser resultatet av revisjonen av årsregnskapet og vurderingen av årsrapporten. Revisjonsberetningen avgis uten ugrunnet opphold etter at årsregnskapet er utarbeidet, og selv om årsregnskapet ikke foreligger eller er ufullstendig.</p><p data-uid="0" class="morTag_a avsnitt">Dersom Riksrevisjonen i revisjonsberetningen konkluderer med forbehold, negativt eller ikke har tilstrekkelig grunnlag for å konkludere, skal årsaken til dette beskrives.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/lov/2024-12-13-77/§4-5" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§4-6"></a><a name="PARAGRAF_4-6"></a><div data-id="PARAGRAF_4-6" class="morTag_p paragraf" id="PARAGRAF_4-6"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 4-6.</span><span class=" paragrafTittel "><em class=" ">Årlig rapportering til Stortinget om regnskapsrevisjon</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Resultatet fra regnskapsrevisjon rapporteres årlig til Stortinget. Før en sak rapporteres til Stortinget, skal Riksrevisjonens merknader forelegges berørte statsråder til uttalelse.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/lov/2024-12-13-77/§4-6" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div></div><a class="namedAnchor" name="kap5"></a><div data-level="1" data-id="KAPITTEL_5" data-refID="kap5" class="morTag_b kapittel" id="KAPITTEL_5"><h2 class="  ">Kapittel 5 Forvaltningsrevisjon og revisjon av statens eierstyring</h2><a class="documentPart_scrollMargin" name="§5-1"></a><a name="PARAGRAF_5-1"></a><div data-id="PARAGRAF_5-1" class="morTag_p paragraf" id="PARAGRAF_5-1"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 5-1.</span><span class=" paragrafTittel "><em class=" ">Forvaltningsrevisjon</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Riksrevisjonen skal med utgangspunkt i Stortingets vedtak og forutsetninger utføre systematiske undersøkelser av om statens ressurser utnyttes effektivt, i hvilken grad mål nås, regler etterleves og om økonomiforvaltningen er nøktern og forsvarlig.</p><p data-uid="0" class="morTag_a avsnitt">Riksrevisjonen kan gjennomføre forvaltningsrevisjoner i selskaper som i sin helhet eies av staten og i heleide datterselskaper til disse. Riksrevisjonen kan dessuten gjennomføre forvaltningsrevisjon i selskaper som staten eier sammen med annen offentlig virksomhet, med mindre det er avtalt at det er kommunal revisjon som skal gjennomføre forvaltningsrevisjon.</p><p data-uid="0" class="morTag_a avsnitt">Riksrevisjonen kan med utgangspunkt i Stortingets vedtak og forutsetninger revidere egnetheten av virkemidler som benyttes for å nå fastsatte mål, og om virksomheten er hensiktsmessig organisert.</p><p data-uid="0" class="morTag_a avsnitt">Ved utvelgelse av tema for, og innretning av, forvaltningsrevisjon skal Riksrevisjonen legge vekt på risiko og vesentlighet, og på om revisjonen kan tilføre merverdi av betydning.</p><p data-uid="0" class="morTag_a avsnitt">Riksrevisjonen skal ta hensyn til domstolenes uavhengighet ved revisjon etter denne bestemmelsen. Riksrevisjonen skal ikke revidere kvaliteten på domstolenes avgjørelser eller av domstolenes prioriteringer av hvilke ressurser som skal settes inn i den enkelte sak.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/lov/2024-12-13-77/§5-1" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§5-2"></a><a name="PARAGRAF_5-2"></a><div data-id="PARAGRAF_5-2" class="morTag_p paragraf" id="PARAGRAF_5-2"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 5-2.</span><span class=" paragrafTittel "><em class=" ">Revisjon av statens eierstyring</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Riksrevisjonen skal ut fra en vurdering av risiko og vesentlighet revidere om statsråden ivaretar statens eierinteresser i samsvar med Stortingets vedtak og forutsetninger i selskaper hvor staten har bestemmende innflytelse. Riksrevisjonen avgjør i det enkelte tilfellet om staten anses å ha en bestemmende innflytelse. Riksrevisjonen reviderer statsrådens myndighetsutøvelse overfor Norges Bank.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/lov/2024-12-13-77/§5-2" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§5-3"></a><a name="PARAGRAF_5-3"></a><div data-id="PARAGRAF_5-3" class="morTag_p paragraf" id="PARAGRAF_5-3"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 5-3.</span><span class=" paragrafTittel "><em class=" ">Rapportering til Stortinget etter §§ 5-1 og 5-2</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Resultat fra forvaltningsrevisjon etter § 5-1 rapporteres fortløpende til Stortinget. Resultatet fra revisjon av statens eierstyring og av Norges Bank etter § 5-2 rapporteres årlig til Stortinget. Før en sak rapporteres til Stortinget, skal Riksrevisjonens merknader forelegges berørte statsråder til uttalelse.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/lov/2024-12-13-77/§5-3" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div></div><a class="namedAnchor" name="kap6"></a><div data-level="1" data-id="KAPITTEL_6" data-refID="kap6" class="morTag_b kapittel" id="KAPITTEL_6"><h2 class="  ">Kapittel 6 Riksrevisjonens tilgang til informasjon</h2><a class="documentPart_scrollMargin" name="§6-1"></a><a name="PARAGRAF_6-1"></a><div data-id="PARAGRAF_6-1" class="morTag_p paragraf" id="PARAGRAF_6-1"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 6-1.</span><span class=" paragrafTittel "><em class=" ">Riksrevisjonens rett til informasjon</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Riksrevisjonen kan uten hinder av taushetsplikt kreve all informasjon og foreta undersøkelser som den finner nødvendig for å gjennomføre oppgavene etter denne loven. Regjeringsdokumenter og dokumenter direkte tilknyttet disse er unntatt. Det kan ikke stilles vilkår for Riksrevisjonens tilgang til informasjon.</p><p data-uid="0" class="morTag_a avsnitt">Riksrevisjonens rett til informasjon etter første ledd gjelder overfor alle som utfører tjeneste eller arbeid for staten, og ledelse, ansatte og revisor i virksomheter omfattet av § 5-1 andre ledd. Riksrevisjonens rett gjelder også overfor personer som tidligere har hatt slike posisjoner.</p><p data-uid="0" class="morTag_a avsnitt">I revisjon av tilskudd eller bidrag av statsmidler til offentlige eller private virksomheter gjelder retten til informasjon etter første ledd også overfor mottaker av statsmidlene.</p><p data-uid="0" class="morTag_a avsnitt">Riksrevisjonen har samme rett til informasjon som forvaltningen kan kreve overfor</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">a.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">andre som er tillagt statlig forvaltningsmyndighet eller oppgaver finansiert med statlige midler</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">b.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">private som leverer varer eller tjenester til staten.</td></tr></table><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/lov/2024-12-13-77/§6-1" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§6-2"></a><a name="PARAGRAF_6-2"></a><div data-id="PARAGRAF_6-2" class="morTag_p paragraf" id="PARAGRAF_6-2"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 6-2.</span><span class=" paragrafTittel "><em class=" ">Deltakelse i generalforsamling o.l.</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Riksrevisjonen skal varsles og har rett til å være til stede i generalforsamling og lignende møter i selskaper som i sin helhet eies av staten og i heleide datterselskaper til slike selskaper.</p><p data-uid="0" class="morTag_a avsnitt">Riksrevisjonen har rett til å delta i møter som nevnt i første ledd i deleide selskaper sammen med den som representerer de statlige eierinteressene.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/lov/2024-12-13-77/§6-2" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§6-3"></a><a name="PARAGRAF_6-3"></a><div data-id="PARAGRAF_6-3" class="morTag_p paragraf" id="PARAGRAF_6-3"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 6-3.</span><span class=" paragrafTittel "><em class=" ">Tilrettelegging for revisjon</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Virksomheter som er omfattet av Riksrevisjonens revisjon, skal legge forholdene til rette slik Riksrevisjonen finner det hensiktsmessig for å gjennomføre sine oppgaver etter denne loven, og gjøre informasjon tilgjengelig for Riksrevisjonen vederlagsfritt på den måten og på det tidspunktet Riksrevisjonen bestemmer.</p><p data-uid="0" class="morTag_a avsnitt">Informasjon om statsregnskap og årsregnskap nevnt i gjeldende regler om statsregnskapet og statlig økonomistyring skal gjøres tilgjengelig for Riksrevisjonen så snart den foreligger.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/lov/2024-12-13-77/§6-3" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div></div><a class="namedAnchor" name="kap7"></a><div data-level="1" data-id="KAPITTEL_7" data-refID="kap7" class="morTag_b kapittel" id="KAPITTEL_7"><h2 class="  ">Kapittel 7 Riksrevisjonens behandling og utlevering av informasjon</h2><a class="documentPart_scrollMargin" name="§7-1"></a><a name="PARAGRAF_7-1"></a><div data-id="PARAGRAF_7-1" class="morTag_p paragraf" id="PARAGRAF_7-1"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 7-1.</span><span class=" paragrafTittel "><em class=" ">Taushetsplikt</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Enhver som utfører tjeneste eller arbeid for Riksrevisjonen, har taushetsplikt om opplysninger mottatt i forbindelse med tjenesten eller arbeidet og som gjelder noens personlige forhold eller drifts- eller forretningshemmeligheter.</p><p data-uid="0" class="morTag_a avsnitt">Taushetsplikten gjelder også etter at vedkommende har avsluttet tjenesten eller arbeidet. Han eller hun kan heller ikke benytte opplysninger som nevnt i første ledd i egen virksomhet eller i tjeneste eller arbeid for andre.</p><p data-uid="0" class="morTag_a avsnitt">For øvrig gjelder bestemmelsene i <a data-id="lov/1967-02-10/§13a" class=" reference" href="/lov/1967-02-10/%C2%A713a">forvaltningsloven §§ 13 a</a> til <a data-id="lov/1967-02-10/§13f" class=" reference" href="/lov/1967-02-10/%C2%A713f">13 f</a>. Taushetsplikten er ikke til hinder for at Riksrevisjonen gir opplysninger til Stortinget i den utstrekning det er nødvendig for å ivareta oppgavene etter denne loven. Taushetsplikten er ikke til hinder for at Riksrevisjonen deler informasjon som er nødvendig for å gjennomføre en ekstern kvalitetssikring av den faglige virksomheten til Riksrevisjonen.</p><p data-uid="0" class="morTag_a avsnitt">Revisjonsdirektøren kan samtykke til at den som utfører eller har utført tjeneste eller arbeid for Riksrevisjonen, uten hinder av taushetsplikten avgir forklaring og legger fram dokumentasjon til politiet under etterforskning av en straffesak. Videre kan Riksrevisjonen underrette politiet dersom det i forbindelse med revisjon kommer fram informasjon som gir grunn til mistanke om at det er foretatt en straffbar handling. Riksrevisjonen kan også utveksle informasjon med andre offentlige kontrollmyndigheter. Det kan gis informasjon etter denne bestemmelsen selv om revisjonen ikke er avsluttet, og uten at forholdet er meddelt revidert virksomhet eller overordnet departement.</p><p data-uid="0" class="morTag_a avsnitt">Ved anvendelse av bestemmelsene i <a data-id="lov/2005-06-17-90/§22-3" class=" reference" href="/lov/2005-06-17-90/%C2%A722-3">tvisteloven § 22-3</a> og <a data-id="lov/1981-05-22-25/§118" class=" reference" href="/lov/1981-05-22-25/%C2%A7118">straffeprosessloven § 118</a> gis samtykke av revisjonsdirektøren.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/lov/2024-12-13-77/§7-1" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§7-2"></a><a name="PARAGRAF_7-2"></a><div data-id="PARAGRAF_7-2" class="morTag_p paragraf" id="PARAGRAF_7-2"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 7-2.</span><span class=" paragrafTittel "><em class=" ">Sikkerhetslovens anvendelse for Riksrevisjonen</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt"><a data-id="lov/2018-06-01-24" class=" reference" href="/lov/2018-06-01-24">Sikkerhetsloven</a> gjelder for Riksrevisjonen med de unntak og presiseringer som følger av denne loven.</p><p data-uid="0" class="morTag_a avsnitt"><a data-id="lov/2018-06-01-24/§1-3" class=" reference" href="/lov/2018-06-01-24/%C2%A71-3">Sikkerhetsloven §§ 1-3</a>, <a data-id="lov/2018-06-01-24/§2-1" class=" reference" href="/lov/2018-06-01-24/%C2%A72-1">2-1</a>, <a data-id="lov/2018-06-01-24/§2-2" class=" reference" href="/lov/2018-06-01-24/%C2%A72-2">2-2</a> og <a data-id="lov/2018-06-01-24/§2-5" class=" reference" href="/lov/2018-06-01-24/%C2%A72-5">2-5</a>, <a data-id="lov/2018-06-01-24/kap3" class=" reference" href="/lov/2018-06-01-24/kap3">kapittel 3</a>, <a data-id="lov/2018-06-01-24/§5-5" class=" reference" href="/lov/2018-06-01-24/%C2%A75-5">§§ 5-5</a>, <a data-id="lov/2018-06-01-24/§7-1" class=" reference" href="/lov/2018-06-01-24/%C2%A77-1">7-1 andre</a> til <a data-id="lov/2018-06-01-24/§7-1" class=" reference" href="/lov/2018-06-01-24/%C2%A77-1">sjette ledd</a>, <a data-id="lov/2018-06-01-24/§8-3" class=" reference" href="/lov/2018-06-01-24/%C2%A78-3">§ 8-3 første ledd andre punktum</a>, <a data-id="lov/2018-06-01-24/§9-4" class=" reference" href="/lov/2018-06-01-24/%C2%A79-4">§ 9-4 andre</a> til <a data-id="lov/2018-06-01-24/§9-4" class=" reference" href="/lov/2018-06-01-24/%C2%A79-4">femte ledd</a>, <a data-id="lov/2018-06-01-24/kap10" class=" reference" href="/lov/2018-06-01-24/kap10">kapittel 10</a> og <a data-id="lov/2018-06-01-24/§11-2" class=" reference" href="/lov/2018-06-01-24/%C2%A711-2">§§ 11-2</a> og <a data-id="lov/2018-06-01-24/§11-3" class=" reference" href="/lov/2018-06-01-24/%C2%A711-3">11-3</a> gjelder ikke for Riksrevisjonen.</p><p data-uid="0" class="morTag_a avsnitt">Riksrevisjonen skal for sin virksomhet utpeke, klassifisere og holde oversikt over skjermingsverdige objekter og infrastruktur og melde inn til sikkerhetsmyndigheten med angivelse av sikkerhetsgrad, jf. <a data-id="lov/2018-06-01-24/§7-1" class=" reference" href="/lov/2018-06-01-24/%C2%A77-1">sikkerhetsloven § 7-1 andre ledd</a>.</p><p data-uid="0" class="morTag_a avsnitt">Riksrevisjonen kan innenfor sin virksomhet fatte vedtak om krav til adgangsklarering for tilgang til hele eller deler av skjermingsverdige objekter eller infrastruktur og bestemme at personer med sikkerhetsklarering for et bestemt nivå også er klarert for adgang til et bestemt skjermingsverdig objekt eller en bestemt skjermingsverdig infrastruktur, jf. <a data-id="lov/2018-06-01-24/§8-3" class=" reference" href="/lov/2018-06-01-24/%C2%A78-3">sikkerhetsloven § 8-3</a>.</p><p data-uid="0" class="morTag_a avsnitt">Stortingets administrasjon er klareringsmyndighet for riksrevisorene. Stortingets presidentskap er klagemyndighet for avgjørelser truffet av Stortingets administrasjon. Stortingets president autoriserer riksrevisorene og varamedlemmene.</p><p data-uid="0" class="morTag_a avsnitt">Riksrevisjonen er klareringsmyndighet for ansatte og andre som utfører oppgaver for Riksrevisjonen. Riksrevisjonens kollegium er klagemyndighet for avgjørelser truffet av administrasjonen. Kollegiets leder autoriserer revisjonsdirektøren. Revisjonsdirektøren autoriserer ansatte og andre som utfører oppgaver for Riksrevisjonen.</p><p data-uid="0" class="morTag_a avsnitt">Autorisasjon etter femte eller sjette ledd gir også tilgang til informasjon hos andre virksomheter enn Riksrevisjonen i den utstrekning Riksrevisjonen kan kreve informasjon etter denne loven.</p><p data-uid="0" class="morTag_a avsnitt">Stortinget kan fastsette i hvilken grad forskrifter fastsatt i medhold av <a data-id="lov/2018-06-01-24" class=" reference" href="/lov/2018-06-01-24">sikkerhetsloven</a> skal gjelde for Riksrevisjonen.</p><p data-uid="0" class="morTag_a avsnitt">Sikkerhetsgradering er ikke til hinder for at Riksrevisjonen gir opplysninger til Stortinget i den utstrekning det er nødvendig for å ivareta oppgavene etter denne loven. Hvis Riksrevisjonen er i tvil om graderingen av opplysninger i en rapport til Stortinget, eller mener at av- eller nedgradering bør skje, forelegges spørsmålet for vedkommende forvaltningsorgan eller departement. Forvaltningens avgjørelse er bindende for Riksrevisjonen.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/lov/2024-12-13-77/§7-2" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§7-3"></a><a name="PARAGRAF_7-3"></a><div data-id="PARAGRAF_7-3" class="morTag_p paragraf" id="PARAGRAF_7-3"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 7-3.</span><span class=" paragrafTittel "><em class=" ">Behandling av personopplysninger</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Riksrevisjonen kan behandle personopplysninger, herunder personopplysninger som nevnt i <a data-id="lov/2018-06-15-38/gdpr/a9" class=" reference" href="/lov/2018-06-15-38/gdpr/a9">personvernforordningens artikkel 9</a> og <a data-id="lov/2018-06-15-38/gdpr/a10" class=" reference" href="/lov/2018-06-15-38/gdpr/a10">10</a>, når dette er nødvendig for å utføre oppgaver etter denne loven.</p><p data-uid="0" class="morTag_a avsnitt">Krav på kopi av personopplysninger som er innhentet som et ledd i revisjonsvirksomheten, rettes mot virksomheten opplysningene er mottatt fra.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/lov/2024-12-13-77/§7-3" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§7-4"></a><a name="PARAGRAF_7-4"></a><div data-id="PARAGRAF_7-4" class="morTag_p paragraf" id="PARAGRAF_7-4"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 7-4.</span><span class=" paragrafTittel "><em class=" ">Allmennhetens rett til innsyn i dokumenter</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Enhver kan kreve innsyn i Riksrevisjonens saksdokumenter og journaler dersom ikke annet følger av lov eller bestemmelser i medhold av lov. <a data-id="lov/2006-05-19-16" class=" reference" href="/lov/2006-05-19-16">Offentleglova</a> gjelder for Riksrevisjonen med de tilpasninger som følger av denne bestemmelsen.</p><p data-uid="0" class="morTag_a avsnitt">Krav om innsyn i dokumenter som Riksrevisjonen har innhentet eller mottatt fra revidert virksomhet eller fra annet organ som er omfattet av <a data-id="lov/2006-05-19-16" class=" reference" href="/lov/2006-05-19-16">offentleglova</a> eller tilsvarende regelverk om allmennhetens rett til dokumentinnsyn, og dokumenter som rutinemessig sendes i kopi til Riksrevisjonen, skal behandles av avsenderorganet. Unntaket omfatter ikke korrespondanse mellom Riksrevisjonen og vedkommende organ om revisjonen og revisjonsprosessen.</p><p data-uid="0" class="morTag_a avsnitt">Riksrevisjonen kan også unnta fra innsyn</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">a.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">utkast til referat fra intervjuer og møter som ledd i revisjon, og endelig referat fra intervjuer og møter med personer som ikke uttaler seg på vegne av en offentlig virksomhet</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">b.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">svar på spørreundersøkelser som Riksrevisjonen gjennomfører som ledd i en revisjon</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">c.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">henvendelser fra enkeltpersoner om kritikkverdige forhold i reviderte virksomheter, og Riksrevisjonens svar på slike henvendelser</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">d.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">dokumenter som utveksles mellom Stortinget og Riksrevisjonen, og som gjelder Riksrevisjonens budsjett og interne administrasjon. Etter at Stortinget har fastsatt budsjettet, skal det gis innsyn i Riksrevisjonens forslag til budsjett.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">e.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">opplysninger i dokumenter som sendes til eller fra Riksrevisjonen som ledd i ekstern kvalitetssikring av virksomheten til andre lands riksrevisjoner, og hvor opplysningene utveksles under forutsetning av, eller det følger av fast praksis, at de ikke skal offentliggjøres.</td></tr></table><p data-uid="0" class="morTag_a avsnitt">Dokumenter i revisjonssaker som vurderes framlagt for Stortinget, er gjenstand for innsyn først når saken er mottatt i Stortinget eller avsluttet uten rapportering til Stortinget. Riksrevisjonen varsler revidert virksomhet om hvilke saker som har utsatt offentlighet, og når den opphører.</p><p data-uid="0" class="morTag_a avsnitt">Den som nektes innsyn i et dokument i Riksrevisjonen, kan påklage vedtaket til Riksrevisjonens kollegium. Riksrevisjonens kollegium avgjør med endelig virkning om det skal gis innsyn.</p><p data-uid="0" class="morTag_a avsnitt">Forskrifter gitt med hjemmel i <a data-id="lov/2006-05-19-16" class=" reference" href="/lov/2006-05-19-16">offentleglova</a> gjelder så langt Stortinget ikke har fastsatt annet. Riksrevisjonen kan gi bestemmelser tilsvarende forskrifter etter <a data-id="lov/2006-05-19-16/§8" class=" reference" href="/lov/2006-05-19-16/%C2%A78">offentleglova § 8</a>.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/lov/2024-12-13-77/§7-4" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§7-5"></a><a name="PARAGRAF_7-5"></a><div data-id="PARAGRAF_7-5" class="morTag_p paragraf" id="PARAGRAF_7-5"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 7-5.</span><span class=" paragrafTittel "><em class=" ">Arkiv</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt"><a data-id="lov/1992-12-04-126/kapII" class=" reference" href="/lov/1992-12-04-126/kapII">Arkivlova kapittel II</a> gjelder for Riksrevisjonens virksomhet. Forskrifter gitt med hjemmel i <a data-id="lov/1992-12-04-126/kapII" class=" reference" href="/lov/1992-12-04-126/kapII">arkivlova kapittel II</a> gjelder så langt Stortinget ikke har fastsatt annet.</p><p data-uid="0" class="morTag_a avsnitt">Denne lovens §§ 7-1 om Riksrevisjonens taushetsplikt og 7-4 om allmennhetens rett til innsyn i dokumenter gjelder etter avlevering for langtidsbevaring.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/lov/2024-12-13-77/§7-5" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§7-6"></a><a name="PARAGRAF_7-6"></a><div data-id="PARAGRAF_7-6" class="morTag_p paragraf" id="PARAGRAF_7-6"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 7-6.</span><span class=" paragrafTittel "><em class=" ">Språk</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt"><a data-id="lov/2021-05-21-42/§13" class=" reference" href="/lov/2021-05-21-42/%C2%A713">Språklova § 13 første ledd første punktum</a> gjelder for Riksrevisjonens virksomhet.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/lov/2024-12-13-77/§7-6" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div></div><a class="namedAnchor" name="kap8"></a><div data-level="1" data-id="KAPITTEL_8" data-refID="kap8" class="morTag_b kapittel" id="KAPITTEL_8"><h2 class="  ">Kapittel 8 Riksrevisjonens administrasjon og ansettelser</h2><a class="documentPart_scrollMargin" name="§8-1"></a><a name="PARAGRAF_8-1"></a><div data-id="PARAGRAF_8-1" class="morTag_p paragraf" id="PARAGRAF_8-1"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 8-1.</span><span class=" paragrafTittel "><em class=" ">Riksrevisjonens budsjett, regnskap og økonomiforvaltning</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Riksrevisjonen skal</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">a.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">fastsette et økonomiregelverk som er i samsvar med de til enhver tid gjeldende reglene for statlig økonomistyring, med nødvendige tilpasninger for Riksrevisjonen</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">b.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">påse at det hvert fjerde år foretas en ekstern kvalitetskontroll av Riksrevisjonens revisjonsvirksomhet og organisasjon</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">c.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">foreslå budsjett for Riksrevisjonen og fremme dette overfor Stortingets presidentskap</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">d.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">fastsette årsregnskap for Riksrevisjonen</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">e.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">utarbeide årsmelding om Riksrevisjonens virksomhet.</td></tr></table><p data-uid="0" class="morTag_a avsnitt">Vedtatt økonomiregelverk skal sendes til Stortinget. Årsmelding, inkludert årsregnskap og revisjonsberetning, skal sendes til Stortinget hvert år.</p><p data-uid="0" class="morTag_a avsnitt">Riksrevisjonens regnskap revideres av revisor oppnevnt av Stortingets presidentskap.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/lov/2024-12-13-77/§8-1" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§8-2"></a><a name="PARAGRAF_8-2"></a><div data-id="PARAGRAF_8-2" class="morTag_p paragraf" id="PARAGRAF_8-2"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 8-2.</span><span class=" paragrafTittel "><em class=" ">Ansettelse av revisjonsdirektør</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Revisjonsdirektøren ansettes av kollegiet for en periode på seks år. Ansettelse besluttes etter alminnelig kunngjøring av stillingen og innstilling fra et innstillingsråd etter reglene i <a data-id="lov/2017-06-16-67/§5" class=" reference" href="/lov/2017-06-16-67/%C2%A75">statsansatteloven § 5 femte ledd</a>. Etter ny kunngjøring kan revisjonsdirektøren ansettes for ytterligere en periode på seks år.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/lov/2024-12-13-77/§8-2" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§8-3"></a><a name="PARAGRAF_8-3"></a><div data-id="PARAGRAF_8-3" class="morTag_p paragraf" id="PARAGRAF_8-3"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 8-3.</span><span class=" paragrafTittel "><em class=" ">Personaladministrasjon</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Riksrevisjonen fastsetter et personalreglement etter reglene i <a data-id="lov/2017-06-16-67/§2" class=" reference" href="/lov/2017-06-16-67/%C2%A72">statsansatteloven § 2 første ledd</a>. Partene kan når som helst kreve at personalreglementet tas opp til revisjon. Den samme retten har Stortingets presidentskap.</p><p data-uid="0" class="morTag_a avsnitt">Andre ansettelser enn stillingen som revisjonsdirektør, jf. § 8-2, avgjøres av Riksrevisjonens ansettelsesråd sammensatt etter <a data-id="lov/2017-06-16-67/§6" class=" reference" href="/lov/2017-06-16-67/%C2%A76">statsansatteloven § 6 andre ledd</a>. <a data-id="lov/2017-06-16-67/§4" class=" reference" href="/lov/2017-06-16-67/%C2%A74">Statsansatteloven § 4 første ledd</a>, <a data-id="lov/2017-06-16-67/§5" class=" reference" href="/lov/2017-06-16-67/%C2%A75">§ 5 første</a> til <a data-id="lov/2017-06-16-67/§5" class=" reference" href="/lov/2017-06-16-67/%C2%A75">tredje ledd</a>, <a data-id="lov/2017-06-16-67/§6" class=" reference" href="/lov/2017-06-16-67/%C2%A76">§ 6 første ledd andre punktum</a> og <a data-id="lov/2017-06-16-67/§6" class=" reference" href="/lov/2017-06-16-67/%C2%A76">tredje</a> og <a data-id="lov/2017-06-16-67/§6" class=" reference" href="/lov/2017-06-16-67/%C2%A76">femte ledd</a>, og <a data-id="lov/2017-06-16-67/§7" class=" reference" href="/lov/2017-06-16-67/%C2%A77">§ 7</a> gjelder for Riksrevisjonen. <a data-id="lov/2017-06-16-67/§11" class=" reference" href="/lov/2017-06-16-67/%C2%A711">Statsansatteloven § 11 tredje ledd</a> om adgang til å inngå sentral tariffavtale mellom staten og tjenestemennenes forhandlingsberettigede organisasjoner om unntak fra reglene om likebehandling av lønns- og arbeidsvilkår ved innleie fra bemanningsforetak og <a data-id="lov/2017-06-16-67/§24" class=" reference" href="/lov/2017-06-16-67/%C2%A724">§ 24</a> om fortrinnsrett til ansettelse i staten får ikke anvendelse for Riksrevisjonen.</p><p data-uid="0" class="morTag_a avsnitt">Ansattes lønn, arbeidsvilkår og pensjon fastsettes i henhold til de avtaler og bestemmelser som gjelder for arbeidstakere i statsstilling. <a data-id="lov/1958-07-18-2" class=" reference" href="/lov/1958-07-18-2">Tjenestetvistloven</a> gjelder for Riksrevisjonen. Riksrevisjonen kan ikke tas ut i arbeidskonflikt der staten vil iverksette arbeidsstengning (lockout).</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/lov/2024-12-13-77/§8-3" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§8-4"></a><a name="PARAGRAF_8-4"></a><div data-id="PARAGRAF_8-4" class="morTag_p paragraf" id="PARAGRAF_8-4"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 8-4.</span><span class=" paragrafTittel "><em class=" ">Saksbehandlingen i saker om ansettelsesforhold</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt"><a data-id="lov/1967-02-10" class=" reference" href="/lov/1967-02-10">Forvaltningsloven</a> gjelder for avgjørelser om ansettelse, oppsigelse, suspensjon, avskjed eller forflytting av ansatte i Riksrevisjonen. Det samme gjelder vedtak om å ilegge en ansatt ordensstraff.</p><p data-uid="0" class="morTag_a avsnitt">Stortinget kan gi regler som utfyller eller gjør unntak fra <a data-id="lov/1967-02-10" class=" reference" href="/lov/1967-02-10">forvaltningslovens</a> anvendelse etter første ledd, og fastsette i hvilken grad forskrifter gitt i medhold av <a data-id="lov/1967-02-10" class=" reference" href="/lov/1967-02-10">forvaltningsloven</a> ikke skal gjelde i slike saker.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/lov/2024-12-13-77/§8-4" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div></div><a class="namedAnchor" name="kap9"></a><div data-level="1" data-id="KAPITTEL_9" data-refID="kap9" class="morTag_b kapittel" id="KAPITTEL_9"><h2 class="  ">Kapittel 9 Ikraftsettings- og overgangsbestemmelser mv.</h2><a class="documentPart_scrollMargin" name="§9-1"></a><a name="PARAGRAF_9-1"></a><div data-id="PARAGRAF_9-1" class="morTag_p paragraf" id="PARAGRAF_9-1"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 9-1.</span><span class=" paragrafTittel "><em class=" ">Ikraftsetting</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Loven trer i kraft 1. januar 2025, med unntak av § 2-2, som trer i kraft 1. oktober 2025, og øvrige deler av kapittel 2, som trer i kraft 1. januar 2026.</p><div classid="" container="true" class="morTag_dokumentendring" data-document="lov/2004-05-07-21"><div classid="" container="true" class="morTag_endring" data-repeal-part="lov/2004-05-07-21"><p data-uid="0" class="morTag_a avsnitt">Fra 1. januar 2025 oppheves <a data-id="lov/2004-05-07-21" class=" reference" href="/lov/2004-05-07-21">lov 7. mai 2004 nr. 21 om Riksrevisjonen</a>, med unntak av <a data-id="lov/2004-05-07-21/§4" class=" reference" href="/lov/2004-05-07-21/%C2%A74">§ 4 første ledd</a>, som oppheves 1. oktober 2025, og <a data-id="lov/2004-05-07-21/§4" class=" reference" href="/lov/2004-05-07-21/%C2%A74">§ 4 andre ledd</a>, som oppheves fra 1. januar 2026.</p></div></div><div classid="" container="true" class="morTag_dokumentendring" data-document="forskrift/2004-03-11-700"><div classid="" container="true" class="morTag_endring" data-repeal-part="forskrift/2004-03-11-700"><p data-uid="0" class="morTag_a avsnitt">Fra 1. januar 2025 oppheves <a data-id="forskrift/2004-03-11-700" class=" reference" href="/forskrift/2004-03-11-700">instruks 11. mars 2004 nr. 700 om Riksrevisjonens virksomhet</a>, med unntak av <a data-id="forskrift/2004-03-11-700/kap1" class=" reference" href="/forskrift/2004-03-11-700/kap1">kapittel 1</a>, som oppheves 1. januar 2026.</p></div></div><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/lov/2024-12-13-77/§9-1" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div></div></div></div></div>
+		</div>
+	</div>
+	<ul class="pager">
+
+		<li class="previous">
+        
+		</li>
+				<li class="complete">
+
+				</li>
+		<li class="next ">
+
+		</li>
+	</ul>
+
+
+	</div> <!-- / Wrapper-->
+
+	<div class="modal fade" id="deleModal" tabindex="-1" role="dialog" aria-labelledby="del" aria-hidden="true">
+		<div class="modal-dialog">
+			<div class="modal-content">
+				<div class="modal-header">
+					<button type="button" class="close" data-dismiss="modal" aria-hidden="true">&times;</button>
+					<p id="del" class="modal-title">Del dokument</p>
+				</div>
+						<div class="modal-body">
+							<input id="urlTextInput" aria-label="Lenken som fører til denne siden" class="form-control dele-url" value="https://lovdata.no/LTI/lov/2024-12-13-77" autoselect/>
+							<a class="btn btn-primary btn-block URL" tabindex="0" role="button">Kopier URL</a>
+							<a class="btn btn-primary btn-block twitter" href="" target="_blank" role="button">Del på X</a>
+							<a class="btn btn-primary btn-block facebook" href="" target="_blank" role="button">Del på Facebook</a>
+							<a class="btn btn-primary btn-block linkedin" href="" target="_blank" role="button">Del på LinkedIn</a>
+							<a class="btn btn-primary btn-block email" href="" role="button">Del på e-post</a>
+						</div>
+			</div>
+			<!-- /.modal-content -->
+		</div>
+		<!-- /.modal-dialog -->
+	</div><!-- /.modal -->
+
+</main>
+
+	<script type="text/javascript">
+		$('.btn.btn-primary.btn-block.URL').click(function () {
+			$(".btn.btn-primary.btn-block.URL").select();
+			// Copy text to clipboard
+			document.execCommand('copy');
+		});
+		$(document).ready(function () {
+			var isSafari = /Safari/.test(navigator.userAgent) && /Apple Computer/.test(navigator.vendor);
+			if (navigator.userAgent.match(/(iPhone|iPod|iPad)/i) || isSafari) { // iOS + Safari does not like to have this decoded
+			} else if (location.hash != '' && decodeURIComponent(location.hash) != location.hash) {
+				location.hash = decodeURIComponent(location.hash);
+			} else if (window.location.hash == '') {
+			}
+		});
+	</script>
+
+
+
+<aside role="region" aria-labelledby="faq" class="help closed hidden-xs">
+	<h1 class="sr-only" id="faq">Brukerveiledning</h1>
+	<div class="open-help">
+		<button aria-label="Åpne informasjon om brukerveiledning" aria-expanded="false">
+			<span aria-hidden="true" class="toggle-open ss-icon ss-symbolicons-block">&#x2753;</span>
+			<span aria-hidden="true" class="toggle-close ss-icon ss-symbolicons-block">&#x2421;</span>
+		</button>
+		<noscript>
+			<a aria-label="Gå til hjelpeside" class="open-help-noscript" href="/info/faq"></a>
+		</noscript>
+	</div>
+	<div class="help-container hiddenSidePanel" aria-hidden="true">
+		<h2>Trenger du brukerveiledning?</h2>
+		<p><a class="infolink" href="/info/faq">Få svar på ofte stilte spørsmål her (FAQ)</a></p>
+		<p>Lovdata kan dessverre ikke svare på spørsmål angående juridiske problemer. Lovdata kan heller ikke bidra med å tolke regelverket eller finne frem til rettsregler som passer i et bestemt tilfelle. Kontakt den offentlige etaten spørsmålet gjelder, eventuelt advokat eller rettshjelper hvis du har behov for slik bistand.</p>
+
+		<h2>Fant du ikke det du lette etter?</h2>
+		<p>Send en e-post til <a class="infolink" href="mailto:support@lovdata.no">support@lovdata.no</a></p>
+	</div>
+</aside>
+<footer class="footer">
+	<a href="/info/personvern#cookies" class="cookieInfo" aria-hidden="true"><i class="ss-icon ss-symbolicons-line">&#x1F36A;</i><span class="cookie-label">Om informasjonskapsler</span></a>
+	<ul class="footer-nav">
+		<li><a lang="en" href="/info/information_in_english">Information in English</a></li>
+		<li class="ld-hidden-xs"><p tabindex="0" class="popover-parent" data-placement="top" data-toggle="popover" data-trigger="focus hover" title="" data-content="Hold inne Ctrl-tasten (Cmd-tasten på Mac). Trykk samtidig på + for å forstørre eller - for å forminske.">Juster tekststørrelse<span class="sr-only">Hold inne Ctrl-tasten (Cmd-tasten på Mac). Trykk samtidig på + for å forstørre eller - for å forminske.</span></p></li>
+		<li class="visible-xs"><a href="/info/faq">Hjelp</a></li>
+		<li><a href="/info/kontakt">Kontakt</a></li>
+		<li><a href="/info/brukeravtale">Brukeravtale</a></li>
+	</ul>
+</footer>
+
+	</body>
+</html>
+

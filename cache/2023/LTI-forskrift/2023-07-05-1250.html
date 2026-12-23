@@ -1,0 +1,472 @@
+
+<!DOCTYPE html
+>
+<html lang="no" class="no-js">
+
+<head>
+	
+	<!-- Le styles --><link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Caveat">
+	<!-- Modaal -->
+	<link rel="stylesheet" href="/resources/css/modaal.min.css"><!--[if lt IE 9]><![endif]--><!-- Le scripts --><script>
+			var dev = false;
+		</script>
+		<!-- Plausible -->
+		<script defer data-domain="lovdata.no" src="https://plausible.io/js/plausible.js"></script>
+		<!-- End Plausible --><!-- Modaal --><link rel="icon" href="/resources/img/logo/new/lovdata-logosymbol-stortingsrod.svg" type="image/svg+xml" sizes="16x16 32x32 48x48 64x64">
+	<link rel="apple-touch-icon-precomposed" href="/resources/img/logo/new/lovdata-logosymbol-stortingsrod.svg" type="image/svg+xml" sizes="152x152">
+	<link rel="apple-touch-icon" href="/resources/img/logo/new/lovdata-logosymbol-stortingsrod.svg" type="image/svg+xml" sizes="152x152">
+
+	<meta charset="utf-8">
+	<title>Forskrift om endring i forskrift om kosttilskudd - Lovdata</title>
+	<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5">
+	<meta name="google-site-verification" content="ENJVlOsNC5zBiaC_PChgiRbBrUBjN6P-Owo6nwS9--Q"/>
+	<meta name="application-name" content="Lovdata"/>
+	<meta property="fb:admins" content="711945576, 714678011"/>
+		<meta name="robots" content="noodp">
+		<meta name="description" content="Forskrift om endring i forskrift om kosttilskudd">
+		<meta name="twitter:card" content="summary"/>
+		<meta name="twitter:description" content="Forskrift om endring i forskrift om kosttilskudd">
+		<meta name="twitter:site" content="@lovdata"/>
+		<meta name="twitter:title" content="Forskrift om endring i forskrift om kosttilskudd"/>
+</head>
+
+	<body class="template-document">
+
+	<div aria-hidden="true" class="print-logo">
+		<img src="/resources/img/logo/new/lovdata-logo-primaer.svg" alt="Lovdata-logo"/>
+	</div>
+
+	<div id="skiplinks">
+		<a href="#main-content">Til hovedinnhold</a>
+	</div>
+
+<header>
+	<div class="ld-navbar" id="ld-navbar">
+
+		<a class="logo" href="/" aria-label="Til forsiden"></a>
+
+				<button class="open-search" aria-label="Åpne søk">
+			<i class="ss-icon ss-symbolicons-block" aria-hidden="true">&#x1F50D;</i>
+		</button>
+
+		<div class="middleContainer">
+			<a tabindex="0" role="button" aria-label="Åpne/lukk meny" class="menu_toggler" aria-expanded="false">
+				<span></span>
+			</a>
+
+			<form class="mainSearch" role="search" id="sok" action="/sok" METHOD="get">
+
+
+				<script>
+					document.addEventListener("DOMContentLoaded", function () {
+						const searchInput = document.getElementById("globSearch");
+						const form = document.querySelector("form");
+
+						form.addEventListener("submit", function () {
+							searchInput.classList.add("loading");
+						});
+
+						searchInput.addEventListener('keydown', event => { //Turn textarea into input.
+							if (event.code === 'Enter') {
+								event.preventDefault();
+								form.submit();
+								searchInput.classList.add("loading");
+							}
+						});
+					});
+
+					var searchInDocumentPlaceholder = '';
+					var searchInDocument = '';
+
+					// JavaScript function to monitor input and apply changes
+					document.addEventListener("DOMContentLoaded", function () {
+						const searchInput = document.getElementById("globSearch");
+						const form = document.getElementById("sok");
+						const wordCounter = document.getElementById("word-counter");
+						const freeSearchHelpText = document.getElementById("freesearch-help-text");
+						const bottomInfo = document.getElementById("search-bottom-info");
+
+						searchInput.placeholder = 'Søk med opp til fem søkeord eller skriv lengre for å gjøre et frisøk'
+
+						// Handle changes to the form class and action
+						searchInput.addEventListener("input", function () {
+							var startsWithQuote = (searchInput.value.startsWith("\"") || searchInput.value.startsWith("\'") || searchInput.value.startsWith("«"));
+							var blankSpaceCount = (searchInput.value.match(/ ./g) || []).length;
+							if (blankSpaceCount !== 0) {
+								blankSpaceCount += 1;
+							}
+
+							if (blankSpaceCount > 5 && !startsWithQuote) {
+								wordCounter.style.visibility = "visible"
+								searchInput.classList.add("expanded");
+
+								// Change the form action to "/frisok"
+								form.setAttribute("action", "/frisok");
+								form.setAttribute("method", "POST");
+								wordCounter.innerHTML = searchInput.value.length + "/500";
+								freeSearchHelpText.innerHTML = 'Nå gjør du et frisøk. Du kan stille et spørsmål, forklare en situasjon eller beskrive hva du leter etter.'
+								searchInput.classList.add("frisok-icon")
+							} else {
+								if (blankSpaceCount === 0) {
+									bottomInfo.style.display = "none"
+								} else {
+									bottomInfo.style.display = "flex"
+									wordCounter.innerHTML = blankSpaceCount + "/5";
+									freeSearchHelpText.innerHTML = 'Bruk mer enn fem søkeord for å gjøre et frisøk.'
+								}
+
+								searchInput.classList.remove("expanded");
+								searchInput.classList.remove("frisok-icon")
+
+								form.setAttribute("action", "/sok"); // Set the form action back to "/sok"
+								form.setAttribute("method", "GET");
+							}
+						});
+
+						const updateHeightOfSearchBox = () => {
+							var expandedSearchField = 0
+							searchInput.style.height = 'auto';
+							const newHeightOfInput = expandedSearchField + searchInput.scrollHeight;
+							searchInput.style.height = newHeightOfInput + 'px';
+						};
+						searchInput.addEventListener('input', updateHeightOfSearchBox);
+					});
+				</script>
+
+				<div class="search">
+					<label class="sr-only" for="globSearch">Søketekst</label>
+					<span class="search-box-container">
+						<div class="search-box-container-absolute">
+							<textarea class="search-input" type="text" id="globSearch" name="q"
+							
+							placeholder="Søk med opp til fem søkeord eller skriv lengre for å gjøre et frisøk"></textarea>
+							<div class="search-bottom-info" id="search-bottom-info">
+								<div class="freesearch-help-text" id="freesearch-help-text"></div>
+								<div class="word-counter" id="word-counter" title="Dersom du bruker mer enn fem søkeord vil du utføre et frisøk"></div>
+							</div>
+						</div>
+					</span>
+					<input type="submit" class="submit" value="Søk">
+					<div class="close-mobile-search">Avbryt</div>
+				</div>
+			</form>
+		</div>
+		<a class="pro-login" href="/pro&#x2f;LTI&#x2f;forskrift&#x2f;2023-07-05-1250" title="Logg inn"><span>Logg inn</span><i class="ss-icon ss-symbolicons-block">&#x1F512;</i></a>
+	</div>
+</header>
+	<nav aria-labelledby="menuHeader">
+		<h1 class="sr-only" id="menuHeader">Hovedmeny</h1>
+		<!-- Menu content -->
+		<div class="leftPanel">
+		<div class="left-menu" aria-hidden="true">
+			<div class="menu-item-container hidden">
+				<ul class="top-level-menu">
+					<li class="resIcon top-level">
+						<div class="gmi-container leftIcon">
+							<button class="gliding-menu-item menuTgl" aria-expanded="false">Rettskilder</button>
+						</div>
+						<ul class="second-level-menu hiddenSubMenu" aria-hidden="true">
+							<li class="lovIcon second-level-icon resources">
+								<div class="gmi-container leftIcon">
+									<a class="gliding-menu-item" href="/register/lover">Lover</a>
+								</div>
+							</li>
+							<li class="sntForIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/forskrifter">Sentrale forskrifter mv.</a></div>
+							</li>
+							<li class="lokForIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/lokaleForskrifter">Lokale forskrifter</a></div>
+							</li>
+							<li class="ltIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/lovtidend">Norsk Lovtidend</a></div>
+							</li>
+							<li class="storVedIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/stortingsvedtak">Stortingsvedtak</a></div>
+							</li>
+							<li class="eosIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/eosAvtalen">EØS-avtalen</a></div>
+							</li>
+							<li class="traIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/traktater">Norges traktater</a></div>
+							</li>
+							<li class="decIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/avgjørelser">Rettsavgjørelser</a></div>
+							</li>
+							<li class="trrIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/trygderetten">Trygderettssaker</a></div>
+							</li>
+							<li class="tarIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/tariffavtaler">Tariffavtaler</a></div>
+							</li>
+							<li class="forarbeidIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/husleietvistutvalget">Husleietvistutvalget</a></div>
+							</li>
+							<li class="forarbeidIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/personvernnemnda">Personvernnemnda</a></div>
+							</li>
+							<li class="sphIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/sph">Statens Personalhåndbok</a></div>
+							</li>
+							<li class="lovIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/loverEngelsk">Translated acts</a></div>
+							</li>
+							<li class="sntForIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/forskrifterEngelsk">Translated regulations</a></div>
+							</li>
+							<li class="decIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/avgjørelserEngelsk">Translated decisions</a></div>
+							</li>
+						</ul>
+					</li>
+					<li class="servIcon top-level">
+						<div class="gmi-container leftIcon">
+							<button class="gliding-menu-item menuTgl">Tjenester</button>
+						</div>
+						<ul class="second-level-menu hiddenSubMenu" aria-hidden="true">
+							<li class="proIcon second-level-icon">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="https://pro.lovdata.no">Lovdata Pro</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="https://www.europalov.no">Europalov.no</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/api">API</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/rss">RSS-feed</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/eli">ELI (beta)</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/publikasjoner">E-publikasjoner</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/tjenester/tidsskrift">Tidsskrifter</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="https://hjelp.lovdata.no/article/170-sokeoppdrag-og-utskrifter">Søkeoppdrag</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="http://hjelp.lovdata.no/article/97-kursinformasjon">Kurs</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/eksamen">Eksamen</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/landslov">Landsloven</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/22juli">22. juli-saken</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/advokater">Advokatoversikt</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/lenker">Lenker</a>
+								</div>
+							</li>
+						</ul>
+					</li>
+					<li class="infIcon top-level">
+						<div class="gmi-container leftIcon">
+							<button class="gliding-menu-item menuTgl">Om Lovdata</button>
+						</div>
+						<ul class="second-level-menu hiddenSubMenu" aria-hidden="true">
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/om_lovdata">Generell informasjon</a></div>
+							</li>
+							<li>
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/brukeravtale">Brukeravtale</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/redaktoransvar">Redaktøransvar</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/kontakt">Kontakt oss</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/milopolicy">Miljøpolicy</a></div>
+							</li>
+						</ul>
+					</li>
+				</ul>
+
+				<ul class="top-level-menu">
+					<li class="menuItm grlIcon top-level btmIcon">
+						<div class="gmi-container leftIcon"><a class="gliding-menu-item grl" href="https://grunnloven.lovdata.no">Grunnloven</a></div>
+					</li>
+					<li class="menuItm cookIcon top-level btmIcon">
+						<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/info/personvern">Personvern</a></div>
+					</li>
+					<li class="menuItm linkedinIcon top-level btmIcon">
+						<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="https://www.linkedin.com/company/lovdata/">Linkedin</a></div>
+					</li>
+				</ul>
+			</div>
+		</div>
+		</div>
+	</nav>
+
+<main id="main-content" class="docMain">
+
+
+	<script type="text/javascript">
+		var documentURL = "/dokument/LTI/forskrift/2023-07-05-1250";
+	</script>
+
+	<section aria-labelledby="toolHeader">
+		<h1 class="sr-only" id="toolHeader">Verktøylinje</h1>
+		<div class="fixed-header">
+			<div class="dropdown-wrap">
+				<div class="bgcDoc">
+					<p aria-hidden="true">Forskrift om endring i forskrift om kosttilskudd</p>
+				</div>
+			</div>
+			<a class="open-meta-list open-meta-list-dropdown"><i class="ss-icon  ss-symbolicons-block">&#xEE00;</i></a>
+			<ul class="meta-list">
+				<li>
+					<a role="button" aria-label="Skriv ut" href="javascript:print()" class="tooltip-parent" data-toggle="tooltip" data-placement="bottom" title="Skriv ut"><i aria-hidden="true" class="ss-icon ss-symbolicons-block">&#x2399;</i></a>
+				</li>
+						<li>
+							<a role="button" tabindex="0" aria-label="Del dokument" class="tooltip-parent share-dokument" data-toggle="tooltip" data-placement="bottom" title="Del dokument" data-id="https://lovdata.no/LTI/forskrift/2023-07-05-1250"><i aria-hidden="true" class="ss-icon  ss-symbolicons-block">&#xF601;</i></a>
+						</li>
+			</ul>
+			<ul class="meta-list-dropdown">
+				<li class="mobile-only"><a><i class="ss-icon ss-symbolicons-block">&#x2399;</i>Skriv ut</a></li>
+						<li><a tabindex="0" role="button" class="share-dokument" data-id="https://lovdata.no/LTI/forskrift/2023-07-05-1250"><i aria-hidden="true" class="ss-icon  ss-symbolicons-block">&#xF601;</i>Del dokument</a></li>
+			</ul>
+		</div>
+
+	</section>
+
+
+	<div class="outer-main-content specialDoc gazetteBorder ">
+				<div class="docStatusBanner gazette"><p>Opprinnelig kunngjort versjon</p></div>
+				<div class="printDocStatusBanner gazette"><p>Opprinnelig kunngjort versjon</p></div>
+		<div class="lt-inner-main-content main-content" > 
+			<div class="header inner-max-width">
+				<p class="hjemmel small gray"></p>
+			</div>
+
+			<div id="map" class="map"></div>
+
+<div id="maincolOneColumn"><div id="lovdataDocument" class=" commentWidget desktop"><div class="lt-ajour-varsel"><a href="/static/lovtidend/ltavd1/2023/sf-20230705-1250.pdf" target="blank" role="button" class="btn btn-default docView"><img src="/resources/images/blue-document-pdf.png" alt="PDF-ikon" class="freeBtnIcon"/>PDF-versjon</a><a href="/static/lovtidend/ltavd1/2023/sf-20230705-1250.pdf.asc" target="blank" role="button" class="btn btn-default docView"><img src="/resources/images/lock.png" alt="Hengelås-ikon" class="freeBtnIcon"/>Signatur</a><a href="/xml/LTI/sf-20230705-1250.xml" target="blank" role="button" class="btn btn-default docView"><img src="/resources/images/blue-document-node.png" alt="Dokument-ikon" class="freeBtnIcon"/>XML-versjon</a></div><div class=" metaWrapper" id="documentMeta"><table style="width:100%" class="metaTitle"><tr><td class="metaTitleEmblem mediumIcons lightgray"><img width="40" style="background-size: 100%" src="/resources/images/document/lovtidend-skjold.png" alt="Norsk Lovtidend logo"/></td><td class="metaTitleText"><h1 aria-labelledby="docStatus">Forskrift om endring i forskrift om kosttilskudd</h1></td></tr></table><table class=" meta" style="width:100%"><tbody><tr class="odd"><th class=" metafieldLabel">Dato</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_dato">FOR-2023-07-05-1250</td></tr><tr class="even"><th class=" metafieldLabel">Departement</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_departement">Helse- og omsorgsdepartementet</td></tr><tr class="odd"><th class=" metafieldLabel">Ikrafttredelse</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_ikraft">05.07.2023</td></tr><tr class="even"><th class=" metafieldLabel">Endrer</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_endrer"><a data-id="forskrift/2004-05-20-755" class=" reference" href="/forskrift/2004-05-20-755">FOR-2004-05-20-755</a></td></tr><tr class="odd"><th class=" metafieldLabel">Hjemmel</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_hjemmel"><a data-id="lov/2003-12-19-124/§9" class=" reference" href="/lov/2003-12-19-124/%C2%A79">LOV-2003-12-19-124-§9</a>, <a data-id="lov/2003-12-19-124/§10" class=" reference" href="/lov/2003-12-19-124/%C2%A710">LOV-2003-12-19-124-§10</a>, <a data-id="forskrift/2003-12-19-1790" class=" reference" href="/forskrift/2003-12-19-1790">FOR-2003-12-19-1790</a></td></tr><tr class="even"><th class=" metafieldLabel">Kunngjort</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_kunngjort">07.07.2023   kl. 14.50</td></tr><tr class="odd"><th class=" metafieldLabel">Journalnr</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_journalfoert">2023-0860</td></tr></tbody></table></div><div class="metaBottom"></div><hr class="red"/><div id="documentBody"><p data-uid="0" class="morTag_mf small no-text-indent marg"><strong class=" ">Hjemmel:</strong> Fastsatt av Helse- og omsorgsdepartementet 5. juli 2023 med hjemmel i <a data-id="lov/2003-12-19-124/§9" class=" reference" href="/lov/2003-12-19-124/%C2%A79">lov 19. desember 2003 nr. 124 om matproduksjon og mattrygghet mv. (matloven) § 9</a> og <a data-id="lov/2003-12-19-124/§10" class=" reference" href="/lov/2003-12-19-124/%C2%A710">§ 10</a> jf. <a data-id="forskrift/2003-12-19-1790" class=" reference" href="/forskrift/2003-12-19-1790">delegeringsvedtak 19. desember 2003 nr. 1790</a>.<br/><strong class=" ">EØS-henvisninger:</strong> Forskriften er meldt til EFTAs overvåkingsorgan i henhold til kravene i <a data-id="lov/2004-12-17-101" class=" reference" href="/lov/2004-12-17-101">lov 17. desember 2004 nr. 101 om europeisk meldeplikt for tekniske regler m.m. (EØS-høringsloven)</a> og <a data-id="avtale/avt-1992-05-02-1-v2/kapXIX" class=" reference" href="/avtale/avt-1992-05-02-1-v2/kapXIX">EØS-avtalen vedlegg II kap. XIX</a> nr. 1 (direktiv <a data-id="eu/31998l0034" class=" reference" href="/eu/31998l0034">98/34/EF</a> endret ved direktiv <a data-id="eu/31998l0048" class=" reference" href="/eu/31998l0048">98/48/EF</a>).</p><a class="namedAnchor" name="kapI"></a><a class="namedAnchor" name="kapi"></a><div data-level="1" data-id="KAPITTEL_1" data-refID="kapI" class="morTag_bz center kapittel" id="KAPITTEL_1"><h2 class="  ">I</h2><p data-uid="0" class="morTag_am no-text-indent avsnitt">I <a data-id="forskrift/2004-05-20-755" class=" reference" href="/forskrift/2004-05-20-755">forskrift 20. mai 2004 nr. 755 om kosttilskudd</a> gjøres følgende endringer:<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt">Følgende avsnitt legges til nederst i EØS-henvisningene:</p><p data-uid="0" class="morTag_a avsnitt"><a data-id="forskrift/2004-05-20-755/§7a" class=" reference" href="/forskrift/2004-05-20-755/%C2%A77a">§ 7a</a> til § 7e og vedlegg 1 er meldt til EFTAs overvåkingsorgan i henhold til kravene i <a data-id="lov/2004-12-17-101" class=" reference" href="/lov/2004-12-17-101">lov 17. desember 2004 nr. 101 om europeisk meldeplikt for tekniske regler (EØS-høringsloven)</a> og <a data-id="avtale/avt-1992-05-02-1-v2/kapXIX" class=" reference" href="/avtale/avt-1992-05-02-1-v2/kapXIX">EØS-avtalen vedlegg II kap. XIX</a> nr. 1 (direktiv <a data-id="eu/31998l0034" class=" reference" href="/eu/31998l0034">98/34/EF</a> endret ved direktiv <a data-id="eu/31998l0048" class=" reference" href="/eu/31998l0048">98/48/EF</a>).<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2004-05-20-755/§7a" class=" reference" href="/forskrift/2004-05-20-755/%C2%A77a">§ 7a</a> skal lyde:</p><a class="documentPart_scrollMargin" name="§7a"></a><a name="PARAGRAF_7a"></a><div data-id="PARAGRAF_7a" class="morTag_xp display-only paragraf" id="PARAGRAF_7a"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 7a.</span><span class=" paragrafTittel "><em class=" ">Særlige krav for vitamin D</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Kosttilskudd som inneholder mer enn den maksimale døgndosen av vitamin D for barn fra 3 år og opptil 11 år i én oppmålt enhet, skal merkes med «Skal ikke brukes av barn under 11 år».</p><p data-uid="0" class="morTag_a avsnitt">Kosttilskudd som inneholder mer enn den maksimale døgndosen av vitamin D for unge fra 11 år og opptil 18 år i én oppmålt enhet, skal merkes med «Skal ikke brukes av barn og unge under 18 år».<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2004-05-20-755/§7b" class=" reference" href="/forskrift/2004-05-20-755/%C2%A77b">§ 7b</a> skal lyde:</p></div><a class="documentPart_scrollMargin" name="§7b"></a><a name="PARAGRAF_7b"></a><div data-id="PARAGRAF_7b" class="morTag_xp display-only paragraf" id="PARAGRAF_7b"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 7b.</span><span class=" paragrafTittel "><em class=" ">Særlige krav for folsyre og vitamin E</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Kosttilskudd som inneholder mer enn den maksimale døgndosen av folsyre eller vitamin E for småbarn fra 1 og opptil 3 år i én oppmålt enhet, skal merkes med «Skal ikke brukes av barn under 3 år».</p><p data-uid="0" class="morTag_a avsnitt">Kosttilskudd som inneholder mer enn den maksimale døgndosen av folsyre eller vitamin E for barn fra 3 år og opptil 11 år i én oppmålt enhet, skal merkes med «Skal ikke brukes av barn under 11 år».</p><p data-uid="0" class="morTag_a avsnitt">Kosttilskudd som inneholder mer enn den maksimale døgndosen av folsyre eller vitamin E for unge fra 11 år og opptil 18 år i én oppmålt enhet, skal merkes med «Skal ikke brukes av barn og unge under 18 år».<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2004-05-20-755/§7c" class=" reference" href="/forskrift/2004-05-20-755/%C2%A77c">§ 7c</a> skal lyde:</p></div><a class="documentPart_scrollMargin" name="§7c"></a><a name="PARAGRAF_7c"></a><div data-id="PARAGRAF_7c" class="morTag_xp display-only paragraf" id="PARAGRAF_7c"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 7c.</span><span class=" paragrafTittel "><em class=" ">Særlige krav for vitamin C</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Kosttilskudd som inneholder mer enn den maksimale døgndosen av vitamin C for småbarn fra 1 og opptil 3 år i én oppmålt enhet, skal merkes med «Skal ikke brukes av barn under 3 år».</p><p data-uid="0" class="morTag_a avsnitt">Kosttilskudd som inneholder mer enn den maksimale døgndosen av vitamin C for barn fra 3 år og opptil 11 år i én oppmålt enhet, skal merkes med «Skal ikke brukes av barn under 11 år».<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2004-05-20-755/§7d" class=" reference" href="/forskrift/2004-05-20-755/%C2%A77d">§ 7d</a> skal lyde:</p></div><a class="documentPart_scrollMargin" name="§7d"></a><a name="PARAGRAF_7d"></a><div data-id="PARAGRAF_7d" class="morTag_xp display-only paragraf" id="PARAGRAF_7d"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 7d.</span><span class=" paragrafTittel "><em class=" ">Særlige krav for kalsium</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Kosttilskudd som inneholder mer enn den maksimale døgndosen av kalsium for unge fra 11 år og opptil 18 år i én oppmålt enhet, skal merkes med «Skal ikke brukes av voksne fra 18 år, og unge fra 11 år og opptil 18 år».</p><p data-uid="0" class="morTag_a avsnitt">Kosttilskudd som inneholder mer enn den maksimale døgndosen av kalsium for voksne i én oppmålt enhet, skal merkes med «Skal ikke brukes av voksne fra 18 år».<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt">Ny § 7e skal lyde:</p></div><a class="documentPart_scrollMargin" name="§7e"></a><a name="PARAGRAF_7e"></a><div data-id="PARAGRAF_7e" class="morTag_xp display-only paragraf" id="PARAGRAF_7e"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 7e.</span><span class=" paragrafTittel "><em class=" ">Særlige krav for jern og sink</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Kosttilskudd som inneholder mer enn den maksimale døgndosen av jern eller sink for barn fra 1 år og opptil 11 år i én oppmålt enhet, skal merkes med «Skal ikke brukes av barn under 11 år».</p><p data-uid="0" class="morTag_a avsnitt">Kosttilskudd som inneholder mer enn den maksimale døgndosen av jern eller sink for unge fra 11 år og opptil 18 år i én oppmålt enhet, skal merkes med «Skal ikke brukes av barn og unge under 18 år».</p><p data-uid="0" class="morTag_a avsnitt">Kosttilskudd til barn fra 1 år og opptil 11 år som inneholder jern i mengder opptil eller tilsvarende den maksimale døgndosen av jern for barn fra 1 år og opptil 11 år, skal merkes med «Må bare brukes ved behov for ekstra jern, etter råd fra helsepersonell».</p><p data-uid="0" class="morTag_a avsnitt">Kosttilskudd til barn fra 1 år og opptil 11 år som inneholder sink i mengder opptil eller tilsvarende den maksimale døgndosen av sink for barn fra 1 år og opptil 11 år, skal merkes med «Må bare brukes ved behov for ekstra sink, etter råd fra helsepersonell».<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2004-05-20-755/§14" class=" reference" href="/forskrift/2004-05-20-755/%C2%A714">§ 14</a> nytt niende og tiende ledd skal lyde:</p><p data-uid="0" class="morTag_a avsnitt">Kosttilskudd som inneholder vitamin E, jern eller sink, og som var lovlig omsatt på det norske markedet før 5. juli 2023, kan produseres og merkes til og med 5. januar 2024, og deretter omsettes fram til lagrene er tomme.</p><p data-uid="0" class="morTag_a avsnitt">Kosttilskudd som inneholder mer enn den maksimale døgndosen av kalsium for unge fra 11 år og opptil 18 år i én oppmålt enhet, og er merket med «Skal ikke brukes av voksne fra 18 år», og som var lovlig omsatt på det norske markedet før 5. juli 2023, kan omsettes til og med 5. januar 2024, og deretter omsettes fram til lagrene er tomme.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt">Ny § 9a skal lyde:</p></div><a class="documentPart_scrollMargin" name="§9a"></a><a name="PARAGRAF_9a"></a><div data-id="PARAGRAF_9a" class="morTag_xp display-only paragraf" id="PARAGRAF_9a"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 9a.</span><span class=" paragrafTittel "><em class=" ">Forholdet til bestemmelsene i EØS-vareloven</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Bestemmelsene i <a data-id="lov/2013-04-12-13/§1" class=" reference" href="/lov/2013-04-12-13/%C2%A71">lov 12. april 2013 nr. 13 om det frie varebytte i EØS (EØS-vareloven) § 1</a> jf. forordning <a data-id="eu/32008r0764" class=" reference" href="/eu/32008r0764">(EF) nr. 764/2008</a>, gjelder for vurdering og håndtering av saker etter de nasjonale bestemmelsene i denne forskriften.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2004-05-20-755/vedlegg1" class=" reference" href="/forskrift/2004-05-20-755/vedlegg1">Vedlegg 1</a> skal lyde:</p></div><div data-level="1" data-id="KAPITTEL_1-1" class="morTag_xb display-only kapittel" id="KAPITTEL_1-1"><h2 class="  ">Vedlegg 1. Vitaminer og mineraler som kan benyttes ved framstilling av kosttilskudd</h2><p data-uid="0" class="morTag_am no-text-indent avsnitt"><em class=" ">Merknad: Vedlegget angir minimums- og maksimumsinnhold av vitaminer og mineraler per anbefalt døgndose. «Anbefalt» viser her til den døgndosen produsenten av kosttilskuddet anbefaler, og som skal framkomme i merkingen av kosttilskuddet, jf. <a data-id="forskrift/2004-05-20-755/§7" class=" reference" href="/forskrift/2004-05-20-755/%C2%A77">§ 7</a>.</em></p><div class="lovdataDocumentTable  margin_1 border_1  body_margin_1 body_border_1 font_0  tabell"><table class="lovdataDocumentTable  margin_1 border_1  body_margin_1 body_border_1 font_0  morTableWidthPercent95"><colgroup><col class="morTableWidthPercent12" span="2"/><col class="morTableWidthPercent13" span="4"/></colgroup><thead><tr><th class="  morTableVerticalAlignTop morTableAlignLeft"></th><th class="  morTableVerticalAlignTop morTableAlignCenter"></th><th colspan="4" class=" complexTable morTableVerticalAlignTop morTableAlignCenter"><em class=" ">Maksimumsinnhold per anbefalt døgndose for</em></th></tr><tr><th class="  morTableVerticalAlignTop morTableAlignLeft"></th><th class="  morTableVerticalAlignTop morTableAlignCenter"><em class=" ">Minimums-</em><br/><em class=" ">innhold per anbefalt døgndose</em></th><th class="  morTableVerticalAlignTop morTableAlignCenter"><em class=" ">småbarn</em><br/><em class=" ">fra 1 år og opptil 3 år</em><br/><em class=" ">Særlige merkekrav:</em><br/><em class=" ">se <a data-id="forskrift/2004-05-20-755/§7a" class=" reference" href="/forskrift/2004-05-20-755/%C2%A77a">§ 7a</a>–§ 7e</em></th><th class="  morTableVerticalAlignTop morTableAlignCenter"><em class=" ">barn</em><br/><em class=" ">fra 3 år og opptil 11 år</em><br/><em class=" ">Særlige merkekrav:</em><br/><em class=" ">se <a data-id="forskrift/2004-05-20-755/§7a" class=" reference" href="/forskrift/2004-05-20-755/%C2%A77a">§ 7a</a>–§ 7e</em></th><th class="  morTableVerticalAlignTop morTableAlignCenter"><em class=" ">unge</em><br/><em class=" ">fra 11 år og opptil 18 år</em><br/><em class=" ">Særlige merkekrav:</em><br/><em class=" ">se <a data-id="forskrift/2004-05-20-755/§7a" class=" reference" href="/forskrift/2004-05-20-755/%C2%A77a">§ 7a</a>–§ 7e</em></th><th class="  morTableVerticalAlignTop morTableAlignCenter"><em class=" ">voksne</em><br/><em class=" ">fra 18 år</em><br/><em class=" ">Særlige merkekrav:</em><br/><em class=" ">se <a data-id="forskrift/2004-05-20-755/§7a" class=" reference" href="/forskrift/2004-05-20-755/%C2%A77a">§ 7a</a>–§ 7e</em></th></tr></thead><tbody><tr><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Vitaminer</em></td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter"></td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter"></td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter"></td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter"></td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter"></td></tr><tr><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">Vitamin A (μg RE)</td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter">120</td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter"></td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter"></td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter"></td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter"></td></tr><tr><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">Vitamin D (μg)</td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter">2,5</td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter">16</td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter">15</td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter">40</td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter">80</td></tr><tr><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">Vitamin E (mg α-TE)</td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter">1,8</td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter">50</td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter">70</td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter">170</td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter">250</td></tr><tr><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">Vitamin K (μg)</td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter">11</td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter"></td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter"></td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter"></td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter"></td></tr><tr><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">Tiamin (mg)</td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter">0,17</td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter"></td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter"></td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter"></td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter"></td></tr><tr><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">Riboflavin (mg)</td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter">0,21</td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter"></td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter"></td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter"></td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter"></td></tr><tr><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">Niacin (mg NE)</td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter">2,4</td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter"></td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter"></td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter"></td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter"></td></tr><tr><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">Folsyre (μg)</td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter">30</td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter">160</td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter">260</td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter">560</td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter">960</td></tr><tr><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">Vitamin B<sub class=" sub">6</sub> (mg)</td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter">0,21</td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter"></td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter"></td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter"></td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter"></td></tr><tr><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">Pantotensyre (mg)</td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter">0,9</td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter"></td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter"></td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter"></td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter"></td></tr><tr><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">Vitamin B<sub class=" sub">12</sub> (μg)</td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter">0,38</td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter"></td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter"></td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter"></td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter"></td></tr><tr><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">Biotin (μg)</td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter">7,5</td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter"></td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter"></td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter"></td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter"></td></tr><tr><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">Vitamin C (mg)</td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter">12</td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter">230</td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter">477</td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter">955</td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter">1000</td></tr><tr><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Mineraler</em></td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter"></td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter"></td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter"></td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter"></td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter"></td></tr><tr><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">Kalsium (mg)</td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter">120</td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter">1026</td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter">1052</td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter">776</td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter">705</td></tr><tr><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">Fosfor (mg)</td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter">105</td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter"></td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter"></td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter"></td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter"></td></tr><tr><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">Magnesium (mg)</td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter">56</td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter">85</td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter">120</td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter">280</td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter">350</td></tr><tr><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">Jern (mg)</td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter">2,1</td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter">4,5<sup class=" fotnoteref"><a href="#fotnote_1" class="supAnchor fotnoteref" id="fotnoteref_1">​*</a></sup></td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter">4,5<sup class=" fotnoteref"><a href="#fotnote_1" class="supAnchor fotnoteref">​*</a></sup></td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter">15</td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter">21</td></tr><tr><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">Kopper (mg)</td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter">0,15</td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter"></td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter"></td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter"></td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter"></td></tr><tr><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">Jod (μg)</td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter">23</td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter"></td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter"></td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter"></td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter"></td></tr><tr><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">Sink (mg)</td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter">1,5</td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter">2<sup class=" fotnoteref"><a href="#fotnote_2" class="supAnchor fotnoteref" id="fotnoteref_2">​**</a></sup></td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter">2<sup class=" fotnoteref"><a href="#fotnote_2" class="supAnchor fotnoteref">​**</a></sup></td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter">5</td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter">14</td></tr><tr><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">Mangan (mg)</td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter">0,3</td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter"></td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter"></td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter"></td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter"></td></tr><tr><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">Selen (μg)</td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter">8,3</td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter"></td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter"></td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter"></td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter"></td></tr><tr><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">Krom (μg)</td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter">6</td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter"></td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter"></td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter"></td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter"></td></tr><tr><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">Molybden (μg)</td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter">7,5</td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter"></td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter"></td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter"></td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter"></td></tr><tr><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">Natrium (mg)</td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter"></td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter"></td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter"></td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter"></td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter"></td></tr><tr><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">Kalium (mg)</td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter">300</td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter"></td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter"></td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter"></td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter"></td></tr><tr><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">Fluorid (mg)</td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter">0,1</td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter"></td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter"></td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter"></td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter"></td></tr><tr><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">Klorid (mg)</td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter"></td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter"></td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter"></td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter"></td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter"></td></tr><tr><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">Bor (mg)</td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter"></td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter"></td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter"></td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter"></td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter"></td></tr><tr><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">Silisium (mg)</td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter"></td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter"></td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter"></td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter"></td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter"></td></tr></tbody></table></div><table class="textList fotnote avsnitt liste" style="width:100%"><tr><td data-id="fotnote_*" class="morTag_fn fotnoteNummer"><span class="namedAnchor" data-id="fotnoteNummer_1"></span><a href="#fotnoteref_1" id="fotnote_1">*</a></td><td class="fotnote" data-id="fotnoteContent_1"><span class="namedAnchor" data-id="fotnoteContent_1"></span>Se § 7e, tredje ledd.</td></tr><tr><td data-id="fotnote_**" class="morTag_fn fotnoteNummer"><span class="namedAnchor" data-id="fotnoteNummer_2"></span><a href="#fotnoteref_2" id="fotnote_2">**</a></td><td class="fotnote" data-id="fotnoteContent_2"><span class="namedAnchor" data-id="fotnoteContent_2"></span>Se § 7e, fjerde ledd.</td></tr></table></div></div><a class="namedAnchor" name="kapII"></a><a class="namedAnchor" name="kapii"></a><div data-level="1" data-id="KAPITTEL_2" data-refID="kapII" class="morTag_bz center kapittel" id="KAPITTEL_2"><h2 class="  ">II</h2><p data-uid="0" class="morTag_a avsnitt">Forskriften trer i kraft straks.</p></div></div></div></div>
+		</div>
+	</div>
+	<ul class="pager">
+
+		<li class="previous">
+        
+		</li>
+				<li class="complete">
+
+				</li>
+		<li class="next ">
+
+		</li>
+	</ul>
+
+
+	</div> <!-- / Wrapper-->
+
+	<div class="modal fade" id="deleModal" tabindex="-1" role="dialog" aria-labelledby="del" aria-hidden="true">
+		<div class="modal-dialog">
+			<div class="modal-content">
+				<div class="modal-header">
+					<button type="button" class="close" data-dismiss="modal" aria-hidden="true">&times;</button>
+					<p id="del" class="modal-title">Del dokument</p>
+				</div>
+						<div class="modal-body">
+							<input id="urlTextInput" aria-label="Lenken som fører til denne siden" class="form-control dele-url" value="https://lovdata.no/LTI/forskrift/2023-07-05-1250" autoselect/>
+							<a class="btn btn-primary btn-block URL" tabindex="0" role="button">Kopier URL</a>
+							<a class="btn btn-primary btn-block twitter" href="" target="_blank" role="button">Del på X</a>
+							<a class="btn btn-primary btn-block facebook" href="" target="_blank" role="button">Del på Facebook</a>
+							<a class="btn btn-primary btn-block linkedin" href="" target="_blank" role="button">Del på LinkedIn</a>
+							<a class="btn btn-primary btn-block email" href="" role="button">Del på e-post</a>
+						</div>
+			</div>
+			<!-- /.modal-content -->
+		</div>
+		<!-- /.modal-dialog -->
+	</div><!-- /.modal -->
+
+</main>
+
+	<script type="text/javascript">
+		$('.btn.btn-primary.btn-block.URL').click(function () {
+			$(".btn.btn-primary.btn-block.URL").select();
+			// Copy text to clipboard
+			document.execCommand('copy');
+		});
+		$(document).ready(function () {
+			var isSafari = /Safari/.test(navigator.userAgent) && /Apple Computer/.test(navigator.vendor);
+			if (navigator.userAgent.match(/(iPhone|iPod|iPad)/i) || isSafari) { // iOS + Safari does not like to have this decoded
+			} else if (location.hash != '' && decodeURIComponent(location.hash) != location.hash) {
+				location.hash = decodeURIComponent(location.hash);
+			} else if (window.location.hash == '') {
+			}
+		});
+	</script>
+
+
+
+<aside role="region" aria-labelledby="faq" class="help closed hidden-xs">
+	<h1 class="sr-only" id="faq">Brukerveiledning</h1>
+	<div class="open-help">
+		<button aria-label="Åpne informasjon om brukerveiledning" aria-expanded="false">
+			<span aria-hidden="true" class="toggle-open ss-icon ss-symbolicons-block">&#x2753;</span>
+			<span aria-hidden="true" class="toggle-close ss-icon ss-symbolicons-block">&#x2421;</span>
+		</button>
+		<noscript>
+			<a aria-label="Gå til hjelpeside" class="open-help-noscript" href="/info/faq"></a>
+		</noscript>
+	</div>
+	<div class="help-container hiddenSidePanel" aria-hidden="true">
+		<h2>Trenger du brukerveiledning?</h2>
+		<p><a class="infolink" href="/info/faq">Få svar på ofte stilte spørsmål her (FAQ)</a></p>
+		<p>Lovdata kan dessverre ikke svare på spørsmål angående juridiske problemer. Lovdata kan heller ikke bidra med å tolke regelverket eller finne frem til rettsregler som passer i et bestemt tilfelle. Kontakt den offentlige etaten spørsmålet gjelder, eventuelt advokat eller rettshjelper hvis du har behov for slik bistand.</p>
+
+		<h2>Fant du ikke det du lette etter?</h2>
+		<p>Send en e-post til <a class="infolink" href="mailto:support@lovdata.no">support@lovdata.no</a></p>
+	</div>
+</aside>
+<footer class="footer">
+	<a href="/info/personvern#cookies" class="cookieInfo" aria-hidden="true"><i class="ss-icon ss-symbolicons-line">&#x1F36A;</i><span class="cookie-label">Om informasjonskapsler</span></a>
+	<ul class="footer-nav">
+		<li><a lang="en" href="/info/information_in_english">Information in English</a></li>
+		<li class="ld-hidden-xs"><p tabindex="0" class="popover-parent" data-placement="top" data-toggle="popover" data-trigger="focus hover" title="" data-content="Hold inne Ctrl-tasten (Cmd-tasten på Mac). Trykk samtidig på + for å forstørre eller - for å forminske.">Juster tekststørrelse<span class="sr-only">Hold inne Ctrl-tasten (Cmd-tasten på Mac). Trykk samtidig på + for å forstørre eller - for å forminske.</span></p></li>
+		<li class="visible-xs"><a href="/info/faq">Hjelp</a></li>
+		<li><a href="/info/kontakt">Kontakt</a></li>
+		<li><a href="/info/brukeravtale">Brukeravtale</a></li>
+	</ul>
+</footer>
+
+	</body>
+</html>
+
