@@ -1,0 +1,472 @@
+
+<!DOCTYPE html
+>
+<html lang="no" class="no-js">
+
+<head>
+	
+	<!-- Le styles --><link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Caveat">
+	<!-- Modaal -->
+	<link rel="stylesheet" href="/resources/css/modaal.min.css"><!--[if lt IE 9]><![endif]--><!-- Le scripts --><script>
+			var dev = false;
+		</script>
+		<!-- Plausible -->
+		<script defer data-domain="lovdata.no" src="https://plausible.io/js/plausible.js"></script>
+		<!-- End Plausible --><!-- Modaal --><link rel="icon" href="/resources/img/logo/new/lovdata-logosymbol-stortingsrod.svg" type="image/svg+xml" sizes="16x16 32x32 48x48 64x64">
+	<link rel="apple-touch-icon-precomposed" href="/resources/img/logo/new/lovdata-logosymbol-stortingsrod.svg" type="image/svg+xml" sizes="152x152">
+	<link rel="apple-touch-icon" href="/resources/img/logo/new/lovdata-logosymbol-stortingsrod.svg" type="image/svg+xml" sizes="152x152">
+
+	<meta charset="utf-8">
+	<title>Forskrift om avfall frå hushald, Askvoll, Fjaler, Hyllestad og Sunnfjord kommunar, Vestland - Lovdata</title>
+	<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5">
+	<meta name="google-site-verification" content="ENJVlOsNC5zBiaC_PChgiRbBrUBjN6P-Owo6nwS9--Q"/>
+	<meta name="application-name" content="Lovdata"/>
+	<meta property="fb:admins" content="711945576, 714678011"/>
+		<meta name="robots" content="noodp">
+		<meta name="description" content="Forskrift om avfall frå hushald, Askvoll, Fjaler, Hyllestad og Sunnfjord kommunar, Vestland">
+		<meta name="twitter:card" content="summary"/>
+		<meta name="twitter:description" content="Forskrift om avfall frå hushald, Askvoll, Fjaler, Hyllestad og Sunnfjord kommunar, Vestland">
+		<meta name="twitter:site" content="@lovdata"/>
+		<meta name="twitter:title" content="Forskrift om avfall frå hushald, Askvoll, Fjaler, Hyllestad og Sunnfjord kommunar, Vestland"/>
+</head>
+
+	<body class="template-document">
+
+	<div aria-hidden="true" class="print-logo">
+		<img src="/resources/img/logo/new/lovdata-logo-primaer.svg" alt="Lovdata-logo"/>
+	</div>
+
+	<div id="skiplinks">
+		<a href="#main-content">Til hovedinnhold</a>
+	</div>
+
+<header>
+	<div class="ld-navbar" id="ld-navbar">
+
+		<a class="logo" href="/" aria-label="Til forsiden"></a>
+
+				<button class="open-search" aria-label="Åpne søk">
+			<i class="ss-icon ss-symbolicons-block" aria-hidden="true">&#x1F50D;</i>
+		</button>
+
+		<div class="middleContainer">
+			<a tabindex="0" role="button" aria-label="Åpne/lukk meny" class="menu_toggler" aria-expanded="false">
+				<span></span>
+			</a>
+
+			<form class="mainSearch" role="search" id="sok" action="/sok" METHOD="get">
+
+
+				<script>
+					document.addEventListener("DOMContentLoaded", function () {
+						const searchInput = document.getElementById("globSearch");
+						const form = document.querySelector("form");
+
+						form.addEventListener("submit", function () {
+							searchInput.classList.add("loading");
+						});
+
+						searchInput.addEventListener('keydown', event => { //Turn textarea into input.
+							if (event.code === 'Enter') {
+								event.preventDefault();
+								form.submit();
+								searchInput.classList.add("loading");
+							}
+						});
+					});
+
+					var searchInDocumentPlaceholder = '';
+					var searchInDocument = '';
+
+					// JavaScript function to monitor input and apply changes
+					document.addEventListener("DOMContentLoaded", function () {
+						const searchInput = document.getElementById("globSearch");
+						const form = document.getElementById("sok");
+						const wordCounter = document.getElementById("word-counter");
+						const freeSearchHelpText = document.getElementById("freesearch-help-text");
+						const bottomInfo = document.getElementById("search-bottom-info");
+
+						searchInput.placeholder = 'Søk med opp til fem søkeord eller skriv lengre for å gjøre et frisøk'
+
+						// Handle changes to the form class and action
+						searchInput.addEventListener("input", function () {
+							var startsWithQuote = (searchInput.value.startsWith("\"") || searchInput.value.startsWith("\'") || searchInput.value.startsWith("«"));
+							var blankSpaceCount = (searchInput.value.match(/ ./g) || []).length;
+							if (blankSpaceCount !== 0) {
+								blankSpaceCount += 1;
+							}
+
+							if (blankSpaceCount > 5 && !startsWithQuote) {
+								wordCounter.style.visibility = "visible"
+								searchInput.classList.add("expanded");
+
+								// Change the form action to "/frisok"
+								form.setAttribute("action", "/frisok");
+								form.setAttribute("method", "POST");
+								wordCounter.innerHTML = searchInput.value.length + "/500";
+								freeSearchHelpText.innerHTML = 'Nå gjør du et frisøk. Du kan stille et spørsmål, forklare en situasjon eller beskrive hva du leter etter.'
+								searchInput.classList.add("frisok-icon")
+							} else {
+								if (blankSpaceCount === 0) {
+									bottomInfo.style.display = "none"
+								} else {
+									bottomInfo.style.display = "flex"
+									wordCounter.innerHTML = blankSpaceCount + "/5";
+									freeSearchHelpText.innerHTML = 'Bruk mer enn fem søkeord for å gjøre et frisøk.'
+								}
+
+								searchInput.classList.remove("expanded");
+								searchInput.classList.remove("frisok-icon")
+
+								form.setAttribute("action", "/sok"); // Set the form action back to "/sok"
+								form.setAttribute("method", "GET");
+							}
+						});
+
+						const updateHeightOfSearchBox = () => {
+							var expandedSearchField = 0
+							searchInput.style.height = 'auto';
+							const newHeightOfInput = expandedSearchField + searchInput.scrollHeight;
+							searchInput.style.height = newHeightOfInput + 'px';
+						};
+						searchInput.addEventListener('input', updateHeightOfSearchBox);
+					});
+				</script>
+
+				<div class="search">
+					<label class="sr-only" for="globSearch">Søketekst</label>
+					<span class="search-box-container">
+						<div class="search-box-container-absolute">
+							<textarea class="search-input" type="text" id="globSearch" name="q"
+							
+							placeholder="Søk med opp til fem søkeord eller skriv lengre for å gjøre et frisøk"></textarea>
+							<div class="search-bottom-info" id="search-bottom-info">
+								<div class="freesearch-help-text" id="freesearch-help-text"></div>
+								<div class="word-counter" id="word-counter" title="Dersom du bruker mer enn fem søkeord vil du utføre et frisøk"></div>
+							</div>
+						</div>
+					</span>
+					<input type="submit" class="submit" value="Søk">
+					<div class="close-mobile-search">Avbryt</div>
+				</div>
+			</form>
+		</div>
+		<a class="pro-login" href="/pro&#x2f;LTII&#x2f;forskrift&#x2f;2025-12-18-3015" title="Logg inn"><span>Logg inn</span><i class="ss-icon ss-symbolicons-block">&#x1F512;</i></a>
+	</div>
+</header>
+	<nav aria-labelledby="menuHeader">
+		<h1 class="sr-only" id="menuHeader">Hovedmeny</h1>
+		<!-- Menu content -->
+		<div class="leftPanel">
+		<div class="left-menu" aria-hidden="true">
+			<div class="menu-item-container hidden">
+				<ul class="top-level-menu">
+					<li class="resIcon top-level">
+						<div class="gmi-container leftIcon">
+							<button class="gliding-menu-item menuTgl" aria-expanded="false">Rettskilder</button>
+						</div>
+						<ul class="second-level-menu hiddenSubMenu" aria-hidden="true">
+							<li class="lovIcon second-level-icon resources">
+								<div class="gmi-container leftIcon">
+									<a class="gliding-menu-item" href="/register/lover">Lover</a>
+								</div>
+							</li>
+							<li class="sntForIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/forskrifter">Sentrale forskrifter mv.</a></div>
+							</li>
+							<li class="lokForIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/lokaleForskrifter">Lokale forskrifter</a></div>
+							</li>
+							<li class="ltIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/lovtidend">Norsk Lovtidend</a></div>
+							</li>
+							<li class="storVedIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/stortingsvedtak">Stortingsvedtak</a></div>
+							</li>
+							<li class="eosIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/eosAvtalen">EØS-avtalen</a></div>
+							</li>
+							<li class="traIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/traktater">Norges traktater</a></div>
+							</li>
+							<li class="decIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/avgjørelser">Rettsavgjørelser</a></div>
+							</li>
+							<li class="trrIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/trygderetten">Trygderettssaker</a></div>
+							</li>
+							<li class="tarIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/tariffavtaler">Tariffavtaler</a></div>
+							</li>
+							<li class="forarbeidIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/husleietvistutvalget">Husleietvistutvalget</a></div>
+							</li>
+							<li class="forarbeidIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/personvernnemnda">Personvernnemnda</a></div>
+							</li>
+							<li class="sphIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/sph">Statens Personalhåndbok</a></div>
+							</li>
+							<li class="lovIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/loverEngelsk">Translated acts</a></div>
+							</li>
+							<li class="sntForIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/forskrifterEngelsk">Translated regulations</a></div>
+							</li>
+							<li class="decIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/avgjørelserEngelsk">Translated decisions</a></div>
+							</li>
+						</ul>
+					</li>
+					<li class="servIcon top-level">
+						<div class="gmi-container leftIcon">
+							<button class="gliding-menu-item menuTgl">Tjenester</button>
+						</div>
+						<ul class="second-level-menu hiddenSubMenu" aria-hidden="true">
+							<li class="proIcon second-level-icon">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="https://pro.lovdata.no">Lovdata Pro</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="https://www.europalov.no">Europalov.no</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/api">API</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/rss">RSS-feed</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/eli">ELI (beta)</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/publikasjoner">E-publikasjoner</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/tjenester/tidsskrift">Tidsskrifter</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="https://hjelp.lovdata.no/article/170-sokeoppdrag-og-utskrifter">Søkeoppdrag</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="http://hjelp.lovdata.no/article/97-kursinformasjon">Kurs</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/eksamen">Eksamen</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/landslov">Landsloven</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/22juli">22. juli-saken</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/advokater">Advokatoversikt</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/lenker">Lenker</a>
+								</div>
+							</li>
+						</ul>
+					</li>
+					<li class="infIcon top-level">
+						<div class="gmi-container leftIcon">
+							<button class="gliding-menu-item menuTgl">Om Lovdata</button>
+						</div>
+						<ul class="second-level-menu hiddenSubMenu" aria-hidden="true">
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/om_lovdata">Generell informasjon</a></div>
+							</li>
+							<li>
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/brukeravtale">Brukeravtale</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/redaktoransvar">Redaktøransvar</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/kontakt">Kontakt oss</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/milopolicy">Miljøpolicy</a></div>
+							</li>
+						</ul>
+					</li>
+				</ul>
+
+				<ul class="top-level-menu">
+					<li class="menuItm grlIcon top-level btmIcon">
+						<div class="gmi-container leftIcon"><a class="gliding-menu-item grl" href="https://grunnloven.lovdata.no">Grunnloven</a></div>
+					</li>
+					<li class="menuItm cookIcon top-level btmIcon">
+						<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/info/personvern">Personvern</a></div>
+					</li>
+					<li class="menuItm linkedinIcon top-level btmIcon">
+						<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="https://www.linkedin.com/company/lovdata/">Linkedin</a></div>
+					</li>
+				</ul>
+			</div>
+		</div>
+		</div>
+	</nav>
+
+<main id="main-content" class="docMain">
+
+
+	<script type="text/javascript">
+		var documentURL = "/dokument/LTII/forskrift/2025-12-18-3015";
+	</script>
+
+	<section aria-labelledby="toolHeader">
+		<h1 class="sr-only" id="toolHeader">Verktøylinje</h1>
+		<div class="fixed-header">
+			<div class="dropdown-wrap">
+				<div class="bgcDoc">
+					<p aria-hidden="true">Forskrift om avfall frå hushald, Askvoll, Fjaler, Hyllestad og Sunnfjord kommunar, Vestland</p>
+				</div>
+			</div>
+			<a class="open-meta-list open-meta-list-dropdown"><i class="ss-icon  ss-symbolicons-block">&#xEE00;</i></a>
+			<ul class="meta-list">
+				<li>
+					<a role="button" aria-label="Skriv ut" href="javascript:print()" class="tooltip-parent" data-toggle="tooltip" data-placement="bottom" title="Skriv ut"><i aria-hidden="true" class="ss-icon ss-symbolicons-block">&#x2399;</i></a>
+				</li>
+						<li>
+							<a role="button" tabindex="0" aria-label="Del dokument" class="tooltip-parent share-dokument" data-toggle="tooltip" data-placement="bottom" title="Del dokument" data-id="https://lovdata.no/LTII/forskrift/2025-12-18-3015"><i aria-hidden="true" class="ss-icon  ss-symbolicons-block">&#xF601;</i></a>
+						</li>
+			</ul>
+			<ul class="meta-list-dropdown">
+				<li class="mobile-only"><a><i class="ss-icon ss-symbolicons-block">&#x2399;</i>Skriv ut</a></li>
+						<li><a tabindex="0" role="button" class="share-dokument" data-id="https://lovdata.no/LTII/forskrift/2025-12-18-3015"><i aria-hidden="true" class="ss-icon  ss-symbolicons-block">&#xF601;</i>Del dokument</a></li>
+			</ul>
+		</div>
+
+	</section>
+
+
+	<div class="outer-main-content specialDoc gazetteBorder ">
+				<div class="docStatusBanner gazette"><p>Opprinnelig kunngjort versjon</p></div>
+				<div class="printDocStatusBanner gazette"><p>Opprinnelig kunngjort versjon</p></div>
+		<div class="lt-inner-main-content main-content" > 
+			<div class="header inner-max-width">
+				<p class="hjemmel small gray"></p>
+			</div>
+
+			<div id="map" class="map"></div>
+
+<div id="maincolOneColumn"><div id="lovdataDocument" class=" commentWidget desktop"><div class="lt-ajour-varsel"><a href="/static/lovtidend/ltavd2/2026/lf-20251218-3015.pdf" target="blank" role="button" class="btn btn-default docView"><img src="/resources/images/blue-document-pdf.png" alt="PDF-ikon" class="freeBtnIcon"/>PDF-versjon</a><a href="/static/lovtidend/ltavd2/2026/lf-20251218-3015.pdf.asc" target="blank" role="button" class="btn btn-default docView"><img src="/resources/images/lock.png" alt="Hengelås-ikon" class="freeBtnIcon"/>Signatur</a><a href="/xml/LTII/lf-20251218-3015.xml" target="blank" role="button" class="btn btn-default docView"><img src="/resources/images/blue-document-node.png" alt="Dokument-ikon" class="freeBtnIcon"/>XML-versjon</a><a class="reference btn btn-default docView" href="/LF/forskrift/2025-12-18-3015">➦ Gå til ajourført versjon</a></div><div class=" metaWrapper" id="documentMeta"><table style="width:100%" class="metaTitle"><tr><td class="metaTitleEmblem mediumIcons lightgray"><img width="40" style="background-size: 100%" src="/resources/images/document/lovtidend-skjold.png" alt="Norsk Lovtidend logo"/></td><td class="metaTitleText"><h1 aria-labelledby="docStatus">Forskrift om avfall frå hushald, Askvoll, Fjaler, Hyllestad og Sunnfjord kommunar, Vestland</h1></td></tr></table><table class=" meta" style="width:100%"><tbody><tr class="odd"><th class=" metafieldLabel">Dato</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_dato">FOR-2025-12-18-3015</td></tr><tr class="even"><th class=" metafieldLabel">Ikrafttredelse</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_ikraft">03.02.2026</td></tr><tr class="odd"><th class=" metafieldLabel">Gjelder for</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_gjelder">Sunnfjord, Fjaler, Hyllestad og Askvoll kommuner, Vestland</td></tr><tr class="even"><th class=" metafieldLabel">Hjemmel</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_hjemmel"><a data-id="lov/1981-03-13-6/§30" class=" reference" href="/lov/1981-03-13-6/%C2%A730">LOV-1981-03-13-6-§30</a>, <a data-id="lov/1981-03-13-6/§31" class=" reference" href="/lov/1981-03-13-6/%C2%A731">LOV-1981-03-13-6-§31</a>, <a data-id="lov/1981-03-13-6/§33" class=" reference" href="/lov/1981-03-13-6/%C2%A733">LOV-1981-03-13-6-§33</a>, <a data-id="lov/1981-03-13-6/§34" class=" reference" href="/lov/1981-03-13-6/%C2%A734">LOV-1981-03-13-6-§34</a>, <a data-id="lov/1981-03-13-6/§37" class=" reference" href="/lov/1981-03-13-6/%C2%A737">LOV-1981-03-13-6-§37</a>, <a data-id="lov/1981-03-13-6/§48" class=" reference" href="/lov/1981-03-13-6/%C2%A748">LOV-1981-03-13-6-§48</a>, <a data-id="lov/1981-03-13-6/§49" class=" reference" href="/lov/1981-03-13-6/%C2%A749">LOV-1981-03-13-6-§49</a>, <a data-id="lov/1981-03-13-6/§50" class=" reference" href="/lov/1981-03-13-6/%C2%A750">LOV-1981-03-13-6-§50</a>, <a data-id="lov/1981-03-13-6/§51" class=" reference" href="/lov/1981-03-13-6/%C2%A751">LOV-1981-03-13-6-§51</a>, <a data-id="lov/1981-03-13-6/§73" class=" reference" href="/lov/1981-03-13-6/%C2%A773">LOV-1981-03-13-6-§73</a>, <a data-id="lov/1981-03-13-6/§74" class=" reference" href="/lov/1981-03-13-6/%C2%A774">LOV-1981-03-13-6-§74</a>, <a data-id="lov/1981-03-13-6/§76" class=" reference" href="/lov/1981-03-13-6/%C2%A776">LOV-1981-03-13-6-§76</a>, <a data-id="lov/1981-03-13-6/§79" class=" reference" href="/lov/1981-03-13-6/%C2%A779">LOV-1981-03-13-6-§79</a>, <a data-id="lov/1981-03-13-6/§80" class=" reference" href="/lov/1981-03-13-6/%C2%A780">LOV-1981-03-13-6-§80</a>, <a data-id="lov/1981-03-13-6/§83" class=" reference" href="/lov/1981-03-13-6/%C2%A783">LOV-1981-03-13-6-§83</a>, <a data-id="lov/1981-03-13-6/§85" class=" reference" href="/lov/1981-03-13-6/%C2%A785">LOV-1981-03-13-6-§85</a>, <a data-id="lov/2018-06-22-83/§5-4" class=" reference" href="/lov/2018-06-22-83/%C2%A75-4">LOV-2018-06-22-83-§5-4</a></td></tr><tr class="odd"><th class=" metafieldLabel">Kunngjort</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_kunngjort">03.02.2026   kl. 15.05</td></tr><tr class="even"><th class=" metafieldLabel">Journalnr</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_journalfoert">2026-0119</td></tr></tbody></table></div><div class="metaBottom"></div><hr class="red"/><div id="documentBody"><p data-uid="0" class="morTag_mf small no-text-indent marg"><strong class=" ">Heimel:</strong> Fastsett av Askvoll kommunestyre 10. desember 2025, sak 91/25, Fjaler kommunestyre 11. desember 2025, sak 77/25, Hyllestad kommunestyre 16. desember 2025, sak 76/25, og Sunnfjord kommunestyre 18. desember 2025, sak 103/25, med heimel i <a data-id="lov/2018-06-22-83/§5-4" class=" reference" href="/lov/2018-06-22-83/%C2%A75-4">lov 22. juni 2018 nr. 83 om kommuner og fylkeskommuner (kommuneloven) § 5-4</a>, <a data-id="lov/1981-03-13-6/§30" class=" reference" href="/lov/1981-03-13-6/%C2%A730">lov 13. mars 1981 nr. 6 om vern mot forurensninger og om avfall (forurensningsloven) §§ 30</a>, <a data-id="lov/1981-03-13-6/§31" class=" reference" href="/lov/1981-03-13-6/%C2%A731">31</a>, <a data-id="lov/1981-03-13-6/§33" class=" reference" href="/lov/1981-03-13-6/%C2%A733">33</a>, <a data-id="lov/1981-03-13-6/§34" class=" reference" href="/lov/1981-03-13-6/%C2%A734">34</a>, <a data-id="lov/1981-03-13-6/§37" class=" reference" href="/lov/1981-03-13-6/%C2%A737">37</a>, <a data-id="lov/1981-03-13-6/§48" class=" reference" href="/lov/1981-03-13-6/%C2%A748">48</a>, <a data-id="lov/1981-03-13-6/§49" class=" reference" href="/lov/1981-03-13-6/%C2%A749">49</a>, <a data-id="lov/1981-03-13-6/§50" class=" reference" href="/lov/1981-03-13-6/%C2%A750">50</a>, <a data-id="lov/1981-03-13-6/§51" class=" reference" href="/lov/1981-03-13-6/%C2%A751">51</a>, <a data-id="lov/1981-03-13-6/§73" class=" reference" href="/lov/1981-03-13-6/%C2%A773">73</a>, <a data-id="lov/1981-03-13-6/§74" class=" reference" href="/lov/1981-03-13-6/%C2%A774">74</a>, <a data-id="lov/1981-03-13-6/§76" class=" reference" href="/lov/1981-03-13-6/%C2%A776">76</a>, <a data-id="lov/1981-03-13-6/§79" class=" reference" href="/lov/1981-03-13-6/%C2%A779">79</a>, <a data-id="lov/1981-03-13-6/§80" class=" reference" href="/lov/1981-03-13-6/%C2%A780">80</a>, <a data-id="lov/1981-03-13-6/§83" class=" reference" href="/lov/1981-03-13-6/%C2%A783">83</a> og <a data-id="lov/1981-03-13-6/§85" class=" reference" href="/lov/1981-03-13-6/%C2%A785">85</a>.</p><a class="namedAnchor" name="kap1"></a><div data-level="1" data-id="KAPITTEL_1" data-refID="kap1" class="morTag_b kapittel" id="KAPITTEL_1"><h2 class="  ">Kapittel 1. Innleiande bestemmingar</h2><a class="documentPart_scrollMargin" name="§1"></a><a name="PARAGRAF_1"></a><div data-id="PARAGRAF_1" class="morTag_p paragraf" id="PARAGRAF_1"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 1.</span><span class=" paragrafTittel "><em class=" ">Føremål</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Forskrifta skal sikre ei miljømessig, økonomisk og helsemessig forsvarleg oppsamling, innsamling, transport og handsaming av hushaldsavfall i kommunane som er deltakarar i Sunnfjord Miljøverk IKS (SUM).</p><p data-uid="0" class="morTag_a avsnitt">Forskrifta skal bidra til at kommunane sine plikter etter lovverket og nasjonale retningsliner er teke i vare, og at handteringa av hushaldsavfall vert gjort i samsvar med gjeldande planar, samt hindre ulovleg innsamling og handtering av hushaldsavfall.</p><p data-uid="0" class="morTag_a avsnitt">SUM skal leggje til rette for gjenvinningsordningar og fremje kjeldesortering av hushaldsavfall. SUM skal gje naudsynt informasjon til hushald og skal drive aktivt informasjonsarbeid om avfallshandtering.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTII/forskrift/2025-12-18-3015/§1" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§2"></a><a name="PARAGRAF_2"></a><div data-id="PARAGRAF_2" class="morTag_p paragraf" id="PARAGRAF_2"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 2.</span><span class=" paragrafTittel "><em class=" ">Verkeområde og avgrensning</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Forskrifta gjeld for det ansvarsområde som kommunane er tildelt som forureiningsmynde etter <a data-id="lov/1981-03-13-6" class=" reference" href="/lov/1981-03-13-6">forureiningslova</a> med tanke på hushaldsavfall.</p><p data-uid="0" class="morTag_a avsnitt">Forskrifta inneheld bestemmingar for hente- og bringeordningar, kjeldesortering, oppbevaring, innsamling og handsaming av hushaldsavfall mv. Forskrifta gjev òg bestemmingar om innkrevjing av renovasjonsgebyr.</p><p data-uid="0" class="morTag_a avsnitt">Forskrifta gjeld for alle private bueiningar/eigedomar i kommunen, inklusive fritidsbustader.</p><p data-uid="0" class="morTag_a avsnitt">Forskrifta gjeld ikkje for næringsavfall. Den einskilde er sjølv ansvarleg for å handtere næringsavfall i samsvar med gjeldande regelverk.</p><p data-uid="0" class="morTag_a avsnitt">Forskrifta gjeld heller ikkje for oppsetting av oppsamlingseiningar, innsamling, transport og handsaming av avfall etter <a data-id="lov/1981-03-13-6/§35" class=" reference" href="/lov/1981-03-13-6/%C2%A735">forureiningslova §§ 35</a> og <a data-id="lov/1981-03-13-6/§36" class=" reference" href="/lov/1981-03-13-6/%C2%A736">36</a>.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTII/forskrift/2025-12-18-3015/§2" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§3"></a><a name="PARAGRAF_3"></a><div data-id="PARAGRAF_3" class="morTag_p paragraf" id="PARAGRAF_3"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 3.</span><span class=" paragrafTittel "><em class=" ">Mynde</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Kommunane som er deltakarar i SUM er forureiningsmynde for det ansvarsområdet som forskrifta gjeld for.</p><p data-uid="0" class="morTag_a avsnitt">Gjennom forskrifta får SUM delegert mynde frå kommunane som er deltakarar i SUM til å gjennomføre forskrifta sine bestemmingar og føremål. SUM vert òg gjennom forskrifta delegert mynde til å treffe enkeltvedtak, jf. <a data-id="lov/1981-03-13-6/§83" class=" reference" href="/lov/1981-03-13-6/%C2%A783">forureiningslova § 83</a>, og har mynde til å gje nærare retningsliner og rettleiarar med omsyn til forskrifta sine bestemmingar.</p><p data-uid="0" class="morTag_a avsnitt">SUM kan innanfor rammene av forureiningsregelverket endre renovasjonsordninga.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTII/forskrift/2025-12-18-3015/§3" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§4"></a><a name="PARAGRAF_4"></a><div data-id="PARAGRAF_4" class="morTag_p paragraf" id="PARAGRAF_4"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 4.</span><span class=" paragrafTittel "><em class=" ">Definisjonar</em></span></span></h3><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5"></td><td class=" morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Abonnent:</em> Eigar, festar eller heimelshavar til bueining som vert omfatta av renovasjonsordninga.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5"></td><td class=" morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Avfallsmottak:</em> Gjenvinningsstasjon/-anlegg, eller anna godkjent mottak for avfall, både betente og ubetente.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5"></td><td class=" morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Bueining:</em> Permanent oppsett byggverk som gjev rom for kvile og matstell, eller som har fungert som bueining i minst tre månader, irekna (men ikkje avgrensa til) burettslagsandel, hybel, hytte, fritidseigedom, varig oppsett campingvogn eller liknande innretning, til dømes bubil, brakke, telt, husbåt, naust mv. Vidare omfattast husvære i kollektiv med felles kjøkken. Rom i leilegheitshotell, hospits og internat med få, eller ingen fellestenester, vert òg omfatta. For husvære/rom som deler kjøkken, skal det som hovudregel betalast 0,5 renovasjonsgebyr for kvart rom. SUM kan i einskilde tilfelle bestemme eit renovasjonsgebyr. Talet på husvære/rom som deler kjøkken rundast ned til næraste heile tal. Det kan vere fleire bueiningar i ein bustad, ein fritidsbustad eller på ein Eigedom.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5"></td><td class=" morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Bustad:</em> Ei kvar bueining som er bygd, ombygd, godkjend eller som vert nytta som privat heilårsbustad. Ein bustad kan innehalde fleire bueiningar.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5"></td><td class=" morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Eigedom: </em> Fast eigedom definert med eige gards- og bruksnummer, festenummer og/eller seksjonsnummer i eigedomsregister. Eigarseksjonar etter <a data-id="lov/2017-06-16-65" class=" reference" href="/lov/2017-06-16-65">lov om eigarseksjonar</a>, reknast som sjølvstendig eigedom.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5"></td><td class=" morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Farleg avfall:</em> Avfall som ikkje føremålstenleg kan handsamast saman med anna hushaldsavfall eller næringsavfall fordi det kan føre til alvorleg forureining eller fare for skade på menneske, dyr eller miljø.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5"></td><td class=" morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Felles behaldar/dunk:</em> Ei oppsamlingseining som er stilt til rådevelde for meir enn ein abonnent eller kunde.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5"></td><td class=" morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Fraksjon:</em> Einsarta del av avfallet, til dømes glas, papir, våtorganisk mv.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5"></td><td class=" morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Fritidsbustad:</em> Ei kvar bueining som ikkje er bygd, ombygd, godkjend eller nyttast som heilårsbustad. Ein fritidsbustad kan innehalde fleire bueiningar.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5"></td><td class=" morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Gjenvinningsstasjon:</em> Stad som er tilrettelagd for mottak av visse deler av hushaldsavfallet som på grunn av storleik, type eller mengde ikkje kan eller skal leggjast i oppsamlingseining.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5"></td><td class=" morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Hentestad:</em> Stad/areal der oppsamlingseiningar vert plassert for henting/innsamling på tømmedag.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5"></td><td class=" morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Heimekompostering:</em> Ei ordning der abonnenten inngår skriftleg avtale med SUM om at abonnenten sjølv skal attvinne delar av det våtorganiske avfallet.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5"></td><td class=" morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Hushaldsavfall:</em> Alt avfall som stammar frå bueininga, irekna større gjenstandar som inventar og liknande.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5"></td><td class=" morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Hytte:</em> Sjå Fritidsbustad.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5"></td><td class=" morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Innsamling:</em> Arbeidet SUM utfører med å hente avfallet på hentestaden.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5"></td><td class=" morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Kjeldesortering:</em> Å skilje avfallet i ulike fraksjonar etter kvart som avfallet oppstår.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5"></td><td class=" morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Kunde:</em> Ein kvar som leverer eller etterlet avfall frå hushald til avfallsmottak eller oppsamlingseining.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5"></td><td class=" morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Køyreveg:</em> Ein veg der renovasjonskøyretøyet kan ta seg fram på lovleg og forsvarleg vis.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5"></td><td class=" morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Næringsavfall:</em> Alt avfall som ikkje er avfall frå hushald.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5"></td><td class=" morTableVerticalAlignTop morTableAlignLeft"><em class=" "> Oppsamlingseining:</em> Alle behaldarar/dunkar, sekkar, konteinar mv. som vert stilt til rådevelde for, og som er meint for særskilde abonnentar og kundar for oppsamling av avfall før innsamling og henting.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5"></td><td class=" morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Oppstillingsplass:</em> Plassen/areal der oppsamlingseininga er plassert til dagleg, utanom tømmedag.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5"></td><td class=" morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Privat åtkomstveg:</em> Veg som ikkje er offentleg veggrunn.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5"></td><td class=" morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Renovatør:</em> Personell i SUM, eller person/verksemd som samlar inn og transporterar avfall frå hushald på oppdrag for SUM.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5"></td><td class=" morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Restavfall:</em> Det avfallet som ikkje kan attvinnast.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5"></td><td class=" morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Returpunkt:</em> Allment tilgjengelege mottak for levering av enkelte fraksjonar av hushaldsavfall.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5"></td><td class=" morTableVerticalAlignTop morTableAlignLeft"><em class=" ">SUM:</em> Sunnfjord Miljøverk IKS, med eventuelle dotterselskap.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5"></td><td class=" morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Transportveg:</em> Grunnen der renovatøren manuelt skal transportera oppsamlingseininga frå hentestad til renovasjonskøyretøyet.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5"></td><td class=" morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Tømmedag:</em> Den vekedagen avfallet frå hushald vert samla inn frå oppsamlingseiningane.</td></tr></table><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTII/forskrift/2025-12-18-3015/§4" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div></div><a class="namedAnchor" name="kap2"></a><div data-level="1" data-id="KAPITTEL_2" data-refID="kap2" class="morTag_b kapittel" id="KAPITTEL_2"><h2 class="  ">Kapittel 2. Kommunen sitt ansvar og kommunen sine pliktar</h2><a class="documentPart_scrollMargin" name="§5"></a><a name="PARAGRAF_5"></a><div data-id="PARAGRAF_5" class="morTag_p paragraf" id="PARAGRAF_5"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 5.</span><span class=" paragrafTittel "><em class=" ">Tvungen renovasjon</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Alle bueiningar som fell inn under forskrifta sitt verkeområde vert omfatta av renovasjonsordninga og er forplikta etter forskrifta.</p><p data-uid="0" class="morTag_a avsnitt">Gjennom forskrifta er SUM tildelt einerett på innsamling og handsaming av avfall frå hushald innanfor forskrifta sitt verkeområde. SUM kan sjølv stå for innsamling og handsaming, sette ut innsamlinga til andre etter avtale, eller tildele heile eller deler av eineretten til eventuelle dotterselskap.</p><p data-uid="0" class="morTag_a avsnitt">Utan samtykke frå SUM kan ingen andre samle inn eller handsame avfall frå hushald.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTII/forskrift/2025-12-18-3015/§5" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§6"></a><a name="PARAGRAF_6"></a><div data-id="PARAGRAF_6" class="morTag_p paragraf" id="PARAGRAF_6"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 6.</span><span class=" paragrafTittel "><em class=" ">Sum sine pliktar og rettar</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">SUM skal sørge for at renovasjonstilbodet legg til rette for ei hygienisk og effektiv innsamling og handsaming av hushaldsavfall. Innsamlinga skal skje på ein slik måte at det fører til minst mogleg ulempe med omsyn til støy, lukt og anna sjenanse.</p><p data-uid="0" class="morTag_a avsnitt">SUM skal sørge for at det vert stilt til rådevelde dei oppsamlingseiningar som SUM til ein kvar tid finn naudsynt for å sikre ei hensiktsmessig oppsamling, innsamling, transport og handsaming av avfall frå hushald.</p><p data-uid="0" class="morTag_a avsnitt">Hushaldsavfallet skal samlast inn med regelmessig frekvens og med dei intervall som SUM bestemmer. SUM skal kunngjere og gje informasjon om tømme-/hentefrekvens, og skal gje informasjon om endringar i renovasjonsordninga. SUM kan fråvike den regelmessige frekvensen som følgje av rørlege heilagdagar, streik, ver- og føreforhold mv.</p><p data-uid="0" class="morTag_a avsnitt">SUM og/eller renovatøren kan unnlate å samle inn hushaldsavfall dersom dette ikkje kan gjerast forsvarleg i det einskilde tilfellet. Dersom innsamling av hushaldsavfall vert utsett skal SUM søkje situasjonen avhjelpa innan rimeleg tid.</p><p data-uid="0" class="morTag_a avsnitt">SUM kan pålegge fleire abonnentar eller fleire eigedomar å bruke felles oppsamlingseiningar. Dette kan til dømes vere større oppsamlingseiningar, container, nedgravne avfallssystem mv. SUM avgjer i det einskilde tilfellet kva for ei fellesløysing som skal nyttas og plassering av løysinga i samband med dette.</p><p data-uid="0" class="morTag_a avsnitt">Bueiningar kan søkje om endring av storleik på dunk og bruk av fellesløysingar, og endring av abonnement i samband med dette. Ved innvilga søknad, kan SUM likevel pålegge seinare endringar dersom SUM finn grunn til dette.</p><p data-uid="0" class="morTag_a avsnitt">SUM kan gje nærare retningsliner, rettleiing og inngå avtalar som nærare fastset bruk og ansvarsforhold for oppsamlingseiningar og fellesløysingar.</p><p data-uid="0" class="morTag_a avsnitt">SUM skal leggje til rette for kjeldesortering og heimekompostering, og skal gje informasjon om dette til abonnentane.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTII/forskrift/2025-12-18-3015/§6" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div></div><a class="namedAnchor" name="kap3"></a><div data-level="1" data-id="KAPITTEL_3" data-refID="kap3" class="morTag_b kapittel" id="KAPITTEL_3"><h2 class="  ">Kapittel 3. Abonnenten og kunden sine pliktar og rettar mv.</h2><a class="documentPart_scrollMargin" name="§7"></a><a name="PARAGRAF_7"></a><div data-id="PARAGRAF_7" class="morTag_p paragraf" id="PARAGRAF_7"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 7.</span><span class=" paragrafTittel "><em class=" ">Generelle pliktar og rettar</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Abonnenten er ansvarleg for at forskrifta, inkludert retningsliner og rettleiarar gjeve av SUM, vert følgt og abonnenten er økonomisk ansvarleg overfor SUM og kommunane.</p><p data-uid="0" class="morTag_a avsnitt">Abonnenten pliktar å nytte den renovasjonsordning som til ein kvar tid gjeld for oppsamling, innsamling, transport og handsaming av hushaldsavfall.</p><p data-uid="0" class="morTag_a avsnitt">Abonnenten skal sortere hushaldsavfallet slik SUM til ein kvar tid har bestemt og i samsvar med renovasjonsordninga.</p><p data-uid="0" class="morTag_a avsnitt">Abonnenten pliktar å levere hushaldsavfall som ikkje skal, eller kan leggjast i oppsamlingseining, til godkjend avfallsmottak.</p><p data-uid="0" class="morTag_a avsnitt">Abonnenten er ansvarleg for å gje SUM informasjon om endringar i abonnementstilhøva, som til dømes eigarskifte, endring i avfallsmengde eller anna som har betydning for abonnementstilhøva.</p><p data-uid="0" class="morTag_a avsnitt">Abonnenten pliktar å gjere seg kjend med kunngjeringar for innsamling, oppsamling og levering av hushaldsavfall.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTII/forskrift/2025-12-18-3015/§7" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§8"></a><a name="PARAGRAF_8"></a><div data-id="PARAGRAF_8" class="morTag_p paragraf" id="PARAGRAF_8"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 8.</span><span class=" paragrafTittel "><em class=" ">Bruk og ansvar for oppsamlingseiningar</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Det skal berre nyttast oppsamlingseiningar som er utlevert/utplassert av SUM. Hushaldsavfall som ikkje er lagt i oppsamlingseining som er utlevert/utplassert av SUM, har renovatøren ikkje plikt til å samla inn.</p><p data-uid="0" class="morTag_a avsnitt">Abonnenten er ansvarleg for at oppsamlingseiningar nyttast i samsvar med forskrifta, inkludert retningsliner, rettleiarar og vedtak frå SUM. Oppsamlingseiningane kan ikkje nyttast til andre føremål enn oppsamling av hushaldsavfall.</p><p data-uid="0" class="morTag_a avsnitt">Oppsamlingseiningar er som hovudregel registrert på bueining og skal ikkje flyttast ved endring i eigarskap, festeforhold og likande.</p><p data-uid="0" class="morTag_a avsnitt">Oppsamlingseiningar skal nyttas slik at hushaldsavfallet er sikra mot skadedyr og andre hygieniske ulemper. Lokket skal kunne lukkast heilt igjen. Abonnenten pliktar å reingjere oppsamlingseingane med rimeleg frekvens.</p><p data-uid="0" class="morTag_a avsnitt">Abonnenten skal sørge for at hushaldsavfall blir lagt i riktig oppsamlingseining. SUM kan avstå frå å samle inn hushaldsavfall som er plassert i feil oppsamlingseining. Ved vesentlege eller gjentakande avvik, kan SUM påleggje Abonnenten å sørgje for riktig sortering av fraksjonar.</p><p data-uid="0" class="morTag_a avsnitt">Abonnenten er ansvarleg for oppsamlingseining som kjem vekk, vert øydelagd utover normal slitasje og tap som følgje av aktlaus bruk.</p><p data-uid="0" class="morTag_a avsnitt">Abonnenten pliktar å gje melding til SUM dersom oppsamlingseining vert skada, vert øydelagd, kjem vekk, eller det av andre grunnar er naudsynt med vedlikehald/utskifting.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTII/forskrift/2025-12-18-3015/§8" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§9"></a><a name="PARAGRAF_9"></a><div data-id="PARAGRAF_9" class="morTag_p paragraf" id="PARAGRAF_9"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 9.</span><span class=" paragrafTittel "><em class=" ">Plassering av oppsamlingseiningar</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Utanom dagen for henting/innsamling av hushaldsavfall, skal oppsamlingseiningane vere plassert på oppstillingsplass. Oppsamlingseiningane skal setjast tilbake på oppstillingsplass same dag som henting/innsamling av hushaldsavfallet finn stad. Oppsamlingseiningane skal ikkje vere plassert på fortau, eller offentleg veggrunn utanom dagen for henting/innsamling, med mindre det ligg føre særskild avtale eller vedtak om dette.</p><p data-uid="0" class="morTag_a avsnitt">Oppstillingsplass skal vere slik at oppsamlingseiningane ikkje er til sjenanse for omgjevnader. SUM kan påleggje abonnenten å sikre oppsamlingseiningane på oppstillingsplass, dersom SUM finn at dette er naudsynt.</p><p data-uid="0" class="morTag_a avsnitt">Abonnenten er ansvarleg for at oppsamlingseiningane vert plassert på hentestaden dagen for henting/tømming. SUM avgjer kvar hentestaden skal vere, og kan pålegge endring av hentestaden dersom SUM finn dette naudsynt. Slik endring kan vere både permanent og midlertidig. Hentestaden skal som hovudregel vere ved køyreveg.</p><p data-uid="0" class="morTag_a avsnitt">Abonnenten er ansvarleg for at hentestaden er tilrettelagd for SUM sin henting/innsamling av hushaldsavfallet, og abonnenten pliktar å rette seg etter føringar og pålegg frå SUM i samband med dette. SUM kan påleggje abonnenten å sikra oppsamlingseiningar på hentestaden dersom SUM finn at dette er naudsynt.</p><p data-uid="0" class="morTag_a avsnitt">SUM kan etter søknad fastsetje ein annan hentestad, dersom endra høve, eller andre særlege omstende gjev grunnlag for dette.</p><p data-uid="0" class="morTag_a avsnitt">Felles oppsamlingseiningar for fritidsbustader skal være utplassert på faste stader. SUM avgjer kor mange felles oppsamlingseiningar som utplasserast tilknytt områder med fritidsbustader, og kvar oppsamlingseiningane vert plassert. Ein fritidsbustad kan søkje om eigne oppsamlingseiningar, tilsvarande som for bustader.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTII/forskrift/2025-12-18-3015/§9" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§10"></a><a name="PARAGRAF_10"></a><div data-id="PARAGRAF_10" class="morTag_p paragraf" id="PARAGRAF_10"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 10.</span><span class=" paragrafTittel "><em class=" ">Alternative oppsamlingsløysinger</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Varige fellesløysingar skal kostast av utbyggar, abonnent, eigar og/eller festar, både med omsyn til investeringskostnaden og påfølgjande drift, vedlikehald og utskifting. Abonnent, eigar og/eller festar, beheld eigedomsretten til den varige fellesløysinga. Alle alternative oppsamlingsløysingar må vere tilpassa SUM si renovasjonsordning og vere godkjend av SUM i forkant av etablering og bruk.</p><p data-uid="0" class="morTag_a avsnitt">Eigar av ei alternativ oppsamlingsløysing har ansvar for drift, vedlikehald, oppgradering og utskifting av anlegget. Anlegget skal driftast og nyttast slik at SUM si innsamling kan gjennomførast utan unødige hindringar eller stans. SUM kan påleggje eigar å gjennomføre nødvendig vedlikehald, oppgradering eller utskifting dersom tilstanden påverkar sikker drift eller hindrar innsamling av avfall.</p><p data-uid="0" class="morTag_a avsnitt">SUM kan tilby service- og vedlikehaldstenestar, mot vederlag som dekkjer kostnadene. Slike tenester skal regulerast i eigen service- og vedlikehaldsavtale mellom SUM og eigar.</p><p data-uid="0" class="morTag_a avsnitt">SUM kan avgjere at andre abonnentar, bueiningar og/eller eigedomar, skal vere knytt til den varige fellesløysinga, inkludert nedgravne avfallssystem. SUM kan ikkje påleggje nedgravne løysingar, eller andre varige avfallsløysingar, dersom dette vert urimeleg tyngjande for abonnent/kunde.</p><p data-uid="0" class="morTag_a avsnitt">Forskrifta §§ 7, 8 og 12 gjeld så langt dei passar for alternative løysingar.</p><p data-uid="0" class="morTag_a avsnitt">SUM kan gje nærare retningsliner, krav og vilkår for alternative oppsamlingsløysingar.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTII/forskrift/2025-12-18-3015/§10" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§11"></a><a name="PARAGRAF_11"></a><div data-id="PARAGRAF_11" class="morTag_p paragraf" id="PARAGRAF_11"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 11.</span><span class=" paragrafTittel "><em class=" ">Planarbeid</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Den som skal fremje reguleringsplan, utbyggingsplan eller byggjesak, pliktar i medhald av <a data-id="lov/2008-06-27-71" class=" reference" href="/lov/2008-06-27-71">plan- og bygningslova</a> å utarbeide renovasjonsteknisk plan for det området planframlegget gjeld.</p><p data-uid="0" class="morTag_a avsnitt">Nærare krav til renovasjonsteknisk plan og liknande vert fastsette i kommuneplanar og andre planar etter <a data-id="lov/2008-06-27-71" class=" reference" href="/lov/2008-06-27-71">plan- og bygningslova</a>. Renovasjonsteknisk plan skal utarbeidast i samsvar med renovasjonsteknisk rettleiar.</p><p data-uid="0" class="morTag_a avsnitt">SUM har rett til å gje uttale til planforslag i samband med offentleg handsaming og før offentleg vedtak vert treft.</p><p data-uid="0" class="morTag_a avsnitt">SUM skal så langt som mogleg gje tidlege innspel til løysingar for køyreveg, hentestad og oppsamling, slik at renovasjonsløysingar vert vurderte tidleg i planprosessen.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTII/forskrift/2025-12-18-3015/§11" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§12"></a><a name="PARAGRAF_12"></a><div data-id="PARAGRAF_12" class="morTag_p paragraf" id="PARAGRAF_12"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 12.</span><span class=" paragrafTittel "><em class=" ">Køyreveg og åtkomst</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Køyreveg som skal nyttast i samband med renovasjonsordninga skal ha kurvatur, stigningsforhold, breidde og styrke som er tilpassa SUM sine ordinære renovasjonskøyretøy. Køyrevegen må oppfylle krava til lastebil i samsvar med Statens Vegvesen handbok N100 og bruksklasse 10 (BK10), eller tilsvarande. Køyrevegen må tole eit akseltrykk på minst 8 tonn og eit køyretøy på minst 10 meter lengde. Køyrevegen må ha fri høgd på minst 3,6 meter. Køyrevegen må vere gjennomgåande eller ha godkjend snuplass.</p><p data-uid="0" class="morTag_a avsnitt">Offentlege køyrevegar og private vegar som oppfyller krava i første ledd, og som er opne og tilfredsstillande vedlikehalde, skal som hovudregel nyttast til innsamling av hushaldsavfall.</p><p data-uid="0" class="morTag_a avsnitt">SUM kan i det einskilde tilfelle akseptere avvik frå dei krav SUM stiller til køyreveg, inkludert ved bruk av private veger. Vegen må i slike tilfelle innebere at renovasjonskøyretøyet kan nytte vegen på forsvarleg, rasjonelt og føremålstenleg vis. Det må vere mogleg å snu med dei ordinære renovasjonskøyrtøya som SUM nyttar på forsvarleg og rasjonelt vis. SUM avgjer kva som er forsvarleg og rasjonelt i det einskilde tilfellet.</p><p data-uid="0" class="morTag_a avsnitt">Ved bruk av private vegar for innsamling av hushaldsavfall, kan SUM krevje at det vert inngått avtale med vegeigar om rett til å nytte vegen, og plikt for vegeigar til å vedlikehalde vegen.</p><p data-uid="0" class="morTag_a avsnitt">Dersom ein køyreveg ikkje oppfyller krava i første ledd, eller bruk av vegen etter SUM si vurdering vil innebere uforsvarleg risiko for skade på person, køyretøy eller veg, kan SUM i skriftleg vedtak påleggje ein annan hentestad som inneber at vegen ikkje vert nytta. Ved vurderinga skal det leggjast vekt på omsynet til trafikksikkerheit, arbeidsmiljø, vegstandard, vinterdrift og kostnader, at abonnentane i rimeleg grad får eit tenleg tilbod, og eventuelt andre relevante moment i den enkelte sak.</p><p data-uid="0" class="morTag_a avsnitt">SUM kan gje nærare retningsliner for krav til vegar, inkludert private vegar, hentestad og transportveg frå hentestad til renovasjonskøyretøyet.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTII/forskrift/2025-12-18-3015/§12" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§13"></a><a name="PARAGRAF_13"></a><div data-id="PARAGRAF_13" class="morTag_p paragraf" id="PARAGRAF_13"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 13.</span><span class=" paragrafTittel "><em class=" ">Avfallsmottak</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">SUM kan avgjere at abonnent/kunde skal kjeldesortere avfall som ikkje kan leggjast i utleverte oppsamlingseiningar, og at abonnent/kunde pliktar å levere slike avfallsfraksjonar til relevante returpunkt og avfallsmottak.</p><p data-uid="0" class="morTag_a avsnitt">SUM kan fastsetje omfang, leveringsmåte, rutinar mv. i samband med dette.</p><p data-uid="0" class="morTag_a avsnitt">Hushaldsavfall som på grunn av mengde, storleik, eller form ikkje kan, eller skal plasserast i utlevert oppsamlingseining, skal leverast til godkjent avfallsmottak eller returpunkt.</p><p data-uid="0" class="morTag_a avsnitt">Farleg avfall og EE-avfall skal leverast til godkjent avfallsmottak, eller til andre mottaksordningar som SUM bestemmer.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTII/forskrift/2025-12-18-3015/§13" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div></div><a class="namedAnchor" name="kap4"></a><div data-level="1" data-id="KAPITTEL_4" data-refID="kap4" class="morTag_b kapittel" id="KAPITTEL_4"><h2 class="  ">Kapittel 4. Gebyr og betaling</h2><a class="documentPart_scrollMargin" name="§14"></a><a name="PARAGRAF_14"></a><div data-id="PARAGRAF_14" class="morTag_p paragraf" id="PARAGRAF_14"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 14.</span><span class=" paragrafTittel "><em class=" ">Renovasjonsgebyr</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Renovasjonsgebyret vert fastsett årleg av kommunane i eit eige gebyrvedtak, etter forslag og innstilling frå SUM og i samsvar med <a data-id="lov/1981-03-13-6/§34" class=" reference" href="/lov/1981-03-13-6/%C2%A734">forureiningslova § 34</a>.</p><p data-uid="0" class="morTag_a avsnitt">Renovasjonsgebyret skal dekkje alle kostnadene SUM har i samband med oppsamling, innsamling, transport og handsaming av hushaldsavfall.</p><p data-uid="0" class="morTag_a avsnitt">Gebyrsatsane kan differensierast for å fremje avfallsreduksjon, kjeldesortering og gjenvinning.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTII/forskrift/2025-12-18-3015/§14" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§15"></a><a name="PARAGRAF_15"></a><div data-id="PARAGRAF_15" class="morTag_p paragraf" id="PARAGRAF_15"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 15.</span><span class=" paragrafTittel "><em class=" ">Gebyrplikt</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Alle bueiningar, abonnentar og kundar som er omfatta av forskrifta har plikt til å betale renovasjonsgebyr. SUM avgjer om ein eigedom, eller bueining er gebyrpliktig og kven som er ansvarleg for å betale gebyret. SUM avgjer om eigedomar/bueiningar som har fellesløysing, skal få samla gebyr for alle som nyttar løysinga. SUM avgjer og kva for eit gebyr som skal betalast i kvart tilfelle, inkludert om gebyret skal vere variabelt eller fastpris. I festeforhold er det festaren som er abonnent og gebyrpliktig, med mindre noko anna vert avtala i det einskilde tilfellet.</p><p data-uid="0" class="morTag_a avsnitt">Renovasjonsgebyret gjeld for heile kalendermånader, og reknast frå den første dagen i månaden etter bueininga/eigedomen blei gebyrpliktig.</p><p data-uid="0" class="morTag_a avsnitt">For nye bueiningar vert bueininga rekna som gebyrpliktig når det er fatta vedtak med heimel i <a data-id="lov/2008-06-27-71" class=" reference" href="/lov/2008-06-27-71">plan- og bygningslova</a> om mellombels bruksløyve, ferdigattest, eller anna relevant vedtak frå kommunen.</p><p data-uid="0" class="morTag_a avsnitt">Ved endring i abonnement, til dømes eigarskifte, vert den gebyrpliktige endra frå og med den første dagen i månaden etter SUM fekk melding om endring, eller SUM har treft vedtak om endring i abonnementet, med mindre anna går fram av vedtaket.</p><p data-uid="0" class="morTag_a avsnitt">Det betalast gebyr ut frå kor mange bueiningar det er på ein eigedom.</p><p data-uid="0" class="morTag_a avsnitt">Den einskilde abonnent, eigar, heimelshavar eller festar er ansvarleg for å sørgje for at SUM har korrekte opplysningar om eigedomstilhøva til ein kvar tid. Dersom det er gjeve uriktige, eller mangelfulle opplysningar, kan SUM krevje etterbetaling av renovasjonsgebyret frå det tidspunkt SUM med rimelegheit kan etablere at abonnent, eigar, heimelshavar eller festar skulle ha betalt eit høgare gebyr.</p><p data-uid="0" class="morTag_a avsnitt">Det kan fastsetjast særskilde gebyr for levering av avfall til avfallsmottak.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTII/forskrift/2025-12-18-3015/§15" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§16"></a><a name="PARAGRAF_16"></a><div data-id="PARAGRAF_16" class="morTag_p paragraf" id="PARAGRAF_16"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 16.</span><span class=" paragrafTittel "><em class=" ">Innkreving</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">SUM krev inn renovasjonsgebyr for oppsamling, innsamling, transport og handsaming av hushaldsavfall, med mindre den enkelte kommune som er deltakar i SUM har vedteke anna.</p><p data-uid="0" class="morTag_a avsnitt">Renovasjonsgebyret er sikra med legalpant etter <a data-id="lov/1980-02-08-2/§6-1" class=" reference" href="/lov/1980-02-08-2/%C2%A76-1">lov om pant § 6-1</a>. Lov om eigedomsskatt <a data-id="lov/1975-06-06-29/§25" class=" reference" href="/lov/1975-06-06-29/%C2%A725"> § 25 3. ledd</a>, <a data-id="lov/1975-06-06-29/§26" class=" reference" href="/lov/1975-06-06-29/%C2%A726">§§ 26</a> og <a data-id="lov/1975-06-06-29/§27" class=" reference" href="/lov/1975-06-06-29/%C2%A727">27</a> gjeld tilsvarande for oppgjer og innkreving av renovasjonsgebyret.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTII/forskrift/2025-12-18-3015/§16" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§17"></a><a name="PARAGRAF_17"></a><div data-id="PARAGRAF_17" class="morTag_p paragraf" id="PARAGRAF_17"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 17.</span><span class=" paragrafTittel "><em class=" ">Reduksjon og fritak frå renovasjonsgebyr og renovasjonsordninga</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Ved særlege høve kan SUM gje einskilde eigedomar/bueiningar fritak frå renovasjonsgebyret og renovasjonsordninga, eller bestemmingar i forskrifta. Det kan settast vilkår for fritaket.</p><p data-uid="0" class="morTag_a avsnitt">Fritak forutset at det er sendt skriftleg og grunngjeven søknad. Den som søkjer må sørgje for at det følgjer med naudsynt dokumentasjon, og SUM kan be om ytterlegare dokumentasjon og opplysingar.</p><p data-uid="0" class="morTag_a avsnitt">Eit fritak for bustader blir som hovudregel innvilga for eit (1) år av gongen og blir ikkje gjeve for ein kortare periode enn seks (6) månader. Utleverte oppsamlingseiningar blir samla inn i fritaksperioden og SUM kan krevje særskild gebyr for inn- og utlevering av oppsamlingseiningar.</p><p data-uid="0" class="morTag_a avsnitt">Eit fritak for fritidseigedomar kan gjevast for inntil tre (3) år av gongen. SUM avgjer lengda på samanhengande fritak.</p><p data-uid="0" class="morTag_a avsnitt">Innvilga fritak gjeld frå det tidspunkt SUM treff vedtak om dette, og har ikkje tilbakeverkande kraft. SUM kan gje nærare retningsliner og vilkår for fritak for bustader og fritidsbustader.</p><p data-uid="0" class="morTag_a avsnitt">Det kan innførast reglar for reduksjon i renovasjonsgebyret. Dersom det vert innført reglar for reduksjon av renovasjonsgebyret, kan SUM gje nærare vilkår og retningsliner for dette.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTII/forskrift/2025-12-18-3015/§17" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div></div><a class="namedAnchor" name="kap5"></a><div data-level="1" data-id="KAPITTEL_5" data-refID="kap5" class="morTag_b kapittel" id="KAPITTEL_5"><h2 class="  ">Kapittel 5. Administrative bestemmingar</h2><a class="documentPart_scrollMargin" name="§18"></a><a name="PARAGRAF_18"></a><div data-id="PARAGRAF_18" class="morTag_p paragraf" id="PARAGRAF_18"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 18.</span><span class=" paragrafTittel "><em class=" ">Kontroll</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">SUM kan føreta kontroll og gransking for å sikra riktig oppfylling, oppfølging og gjennomføring av forskrifta. SUM kan føreta kontroll av avfallet i samband med innsamlinga, hentestader, oppsamlingseiningar, avfallsmottak og gjenvinningsstasjonar med omsyn til misbruk og forsøpling.</p><p data-uid="0" class="morTag_a avsnitt">Framgangsmåten ved kontroll skal følgje <a data-id="lov/1967-02-10/§15" class=" reference" href="/lov/1967-02-10/%C2%A715">forvaltningslova § 15</a>, med mindre heimel for anna ligg føre.</p><p data-uid="0" class="morTag_a avsnitt">Ved levering av avfall til avfallsmottak, kan SUM krevje dokumentasjon på at avfallet er hushaldsavfall, og kan føreta kontroll av opplysingar og dokumentasjon i samband med dette.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTII/forskrift/2025-12-18-3015/§18" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§19"></a><a name="PARAGRAF_19"></a><div data-id="PARAGRAF_19" class="morTag_p paragraf" id="PARAGRAF_19"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 19.</span><span class=" paragrafTittel "><em class=" ">Pålegg og sanksjonar</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">SUM kan gje pålegg til abonnentar/kundar når dette etter SUM si vurdering er naudsynt for å oppfylle føremålet med forskrifta.</p><p data-uid="0" class="morTag_a avsnitt">SUM kan i samband med dette påleggje abonnentar auka volum på oppsamlingseiningar, dersom SUM vurderer at dette er naudsynt for å sikra av avfallet vert sortert, oppbevart eller disponert på formålstenleg måte. Renovatør kan nekte å tømme oppsamlingseiningar som er overfylte, for tunge, eller på annan måte er nytta i strid med forskrifta og renovasjonsordninga.</p><p data-uid="0" class="morTag_a avsnitt">SUM kan gje pålegg om ekstra innsamling av avfall som ikkje er sortert i samsvar med renovasjonsordninga. Abonnenten er økonomisk ansvarleg for slik ekstra innhenting.</p><p data-uid="0" class="morTag_a avsnitt">Ved gjentekne brot på plikta til å flytte oppsamlingseiningar tilbake frå offentleg veggrunn, eller annan bruk av oppsamlingseiningar i strid med § 9, kan SUM fastsetje særskilt gebyr eller tvangsmulkt for å sikre etterleving.</p><p data-uid="0" class="morTag_a avsnitt">Ved forureining eller forsøpling på hentestader, gjenvinningsstasjonar, avfallsmottak mv, kan SUM gje pålegg om rydding, eller krevje den som har forsøpla/forureina dekkjer rimelege kostnader ved opprydding.</p><p data-uid="0" class="morTag_a avsnitt">SUM kan bortvise publikum som opptrer truande, krenkande eller på annan måte konfliktskapande på SUM sine anlegg. SUM kan nekte enkeltkundar tilgang til anlegga ved einskilde eller gjentekne provokasjonar eller brot på ordensreglane.</p><p data-uid="0" class="morTag_a avsnitt">For å sikre gjennomføring av pålegg, kan SUM treffe vedtak om tvangsmulkt.</p><p data-uid="0" class="morTag_a avsnitt">Forsettlege eller uaktsamt brot på forskrifta kan straffast med bøter, jf. <a data-id="lov/1981-03-13-6/§79" class=" reference" href="/lov/1981-03-13-6/%C2%A779">forureiningslova § 79</a>.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTII/forskrift/2025-12-18-3015/§19" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§20"></a><a name="PARAGRAF_20"></a><div data-id="PARAGRAF_20" class="morTag_p paragraf" id="PARAGRAF_20"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 20.</span><span class=" paragrafTittel "><em class=" ">Klage</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt"><a data-id="lov/1967-02-10" class=" reference" href="/lov/1967-02-10">Forvaltningslova</a> gjeld for handsaming av saker etter denne forskrifta.</p><p data-uid="0" class="morTag_a avsnitt">Enkeltvedtak gjort av SUM etter denne forskrifta kan klagast på, jf. <a data-id="lov/1981-03-13-6/§85" class=" reference" href="/lov/1981-03-13-6/%C2%A785">forureiningslova § 85</a>.</p><p data-uid="0" class="morTag_a avsnitt">Enkeltvedtak gjort av SUM kan klagast på til særskild klagenemnd for SUM, jf. <a data-id="lov/1967-02-10/§28" class=" reference" href="/lov/1967-02-10/%C2%A728">forvaltningslova § 28, 2. ledd, 2. punktum</a>. Vedtak i den særskilde klagenemnda er endelege.</p><p data-uid="0" class="morTag_a avsnitt">Enkeltvedtak gjort av representantskapet i SUM, kan klagast på til departementet. For enkeltvedtak som SUM gjer etter <a data-id="lov/2006-05-19-16" class=" reference" href="/lov/2006-05-19-16">offentleglova</a>, er Statsforvaltaren klageinstans.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTII/forskrift/2025-12-18-3015/§20" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§21"></a><a name="PARAGRAF_21"></a><div data-id="PARAGRAF_21" class="morTag_p paragraf" id="PARAGRAF_21"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 21.</span><span class=" paragrafTittel "><em class=" ">Ikraftsetjing</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Forskrifta gjeld frå den dato då den blir kunngjort i Norsk Lovtidend, etter at alle eigarkommunane i SUM har vedteke forskrifta. Frå same tidspunkt vert gjeldande forskrift oppheva.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTII/forskrift/2025-12-18-3015/§21" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div></div></div></div></div>
+		</div>
+	</div>
+	<ul class="pager">
+
+		<li class="previous">
+        
+		</li>
+				<li class="complete">
+
+				</li>
+		<li class="next ">
+
+		</li>
+	</ul>
+
+
+	</div> <!-- / Wrapper-->
+
+	<div class="modal fade" id="deleModal" tabindex="-1" role="dialog" aria-labelledby="del" aria-hidden="true">
+		<div class="modal-dialog">
+			<div class="modal-content">
+				<div class="modal-header">
+					<button type="button" class="close" data-dismiss="modal" aria-hidden="true">&times;</button>
+					<p id="del" class="modal-title">Del dokument</p>
+				</div>
+						<div class="modal-body">
+							<input id="urlTextInput" aria-label="Lenken som fører til denne siden" class="form-control dele-url" value="https://lovdata.no/LTII/forskrift/2025-12-18-3015" autoselect/>
+							<a class="btn btn-primary btn-block URL" tabindex="0" role="button">Kopier URL</a>
+							<a class="btn btn-primary btn-block twitter" href="" target="_blank" role="button">Del på X</a>
+							<a class="btn btn-primary btn-block facebook" href="" target="_blank" role="button">Del på Facebook</a>
+							<a class="btn btn-primary btn-block linkedin" href="" target="_blank" role="button">Del på LinkedIn</a>
+							<a class="btn btn-primary btn-block email" href="" role="button">Del på e-post</a>
+						</div>
+			</div>
+			<!-- /.modal-content -->
+		</div>
+		<!-- /.modal-dialog -->
+	</div><!-- /.modal -->
+
+</main>
+
+	<script type="text/javascript">
+		$('.btn.btn-primary.btn-block.URL').click(function () {
+			$(".btn.btn-primary.btn-block.URL").select();
+			// Copy text to clipboard
+			document.execCommand('copy');
+		});
+		$(document).ready(function () {
+			var isSafari = /Safari/.test(navigator.userAgent) && /Apple Computer/.test(navigator.vendor);
+			if (navigator.userAgent.match(/(iPhone|iPod|iPad)/i) || isSafari) { // iOS + Safari does not like to have this decoded
+			} else if (location.hash != '' && decodeURIComponent(location.hash) != location.hash) {
+				location.hash = decodeURIComponent(location.hash);
+			} else if (window.location.hash == '') {
+			}
+		});
+	</script>
+
+
+
+<aside role="region" aria-labelledby="faq" class="help closed hidden-xs">
+	<h1 class="sr-only" id="faq">Brukerveiledning</h1>
+	<div class="open-help">
+		<button aria-label="Åpne informasjon om brukerveiledning" aria-expanded="false">
+			<span aria-hidden="true" class="toggle-open ss-icon ss-symbolicons-block">&#x2753;</span>
+			<span aria-hidden="true" class="toggle-close ss-icon ss-symbolicons-block">&#x2421;</span>
+		</button>
+		<noscript>
+			<a aria-label="Gå til hjelpeside" class="open-help-noscript" href="/info/faq"></a>
+		</noscript>
+	</div>
+	<div class="help-container hiddenSidePanel" aria-hidden="true">
+		<h2>Trenger du brukerveiledning?</h2>
+		<p><a class="infolink" href="/info/faq">Få svar på ofte stilte spørsmål her (FAQ)</a></p>
+		<p>Lovdata kan dessverre ikke svare på spørsmål angående juridiske problemer. Lovdata kan heller ikke bidra med å tolke regelverket eller finne frem til rettsregler som passer i et bestemt tilfelle. Kontakt den offentlige etaten spørsmålet gjelder, eventuelt advokat eller rettshjelper hvis du har behov for slik bistand.</p>
+
+		<h2>Fant du ikke det du lette etter?</h2>
+		<p>Send en e-post til <a class="infolink" href="mailto:support@lovdata.no">support@lovdata.no</a></p>
+	</div>
+</aside>
+<footer class="footer">
+	<a href="/info/personvern#cookies" class="cookieInfo" aria-hidden="true"><i class="ss-icon ss-symbolicons-line">&#x1F36A;</i><span class="cookie-label">Om informasjonskapsler</span></a>
+	<ul class="footer-nav">
+		<li><a lang="en" href="/info/information_in_english">Information in English</a></li>
+		<li class="ld-hidden-xs"><p tabindex="0" class="popover-parent" data-placement="top" data-toggle="popover" data-trigger="focus hover" title="" data-content="Hold inne Ctrl-tasten (Cmd-tasten på Mac). Trykk samtidig på + for å forstørre eller - for å forminske.">Juster tekststørrelse<span class="sr-only">Hold inne Ctrl-tasten (Cmd-tasten på Mac). Trykk samtidig på + for å forstørre eller - for å forminske.</span></p></li>
+		<li class="visible-xs"><a href="/info/faq">Hjelp</a></li>
+		<li><a href="/info/kontakt">Kontakt</a></li>
+		<li><a href="/info/brukeravtale">Brukeravtale</a></li>
+	</ul>
+</footer>
+
+	</body>
+</html>
+

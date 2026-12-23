@@ -37,6 +37,24 @@ try {
 }
 ok('LOV-2026-06-23-75 gets its hard-coded short title', $got === 'Epsteinkommisjonsloven');
 
+$a = law('LOV-2026-06-19-63', 'Lov om infrastruktur for alternativt drivstoff');
+$got = null;
+try {
+    $got = resolveShortName($a);
+} catch (Exception $e) {
+    $got = 'EXCEPTION: ' . $e->getMessage();
+}
+ok('LOV-2026-06-19-63 gets its hard-coded short title', $got === 'alternativdrivstoffinfrastrukturloven');
+
+$a = law('LOV-2026-06-12-25', 'Lov om særskilt innsats mot negativ sosial kontroll og æresmotivert vold');
+$got = null;
+try {
+    $got = resolveShortName($a);
+} catch (Exception $e) {
+    $got = 'EXCEPTION: ' . $e->getMessage();
+}
+ok('LOV-2026-06-12-25 gets its hard-coded short title', $got === 'negativsosialkontrolloven');
+
 $a = law('LOV-2026-06-23-75', 'Lov om den uavhengige granskingskommisjonen oppnevnt av Stortinget for å undersøke forhold som har blitt aktualisert gjennom offentliggjøringen av Epstein-dokumentene', 'Korttittel fra Lovdata');
 ok('a present Korttittel wins over the per-law override', resolveShortName($a) === 'Korttittel fra Lovdata');
 

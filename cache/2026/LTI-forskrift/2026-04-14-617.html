@@ -1,0 +1,472 @@
+
+<!DOCTYPE html
+>
+<html lang="no" class="no-js">
+
+<head>
+	
+	<!-- Le styles --><link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Caveat">
+	<!-- Modaal -->
+	<link rel="stylesheet" href="/resources/css/modaal.min.css"><!--[if lt IE 9]><![endif]--><!-- Le scripts --><script>
+			var dev = false;
+		</script>
+		<!-- Plausible -->
+		<script defer data-domain="lovdata.no" src="https://plausible.io/js/plausible.js"></script>
+		<!-- End Plausible --><!-- Modaal --><link rel="icon" href="/resources/img/logo/new/lovdata-logosymbol-stortingsrod.svg" type="image/svg+xml" sizes="16x16 32x32 48x48 64x64">
+	<link rel="apple-touch-icon-precomposed" href="/resources/img/logo/new/lovdata-logosymbol-stortingsrod.svg" type="image/svg+xml" sizes="152x152">
+	<link rel="apple-touch-icon" href="/resources/img/logo/new/lovdata-logosymbol-stortingsrod.svg" type="image/svg+xml" sizes="152x152">
+
+	<meta charset="utf-8">
+	<title>Forskrift om endring i forskrifter til anskaffelsesloven - Lovdata</title>
+	<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5">
+	<meta name="google-site-verification" content="ENJVlOsNC5zBiaC_PChgiRbBrUBjN6P-Owo6nwS9--Q"/>
+	<meta name="application-name" content="Lovdata"/>
+	<meta property="fb:admins" content="711945576, 714678011"/>
+		<meta name="robots" content="noodp">
+		<meta name="description" content="Endr. i anskaffelsesforskriften mfl.">
+		<meta name="twitter:card" content="summary"/>
+		<meta name="twitter:description" content="Endr. i anskaffelsesforskriften mfl.">
+		<meta name="twitter:site" content="@lovdata"/>
+		<meta name="twitter:title" content="Forskrift om endring i forskrifter til anskaffelsesloven"/>
+</head>
+
+	<body class="template-document">
+
+	<div aria-hidden="true" class="print-logo">
+		<img src="/resources/img/logo/new/lovdata-logo-primaer.svg" alt="Lovdata-logo"/>
+	</div>
+
+	<div id="skiplinks">
+		<a href="#main-content">Til hovedinnhold</a>
+	</div>
+
+<header>
+	<div class="ld-navbar" id="ld-navbar">
+
+		<a class="logo" href="/" aria-label="Til forsiden"></a>
+
+				<button class="open-search" aria-label="Åpne søk">
+			<i class="ss-icon ss-symbolicons-block" aria-hidden="true">&#x1F50D;</i>
+		</button>
+
+		<div class="middleContainer">
+			<a tabindex="0" role="button" aria-label="Åpne/lukk meny" class="menu_toggler" aria-expanded="false">
+				<span></span>
+			</a>
+
+			<form class="mainSearch" role="search" id="sok" action="/sok" METHOD="get">
+
+
+				<script>
+					document.addEventListener("DOMContentLoaded", function () {
+						const searchInput = document.getElementById("globSearch");
+						const form = document.querySelector("form");
+
+						form.addEventListener("submit", function () {
+							searchInput.classList.add("loading");
+						});
+
+						searchInput.addEventListener('keydown', event => { //Turn textarea into input.
+							if (event.code === 'Enter') {
+								event.preventDefault();
+								form.submit();
+								searchInput.classList.add("loading");
+							}
+						});
+					});
+
+					var searchInDocumentPlaceholder = '';
+					var searchInDocument = '';
+
+					// JavaScript function to monitor input and apply changes
+					document.addEventListener("DOMContentLoaded", function () {
+						const searchInput = document.getElementById("globSearch");
+						const form = document.getElementById("sok");
+						const wordCounter = document.getElementById("word-counter");
+						const freeSearchHelpText = document.getElementById("freesearch-help-text");
+						const bottomInfo = document.getElementById("search-bottom-info");
+
+						searchInput.placeholder = 'Søk med opp til fem søkeord eller skriv lengre for å gjøre et frisøk'
+
+						// Handle changes to the form class and action
+						searchInput.addEventListener("input", function () {
+							var startsWithQuote = (searchInput.value.startsWith("\"") || searchInput.value.startsWith("\'") || searchInput.value.startsWith("«"));
+							var blankSpaceCount = (searchInput.value.match(/ ./g) || []).length;
+							if (blankSpaceCount !== 0) {
+								blankSpaceCount += 1;
+							}
+
+							if (blankSpaceCount > 5 && !startsWithQuote) {
+								wordCounter.style.visibility = "visible"
+								searchInput.classList.add("expanded");
+
+								// Change the form action to "/frisok"
+								form.setAttribute("action", "/frisok");
+								form.setAttribute("method", "POST");
+								wordCounter.innerHTML = searchInput.value.length + "/500";
+								freeSearchHelpText.innerHTML = 'Nå gjør du et frisøk. Du kan stille et spørsmål, forklare en situasjon eller beskrive hva du leter etter.'
+								searchInput.classList.add("frisok-icon")
+							} else {
+								if (blankSpaceCount === 0) {
+									bottomInfo.style.display = "none"
+								} else {
+									bottomInfo.style.display = "flex"
+									wordCounter.innerHTML = blankSpaceCount + "/5";
+									freeSearchHelpText.innerHTML = 'Bruk mer enn fem søkeord for å gjøre et frisøk.'
+								}
+
+								searchInput.classList.remove("expanded");
+								searchInput.classList.remove("frisok-icon")
+
+								form.setAttribute("action", "/sok"); // Set the form action back to "/sok"
+								form.setAttribute("method", "GET");
+							}
+						});
+
+						const updateHeightOfSearchBox = () => {
+							var expandedSearchField = 0
+							searchInput.style.height = 'auto';
+							const newHeightOfInput = expandedSearchField + searchInput.scrollHeight;
+							searchInput.style.height = newHeightOfInput + 'px';
+						};
+						searchInput.addEventListener('input', updateHeightOfSearchBox);
+					});
+				</script>
+
+				<div class="search">
+					<label class="sr-only" for="globSearch">Søketekst</label>
+					<span class="search-box-container">
+						<div class="search-box-container-absolute">
+							<textarea class="search-input" type="text" id="globSearch" name="q"
+							
+							placeholder="Søk med opp til fem søkeord eller skriv lengre for å gjøre et frisøk"></textarea>
+							<div class="search-bottom-info" id="search-bottom-info">
+								<div class="freesearch-help-text" id="freesearch-help-text"></div>
+								<div class="word-counter" id="word-counter" title="Dersom du bruker mer enn fem søkeord vil du utføre et frisøk"></div>
+							</div>
+						</div>
+					</span>
+					<input type="submit" class="submit" value="Søk">
+					<div class="close-mobile-search">Avbryt</div>
+				</div>
+			</form>
+		</div>
+		<a class="pro-login" href="/pro&#x2f;LTI&#x2f;forskrift&#x2f;2026-04-14-617" title="Logg inn"><span>Logg inn</span><i class="ss-icon ss-symbolicons-block">&#x1F512;</i></a>
+	</div>
+</header>
+	<nav aria-labelledby="menuHeader">
+		<h1 class="sr-only" id="menuHeader">Hovedmeny</h1>
+		<!-- Menu content -->
+		<div class="leftPanel">
+		<div class="left-menu" aria-hidden="true">
+			<div class="menu-item-container hidden">
+				<ul class="top-level-menu">
+					<li class="resIcon top-level">
+						<div class="gmi-container leftIcon">
+							<button class="gliding-menu-item menuTgl" aria-expanded="false">Rettskilder</button>
+						</div>
+						<ul class="second-level-menu hiddenSubMenu" aria-hidden="true">
+							<li class="lovIcon second-level-icon resources">
+								<div class="gmi-container leftIcon">
+									<a class="gliding-menu-item" href="/register/lover">Lover</a>
+								</div>
+							</li>
+							<li class="sntForIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/forskrifter">Sentrale forskrifter mv.</a></div>
+							</li>
+							<li class="lokForIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/lokaleForskrifter">Lokale forskrifter</a></div>
+							</li>
+							<li class="ltIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/lovtidend">Norsk Lovtidend</a></div>
+							</li>
+							<li class="storVedIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/stortingsvedtak">Stortingsvedtak</a></div>
+							</li>
+							<li class="eosIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/eosAvtalen">EØS-avtalen</a></div>
+							</li>
+							<li class="traIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/traktater">Norges traktater</a></div>
+							</li>
+							<li class="decIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/avgjørelser">Rettsavgjørelser</a></div>
+							</li>
+							<li class="trrIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/trygderetten">Trygderettssaker</a></div>
+							</li>
+							<li class="tarIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/tariffavtaler">Tariffavtaler</a></div>
+							</li>
+							<li class="forarbeidIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/husleietvistutvalget">Husleietvistutvalget</a></div>
+							</li>
+							<li class="forarbeidIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/personvernnemnda">Personvernnemnda</a></div>
+							</li>
+							<li class="sphIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/sph">Statens Personalhåndbok</a></div>
+							</li>
+							<li class="lovIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/loverEngelsk">Translated acts</a></div>
+							</li>
+							<li class="sntForIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/forskrifterEngelsk">Translated regulations</a></div>
+							</li>
+							<li class="decIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/avgjørelserEngelsk">Translated decisions</a></div>
+							</li>
+						</ul>
+					</li>
+					<li class="servIcon top-level">
+						<div class="gmi-container leftIcon">
+							<button class="gliding-menu-item menuTgl">Tjenester</button>
+						</div>
+						<ul class="second-level-menu hiddenSubMenu" aria-hidden="true">
+							<li class="proIcon second-level-icon">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="https://pro.lovdata.no">Lovdata Pro</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="https://www.europalov.no">Europalov.no</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/api">API</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/rss">RSS-feed</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/eli">ELI (beta)</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/publikasjoner">E-publikasjoner</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/tjenester/tidsskrift">Tidsskrifter</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="https://hjelp.lovdata.no/article/170-sokeoppdrag-og-utskrifter">Søkeoppdrag</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="http://hjelp.lovdata.no/article/97-kursinformasjon">Kurs</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/eksamen">Eksamen</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/landslov">Landsloven</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/22juli">22. juli-saken</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/advokater">Advokatoversikt</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/lenker">Lenker</a>
+								</div>
+							</li>
+						</ul>
+					</li>
+					<li class="infIcon top-level">
+						<div class="gmi-container leftIcon">
+							<button class="gliding-menu-item menuTgl">Om Lovdata</button>
+						</div>
+						<ul class="second-level-menu hiddenSubMenu" aria-hidden="true">
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/om_lovdata">Generell informasjon</a></div>
+							</li>
+							<li>
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/brukeravtale">Brukeravtale</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/redaktoransvar">Redaktøransvar</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/kontakt">Kontakt oss</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/milopolicy">Miljøpolicy</a></div>
+							</li>
+						</ul>
+					</li>
+				</ul>
+
+				<ul class="top-level-menu">
+					<li class="menuItm grlIcon top-level btmIcon">
+						<div class="gmi-container leftIcon"><a class="gliding-menu-item grl" href="https://grunnloven.lovdata.no">Grunnloven</a></div>
+					</li>
+					<li class="menuItm cookIcon top-level btmIcon">
+						<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/info/personvern">Personvern</a></div>
+					</li>
+					<li class="menuItm linkedinIcon top-level btmIcon">
+						<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="https://www.linkedin.com/company/lovdata/">Linkedin</a></div>
+					</li>
+				</ul>
+			</div>
+		</div>
+		</div>
+	</nav>
+
+<main id="main-content" class="docMain">
+
+
+	<script type="text/javascript">
+		var documentURL = "/dokument/LTI/forskrift/2026-04-14-617";
+	</script>
+
+	<section aria-labelledby="toolHeader">
+		<h1 class="sr-only" id="toolHeader">Verktøylinje</h1>
+		<div class="fixed-header">
+			<div class="dropdown-wrap">
+				<div class="bgcDoc">
+					<p aria-hidden="true">Forskrift om endring i forskrifter til anskaffelsesloven</p>
+				</div>
+			</div>
+			<a class="open-meta-list open-meta-list-dropdown"><i class="ss-icon  ss-symbolicons-block">&#xEE00;</i></a>
+			<ul class="meta-list">
+				<li>
+					<a role="button" aria-label="Skriv ut" href="javascript:print()" class="tooltip-parent" data-toggle="tooltip" data-placement="bottom" title="Skriv ut"><i aria-hidden="true" class="ss-icon ss-symbolicons-block">&#x2399;</i></a>
+				</li>
+						<li>
+							<a role="button" tabindex="0" aria-label="Del dokument" class="tooltip-parent share-dokument" data-toggle="tooltip" data-placement="bottom" title="Del dokument" data-id="https://lovdata.no/LTI/forskrift/2026-04-14-617"><i aria-hidden="true" class="ss-icon  ss-symbolicons-block">&#xF601;</i></a>
+						</li>
+			</ul>
+			<ul class="meta-list-dropdown">
+				<li class="mobile-only"><a><i class="ss-icon ss-symbolicons-block">&#x2399;</i>Skriv ut</a></li>
+						<li><a tabindex="0" role="button" class="share-dokument" data-id="https://lovdata.no/LTI/forskrift/2026-04-14-617"><i aria-hidden="true" class="ss-icon  ss-symbolicons-block">&#xF601;</i>Del dokument</a></li>
+			</ul>
+		</div>
+
+	</section>
+
+
+	<div class="outer-main-content specialDoc gazetteBorder ">
+				<div class="docStatusBanner gazette"><p>Opprinnelig kunngjort versjon</p></div>
+				<div class="printDocStatusBanner gazette"><p>Opprinnelig kunngjort versjon</p></div>
+		<div class="lt-inner-main-content main-content" > 
+			<div class="header inner-max-width">
+				<p class="hjemmel small gray"></p>
+			</div>
+
+			<div id="map" class="map"></div>
+
+<div id="maincolOneColumn"><div id="lovdataDocument" class=" commentWidget desktop"><div class="lt-ajour-varsel"><a href="/static/lovtidend/ltavd1/2026/sf-20260414-0617.pdf" target="blank" role="button" class="btn btn-default docView"><img src="/resources/images/blue-document-pdf.png" alt="PDF-ikon" class="freeBtnIcon"/>PDF-versjon</a><a href="/static/lovtidend/ltavd1/2026/sf-20260414-0617.pdf.asc" target="blank" role="button" class="btn btn-default docView"><img src="/resources/images/lock.png" alt="Hengelås-ikon" class="freeBtnIcon"/>Signatur</a><a href="/xml/LTI/sf-20260414-0617.xml" target="blank" role="button" class="btn btn-default docView"><img src="/resources/images/blue-document-node.png" alt="Dokument-ikon" class="freeBtnIcon"/>XML-versjon</a></div><div class=" metaWrapper" id="documentMeta"><table style="width:100%" class="metaTitle"><tr><td class="metaTitleEmblem mediumIcons lightgray"><img width="40" style="background-size: 100%" src="/resources/images/document/lovtidend-skjold.png" alt="Norsk Lovtidend logo"/></td><td class="metaTitleText"><h1 aria-labelledby="docStatus">Forskrift om endring i forskrifter til anskaffelsesloven</h1></td></tr></table><table class=" meta" style="width:100%"><tbody><tr class="odd"><th class=" metafieldLabel">Dato</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_dato">FOR-2026-04-14-617</td></tr><tr class="even"><th class=" metafieldLabel">Departement</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_departement">Nærings- og fiskeridepartementet</td></tr><tr class="odd"><th class=" metafieldLabel">Ikrafttredelse</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_ikraft">01.07.2026</td></tr><tr class="even"><th class=" metafieldLabel">Endrer</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_endrer"><a data-id="forskrift/2016-08-12-974" class=" reference" href="/forskrift/2016-08-12-974">FOR-2016-08-12-974</a>, <a data-id="forskrift/2016-08-12-975" class=" reference" href="/forskrift/2016-08-12-975">FOR-2016-08-12-975</a>, <a data-id="forskrift/2016-08-12-976" class=" reference" href="/forskrift/2016-08-12-976">FOR-2016-08-12-976</a></td></tr><tr class="odd"><th class=" metafieldLabel">Hjemmel</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_hjemmel"><a data-id="lov/2016-06-17-73/§2" class=" reference" href="/lov/2016-06-17-73/%C2%A72">LOV-2016-06-17-73-§2</a>, <a data-id="lov/2016-06-17-73/§16" class=" reference" href="/lov/2016-06-17-73/%C2%A716">LOV-2016-06-17-73-§16</a></td></tr><tr class="even"><th class=" metafieldLabel">Kunngjort</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_kunngjort">21.04.2026   kl. 14.15</td></tr><tr class="odd"><th class=" metafieldLabel">Journalnr</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_journalfoert">2026-0427</td></tr><tr class="even"><th class=" metafieldLabel">Korttittel</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_korttittel">Endr. i anskaffelsesforskriften mfl.</td></tr></tbody></table></div><div class="metaBottom"></div><hr class="red"/><div id="documentBody"><p data-uid="0" class="morTag_mf small no-text-indent marg"><strong class=" ">Hjemmel:</strong> Fastsatt av Nærings- og fiskeridepartementet 14. april 2026 med hjemmel i <a data-id="lov/2016-06-17-73/§2" class=" reference" href="/lov/2016-06-17-73/%C2%A72">lov 17. juni 2016 nr. 73 om offentlige anskaffelser (anskaffelsesloven) §§ 2</a> og <a data-id="lov/2016-06-17-73/§16" class=" reference" href="/lov/2016-06-17-73/%C2%A716">16</a>.</p><a class="namedAnchor" name="kapI"></a><a class="namedAnchor" name="kapi"></a><div data-level="1" data-id="KAPITTEL_1" data-refID="kapI" class="morTag_bz center kapittel" id="KAPITTEL_1"><h2 class="  ">I</h2><p data-uid="0" class="morTag_am no-text-indent avsnitt">I <a data-id="forskrift/2016-08-12-974" class=" reference" href="/forskrift/2016-08-12-974">forskrift 12. august 2016 nr. 974 om offentlige anskaffelser (anskaffelsesforskriften)</a> gjøres følgende endringer:<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2016-08-12-974/§1-1" class=" reference" href="/forskrift/2016-08-12-974/%C2%A71-1">§ 1-1</a> skal lyde:</p><p data-uid="0" class="morTag_a avsnitt">Forskriften gjelder når oppdragsgivere som nevnt i <a data-id="forskrift/2016-08-12-974/§1-2" class=" reference" href="/forskrift/2016-08-12-974/%C2%A71-2">§ 1-2</a> inngår vare-, tjeneste- eller bygge- og anleggskontrakter, eller gjennomfører plan- og designkonkurranser, med en anslått verdi som er lik eller overstiger 500&nbsp;000 kroner eksklusive merverdiavgift.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2016-08-12-974/§7-2" class=" reference" href="/forskrift/2016-08-12-974/%C2%A77-2">§ 7-2</a> oppheves.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2016-08-12-974/§7-9" class=" reference" href="/forskrift/2016-08-12-974/%C2%A77-9">§ 7-9</a> oppheves.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2016-08-12-974/§8-12a" class=" reference" href="/forskrift/2016-08-12-974/%C2%A78-12a">§ 8-12a</a> oppheves.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2016-08-12-974/§8-13" class=" reference" href="/forskrift/2016-08-12-974/%C2%A78-13">§ 8-13</a> oppheves.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2016-08-12-974/§18-1" class=" reference" href="/forskrift/2016-08-12-974/%C2%A718-1">§ 18-1 første ledd annet punktum</a> skal lyde:</p><p data-uid="0" class="morTag_a avsnitt">Dersom klima- og miljøhensyn ikke brukes som tildelingskriterium etter anskaffelsesloven § 5b kan oppdragsgiveren også velge tilbud på grunnlag av den laveste prisen eller den laveste kostnaden.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2016-08-12-974/§19-3" class=" reference" href="/forskrift/2016-08-12-974/%C2%A719-3">§ 19-3</a> oppheves.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2016-08-12-974/§19-15" class=" reference" href="/forskrift/2016-08-12-974/%C2%A719-15">§ 19-15</a> oppheves.</p></div><a class="namedAnchor" name="kapII"></a><a class="namedAnchor" name="kapii"></a><div data-level="1" data-id="KAPITTEL_2" data-refID="kapII" class="morTag_bz center kapittel" id="KAPITTEL_2"><h2 class="  ">II</h2><p data-uid="0" class="morTag_am no-text-indent avsnitt">I <a data-id="forskrift/2016-08-12-975" class=" reference" href="/forskrift/2016-08-12-975">forskrift 12. august 2016 nr. 975 om innkjøpsregler i forsyningssektorene (forsyningsforskriften)</a> gjøres følgende endringer:<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2016-08-12-975/§1-1" class=" reference" href="/forskrift/2016-08-12-975/%C2%A71-1">§ 1-1</a> skal lyde:</p><p data-uid="0" class="morTag_a avsnitt">Forskriften gjelder når oppdragsgivere som nevnt i <a data-id="forskrift/2016-08-12-975/§1-2" class=" reference" href="/forskrift/2016-08-12-975/%C2%A71-2">§ 1-2</a> inngår vare-, tjeneste- eller bygge- og anleggskontrakter, eller gjennomfører plan- og designkonkurranser, med en anslått verdi som er lik eller overstiger 500&nbsp;000 kroner eksklusive merverdiavgift, knyttet til utøvelsen av følgende forsyningsaktiviteter:</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">a.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">gass og varme som definert i <a data-id="forskrift/2016-08-12-975/§1-3" class=" reference" href="/forskrift/2016-08-12-975/%C2%A71-3">§ 1-3</a></td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">b.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">elektrisitet som definert i <a data-id="forskrift/2016-08-12-975/§1-4" class=" reference" href="/forskrift/2016-08-12-975/%C2%A71-4">§ 1-4</a></td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">c.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">drikkevann som definert i <a data-id="forskrift/2016-08-12-975/§1-5" class=" reference" href="/forskrift/2016-08-12-975/%C2%A71-5">§ 1-5</a></td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">d.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">transport som definert i <a data-id="forskrift/2016-08-12-975/§1-6" class=" reference" href="/forskrift/2016-08-12-975/%C2%A71-6">§ 1-6</a></td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">e.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">havner og lufthavner som definert i <a data-id="forskrift/2016-08-12-975/§1-7" class=" reference" href="/forskrift/2016-08-12-975/%C2%A71-7">§ 1-7</a></td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">f.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">post som definert i <a data-id="forskrift/2016-08-12-975/§1-8" class=" reference" href="/forskrift/2016-08-12-975/%C2%A71-8">§ 1-8</a></td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">g.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">olje, gass, kull og andre typer fast brensel som definert i <a data-id="forskrift/2016-08-12-975/§1-9" class=" reference" href="/forskrift/2016-08-12-975/%C2%A71-9">§ 1-9</a>.<span class="break">&nbsp;</span></td></tr></table><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2016-08-12-975/§7-8" class=" reference" href="/forskrift/2016-08-12-975/%C2%A77-8">§ 7-8</a> oppheves.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2016-08-12-975/§7-9" class=" reference" href="/forskrift/2016-08-12-975/%C2%A77-9">§ 7-9</a> skal lyde:</p><a class="documentPart_scrollMargin" name="§7-9"></a><a name="PARAGRAF_7-9"></a><div data-id="PARAGRAF_7-9" class="morTag_xp display-only paragraf" id="PARAGRAF_7-9"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 7-9.</span><span class=" paragrafTittel "><em class=" ">Klima- og miljøhensyn</em></span></span></h3><a class="namedAnchor" name="a1"></a><a class="namedAnchor" name="AVSNITT_1"></a><table data-id="AVSNITT_1" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(1)</span> Oppdragsgiver skal ta hensyn til klima og miljø i alle anskaffelser for å redusere anskaffelsens samlede klimaavtrykk og miljøbelastning.</td></tr></table><a class="namedAnchor" name="a2"></a><a class="namedAnchor" name="AVSNITT_2"></a><table data-id="AVSNITT_2" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(2)</span> I kunngjøringspliktige anskaffelser skal oppdragsgiver som vekter tildelingskriteriene, vekte klima- og miljøhensyn med minimum tretti prosent. Hvis oppdragsgiver angir tildelingskriteriene i prioritert rekkefølge, skal klima- og miljøhensyn være blant de tre høyest prioriterte. Tildelingskriterier etter første og andre punktum kan erstattes eller kombineres med klima- og miljøkrav i kravspesifikasjonen dersom dette gir en bedre klima- eller miljøeffekt. Dette skal begrunnes i anskaffelsesdokumentene.</td></tr></table><a class="namedAnchor" name="a3"></a><a class="namedAnchor" name="AVSNITT_3"></a><table data-id="AVSNITT_3" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(3)</span> Forpliktelsene etter første og andre ledd gjelder ikke dersom anskaffelsen etter sin art har et uvesentlig klimaavtrykk og miljøbelastning, eller dersom forpliktelsene går på bekostning av vesentlige interesser innenfor helse, sikkerhet eller beredskap. Dette skal begrunnes i anskaffelsesdokumentene.</td></tr></table><a class="namedAnchor" name="a4"></a><a class="namedAnchor" name="AVSNITT_4"></a><table data-id="AVSNITT_4" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(4)</span> Forpliktelsene etter første og andre ledd gjelder heller ikke dersom oppdragsgiver med hjemmel i <a data-id="lov/2016-06-17-73" class=" reference" href="/lov/2016-06-17-73">anskaffelsesloven</a> er pålagt å stille standardiserte minimumskrav eller -kriterier til klimaavtrykk eller miljøbelastning. Kravene eller kriteriene må gjelde hovedytelsen som anskaffes.<span class="break">&nbsp;</span></td></tr></table><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2016-08-12-975/§7-10" class=" reference" href="/forskrift/2016-08-12-975/%C2%A77-10">§ 7-10</a> oppheves.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt">Ny § 7-11 skal lyde:</p></div><a class="documentPart_scrollMargin" name="§7-11"></a><a name="PARAGRAF_7-11"></a><div data-id="PARAGRAF_7-11" class="morTag_xp display-only paragraf" id="PARAGRAF_7-11"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 7-11.</span><span class=" paragrafTittel "><em class=" ">Kontraktsvilkår om lønns- og arbeidsvilkår</em></span></span></h3><a class="namedAnchor" name="a1"></a><a class="namedAnchor" name="AVSNITT_1"></a><table data-id="AVSNITT_1" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(1)</span> I tjeneste- og bygge- og anleggskontrakter skal oppdragsgivere som nevnt i <a data-id="forskrift/2016-08-12-975/§1-2" class=" reference" href="/forskrift/2016-08-12-975/%C2%A71-2">§ 1-2 første ledd bokstav a</a> til <a data-id="forskrift/2016-08-12-975/§1-2" class=" reference" href="/forskrift/2016-08-12-975/%C2%A71-2">d</a> stille kontraktsvilkår om at ansatte og innleide hos leverandør og underleverandører som direkte medvirker til å oppfylle kontrakten, minst har:</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">a.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">lønns- og arbeidsvilkår som er i samsvar med gjeldende forskrifter om allmenngjort tariffavtale gitt med hjemmel i <a data-id="lov/1993-06-04-58/§5" class=" reference" href="/lov/1993-06-04-58/%C2%A75">lov 4. juni 1993 nr. 58 om allmenngjøring av tariffavtaler § 5</a>, eller</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">b.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">lønns- og arbeidsvilkår som er i samsvar med bestemmelser om arbeidstid, lønn, herunder overtidstillegg, skift- og turnustillegg og ulempetillegg, og dekning av utgifter til reise, kost og losji i en gjeldende landsomfattende tariffavtale for den aktuelle bransje.</td></tr></table><a class="namedAnchor" name="a2"></a><a class="namedAnchor" name="AVSNITT_2"></a><table data-id="AVSNITT_2" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(2)</span> Kravet gjelder når kontraktens verdi er lik eller overstiger verdien for kunngjøringsplikt for vare- og tjenestekontrakter som angitt i <a data-id="forskrift/2016-08-12-974/§5-3" class=" reference" href="/forskrift/2016-08-12-974/%C2%A75-3">anskaffelsesforskriften § 5-3</a>.</td></tr></table><a class="namedAnchor" name="a3"></a><a class="namedAnchor" name="AVSNITT_3"></a><table data-id="AVSNITT_3" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(3)</span> Oppdragsgiver skal i kontrakten kreve at leverandør og underleverandører på forespørsel dokumenterer overholdelse av kontraktsvilkåret.<span class="break">&nbsp;</span></td></tr></table><p data-uid="0" class="morTag_am no-text-indent avsnitt">Ny § 7-12 skal lyde:</p></div><a class="documentPart_scrollMargin" name="§7-12"></a><a name="PARAGRAF_7-12"></a><div data-id="PARAGRAF_7-12" class="morTag_xp display-only paragraf" id="PARAGRAF_7-12"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 7-12.</span><span class=" paragrafTittel "><em class=" ">Kontraktsvilkår om lønns- og arbeidsvilkår i bygge-, anleggs- og renholdskontrakter</em></span></span></h3><a class="namedAnchor" name="a1"></a><a class="namedAnchor" name="AVSNITT_1"></a><table data-id="AVSNITT_1" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(1)</span> I bygge- og anleggskontrakter og kontrakter om renholdstjenester skal oppdragsgivere som nevnt i <a data-id="forskrift/2016-08-12-975/§1-2" class=" reference" href="/forskrift/2016-08-12-975/%C2%A71-2">§ 1-2 første ledd bokstav a</a> til <a data-id="forskrift/2016-08-12-975/§1-2" class=" reference" href="/forskrift/2016-08-12-975/%C2%A71-2">d</a> stille kontraktsvilkår om at ansatte og innleide hos leverandør og underleverandører som direkte medvirker til å oppfylle kontrakten, har følgende:</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">a.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">obligatorisk tjenestepensjon i samsvar med <a data-id="lov/2005-12-21-124" class=" reference" href="/lov/2005-12-21-124">lov om obligatorisk tjenestepensjon</a></td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">b.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">HMS-kort i samsvar med krav til HMS-kort fastsatt i forskrifter gitt med hjemmel i <a data-id="lov/2005-06-17-62/§1-4" class=" reference" href="/lov/2005-06-17-62/%C2%A71-4">arbeidsmiljøloven §§ 1-4</a> og <a data-id="lov/2005-06-17-62/§4-1" class=" reference" href="/lov/2005-06-17-62/%C2%A74-1">4-1</a> om HMS-kort på bygge- og anleggsplasser og godkjenning av renholdsvirksomheter og om kjøp av renholdstjenester.</td></tr></table><a class="namedAnchor" name="a2"></a><a class="namedAnchor" name="AVSNITT_2"></a><table data-id="AVSNITT_2" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(2)</span> I bygge- og anleggskontrakter skal oppdragsgiver i tillegg stille kontraktsvilkår om informasjonsplikt og språkferdigheter i samsvar med krav om sikkerhet, helse og arbeidsmiljø på bygge- eller anleggsplasser fastsatt i forskrift gitt med hjemmel i <a data-id="lov/2005-06-17-62/§1-4" class=" reference" href="/lov/2005-06-17-62/%C2%A71-4">arbeidsmiljøloven §§ 1-4</a> og <a data-id="lov/2005-06-17-62/§4-1" class=" reference" href="/lov/2005-06-17-62/%C2%A74-1">4-1</a> om sikkerhet, helse og arbeidsmiljø på bygge- eller anleggsplasser.</td></tr></table><a class="namedAnchor" name="a3"></a><a class="namedAnchor" name="AVSNITT_3"></a><table data-id="AVSNITT_3" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(3)</span> Kravet gjelder når kontraktens verdi er lik eller overstiger verdien for kunngjøringsplikt for vare- og tjenestekontrakter som angitt i <a data-id="forskrift/2016-08-12-974/§5-3" class=" reference" href="/forskrift/2016-08-12-974/%C2%A75-3">anskaffelsesforskriften § 5-3</a>.</td></tr></table><a class="namedAnchor" name="a4"></a><a class="namedAnchor" name="AVSNITT_4"></a><table data-id="AVSNITT_4" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(4)</span> Oppdragsgiver skal i kontrakten kreve at leverandør og underleverandører på forespørsel dokumenterer overholdelse av kontraktsvilkårene.<span class="break">&nbsp;</span></td></tr></table><p data-uid="0" class="morTag_am no-text-indent avsnitt">Ny § 7-13 skal lyde:</p></div><a class="documentPart_scrollMargin" name="§7-13"></a><a name="PARAGRAF_7-13"></a><div data-id="PARAGRAF_7-13" class="morTag_xp display-only paragraf" id="PARAGRAF_7-13"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 7-13.</span><span class=" paragrafTittel "><em class=" ">Kontraktsvilkår om betaling av lønn og annen godtgjørelse via bank eller annet foretak med rett til å drive betalingsformidling</em></span></span></h3><a class="namedAnchor" name="a1"></a><a class="namedAnchor" name="AVSNITT_1"></a><table data-id="AVSNITT_1" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(1)</span> I kontrakter om utførelse av bygge- og anleggsarbeider eller renholdstjenester skal oppdragsgivere som nevnt i <a data-id="forskrift/2016-08-12-975/§1-2" class=" reference" href="/forskrift/2016-08-12-975/%C2%A71-2">§ 1-2 første ledd bokstav a</a> til <a data-id="forskrift/2016-08-12-975/§1-2" class=" reference" href="/forskrift/2016-08-12-975/%C2%A71-2">d</a> stille kontraktsvilkår om at lønn og annen godtgjørelse skal utbetales via bank eller annet foretak med rett til å drive betalingsformidling. Kravet gjelder utbetalinger til ansatte og innleide som direkte medvirker i utførelsen av arbeidet eller tjenesten.</td></tr></table><a class="namedAnchor" name="a2"></a><a class="namedAnchor" name="AVSNITT_2"></a><table data-id="AVSNITT_2" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(2)</span> Kravet gjelder når kontraktens verdi er lik eller overstiger verdien for kunngjøringsplikt for vare- og tjenestekontrakter som angitt i <a data-id="forskrift/2016-08-12-974/§5-3" class=" reference" href="/forskrift/2016-08-12-974/%C2%A75-3">anskaffelsesforskriften § 5-3</a>.</td></tr></table><a class="namedAnchor" name="a3"></a><a class="namedAnchor" name="AVSNITT_3"></a><table data-id="AVSNITT_3" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(3)</span> Oppdragsgiver skal stille kontraktsvilkår om at leverandør og underleverandører på forespørsel dokumenterer overholdelse av kontraktsvilkåret.</td></tr></table><a class="namedAnchor" name="a4"></a><a class="namedAnchor" name="AVSNITT_4"></a><table data-id="AVSNITT_4" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(4)</span> Alle avtaler leverandøren inngår om utføring av arbeid under kontrakten, skal inneholde tilsvarende bestemmelser.</td></tr></table><a class="namedAnchor" name="a5"></a><a class="namedAnchor" name="AVSNITT_5"></a><table data-id="AVSNITT_5" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(5)</span> Unntaket for andre betalingsmåter i medhold av <a data-id="lov/1999-03-26-14/§6-51" class=" reference" href="/lov/1999-03-26-14/%C2%A76-51">skatteloven § 6-51 tredje ledd</a> gjelder så langt det passer.</td></tr></table><a class="namedAnchor" name="a6"></a><a class="namedAnchor" name="AVSNITT_6"></a><table data-id="AVSNITT_6" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(6)</span> Unntaket i <a data-id="lov/2005-06-17-62/§14-15" class=" reference" href="/lov/2005-06-17-62/%C2%A714-15">arbeidsmiljøloven § 14-15 annet ledd</a> gjelder så langt det passer.<span class="break">&nbsp;</span></td></tr></table><p data-uid="0" class="morTag_am no-text-indent avsnitt">Ny § 7-14 skal lyde:</p></div><a class="documentPart_scrollMargin" name="§7-14"></a><a name="PARAGRAF_7-14"></a><div data-id="PARAGRAF_7-14" class="morTag_xp display-only paragraf" id="PARAGRAF_7-14"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 7-14.</span><span class=" paragrafTittel "><em class=" ">Kontraktsvilkår om bruk av lærlinger</em></span></span></h3><a class="namedAnchor" name="a1"></a><a class="namedAnchor" name="AVSNITT_1"></a><table data-id="AVSNITT_1" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(1)</span> I tjenestekontrakter og kontrakter om bygge- og anleggsarbeider skal oppdragsgivere som nevnt i <a data-id="forskrift/2016-08-12-975/§1-2" class=" reference" href="/forskrift/2016-08-12-975/%C2%A71-2">§ 1-2 første ledd bokstav a</a> til <a data-id="forskrift/2016-08-12-975/§1-2" class=" reference" href="/forskrift/2016-08-12-975/%C2%A71-2">d</a> stille kontraktsvilkår om at leverandør er tilknyttet en lærlingordning. Oppdragsgiver skal også stille kontraktsvilkår om at minst ti prosent av arbeidet utføres av lærlinger, og at minst én av dem som deltar i arbeidet med å oppfylle kontrakten, skal være lærling.</td></tr></table><a class="namedAnchor" name="a2"></a><a class="namedAnchor" name="AVSNITT_2"></a><table data-id="AVSNITT_2" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(2)</span> Kravene etter første ledd gjelder når følgende vilkår er oppfylt:</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">a.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Kontraktens verdi er lik eller overstiger verdien for kunngjøringsplikt for vare- og tjenestekontrakter som angitt i <a data-id="forskrift/2016-08-12-974/§5-3" class=" reference" href="/forskrift/2016-08-12-974/%C2%A75-3">anskaffelsesforskriften § 5-3</a>.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">b.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Kontrakten har en varighet på over tre måneder.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">c.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Kontraktens hovedelement omfatter arbeider der det er relevant å benytte arbeidskraft med fag- eller svennebrev.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">d.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Det er et særlig behov for læreplasser. Med dette menes at underdekningen på læreplasser er mer enn ti prosent av søkertallet til læreplasser innenfor et utdanningsprogram.</td></tr></table><a class="namedAnchor" name="a3"></a><a class="namedAnchor" name="AVSNITT_3"></a><table data-id="AVSNITT_3" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(3)</span> Utenlandske leverandører kan oppfylle kontraktsvilkåret ved å benytte lærling fra en lærlingordning i opprinnelseslandet. Dersom opprinnelseslandet ikke har en lærlingordning, kan kontraktsvilkåret oppfylles ved å benytte praksiselev fra en opplæringsordning i opprinnelseslandet.</td></tr></table><a class="namedAnchor" name="a4"></a><a class="namedAnchor" name="AVSNITT_4"></a><table data-id="AVSNITT_4" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(4)</span> Kravene etter første ledd gjelder ikke når et slikt kontraktsvilkår er uforholdsmessig sett hen til kontraktens innhold, omfanget av arbeidet der det er relevant å benytte arbeidskraft med fag- eller svennebrev, eller av andre grunner.</td></tr></table><a class="namedAnchor" name="a5"></a><a class="namedAnchor" name="AVSNITT_5"></a><table data-id="AVSNITT_5" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(5)</span> Kontraktsvilkåret er oppfylt dersom en leverandør som er tilknyttet en lærlingordning, kan dokumentere ett av følgende forhold:</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">a.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">at det er gjort reelle forsøk på å inngå kontrakt med lærling uten å lykkes</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">b.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">at lærlingen ikke kan benyttes i kontraktsarbeidet på grunn av forhold med lærlingen, og reelle forsøk på å inngå kontrakt med ny lærling ikke har lykkes.<span class="break">&nbsp;</span></td></tr></table><p data-uid="0" class="morTag_am no-text-indent avsnitt">Ny § 7-15 skal lyde:</p></div><a class="documentPart_scrollMargin" name="§7-15"></a><a name="PARAGRAF_7-15"></a><div data-id="PARAGRAF_7-15" class="morTag_xp display-only paragraf" id="PARAGRAF_7-15"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 7-15.</span><span class=" paragrafTittel "><em class=" ">Krav til kontroll</em></span></span></h3><a class="namedAnchor" name="a1"></a><a class="namedAnchor" name="AVSNITT_1"></a><table data-id="AVSNITT_1" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(1)</span> Oppdragsgiver skal føre nødvendig kontroll av at kontraktsvilkårene som nevnt i §§ 7-11 første ledd, 7-12 første ledd, 7-13 og 7-14 overholdes. Risikovurderingen og etterfølgende dokumentasjonskontroll skal dokumenteres.</td></tr></table><a class="namedAnchor" name="a2"></a><a class="namedAnchor" name="AVSNITT_2"></a><table data-id="AVSNITT_2" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(2)</span> Leverandører og underleverandører skal på forespørsel utlevere nødvendig dokumentasjon til oppdragsgiver for å dokumentere overholdelse av kontraktsvilkår tilknyttet bestemmelsene som nevnt i §§ 7-11 til 7-13.<span class="break">&nbsp;</span></td></tr></table><p data-uid="0" class="morTag_am no-text-indent avsnitt">Ny § 7-16 skal lyde:</p></div><a class="documentPart_scrollMargin" name="§7-16"></a><a name="PARAGRAF_7-16"></a><div data-id="PARAGRAF_7-16" class="morTag_xp display-only paragraf" id="PARAGRAF_7-16"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 7-16.</span><span class=" paragrafTittel "><em class=" ">Tilsyn med krav til lønns- og arbeidsvilkår</em></span></span></h3><a class="namedAnchor" name="a1"></a><a class="namedAnchor" name="AVSNITT_1"></a><table data-id="AVSNITT_1" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(1)</span> Arbeidstilsynet fører innenfor sitt myndighetsområde tilsyn med at pliktene etter §§ 7-11, 7-12 og 7-15 overholdes. Tilsynet gir pålegg og treffer enkeltvedtak som er nødvendige for gjennomføring av bestemmelsen. <a data-id="lov/2005-06-17-62/§18-4" class=" reference" href="/lov/2005-06-17-62/%C2%A718-4">Arbeidsmiljøloven §§ 18-4</a>, <a data-id="lov/2005-06-17-62/§18-5" class=" reference" href="/lov/2005-06-17-62/%C2%A718-5">18-5</a>, <a data-id="lov/2005-06-17-62/§18-6" class=" reference" href="/lov/2005-06-17-62/%C2%A718-6">18-6</a> første, andre, sjette, sjuende og åttende ledd samt <a data-id="lov/2005-06-17-62/§18-7" class=" reference" href="/lov/2005-06-17-62/%C2%A718-7">§§ 18-7</a>, <a data-id="lov/2005-06-17-62/§18-8" class=" reference" href="/lov/2005-06-17-62/%C2%A718-8">18-8</a>, <a data-id="lov/2005-06-17-62/§18-10" class=" reference" href="/lov/2005-06-17-62/%C2%A718-10">18-10</a>, <a data-id="lov/2005-06-17-62/§18-10a" class=" reference" href="/lov/2005-06-17-62/%C2%A718-10a">18-10 a</a>, <a data-id="lov/2005-06-17-62/§18-12" class=" reference" href="/lov/2005-06-17-62/%C2%A718-12">18-12</a> og <a data-id="lov/2005-06-17-62/§18-13" class=" reference" href="/lov/2005-06-17-62/%C2%A718-13">18-13</a> får tilsvarende anvendelse.</td></tr></table><a class="namedAnchor" name="a2"></a><a class="namedAnchor" name="AVSNITT_2"></a><table data-id="AVSNITT_2" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(2)</span> Havindustritilsynet har innenfor sitt myndighetsområde tilsvarende tilsynsansvar og myndighet.<span class="break">&nbsp;</span></td></tr></table><p data-uid="0" class="morTag_am no-text-indent avsnitt">Ny § 7-17 skal lyde:</p></div><a class="documentPart_scrollMargin" name="§7-17"></a><a name="PARAGRAF_7-17"></a><div data-id="PARAGRAF_7-17" class="morTag_xp display-only paragraf" id="PARAGRAF_7-17"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 7-17.</span><span class=" paragrafTittel "><em class=" ">Kontraktsvilkår om begrensning i antall ledd i leverandørkjeden</em></span></span></h3><a class="namedAnchor" name="a1"></a><a class="namedAnchor" name="AVSNITT_1"></a><table data-id="AVSNITT_1" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(1)</span> Oppdragsgivere som nevnt i <a data-id="forskrift/2016-08-12-975/§1-2" class=" reference" href="/forskrift/2016-08-12-975/%C2%A71-2">§ 1-2 første ledd bokstav a</a> til <a data-id="forskrift/2016-08-12-975/§1-2" class=" reference" href="/forskrift/2016-08-12-975/%C2%A71-2">d</a> skal stille kontraktsvilkår om at leverandør ikke har mer enn to ledd i leverandørkjeden under seg når leverandøren skal utføre bygge- og anleggsarbeider eller renholdstjenester.</td></tr></table><a class="namedAnchor" name="a2"></a><a class="namedAnchor" name="AVSNITT_2"></a><table data-id="AVSNITT_2" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(2)</span> Kravet gjelder når kontraktens verdi er lik eller overstiger verdien for kunngjøringsplikt som angitt i <a data-id="forskrift/2016-08-12-975/§5-2" class=" reference" href="/forskrift/2016-08-12-975/%C2%A75-2">forsyningsforskriften § 5-2 første ledd bokstav a</a>.</td></tr></table><a class="namedAnchor" name="a3"></a><a class="namedAnchor" name="AVSNITT_3"></a><table data-id="AVSNITT_3" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(3)</span> Oppdragsgiver kan åpne for flere ledd i leverandørkjeden dersom det er nødvendig for å sikre tilstrekkelig konkurranse. Det maksimale antallet ledd skal angis i kontrakten.</td></tr></table><a class="namedAnchor" name="a4"></a><a class="namedAnchor" name="AVSNITT_4"></a><table data-id="AVSNITT_4" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(4)</span> Etter at kontrakt er inngått, kan oppdragsgiver godta flere ledd dersom det på grunn av uforutsette omstendigheter er nødvendig for å få gjennomført kontrakten.</td></tr></table></div></div><a class="namedAnchor" name="kapIII"></a><a class="namedAnchor" name="kapiii"></a><div data-level="1" data-id="KAPITTEL_3" data-refID="kapIII" class="morTag_bz center kapittel" id="KAPITTEL_3"><h2 class="  ">III</h2><p data-uid="0" class="morTag_am no-text-indent avsnitt">I <a data-id="forskrift/2016-08-12-976" class=" reference" href="/forskrift/2016-08-12-976">forskrift 12. august 2016 nr. 976 om konsesjonskontrakter (konsesjonskontraktforskriften)</a> gjøres følgende endringer:<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2016-08-12-976/§1-1" class=" reference" href="/forskrift/2016-08-12-976/%C2%A71-1">§ 1-1 første ledd</a> skal lyde:</p><a class="namedAnchor" name="a1"></a><a class="namedAnchor" name="AVSNITT_1"></a><table data-id="AVSNITT_1" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(1)</span> Forskriften gjelder når oppdragsgivere som nevnt i <a data-id="forskrift/2016-08-12-976/§1-3" class=" reference" href="/forskrift/2016-08-12-976/%C2%A71-3">§ 1-3</a> inngår konsesjonskontrakter om tjenester eller bygge- og anleggsarbeider, med en anslått verdi som er lik eller overstiger 500&nbsp;000 kroner eksklusive merverdiavgift.<span class="break">&nbsp;</span></td></tr></table><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2016-08-12-976/§7-6" class=" reference" href="/forskrift/2016-08-12-976/%C2%A77-6">§ 7-6</a> skal lyde:</p><a class="documentPart_scrollMargin" name="§7-6"></a><a name="PARAGRAF_7-6"></a><div data-id="PARAGRAF_7-6" class="morTag_xp display-only paragraf" id="PARAGRAF_7-6"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 7-6.</span><span class=" paragrafTittel "><em class=" ">Klima- og miljøhensyn</em></span></span></h3><a class="namedAnchor" name="a1"></a><a class="namedAnchor" name="AVSNITT_1"></a><table data-id="AVSNITT_1" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(1)</span> Oppdragsgiver skal ta hensyn til klima og miljø i alle anskaffelser for å redusere anskaffelsens samlede klimaavtrykk og miljøbelastning.</td></tr></table><a class="namedAnchor" name="a2"></a><a class="namedAnchor" name="AVSNITT_2"></a><table data-id="AVSNITT_2" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(2)</span> I kunngjøringspliktige anskaffelser skal oppdragsgiver som angir tildelingskriteriene i prioritert rekkefølge, angi klima- og miljøhensyn blant de tre høyest prioriterte. Tildelingskriterier etter første punktum kan erstattes eller kombineres med klima- og miljøkrav i kravspesifikasjonen dersom dette gir en bedre klima- eller miljøeffekt. Dette skal begrunnes i anskaffelsesdokumentene.</td></tr></table><a class="namedAnchor" name="a3"></a><a class="namedAnchor" name="AVSNITT_3"></a><table data-id="AVSNITT_3" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(3)</span> Forpliktelsene etter første og andre ledd gjelder ikke dersom anskaffelsen etter sin art har et uvesentlig klimaavtrykk og miljøbelastning, eller dersom forpliktelsene går på bekostning av vesentlige interesser innenfor helse, sikkerhet eller beredskap. Dette skal begrunnes i anskaffelsesdokumentene.</td></tr></table><a class="namedAnchor" name="a4"></a><a class="namedAnchor" name="AVSNITT_4"></a><table data-id="AVSNITT_4" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(4)</span> Forpliktelsene etter første og andre ledd gjelder heller ikke dersom oppdragsgiver med hjemmel i <a data-id="lov/2016-06-17-73" class=" reference" href="/lov/2016-06-17-73">anskaffelsesloven</a> er pålagt å stille standardiserte minimumskrav eller -kriterier til klimaavtrykk eller miljøbelastning. Kravene eller kriteriene må gjelde hovedytelsen som anskaffes.</td></tr></table></div></div><a class="namedAnchor" name="kapIV"></a><a class="namedAnchor" name="kapiv"></a><div data-level="1" data-id="KAPITTEL_4" data-refID="kapIV" class="morTag_bz center kapittel" id="KAPITTEL_4"><h2 class="  ">IV</h2><p data-uid="0" class="morTag_a avsnitt">Forskriften trer i kraft 1. juli 2026.</p></div></div></div></div>
+		</div>
+	</div>
+	<ul class="pager">
+
+		<li class="previous">
+        
+		</li>
+				<li class="complete">
+
+				</li>
+		<li class="next ">
+
+		</li>
+	</ul>
+
+
+	</div> <!-- / Wrapper-->
+
+	<div class="modal fade" id="deleModal" tabindex="-1" role="dialog" aria-labelledby="del" aria-hidden="true">
+		<div class="modal-dialog">
+			<div class="modal-content">
+				<div class="modal-header">
+					<button type="button" class="close" data-dismiss="modal" aria-hidden="true">&times;</button>
+					<p id="del" class="modal-title">Del dokument</p>
+				</div>
+						<div class="modal-body">
+							<input id="urlTextInput" aria-label="Lenken som fører til denne siden" class="form-control dele-url" value="https://lovdata.no/LTI/forskrift/2026-04-14-617" autoselect/>
+							<a class="btn btn-primary btn-block URL" tabindex="0" role="button">Kopier URL</a>
+							<a class="btn btn-primary btn-block twitter" href="" target="_blank" role="button">Del på X</a>
+							<a class="btn btn-primary btn-block facebook" href="" target="_blank" role="button">Del på Facebook</a>
+							<a class="btn btn-primary btn-block linkedin" href="" target="_blank" role="button">Del på LinkedIn</a>
+							<a class="btn btn-primary btn-block email" href="" role="button">Del på e-post</a>
+						</div>
+			</div>
+			<!-- /.modal-content -->
+		</div>
+		<!-- /.modal-dialog -->
+	</div><!-- /.modal -->
+
+</main>
+
+	<script type="text/javascript">
+		$('.btn.btn-primary.btn-block.URL').click(function () {
+			$(".btn.btn-primary.btn-block.URL").select();
+			// Copy text to clipboard
+			document.execCommand('copy');
+		});
+		$(document).ready(function () {
+			var isSafari = /Safari/.test(navigator.userAgent) && /Apple Computer/.test(navigator.vendor);
+			if (navigator.userAgent.match(/(iPhone|iPod|iPad)/i) || isSafari) { // iOS + Safari does not like to have this decoded
+			} else if (location.hash != '' && decodeURIComponent(location.hash) != location.hash) {
+				location.hash = decodeURIComponent(location.hash);
+			} else if (window.location.hash == '') {
+			}
+		});
+	</script>
+
+
+
+<aside role="region" aria-labelledby="faq" class="help closed hidden-xs">
+	<h1 class="sr-only" id="faq">Brukerveiledning</h1>
+	<div class="open-help">
+		<button aria-label="Åpne informasjon om brukerveiledning" aria-expanded="false">
+			<span aria-hidden="true" class="toggle-open ss-icon ss-symbolicons-block">&#x2753;</span>
+			<span aria-hidden="true" class="toggle-close ss-icon ss-symbolicons-block">&#x2421;</span>
+		</button>
+		<noscript>
+			<a aria-label="Gå til hjelpeside" class="open-help-noscript" href="/info/faq"></a>
+		</noscript>
+	</div>
+	<div class="help-container hiddenSidePanel" aria-hidden="true">
+		<h2>Trenger du brukerveiledning?</h2>
+		<p><a class="infolink" href="/info/faq">Få svar på ofte stilte spørsmål her (FAQ)</a></p>
+		<p>Lovdata kan dessverre ikke svare på spørsmål angående juridiske problemer. Lovdata kan heller ikke bidra med å tolke regelverket eller finne frem til rettsregler som passer i et bestemt tilfelle. Kontakt den offentlige etaten spørsmålet gjelder, eventuelt advokat eller rettshjelper hvis du har behov for slik bistand.</p>
+
+		<h2>Fant du ikke det du lette etter?</h2>
+		<p>Send en e-post til <a class="infolink" href="mailto:support@lovdata.no">support@lovdata.no</a></p>
+	</div>
+</aside>
+<footer class="footer">
+	<a href="/info/personvern#cookies" class="cookieInfo" aria-hidden="true"><i class="ss-icon ss-symbolicons-line">&#x1F36A;</i><span class="cookie-label">Om informasjonskapsler</span></a>
+	<ul class="footer-nav">
+		<li><a lang="en" href="/info/information_in_english">Information in English</a></li>
+		<li class="ld-hidden-xs"><p tabindex="0" class="popover-parent" data-placement="top" data-toggle="popover" data-trigger="focus hover" title="" data-content="Hold inne Ctrl-tasten (Cmd-tasten på Mac). Trykk samtidig på + for å forstørre eller - for å forminske.">Juster tekststørrelse<span class="sr-only">Hold inne Ctrl-tasten (Cmd-tasten på Mac). Trykk samtidig på + for å forstørre eller - for å forminske.</span></p></li>
+		<li class="visible-xs"><a href="/info/faq">Hjelp</a></li>
+		<li><a href="/info/kontakt">Kontakt</a></li>
+		<li><a href="/info/brukeravtale">Brukeravtale</a></li>
+	</ul>
+</footer>
+
+	</body>
+</html>
+

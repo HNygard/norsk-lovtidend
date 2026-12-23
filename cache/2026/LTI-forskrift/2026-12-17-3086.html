@@ -1,0 +1,472 @@
+
+<!DOCTYPE html
+>
+<html lang="no" class="no-js">
+
+<head>
+	
+	<!-- Le styles --><link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Caveat">
+	<!-- Modaal -->
+	<link rel="stylesheet" href="/resources/css/modaal.min.css"><!--[if lt IE 9]><![endif]--><!-- Le scripts --><script>
+			var dev = false;
+		</script>
+		<!-- Plausible -->
+		<script defer data-domain="lovdata.no" src="https://plausible.io/js/plausible.js"></script>
+		<!-- End Plausible --><!-- Modaal --><link rel="icon" href="/resources/img/logo/new/lovdata-logosymbol-stortingsrod.svg" type="image/svg+xml" sizes="16x16 32x32 48x48 64x64">
+	<link rel="apple-touch-icon-precomposed" href="/resources/img/logo/new/lovdata-logosymbol-stortingsrod.svg" type="image/svg+xml" sizes="152x152">
+	<link rel="apple-touch-icon" href="/resources/img/logo/new/lovdata-logosymbol-stortingsrod.svg" type="image/svg+xml" sizes="152x152">
+
+	<meta charset="utf-8">
+	<title>Forskrift om endring i forskrift om opptak til høgare utdanning - Lovdata</title>
+	<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5">
+	<meta name="google-site-verification" content="ENJVlOsNC5zBiaC_PChgiRbBrUBjN6P-Owo6nwS9--Q"/>
+	<meta name="application-name" content="Lovdata"/>
+	<meta property="fb:admins" content="711945576, 714678011"/>
+		<meta name="robots" content="noodp">
+		<meta name="description" content="Forskrift om endring i forskrift om opptak til høgare utdanning">
+		<meta name="twitter:card" content="summary"/>
+		<meta name="twitter:description" content="Forskrift om endring i forskrift om opptak til høgare utdanning">
+		<meta name="twitter:site" content="@lovdata"/>
+		<meta name="twitter:title" content="Forskrift om endring i forskrift om opptak til høgare utdanning"/>
+</head>
+
+	<body class="template-document">
+
+	<div aria-hidden="true" class="print-logo">
+		<img src="/resources/img/logo/new/lovdata-logo-primaer.svg" alt="Lovdata-logo"/>
+	</div>
+
+	<div id="skiplinks">
+		<a href="#main-content">Til hovedinnhold</a>
+	</div>
+
+<header>
+	<div class="ld-navbar" id="ld-navbar">
+
+		<a class="logo" href="/" aria-label="Til forsiden"></a>
+
+				<button class="open-search" aria-label="Åpne søk">
+			<i class="ss-icon ss-symbolicons-block" aria-hidden="true">&#x1F50D;</i>
+		</button>
+
+		<div class="middleContainer">
+			<a tabindex="0" role="button" aria-label="Åpne/lukk meny" class="menu_toggler" aria-expanded="false">
+				<span></span>
+			</a>
+
+			<form class="mainSearch" role="search" id="sok" action="/sok" METHOD="get">
+
+
+				<script>
+					document.addEventListener("DOMContentLoaded", function () {
+						const searchInput = document.getElementById("globSearch");
+						const form = document.querySelector("form");
+
+						form.addEventListener("submit", function () {
+							searchInput.classList.add("loading");
+						});
+
+						searchInput.addEventListener('keydown', event => { //Turn textarea into input.
+							if (event.code === 'Enter') {
+								event.preventDefault();
+								form.submit();
+								searchInput.classList.add("loading");
+							}
+						});
+					});
+
+					var searchInDocumentPlaceholder = '';
+					var searchInDocument = '';
+
+					// JavaScript function to monitor input and apply changes
+					document.addEventListener("DOMContentLoaded", function () {
+						const searchInput = document.getElementById("globSearch");
+						const form = document.getElementById("sok");
+						const wordCounter = document.getElementById("word-counter");
+						const freeSearchHelpText = document.getElementById("freesearch-help-text");
+						const bottomInfo = document.getElementById("search-bottom-info");
+
+						searchInput.placeholder = 'Søk med opp til fem søkeord eller skriv lengre for å gjøre et frisøk'
+
+						// Handle changes to the form class and action
+						searchInput.addEventListener("input", function () {
+							var startsWithQuote = (searchInput.value.startsWith("\"") || searchInput.value.startsWith("\'") || searchInput.value.startsWith("«"));
+							var blankSpaceCount = (searchInput.value.match(/ ./g) || []).length;
+							if (blankSpaceCount !== 0) {
+								blankSpaceCount += 1;
+							}
+
+							if (blankSpaceCount > 5 && !startsWithQuote) {
+								wordCounter.style.visibility = "visible"
+								searchInput.classList.add("expanded");
+
+								// Change the form action to "/frisok"
+								form.setAttribute("action", "/frisok");
+								form.setAttribute("method", "POST");
+								wordCounter.innerHTML = searchInput.value.length + "/500";
+								freeSearchHelpText.innerHTML = 'Nå gjør du et frisøk. Du kan stille et spørsmål, forklare en situasjon eller beskrive hva du leter etter.'
+								searchInput.classList.add("frisok-icon")
+							} else {
+								if (blankSpaceCount === 0) {
+									bottomInfo.style.display = "none"
+								} else {
+									bottomInfo.style.display = "flex"
+									wordCounter.innerHTML = blankSpaceCount + "/5";
+									freeSearchHelpText.innerHTML = 'Bruk mer enn fem søkeord for å gjøre et frisøk.'
+								}
+
+								searchInput.classList.remove("expanded");
+								searchInput.classList.remove("frisok-icon")
+
+								form.setAttribute("action", "/sok"); // Set the form action back to "/sok"
+								form.setAttribute("method", "GET");
+							}
+						});
+
+						const updateHeightOfSearchBox = () => {
+							var expandedSearchField = 0
+							searchInput.style.height = 'auto';
+							const newHeightOfInput = expandedSearchField + searchInput.scrollHeight;
+							searchInput.style.height = newHeightOfInput + 'px';
+						};
+						searchInput.addEventListener('input', updateHeightOfSearchBox);
+					});
+				</script>
+
+				<div class="search">
+					<label class="sr-only" for="globSearch">Søketekst</label>
+					<span class="search-box-container">
+						<div class="search-box-container-absolute">
+							<textarea class="search-input" type="text" id="globSearch" name="q"
+							
+							placeholder="Søk med opp til fem søkeord eller skriv lengre for å gjøre et frisøk"></textarea>
+							<div class="search-bottom-info" id="search-bottom-info">
+								<div class="freesearch-help-text" id="freesearch-help-text"></div>
+								<div class="word-counter" id="word-counter" title="Dersom du bruker mer enn fem søkeord vil du utføre et frisøk"></div>
+							</div>
+						</div>
+					</span>
+					<input type="submit" class="submit" value="Søk">
+					<div class="close-mobile-search">Avbryt</div>
+				</div>
+			</form>
+		</div>
+		<a class="pro-login" href="/pro&#x2f;LTI&#x2f;forskrift&#x2f;2026-12-17-3086" title="Logg inn"><span>Logg inn</span><i class="ss-icon ss-symbolicons-block">&#x1F512;</i></a>
+	</div>
+</header>
+	<nav aria-labelledby="menuHeader">
+		<h1 class="sr-only" id="menuHeader">Hovedmeny</h1>
+		<!-- Menu content -->
+		<div class="leftPanel">
+		<div class="left-menu" aria-hidden="true">
+			<div class="menu-item-container hidden">
+				<ul class="top-level-menu">
+					<li class="resIcon top-level">
+						<div class="gmi-container leftIcon">
+							<button class="gliding-menu-item menuTgl" aria-expanded="false">Rettskilder</button>
+						</div>
+						<ul class="second-level-menu hiddenSubMenu" aria-hidden="true">
+							<li class="lovIcon second-level-icon resources">
+								<div class="gmi-container leftIcon">
+									<a class="gliding-menu-item" href="/register/lover">Lover</a>
+								</div>
+							</li>
+							<li class="sntForIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/forskrifter">Sentrale forskrifter mv.</a></div>
+							</li>
+							<li class="lokForIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/lokaleForskrifter">Lokale forskrifter</a></div>
+							</li>
+							<li class="ltIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/lovtidend">Norsk Lovtidend</a></div>
+							</li>
+							<li class="storVedIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/stortingsvedtak">Stortingsvedtak</a></div>
+							</li>
+							<li class="eosIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/eosAvtalen">EØS-avtalen</a></div>
+							</li>
+							<li class="traIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/traktater">Norges traktater</a></div>
+							</li>
+							<li class="decIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/avgjørelser">Rettsavgjørelser</a></div>
+							</li>
+							<li class="trrIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/trygderetten">Trygderettssaker</a></div>
+							</li>
+							<li class="tarIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/tariffavtaler">Tariffavtaler</a></div>
+							</li>
+							<li class="forarbeidIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/husleietvistutvalget">Husleietvistutvalget</a></div>
+							</li>
+							<li class="forarbeidIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/personvernnemnda">Personvernnemnda</a></div>
+							</li>
+							<li class="sphIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/sph">Statens Personalhåndbok</a></div>
+							</li>
+							<li class="lovIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/loverEngelsk">Translated acts</a></div>
+							</li>
+							<li class="sntForIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/forskrifterEngelsk">Translated regulations</a></div>
+							</li>
+							<li class="decIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/avgjørelserEngelsk">Translated decisions</a></div>
+							</li>
+						</ul>
+					</li>
+					<li class="servIcon top-level">
+						<div class="gmi-container leftIcon">
+							<button class="gliding-menu-item menuTgl">Tjenester</button>
+						</div>
+						<ul class="second-level-menu hiddenSubMenu" aria-hidden="true">
+							<li class="proIcon second-level-icon">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="https://pro.lovdata.no">Lovdata Pro</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="https://www.europalov.no">Europalov.no</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/api">API</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/rss">RSS-feed</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/eli">ELI (beta)</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/publikasjoner">E-publikasjoner</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/tjenester/tidsskrift">Tidsskrifter</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="https://hjelp.lovdata.no/article/170-sokeoppdrag-og-utskrifter">Søkeoppdrag</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="http://hjelp.lovdata.no/article/97-kursinformasjon">Kurs</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/eksamen">Eksamen</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/landslov">Landsloven</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/22juli">22. juli-saken</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/advokater">Advokatoversikt</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/lenker">Lenker</a>
+								</div>
+							</li>
+						</ul>
+					</li>
+					<li class="infIcon top-level">
+						<div class="gmi-container leftIcon">
+							<button class="gliding-menu-item menuTgl">Om Lovdata</button>
+						</div>
+						<ul class="second-level-menu hiddenSubMenu" aria-hidden="true">
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/om_lovdata">Generell informasjon</a></div>
+							</li>
+							<li>
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/brukeravtale">Brukeravtale</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/redaktoransvar">Redaktøransvar</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/kontakt">Kontakt oss</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/milopolicy">Miljøpolicy</a></div>
+							</li>
+						</ul>
+					</li>
+				</ul>
+
+				<ul class="top-level-menu">
+					<li class="menuItm grlIcon top-level btmIcon">
+						<div class="gmi-container leftIcon"><a class="gliding-menu-item grl" href="https://grunnloven.lovdata.no">Grunnloven</a></div>
+					</li>
+					<li class="menuItm cookIcon top-level btmIcon">
+						<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/info/personvern">Personvern</a></div>
+					</li>
+					<li class="menuItm linkedinIcon top-level btmIcon">
+						<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="https://www.linkedin.com/company/lovdata/">Linkedin</a></div>
+					</li>
+				</ul>
+			</div>
+		</div>
+		</div>
+	</nav>
+
+<main id="main-content" class="docMain">
+
+
+	<script type="text/javascript">
+		var documentURL = "/dokument/LTI/forskrift/2026-12-17-3086";
+	</script>
+
+	<section aria-labelledby="toolHeader">
+		<h1 class="sr-only" id="toolHeader">Verktøylinje</h1>
+		<div class="fixed-header">
+			<div class="dropdown-wrap">
+				<div class="bgcDoc">
+					<p aria-hidden="true">Forskrift om endring i forskrift om opptak til høgare utdanning</p>
+				</div>
+			</div>
+			<a class="open-meta-list open-meta-list-dropdown"><i class="ss-icon  ss-symbolicons-block">&#xEE00;</i></a>
+			<ul class="meta-list">
+				<li>
+					<a role="button" aria-label="Skriv ut" href="javascript:print()" class="tooltip-parent" data-toggle="tooltip" data-placement="bottom" title="Skriv ut"><i aria-hidden="true" class="ss-icon ss-symbolicons-block">&#x2399;</i></a>
+				</li>
+						<li>
+							<a role="button" tabindex="0" aria-label="Del dokument" class="tooltip-parent share-dokument" data-toggle="tooltip" data-placement="bottom" title="Del dokument" data-id="https://lovdata.no/LTI/forskrift/2026-12-17-3086"><i aria-hidden="true" class="ss-icon  ss-symbolicons-block">&#xF601;</i></a>
+						</li>
+			</ul>
+			<ul class="meta-list-dropdown">
+				<li class="mobile-only"><a><i class="ss-icon ss-symbolicons-block">&#x2399;</i>Skriv ut</a></li>
+						<li><a tabindex="0" role="button" class="share-dokument" data-id="https://lovdata.no/LTI/forskrift/2026-12-17-3086"><i aria-hidden="true" class="ss-icon  ss-symbolicons-block">&#xF601;</i>Del dokument</a></li>
+			</ul>
+		</div>
+
+	</section>
+
+
+	<div class="outer-main-content specialDoc gazetteBorder ">
+				<div class="docStatusBanner gazette"><p>Opprinnelig kunngjort versjon</p></div>
+				<div class="printDocStatusBanner gazette"><p>Opprinnelig kunngjort versjon</p></div>
+		<div class="lt-inner-main-content main-content" > 
+			<div class="header inner-max-width">
+				<p class="hjemmel small gray"></p>
+			</div>
+
+			<div id="map" class="map"></div>
+
+<div id="maincolOneColumn"><div id="lovdataDocument" class=" commentWidget desktop"><div class="lt-ajour-varsel"><a href="/static/lovtidend/ltavd1/2026/sf-20261217-3086.pdf" target="blank" role="button" class="btn btn-default docView"><img src="/resources/images/blue-document-pdf.png" alt="PDF-ikon" class="freeBtnIcon"/>PDF-versjon</a><a href="/static/lovtidend/ltavd1/2026/sf-20261217-3086.pdf.asc" target="blank" role="button" class="btn btn-default docView"><img src="/resources/images/lock.png" alt="Hengelås-ikon" class="freeBtnIcon"/>Signatur</a><a href="/xml/LTI/sf-20261217-3086.xml" target="blank" role="button" class="btn btn-default docView"><img src="/resources/images/blue-document-node.png" alt="Dokument-ikon" class="freeBtnIcon"/>XML-versjon</a></div><div class=" metaWrapper" id="documentMeta"><table style="width:100%" class="metaTitle"><tr><td class="metaTitleEmblem mediumIcons lightgray"><img width="40" style="background-size: 100%" src="/resources/images/document/lovtidend-skjold.png" alt="Norsk Lovtidend logo"/></td><td class="metaTitleText"><h1 aria-labelledby="docStatus">Forskrift om endring i forskrift om opptak til høgare utdanning</h1></td></tr></table><table class=" meta" style="width:100%"><tbody><tr class="odd"><th class=" metafieldLabel">Dato</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_dato">FOR-2026-12-17-3086</td></tr><tr class="even"><th class=" metafieldLabel">Departement</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_departement">Kunnskapsdepartementet</td></tr><tr class="odd"><th class=" metafieldLabel">Ikrafttredelse</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_ikraft">01.01.2027</td></tr><tr class="even"><th class=" metafieldLabel">Endrer</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_endrer"><a data-id="forskrift/2025-09-11-1850" class=" reference" href="/forskrift/2025-09-11-1850">FOR-2025-09-11-1850</a></td></tr><tr class="odd"><th class=" metafieldLabel">Hjemmel</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_hjemmel"><a data-id="lov/2024-03-08-9/§8-1" class=" reference" href="/lov/2024-03-08-9/%C2%A78-1">LOV-2024-03-08-9-§8-1</a>, <a data-id="lov/2024-03-08-9/§8-3" class=" reference" href="/lov/2024-03-08-9/%C2%A78-3">LOV-2024-03-08-9-§8-3</a>, <a data-id="lov/2024-03-08-9/§8-4" class=" reference" href="/lov/2024-03-08-9/%C2%A78-4">LOV-2024-03-08-9-§8-4</a>, <a data-id="lov/2024-03-08-9/§8-5" class=" reference" href="/lov/2024-03-08-9/%C2%A78-5">LOV-2024-03-08-9-§8-5</a></td></tr><tr class="even"><th class=" metafieldLabel">Kunngjort</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_kunngjort">22.12.2026   kl. 14.30</td></tr><tr class="odd"><th class=" metafieldLabel">Journalnr</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_journalfoert">2026-1580</td></tr></tbody></table></div><div class="metaBottom"></div><hr class="red"/><div id="documentBody"><p data-uid="0" class="morTag_mf small no-text-indent marg"><strong class=" ">Heimel:</strong> Fastsett av Kunnskapsdepartementet 17. desember 2026 med heimel i <a data-id="lov/2024-03-08-9/§8-1" class=" reference" href="/lov/2024-03-08-9/%C2%A78-1">lov 8. mars 2024 nr. 9 om universiteter og høyskoler (universitets- og høyskoleloven) § 8-1</a>, <a data-id="lov/2024-03-08-9/§8-3" class=" reference" href="/lov/2024-03-08-9/%C2%A78-3">§ 8-3</a>, <a data-id="lov/2024-03-08-9/§8-4" class=" reference" href="/lov/2024-03-08-9/%C2%A78-4">§ 8-4</a> og <a data-id="lov/2024-03-08-9/§8-5" class=" reference" href="/lov/2024-03-08-9/%C2%A78-5">§ 8-5</a>.</p><a class="namedAnchor" name="kapI"></a><a class="namedAnchor" name="kapi"></a><div data-level="1" data-id="KAPITTEL_1" data-refID="kapI" class="morTag_bz center kapittel" id="KAPITTEL_1"><h2 class="  ">I</h2><p data-uid="0" class="morTag_am no-text-indent avsnitt">I <a data-id="forskrift/2025-09-11-1850" class=" reference" href="/forskrift/2025-09-11-1850">forskrift 11. september 2025 nr. 1850 om opptak til høgare utdanning (opptaksforskrifta)</a> blir det gjort følgjande endringar:<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2025-09-11-1850/§5-11" class=" reference" href="/forskrift/2025-09-11-1850/%C2%A75-11">§ 5-11 andre ledd</a> blir oppheva, noverande tredje ledd blir nytt andre ledd.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt">Nytt tredje ledd skal lyde:</p><p data-uid="0" class="morTag_a avsnitt">Gjeldande kvoter følger av <a data-id="forskrift/2025-09-11-1850/vedleggIV" class=" reference" href="/forskrift/2025-09-11-1850/vedleggIV">vedlegg IV</a> tabell B.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2025-09-11-1850/§5-12" class=" reference" href="/forskrift/2025-09-11-1850/%C2%A75-12">§ 5-12</a> nytt andre ledd skal lyde:</p><p data-uid="0" class="morTag_a avsnitt">Dei gjeldande kvotene følger av <a data-id="forskrift/2025-09-11-1850/vedleggIV" class=" reference" href="/forskrift/2025-09-11-1850/vedleggIV">vedlegg IV</a>, tabell C.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2025-09-11-1850/vedleggIII" class=" reference" href="/forskrift/2025-09-11-1850/vedleggIII">Vedlegg III</a> blir erstatta av vedlagde dokument.</p><div data-level="1" data-id="KAPITTEL_1-1" class="morTag_xb display-only kapittel" id="KAPITTEL_1-1"><h2 class="  ">Vedlegg III</h2><p data-uid="0" class="morTag_am no-text-indent avsnitt"><em class=" ">Tabell A: Spesielle opptakskrav for opptak til helse- og veterinærfag</em></p><div class="lovdataDocumentTable  margin_1 border_1  body_margin_1 body_border_1 font_  tabell"><table class="lovdataDocumentTable  margin_1 border_1  body_margin_1 body_border_1 font_  morTableWidthPercent100"><colgroup><col class="morTableWidthPercent25" span="1"/><col class="morTableWidthPercent15" span="1"/><col class="morTableWidthPercent40" span="1"/></colgroup><thead><tr><th class="  morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Studium</em></th><th class="  morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Institusjon</em></th><th class="  morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Spesielle opptakskrav</em></th></tr></thead><tbody><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">Profesjonsstudium og integrert masterstudium i medisin, odontologi og farmasi</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Alle</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Matematikk R1 eller matematikk S1 + S2, fysikk 1 og kjemi 1 + 2</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">Bachelor- og integrert masterstudium i ernæring</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Alle</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Matematikk R1 eller matematikk S1 + S2, kjemi 1 og enten fysikk 1, biologi 1 eller kjemi 2</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">Bioingeniørstudium</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Alle</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Matematikk R1 eller matematikk S1 + S2 og enten fysikk 1 eller biologi 1 eller kjemi 1</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">Ortopediingeniørstudium</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Alle</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Matematikk R1 + R2 og fysikk 1</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">Bachelorutdanning i farmasi</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Alle</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Matematikk R1 eller matematikk S1 + S2, kjemi 1 og enten fysikk 1, biologi 1 eller kjemi 2</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">Veterinærmedisin</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Alle</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Matematikk R1 eller matematikk S1 + S2 og kjemi 1 + 2</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">3-årig bachelorstudium i paramedisin</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Alle</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Gyldig førarkort klasse B (personbil) og bestått fysisk opptaksprøve etter nærare reglar fastsette av institusjonen.</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">Bachelor i dentale materiale, design og prosessteknikk – tannteknikk</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Universitetet i Oslo</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Matematikk R1 eller matematikk S1 + S2, kjemi 1 og enten fysikk 1, biologi 1 eller kjemi 2. Kravet gjeld frå og med 1. januar 2028.</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">Bachelorstudium i biovitskap og laboratorieteknologi</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Noregs teknisk-naturvitskaplege universitet</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Matematikk R1 eller matematikk S1 + S2 og enten fysikk 1 eller biologi 1 eller kjemi 1</td></tr></tbody></table></div><p data-uid="0" class="morTag_am no-text-indent avsnitt"><em class=" ">Tabell B: Spesielle opptakskrav for opptak til informatikk, realfag, natur- og miljøfag</em></p><div class="lovdataDocumentTable  margin_1 border_1  body_margin_1 body_border_1 font_  tabell"><table class="lovdataDocumentTable  margin_1 border_1  body_margin_1 body_border_1 font_  morTableWidthPercent100"><colgroup><col class="morTableWidthPercent25" span="1"/><col class="morTableWidthPercent15" span="1"/><col class="morTableWidthPercent40" span="1"/></colgroup><thead><tr><th class="  morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Studium</em></th><th class="  morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Institusjon</em></th><th class="  morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Spesielle opptakskrav</em></th></tr></thead><tbody><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">Informatikkstudium</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Alle</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Matematikk R1 eller matematikk S1 + S2</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">Informatikk: robotikk og intelligente system</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Universitetet i Oslo</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Matematikk R1 + R2 og i tillegg enten fysikk 1 + 2, kjemi 1 + 2, biologi 1 + 2, informasjonsteknologi 1 + 2, geofag 1 + 2 eller teknologi og forskingslære 1 + 2. Andre informatikkstudium har krav om matematikk R1 eller matematikk S1 + S2</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">Studium i realfag, natur- og miljøfag</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Alle</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Matematikk R1 eller matematikk S1 + S2 og enten matematikk R2, fysikk 1 + 2, kjemi 1 + 2, biologi 1 + 2, informasjonsteknologi 1 + 2, geofag 1 + 2 eller teknologi og forskingslære 1 + 2.<br/>Institusjonane kan sjølv fastsette krav om matematikk R1 + R2 i tillegg til eitt av dei andre realfaga som nemnt i avsnittet over.</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">Bachelorstudia Matematikk: finans, forsikring og økonomi, Matematikk: data, modellering og berekningar og Matematikk: teoretisk og anvend matematikk</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Universitetet i Oslo</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Matematikk R1 + R2 og enten fysikk 1 + 2, kjemi 1 + 2, biologi 1 + 2, informasjonsteknologi 1 + 2, geofag 1 + 2, teknologi og forskingslære 1 + 2 eller samfunnsøkonomi 1 + 2</td></tr></tbody></table></div><p data-uid="0" class="morTag_am no-text-indent avsnitt"><em class=" ">Tabell C: Spesielle opptakskrav for opptak til arkitekturfag og teknologiske fag (§ 4-4)</em></p><div class="lovdataDocumentTable  margin_1 border_1  body_margin_1 body_border_1 font_  tabell"><table class="lovdataDocumentTable  margin_1 border_1  body_margin_1 body_border_1 font_  morTableWidthPercent100"><colgroup><col class="morTableWidthPercent25" span="1"/><col class="morTableWidthPercent15" span="1"/><col class="morTableWidthPercent40" span="1"/></colgroup><thead><tr><th class="  morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Studium</em></th><th class="  morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Institusjon</em></th><th class="  morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Spesielle opptakskrav</em></th></tr></thead><tbody><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">Integrert masterstudium i arkitektur</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Noregs teknisk-naturvitskaplege universitet</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Matematikk R1 + R2 og fysikk 1. Søkarar med 2-årig teknisk fagskule etter rammeplan fastsett av departementet 1998–1999 og tidlegare studieordningar fyller krava for opptak utan omsyn til dei spesielle krava i matematikk og fysikk som er fastsette her.</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">Integrert masterstudium i arkitektur</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Arkitektur- og designhøgskolen i Oslo og Bergen arkitekthøgskole</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Bestått opptaksprøve etter nærare reglar fastsette av institusjonen.</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">Integrert masterstudium i teknologiske fag</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Alle med unntak av Noregs teknisk-naturvitskaplege universitetet</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Matematikk R1 + R2 og fysikk 1.<br/>Følgande søkarar oppfyller krava for opptak utan omsyn til dei spesielle krava i matematikk og fysikk:<br/>a. Søkarar med 2-årig teknisk fagskule etter rammeplan fastsett av departementet i 1998–1999 og tidlegare studieordningar<br/>b. Søkarar med bestått 1-årig forkurs for 3-årig ingeniørutdanning og integrert masterstudium i teknologiske fag etter fagplan av 2014<br/>c. Søkarar med bestått 1-årig forkurs for ingeniørutdanning og maritime studium.</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">Integrert masterstudium i teknologiske fag</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Noregs teknisk-naturvitskaplege universitetet</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Matematikk R1 + R2 og fysikk 1. Minimum karakteren 4 i matematikk R2.<br/>Følgande gjeld for søkarar etter tidlegare ordningar mv.:<br/>d. Søkarar med nyare godkjend 2-årig fagskuleutdanning i tekniske fag må dokumentere tilsvarande kunnskapar i matematikk og fysikk.<br/>e. Søkarar med 2-årig teknisk fagskule etter rammeplan fastsett av departementet i 1998–1999 og tidlegare studieordningar må dokumentere kunnskapar tilsvarande matematikk R2 med eit gjennomsnitt på minimum karakteren 4.<br/>f. Søkarar med bestått 1-årig forkurs for 3-årig ingeniørutdanning og integrert masterstudium i teknologiske fag etter fagplan av 2014 og søkarar med 1-årig forkurs for ingeniørutdanning og maritime studium oppfyller fagkrava for opptak utan omsyn til dei spesielle fagkrava i matematikk og fysikk, men må ha ha karakteren C eller betre i matematikk frå forkurs.</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">3-årig ingeniørutdanning</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Alle</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Matematikk R1 + R2 og fysikk 1.<br/>Følgande søkarar oppfyller krava for opptak utan omsyn til dei spesielle krava i matematikk og fysikk:<br/>g. Søkarar med 2-årig teknisk fagskule etter rammeplan fastsett av departementet i 1998-1999 og tidlegare studieordningar<br/>h. Søkarar som har generell studiekompetanse og har bestått et realfagskurs med ett semesters omfang med fordypning i matematikk og fysikk<br/>i. Søkarar med bestått 1-årig forkurs for 3-årig ingeniørutdanning og integrert masterstudium i teknologiske fag etter fagplan av 2014<br/>j. Søkarar med bestått 1-årig forkurs for ingeniørutdanning og maritime studium.<br/>Det spesielle opptakskravet i matematikk og fysikk gjeld ikkje for søkarar som blir tekne opp til treterminordning på 3-årig ingeniørutdanning.</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">Tradisjonelt bygghandverkstudium</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Alle</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Relevant fag- eller sveinebrev</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">Landskapsarkitekturstudium</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Arkitektur- og designhøgskolen i Oslo</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Bestått opptaksprøve etter nærare reglar fastsette av institusjonen.</td></tr></tbody></table></div><p data-uid="0" class="morTag_am no-text-indent avsnitt"><em class=" ">Tabell D: Spesielle opptakskrav for opptak til økonomiske og administrative fag</em></p><div class="lovdataDocumentTable  margin_1 border_1  body_margin_1 body_border_1 font_  tabell"><table class="lovdataDocumentTable  margin_1 border_1  body_margin_1 body_border_1 font_  morTableWidthPercent100"><colgroup><col class="morTableWidthPercent25" span="1"/><col class="morTableWidthPercent15" span="1"/><col class="morTableWidthPercent40" span="1"/></colgroup><thead><tr><th class="  morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Studium</em></th><th class="  morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Institusjon</em></th><th class="  morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Spesielle opptakskrav</em></th></tr></thead><tbody><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">Integrert masterstudium i økonomisk-administrative fag</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Alle</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Matematikk R1 eller matematikk S1 + S2<br/>Eller ha krav om minimum karakteren 4,0 i fellesfaget matematikk (224 timar)</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">Integrert masterstudium i økonomi og leiing</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Alle</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Matematikk R1 eller matematikk S1 + S2<br/>Eller ha krav om minimum karakteren 4,0 i fellesfaget matematikk (224 timar)</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">Integrert masterstudium i samfunnsøkonomi</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Alle</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Matematikk R1 eller matematikk S1 + S2<br/>Eller ha krav om minimum karakteren 4,0 i fellesfaget matematikk (224 timar)</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">Bachelor of Data Science for Business</td><td class="  morTableVerticalAlignTop morTableAlignLeft">BI</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Matematikk R1 eller matematikk S1 + S2<br/>Eller ha krav om minimum karakteren 4,0 i fellesfaget matematikk (224 timar)</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">Bachelorstudium i økonomi, leiing og IT</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Noregs miljø- og biovitskaplege universitet.</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Matematikk R1 eller matematikk S1 + S2<br/>Eller ha krav om minimum karakteren 4,0 i fellesfaget matematikk (224 timar)</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">Bachelorstudium i samfunnsøkonomi</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Alle</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Matematikk R1 eller matematikk (S1 + S2)<br/>Eller ha krav om minimum karakteren 4,0 i fellesfaget matematikk (224 timar)</td></tr></tbody></table></div><p data-uid="0" class="morTag_am no-text-indent avsnitt"><em class=" ">Tabell E: Spesielle opptakskrav for opptak til lærarutdanningar</em></p><div class="lovdataDocumentTable  margin_1 border_1  body_margin_1 body_border_1 font_  tabell"><table class="lovdataDocumentTable  margin_1 border_1  body_margin_1 body_border_1 font_  morTableWidthPercent100"><colgroup><col class="morTableWidthPercent25" span="1"/><col class="morTableWidthPercent15" span="1"/><col class="morTableWidthPercent40" span="1"/></colgroup><thead><tr><th class="  morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Studium</em></th><th class="  morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Institusjon</em></th><th class="  morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Spesielle opptakskrav</em></th></tr></thead><tbody><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">Grunnskulelærarutdanning og 5-årig lektorutdanning</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Alle</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Minimum 35 skulepoeng og eit gjennomsnitt på minimum karakteren 3 i fellesfaget norsk og 4 i fellesfaget matematikk eller minimum 40 skulepoeng og eit gjennomsnitt på minimum karakteren 3 i fellesfaget norsk og 3 i fellesfaget matematikk.<br/>Karakterkravet i matematikk gjeld ikkje for søkarar som kan dokumentere bestått programfag i matematikk med eit omfang på minst 140 timar eller tilsvarande.<br/>For søkarar som har hatt samisk som førstespråk eller andrespråk og søkarar som har hatt kvensk eller finsk som andrespråk, gjeld karakterkravet i norsk gjennomsnittet av karakterane i første- og andrespråket. For søkarar som har hatt norsk teiknspråk, gjeld karakterkravet i norsk gjennomsnittet av karakterane i norsk teiknspråk og norsk for elever med teiknspråk.<br/>Institusjonane kan sjølv fastsette krav om at søkarar i tillegg må gjennomføre ei opptaksprøve i form av eit intervju etter nærare reglar fastsette av institusjonen.</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">Samisk grunnskulelærarutdanning</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Alle</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Tillegg til dei spesielle opptakskrava som gjeld generelt for grunnskulelærarutdanning:<br/>Søkarar må dokumentere kunnskapar i samisk språk etter nærare reglar fastsette av institusjonen.</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">Samisk barnehagelærarutdanning</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Alle</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Søkarar må dokumentere kunnskapar i samisk språk etter nærare reglar fastsette av institusjonen.</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">Grunnskulelærarutdanning med musikk</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Alle</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Tillegg til dei spesielle opptakskrava som gjeld generelt for grunnskulelærarutdanning:<br/>Institusjonane kan sjølv fastsette krav om at søkarane kan dokumentere kunnskapar og ferdigheiter i musikk etter nærare reglar fastsette av institusjonen.</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">Grunnskulelærarutdanning og 5-årig lektorutdanning med realfag, miljø- og naturfag</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Alle</td><td class="  morTableVerticalAlignTop morTableAlignLeft">I staden for dei spesielle opptakskrava som gjeld generelt for grunnskulelærarutdanning:<br/>Minimum 35 skulepoeng og eit gjennomsnitt på minimum karakteren 3 i fellesfaget norsk.<br/>Matematikk R1 eller matematikk S1 + S2 og enten matematikk R2, fysikk 1 + 2, kjemi 1 + 2, biologi 1 + 2, informasjonsteknologi 1 + 2, geofag 1 + 2 eller teknologi og forskingslære 1 + 2.<br/>Institusjonane kan sjølv fastsette krav om matematikk R1 + R2 i tillegg til eitt av dei andre realfaga som nemnt over.</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">Lærarutdanning i praktiske og estetiske fag og lærarutdanning i praktiske og estetiske fag for trinn 1–13 (5-årig)</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Alle</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Minimum 35 skulepoeng og eit gjennomsnitt på minimum karakteren 3 i fellesfaget norsk og 3 i fellesfaget matematikk.<br/>For lærarutdanning i praktiske og estetiske fag for trinn 1–13, med musikk, dans og/eller drama kan institusjonane i tillegg sjølv fastsette krav om at søkarar må dokumentere kunnskapar og ferdigheiter i musikk, dans eller drama etter nærare reglar fastsette av institusjonen.</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">Grunnutdanning i musikk, dans og drama som er pedagogisk retta</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Alle</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Institusjonane kan sjølv fastsette krav om at søkarar må dokumentere kunnskapar og ferdigheiter i musikk, dans eller drama etter nærare reglar fastsette av institusjonen.</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">Yrkesfaglærarutdanning</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Alle</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Fag- eller sveinebrev eller anna bestått 3-årig yrkesutdanning i skule frå vidaregåande opplæring og 2 års relevant arbeidserfaring etter avslutta utdanning. I dei tilfella der ein må ha autorisasjon for å praktisere i yrket, må ein også ha autorisasjon for å kome inn på yrkesfaglærarutdanninga.</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">3-årig lærarutdanning for tospråklege lærarar</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Alle</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Eit gjennomsnitt på minimum karakteren 3 i fellesfaget norsk og tospråkleg kompetanse etter nærare reglar fastsette av institusjonen.</td></tr></tbody></table></div><p data-uid="0" class="morTag_am no-text-indent avsnitt"><em class=" ">Tabell F: Dispensasjonsordning for nivåkrav til lærarutdanningar</em></p><div class="lovdataDocumentTable  margin_1 border_1  body_margin_1 body_border_1 font_  tabell"><table class="lovdataDocumentTable  margin_1 border_1  body_margin_1 body_border_1 font_  morTableWidthPercent100"><colgroup><col class="morTableWidthPercent40" span="2"/></colgroup><thead><tr><th class="  morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Studium med dispensasjon frå krava til karakter i norsk og matematikk og krava til skulepoeng</em></th><th class="  morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Institusjon</em></th></tr></thead><tbody><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">Grunnskulelærarutdanning for trinn 1–7, grunnskulelærarutdanning for trinn 5–10</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Høgskolen i Østfold</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">Grunnskulelærarutdanning for trinn 1–7, grunnskulelærarutdanning for trinn 5–10</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Høgskulen i Volda</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">Grunnskulelærarutdanning for trinn 1–7, grunnskulelærarutdanning for trinn 5–10, lærarutdanning i praktiske og estetiske fag for trinn 1–13, grunnskolelærarutdanning for trinn 1–10</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Høgskulen på Vestlandet</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">Grunnskulelærarutdanning for trinn 1–7 og grunnskulelærarutdanning for trinn 5–10</td><td class="  morTableVerticalAlignTop morTableAlignLeft">NLA Høgskolen</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">Grunnskulelærarutdanning for trinn 1–7, grunnskulelærarutdanning for trinn 5–10, samisk grunnskulelærarutdanning for trinn 1–7, lærarutdanning i praktiske og estetiske fag for trinn 1–13, lektorutdanning, grunnskulelærarutdanning for trinn 1–10</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Nord universitet</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">Grunnskulelærarutdanning for trinn 1–7, grunnskulelærarutdanning for trinn 5–10, grunnskulelærarutdanning for trinn 1–7 med steinerpedagogikk, lærarutdanning i praktiske og estetiske fag for trinn 1–13</td><td class="  morTableVerticalAlignTop morTableAlignLeft">OsloMet–storbyuniversitetet</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">Grunnskulelærarutdanning for trinn 1–7, grunnskulelærarutdanning for trinn 5–10, lektorutdanning</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Universitetet i Tromsø – Noregs arktiske universitet</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">Grunnskulelærarutdanning for trinn 1–7, grunnskulelærarutdanning for trinn 5–10, lektorutdanning, lærarutdanning i praktiske og estetiske fag for trinn 1–13</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Universitetet i Innlandet</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">Grunnskulelærarutdanning for trinn 1–7, grunnskulelærarutdanning for trinn 5–10, lektorutdanning</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Universitetet i Stavanger</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">Grunnskulelærarutdanning for trinn 1–7, grunnskulelærarutdanning for trinn 5–10, lærarutdanning i praktiske og estetiske fag for trinn 1–13, grunnskulelærarutdanning for trinn 1–10</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Universitetet i Søraust-Noreg</td></tr></tbody></table></div><div class="lovdataDocumentTable  margin_1 border_1  body_margin_1 body_border_1 font_  tabell"><table class="lovdataDocumentTable  margin_1 border_1  body_margin_1 body_border_1 font_  morTableWidthPercent100"><colgroup><col class="morTableWidthPercent40" span="2"/></colgroup><thead><tr><th class="  morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Studium med dispensasjon frå krava til karakter i matematikk</em></th><th class="  morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Institusjon</em></th></tr></thead><tbody><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">Lektorutdanning</td><td class="  morTableVerticalAlignTop morTableAlignLeft">MF – vitenskapelig høyskole</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">Grunnskulelærarutdanning for trinn 1–7, grunnskulelærarutdanning for trinn 5–10, lektorutdanning med engelsk i første studieår, lektorutdanning med framandspråk i første studieår, lektorutdanning med historie første studieår, lektorutdanning med idrett i første studieår, lektorutdanning med norsk i første studieår, lektorutdanning med religion i første studieår og lektorutdanning med samfunnskunnskap i første studieår</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Universitetet i Agder</td></tr></tbody></table></div><div class="lovdataDocumentTable  margin_1 border_1  body_margin_1 body_border_1 font_  tabell"><table class="lovdataDocumentTable  margin_1 border_1  body_margin_1 body_border_1 font_  morTableWidthPercent100"><colgroup><col class="morTableWidthPercent40" span="2"/></colgroup><thead><tr><th class="  morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Studium med dispensasjon frå krava til karakter i matematikk og krava til skulepoeng</em></th><th class="  morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Institusjon</em></th></tr></thead><tbody><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">Grunnskulelærarutdanning for trinn 1–7 og grunnskulelærarutdanning for trinn 5–10</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Samisk høgskole</td></tr></tbody></table></div><p data-uid="0" class="morTag_am no-text-indent avsnitt"><em class=" ">Tabell G: Spesielle opptakskrav for opptak til engelskspråklege studium</em></p><div class="lovdataDocumentTable  margin_1 border_1  body_margin_1 body_border_1 font_  tabell"><table class="lovdataDocumentTable  margin_1 border_1  body_margin_1 body_border_1 font_  morTableWidthPercent100"><colgroup><col class="morTableWidthPercent25" span="1"/><col class="morTableWidthPercent15" span="1"/><col class="morTableWidthPercent40" span="1"/></colgroup><thead><tr><th class="  morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Studium</em></th><th class="  morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Institusjon</em></th><th class="  morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Spesielle opptakskrav</em></th></tr></thead><tbody><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">Bachelorstudium og integrert masterstudium som i sin heilskap har engelsk som undervisningsspråk</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Alle</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Institusjonane kan sjølv fastsette krav om minimum karakteren 4 i fellesfaget engelsk. Eventuelle karakterkrav gjeld ikkje for søkarar som kan dokumentere bestått programfag i engelsk med eit omfang på minst 140 timar eller tilsvarande.</td></tr></tbody></table></div><p data-uid="0" class="morTag_am no-text-indent avsnitt"><em class=" ">Tabell H: Spesielle opptakskrav for opptak til kunstfag</em></p><p data-uid="0" class="morTag_a avsnitt">Studium og institusjonar med krav om opptaksprøve etter nærare reglar fastsette av institusjonen.</p><div class="lovdataDocumentTable  margin_1 border_1  body_margin_1 body_border_1 font_  tabell"><table class="lovdataDocumentTable  margin_1 border_1  body_margin_1 body_border_1 font_  morTableWidthPercent100"><colgroup><col class="morTableWidthPercent40" span="2"/></colgroup><thead><tr><th class="  morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Studium</em></th><th class="  morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Institusjon</em></th></tr></thead><tbody><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">Studium i utøvande og skapande musikk</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Alle</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">Studium i scenekunst</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Alle</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">Forfattarstudium</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Alle</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">Studium i dansevitskap</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Alle</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">Studium i utøvande og skapande kunst</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Noregs teknisk-naturvitskaplege universitet, Universitetet i Stavanger, Universitetet i Tromsø – Noregs arktiske universitet og Høyskolen Kristiania</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">Studium ved fakultet for kunst, musikk og design</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Universitetet i Bergen</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">Alle studium</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Kunsthøgskolen i Oslo</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">Studium i musikkteknologi</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Noregs teknisk-naturvitskaplege universitet</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">Studium i musikkvitskap</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Noregs teknisk-naturvitskaplege universitet og Universitetet i Oslo</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">Bachelorstudium i dansekunst</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Høyskolen for dansekunst</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">Bachelorstudium i manus</td><td class="  morTableVerticalAlignTop morTableAlignLeft">NSKI Høgskole</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">Studium i film- og audiovisuelle kunstformer</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Universitetet i Innlandet</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">Årsstudium i instrumentmaking</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Universitetet i Søraust-Noreg</td></tr></tbody></table></div><p data-uid="0" class="morTag_am no-text-indent avsnitt"><em class=" ">Tabell I: Spesielle opptakskrav for opptak til diverse studium</em></p><div class="lovdataDocumentTable  margin_1 border_1  body_margin_1 body_border_1 font_  tabell"><table class="lovdataDocumentTable  margin_1 border_1  body_margin_1 body_border_1 font_  morTableWidthPercent100"><colgroup><col class="morTableWidthPercent25" span="1"/><col class="morTableWidthPercent15" span="1"/><col class="morTableWidthPercent40" span="1"/></colgroup><thead><tr><th class="  morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Studium</em></th><th class="  morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Institusjon</em></th><th class="  morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Spesielle opptakskrav</em></th></tr></thead><tbody><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">Spesialtilpassa studium for døve</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Noregs teknisk-naturvitskaplege universitet</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Søkarar må dokumentere ferdigheiter i norsk teiknspråk etter nærare reglar fastsette av institusjonen.</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">Alle studium</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Samisk høgskole</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Søkarar må dokumentere kunnskapar i samisk språk etter nærare reglar fastsette av institusjonen.</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">Studium i samiske språk</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Alle</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Søkarar må dokumentere kunnskapar i samisk språk etter nærare reglar fastsette av institusjonen.</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">Høgskulekandidatstudium som trafikklærar</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Alle</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Søkarar må oppfylle krava til førarkort som gjeld for godkjenning som trafikklærar.</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">Høgskulekandidatstudium som trafikklærar for tunge klassar</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Nord universitet</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Søkarar må oppfylle krava til førarkort for klassane BECEDE per 1. mars i opptaksåret, og dokumenterer tre års arbeidserfaring på heiltid per 1. mars i opptaksåret med køyretøy som har tillaten totalvekt over 16 tonn.</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">Årsstudium i paramedicutdanning (årsstudium)</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Alle</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Fagbrev som ambulansearbeidar og to års arbeidserfaring frå ambulanseyrket etter oppnådd fagbrev.</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">Studium i luftfartsfag</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Alle</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Matematikk R1 eller matematikk S1 + S2 og fysikk 1, og bestått opptaksprøve etter nærare reglar fastsette av institusjonen.</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">3-årig bachelorstudium i journalistikk</td><td class="  morTableVerticalAlignTop morTableAlignLeft">OsloMet – storbyuniversitetet</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Minimum karakteren 4 i fellesfaget norsk.</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">1-årig studium i Arktisk naturguide</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Universitetet i Tromsø – Noregs arktiske universitet</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Gyldig førarkort klasse S eller klasse B og dokumentere relevant arbeidserfaring etter nærare reglar fastsette av institusjonen.</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">Bachelorstudium i dokumentar- og TV-produksjon, bachelorstudium i dokumentar- og TV-regi, bachelorstudium i prosjekt- og produksjonsleiing for dokumentar og TV og bachelorstudium i animasjon og digital kunst</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Universitetet i Innlandet</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Søkarar må dokumentere kunnskapar i form av innsendt arbeid og bestå opptaksprøve etter nærare reglar fastsette av institusjonen.</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">Fotojournaliststudium, produktdesignstudium, bachelorstudium i tolking i offentleg sektor og bachelorstudium i norsk teiknspråk</td><td class="  morTableVerticalAlignTop morTableAlignLeft">OsloMet – storbyuniversitetet</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Bestått opptaksprøve etter nærare reglar fastsette ved institusjonen</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">Animasjonstudium</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Høgskulen i Volda</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Bestått opptaksprøve etter nærare reglar fastsette ved institusjonen</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">Integrert masterstudium i design</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Arkitektur- og designhøgskolen i Oslo</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Bestått opptaksprøve etter nærare reglar fastsette ved institusjonen</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">Alle studium</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Steinerhøyskolen</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Bestått opptaksprøve etter nærare reglar fastsette av institusjonen</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">Bachelorstudium i Art Direction,<br/>bachelorstudium i Grafisk design,<br/>bachelorstudium i tekst og skribent,<br/>bachelorstudium i film og TV,<br/>bachelorstudium i manus,<br/>bachelorstudium i lyddesign og<br/>bachelorstudium i interiørarkitektur</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Høyskolen Kristiania</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Bestått opptaksprøve etter nærare reglar fastsette av institusjonen</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">Bachelor i straffegjennomføring</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Høgskolen for kriminalomsorg</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Søkarar må vere eigna til teneste i Kriminalomsorga, bestå opptaksprøve etter nærare reglar fastsette av institusjonen, og ha gyldig førarkort klasse B.</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">Desentralisert utdanning eller deltidsutdanning</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Alle</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Institusjonane kan sjølv fastsette spesielle opptakskrav i form av relevant arbeidserfaring og arbeidstilknyting i studietida. Det kan stillast krav om inntil 5 års arbeidserfaring.</td></tr></tbody></table></div></div></div><a class="namedAnchor" name="kapII"></a><a class="namedAnchor" name="kapii"></a><div data-level="1" data-id="KAPITTEL_2" data-refID="kapII" class="morTag_bz center kapittel" id="KAPITTEL_2"><h2 class="  ">II</h2><p data-uid="0" class="morTag_a avsnitt">Endringsforskrifta trer i kraft 1. januar 2027.</p></div></div></div></div>
+		</div>
+	</div>
+	<ul class="pager">
+
+		<li class="previous">
+        
+		</li>
+				<li class="complete">
+
+				</li>
+		<li class="next ">
+
+		</li>
+	</ul>
+
+
+	</div> <!-- / Wrapper-->
+
+	<div class="modal fade" id="deleModal" tabindex="-1" role="dialog" aria-labelledby="del" aria-hidden="true">
+		<div class="modal-dialog">
+			<div class="modal-content">
+				<div class="modal-header">
+					<button type="button" class="close" data-dismiss="modal" aria-hidden="true">&times;</button>
+					<p id="del" class="modal-title">Del dokument</p>
+				</div>
+						<div class="modal-body">
+							<input id="urlTextInput" aria-label="Lenken som fører til denne siden" class="form-control dele-url" value="https://lovdata.no/LTI/forskrift/2026-12-17-3086" autoselect/>
+							<a class="btn btn-primary btn-block URL" tabindex="0" role="button">Kopier URL</a>
+							<a class="btn btn-primary btn-block twitter" href="" target="_blank" role="button">Del på X</a>
+							<a class="btn btn-primary btn-block facebook" href="" target="_blank" role="button">Del på Facebook</a>
+							<a class="btn btn-primary btn-block linkedin" href="" target="_blank" role="button">Del på LinkedIn</a>
+							<a class="btn btn-primary btn-block email" href="" role="button">Del på e-post</a>
+						</div>
+			</div>
+			<!-- /.modal-content -->
+		</div>
+		<!-- /.modal-dialog -->
+	</div><!-- /.modal -->
+
+</main>
+
+	<script type="text/javascript">
+		$('.btn.btn-primary.btn-block.URL').click(function () {
+			$(".btn.btn-primary.btn-block.URL").select();
+			// Copy text to clipboard
+			document.execCommand('copy');
+		});
+		$(document).ready(function () {
+			var isSafari = /Safari/.test(navigator.userAgent) && /Apple Computer/.test(navigator.vendor);
+			if (navigator.userAgent.match(/(iPhone|iPod|iPad)/i) || isSafari) { // iOS + Safari does not like to have this decoded
+			} else if (location.hash != '' && decodeURIComponent(location.hash) != location.hash) {
+				location.hash = decodeURIComponent(location.hash);
+			} else if (window.location.hash == '') {
+			}
+		});
+	</script>
+
+
+
+<aside role="region" aria-labelledby="faq" class="help closed hidden-xs">
+	<h1 class="sr-only" id="faq">Brukerveiledning</h1>
+	<div class="open-help">
+		<button aria-label="Åpne informasjon om brukerveiledning" aria-expanded="false">
+			<span aria-hidden="true" class="toggle-open ss-icon ss-symbolicons-block">&#x2753;</span>
+			<span aria-hidden="true" class="toggle-close ss-icon ss-symbolicons-block">&#x2421;</span>
+		</button>
+		<noscript>
+			<a aria-label="Gå til hjelpeside" class="open-help-noscript" href="/info/faq"></a>
+		</noscript>
+	</div>
+	<div class="help-container hiddenSidePanel" aria-hidden="true">
+		<h2>Trenger du brukerveiledning?</h2>
+		<p><a class="infolink" href="/info/faq">Få svar på ofte stilte spørsmål her (FAQ)</a></p>
+		<p>Lovdata kan dessverre ikke svare på spørsmål angående juridiske problemer. Lovdata kan heller ikke bidra med å tolke regelverket eller finne frem til rettsregler som passer i et bestemt tilfelle. Kontakt den offentlige etaten spørsmålet gjelder, eventuelt advokat eller rettshjelper hvis du har behov for slik bistand.</p>
+
+		<h2>Fant du ikke det du lette etter?</h2>
+		<p>Send en e-post til <a class="infolink" href="mailto:support@lovdata.no">support@lovdata.no</a></p>
+	</div>
+</aside>
+<footer class="footer">
+	<a href="/info/personvern#cookies" class="cookieInfo" aria-hidden="true"><i class="ss-icon ss-symbolicons-line">&#x1F36A;</i><span class="cookie-label">Om informasjonskapsler</span></a>
+	<ul class="footer-nav">
+		<li><a lang="en" href="/info/information_in_english">Information in English</a></li>
+		<li class="ld-hidden-xs"><p tabindex="0" class="popover-parent" data-placement="top" data-toggle="popover" data-trigger="focus hover" title="" data-content="Hold inne Ctrl-tasten (Cmd-tasten på Mac). Trykk samtidig på + for å forstørre eller - for å forminske.">Juster tekststørrelse<span class="sr-only">Hold inne Ctrl-tasten (Cmd-tasten på Mac). Trykk samtidig på + for å forstørre eller - for å forminske.</span></p></li>
+		<li class="visible-xs"><a href="/info/faq">Hjelp</a></li>
+		<li><a href="/info/kontakt">Kontakt</a></li>
+		<li><a href="/info/brukeravtale">Brukeravtale</a></li>
+	</ul>
+</footer>
+
+	</body>
+</html>
+

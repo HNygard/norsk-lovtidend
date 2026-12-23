@@ -1,0 +1,472 @@
+
+<!DOCTYPE html
+>
+<html lang="no" class="no-js">
+
+<head>
+	
+	<!-- Le styles --><link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Caveat">
+	<!-- Modaal -->
+	<link rel="stylesheet" href="/resources/css/modaal.min.css"><!--[if lt IE 9]><![endif]--><!-- Le scripts --><script>
+			var dev = false;
+		</script>
+		<!-- Plausible -->
+		<script defer data-domain="lovdata.no" src="https://plausible.io/js/plausible.js"></script>
+		<!-- End Plausible --><!-- Modaal --><link rel="icon" href="/resources/img/logo/new/lovdata-logosymbol-stortingsrod.svg" type="image/svg+xml" sizes="16x16 32x32 48x48 64x64">
+	<link rel="apple-touch-icon-precomposed" href="/resources/img/logo/new/lovdata-logosymbol-stortingsrod.svg" type="image/svg+xml" sizes="152x152">
+	<link rel="apple-touch-icon" href="/resources/img/logo/new/lovdata-logosymbol-stortingsrod.svg" type="image/svg+xml" sizes="152x152">
+
+	<meta charset="utf-8">
+	<title>Forskrift om inntak til videregående opplæring, Agder fylkeskommune - Lovdata</title>
+	<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5">
+	<meta name="google-site-verification" content="ENJVlOsNC5zBiaC_PChgiRbBrUBjN6P-Owo6nwS9--Q"/>
+	<meta name="application-name" content="Lovdata"/>
+	<meta property="fb:admins" content="711945576, 714678011"/>
+		<meta name="robots" content="noodp">
+		<meta name="description" content="Forskrift om inntak til videregående opplæring, Agder fylkeskommune">
+		<meta name="twitter:card" content="summary"/>
+		<meta name="twitter:description" content="Forskrift om inntak til videregående opplæring, Agder fylkeskommune">
+		<meta name="twitter:site" content="@lovdata"/>
+		<meta name="twitter:title" content="Forskrift om inntak til videregående opplæring, Agder fylkeskommune"/>
+</head>
+
+	<body class="template-document">
+
+	<div aria-hidden="true" class="print-logo">
+		<img src="/resources/img/logo/new/lovdata-logo-primaer.svg" alt="Lovdata-logo"/>
+	</div>
+
+	<div id="skiplinks">
+		<a href="#main-content">Til hovedinnhold</a>
+	</div>
+
+<header>
+	<div class="ld-navbar" id="ld-navbar">
+
+		<a class="logo" href="/" aria-label="Til forsiden"></a>
+
+				<button class="open-search" aria-label="Åpne søk">
+			<i class="ss-icon ss-symbolicons-block" aria-hidden="true">&#x1F50D;</i>
+		</button>
+
+		<div class="middleContainer">
+			<a tabindex="0" role="button" aria-label="Åpne/lukk meny" class="menu_toggler" aria-expanded="false">
+				<span></span>
+			</a>
+
+			<form class="mainSearch" role="search" id="sok" action="/sok" METHOD="get">
+
+
+				<script>
+					document.addEventListener("DOMContentLoaded", function () {
+						const searchInput = document.getElementById("globSearch");
+						const form = document.querySelector("form");
+
+						form.addEventListener("submit", function () {
+							searchInput.classList.add("loading");
+						});
+
+						searchInput.addEventListener('keydown', event => { //Turn textarea into input.
+							if (event.code === 'Enter') {
+								event.preventDefault();
+								form.submit();
+								searchInput.classList.add("loading");
+							}
+						});
+					});
+
+					var searchInDocumentPlaceholder = '';
+					var searchInDocument = '';
+
+					// JavaScript function to monitor input and apply changes
+					document.addEventListener("DOMContentLoaded", function () {
+						const searchInput = document.getElementById("globSearch");
+						const form = document.getElementById("sok");
+						const wordCounter = document.getElementById("word-counter");
+						const freeSearchHelpText = document.getElementById("freesearch-help-text");
+						const bottomInfo = document.getElementById("search-bottom-info");
+
+						searchInput.placeholder = 'Søk med opp til fem søkeord eller skriv lengre for å gjøre et frisøk'
+
+						// Handle changes to the form class and action
+						searchInput.addEventListener("input", function () {
+							var startsWithQuote = (searchInput.value.startsWith("\"") || searchInput.value.startsWith("\'") || searchInput.value.startsWith("«"));
+							var blankSpaceCount = (searchInput.value.match(/ ./g) || []).length;
+							if (blankSpaceCount !== 0) {
+								blankSpaceCount += 1;
+							}
+
+							if (blankSpaceCount > 5 && !startsWithQuote) {
+								wordCounter.style.visibility = "visible"
+								searchInput.classList.add("expanded");
+
+								// Change the form action to "/frisok"
+								form.setAttribute("action", "/frisok");
+								form.setAttribute("method", "POST");
+								wordCounter.innerHTML = searchInput.value.length + "/500";
+								freeSearchHelpText.innerHTML = 'Nå gjør du et frisøk. Du kan stille et spørsmål, forklare en situasjon eller beskrive hva du leter etter.'
+								searchInput.classList.add("frisok-icon")
+							} else {
+								if (blankSpaceCount === 0) {
+									bottomInfo.style.display = "none"
+								} else {
+									bottomInfo.style.display = "flex"
+									wordCounter.innerHTML = blankSpaceCount + "/5";
+									freeSearchHelpText.innerHTML = 'Bruk mer enn fem søkeord for å gjøre et frisøk.'
+								}
+
+								searchInput.classList.remove("expanded");
+								searchInput.classList.remove("frisok-icon")
+
+								form.setAttribute("action", "/sok"); // Set the form action back to "/sok"
+								form.setAttribute("method", "GET");
+							}
+						});
+
+						const updateHeightOfSearchBox = () => {
+							var expandedSearchField = 0
+							searchInput.style.height = 'auto';
+							const newHeightOfInput = expandedSearchField + searchInput.scrollHeight;
+							searchInput.style.height = newHeightOfInput + 'px';
+						};
+						searchInput.addEventListener('input', updateHeightOfSearchBox);
+					});
+				</script>
+
+				<div class="search">
+					<label class="sr-only" for="globSearch">Søketekst</label>
+					<span class="search-box-container">
+						<div class="search-box-container-absolute">
+							<textarea class="search-input" type="text" id="globSearch" name="q"
+							
+							placeholder="Søk med opp til fem søkeord eller skriv lengre for å gjøre et frisøk"></textarea>
+							<div class="search-bottom-info" id="search-bottom-info">
+								<div class="freesearch-help-text" id="freesearch-help-text"></div>
+								<div class="word-counter" id="word-counter" title="Dersom du bruker mer enn fem søkeord vil du utføre et frisøk"></div>
+							</div>
+						</div>
+					</span>
+					<input type="submit" class="submit" value="Søk">
+					<div class="close-mobile-search">Avbryt</div>
+				</div>
+			</form>
+		</div>
+		<a class="pro-login" href="/pro&#x2f;LTII&#x2f;forskrift&#x2f;2026-12-15-3130" title="Logg inn"><span>Logg inn</span><i class="ss-icon ss-symbolicons-block">&#x1F512;</i></a>
+	</div>
+</header>
+	<nav aria-labelledby="menuHeader">
+		<h1 class="sr-only" id="menuHeader">Hovedmeny</h1>
+		<!-- Menu content -->
+		<div class="leftPanel">
+		<div class="left-menu" aria-hidden="true">
+			<div class="menu-item-container hidden">
+				<ul class="top-level-menu">
+					<li class="resIcon top-level">
+						<div class="gmi-container leftIcon">
+							<button class="gliding-menu-item menuTgl" aria-expanded="false">Rettskilder</button>
+						</div>
+						<ul class="second-level-menu hiddenSubMenu" aria-hidden="true">
+							<li class="lovIcon second-level-icon resources">
+								<div class="gmi-container leftIcon">
+									<a class="gliding-menu-item" href="/register/lover">Lover</a>
+								</div>
+							</li>
+							<li class="sntForIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/forskrifter">Sentrale forskrifter mv.</a></div>
+							</li>
+							<li class="lokForIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/lokaleForskrifter">Lokale forskrifter</a></div>
+							</li>
+							<li class="ltIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/lovtidend">Norsk Lovtidend</a></div>
+							</li>
+							<li class="storVedIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/stortingsvedtak">Stortingsvedtak</a></div>
+							</li>
+							<li class="eosIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/eosAvtalen">EØS-avtalen</a></div>
+							</li>
+							<li class="traIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/traktater">Norges traktater</a></div>
+							</li>
+							<li class="decIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/avgjørelser">Rettsavgjørelser</a></div>
+							</li>
+							<li class="trrIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/trygderetten">Trygderettssaker</a></div>
+							</li>
+							<li class="tarIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/tariffavtaler">Tariffavtaler</a></div>
+							</li>
+							<li class="forarbeidIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/husleietvistutvalget">Husleietvistutvalget</a></div>
+							</li>
+							<li class="forarbeidIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/personvernnemnda">Personvernnemnda</a></div>
+							</li>
+							<li class="sphIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/sph">Statens Personalhåndbok</a></div>
+							</li>
+							<li class="lovIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/loverEngelsk">Translated acts</a></div>
+							</li>
+							<li class="sntForIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/forskrifterEngelsk">Translated regulations</a></div>
+							</li>
+							<li class="decIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/avgjørelserEngelsk">Translated decisions</a></div>
+							</li>
+						</ul>
+					</li>
+					<li class="servIcon top-level">
+						<div class="gmi-container leftIcon">
+							<button class="gliding-menu-item menuTgl">Tjenester</button>
+						</div>
+						<ul class="second-level-menu hiddenSubMenu" aria-hidden="true">
+							<li class="proIcon second-level-icon">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="https://pro.lovdata.no">Lovdata Pro</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="https://www.europalov.no">Europalov.no</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/api">API</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/rss">RSS-feed</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/eli">ELI (beta)</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/publikasjoner">E-publikasjoner</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/tjenester/tidsskrift">Tidsskrifter</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="https://hjelp.lovdata.no/article/170-sokeoppdrag-og-utskrifter">Søkeoppdrag</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="http://hjelp.lovdata.no/article/97-kursinformasjon">Kurs</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/eksamen">Eksamen</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/landslov">Landsloven</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/22juli">22. juli-saken</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/advokater">Advokatoversikt</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/lenker">Lenker</a>
+								</div>
+							</li>
+						</ul>
+					</li>
+					<li class="infIcon top-level">
+						<div class="gmi-container leftIcon">
+							<button class="gliding-menu-item menuTgl">Om Lovdata</button>
+						</div>
+						<ul class="second-level-menu hiddenSubMenu" aria-hidden="true">
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/om_lovdata">Generell informasjon</a></div>
+							</li>
+							<li>
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/brukeravtale">Brukeravtale</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/redaktoransvar">Redaktøransvar</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/kontakt">Kontakt oss</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/milopolicy">Miljøpolicy</a></div>
+							</li>
+						</ul>
+					</li>
+				</ul>
+
+				<ul class="top-level-menu">
+					<li class="menuItm grlIcon top-level btmIcon">
+						<div class="gmi-container leftIcon"><a class="gliding-menu-item grl" href="https://grunnloven.lovdata.no">Grunnloven</a></div>
+					</li>
+					<li class="menuItm cookIcon top-level btmIcon">
+						<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/info/personvern">Personvern</a></div>
+					</li>
+					<li class="menuItm linkedinIcon top-level btmIcon">
+						<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="https://www.linkedin.com/company/lovdata/">Linkedin</a></div>
+					</li>
+				</ul>
+			</div>
+		</div>
+		</div>
+	</nav>
+
+<main id="main-content" class="docMain">
+
+
+	<script type="text/javascript">
+		var documentURL = "/dokument/LTII/forskrift/2026-12-15-3130";
+	</script>
+
+	<section aria-labelledby="toolHeader">
+		<h1 class="sr-only" id="toolHeader">Verktøylinje</h1>
+		<div class="fixed-header">
+			<div class="dropdown-wrap">
+				<div class="bgcDoc">
+					<p aria-hidden="true">Forskrift om inntak til videregående opplæring, Agder fylkeskommune</p>
+				</div>
+			</div>
+			<a class="open-meta-list open-meta-list-dropdown"><i class="ss-icon  ss-symbolicons-block">&#xEE00;</i></a>
+			<ul class="meta-list">
+				<li>
+					<a role="button" aria-label="Skriv ut" href="javascript:print()" class="tooltip-parent" data-toggle="tooltip" data-placement="bottom" title="Skriv ut"><i aria-hidden="true" class="ss-icon ss-symbolicons-block">&#x2399;</i></a>
+				</li>
+						<li>
+							<a role="button" tabindex="0" aria-label="Del dokument" class="tooltip-parent share-dokument" data-toggle="tooltip" data-placement="bottom" title="Del dokument" data-id="https://lovdata.no/LTII/forskrift/2026-12-15-3130"><i aria-hidden="true" class="ss-icon  ss-symbolicons-block">&#xF601;</i></a>
+						</li>
+			</ul>
+			<ul class="meta-list-dropdown">
+				<li class="mobile-only"><a><i class="ss-icon ss-symbolicons-block">&#x2399;</i>Skriv ut</a></li>
+						<li><a tabindex="0" role="button" class="share-dokument" data-id="https://lovdata.no/LTII/forskrift/2026-12-15-3130"><i aria-hidden="true" class="ss-icon  ss-symbolicons-block">&#xF601;</i>Del dokument</a></li>
+			</ul>
+		</div>
+
+	</section>
+
+
+	<div class="outer-main-content specialDoc gazetteBorder ">
+				<div class="docStatusBanner gazette"><p>Opprinnelig kunngjort versjon</p></div>
+				<div class="printDocStatusBanner gazette"><p>Opprinnelig kunngjort versjon</p></div>
+		<div class="lt-inner-main-content main-content" > 
+			<div class="header inner-max-width">
+				<p class="hjemmel small gray"></p>
+			</div>
+
+			<div id="map" class="map"></div>
+
+<div id="maincolOneColumn"><div id="lovdataDocument" class=" commentWidget desktop"><div class="lt-ajour-varsel"><a href="/static/lovtidend/ltavd2/2026/lf-20261215-3130.pdf" target="blank" role="button" class="btn btn-default docView"><img src="/resources/images/blue-document-pdf.png" alt="PDF-ikon" class="freeBtnIcon"/>PDF-versjon</a><a href="/static/lovtidend/ltavd2/2026/lf-20261215-3130.pdf.asc" target="blank" role="button" class="btn btn-default docView"><img src="/resources/images/lock.png" alt="Hengelås-ikon" class="freeBtnIcon"/>Signatur</a><a href="/xml/LTII/lf-20261215-3130.xml" target="blank" role="button" class="btn btn-default docView"><img src="/resources/images/blue-document-node.png" alt="Dokument-ikon" class="freeBtnIcon"/>XML-versjon</a></div><div class=" metaWrapper" id="documentMeta"><table style="width:100%" class="metaTitle"><tr><td class="metaTitleEmblem mediumIcons lightgray"><img width="40" style="background-size: 100%" src="/resources/images/document/lovtidend-skjold.png" alt="Norsk Lovtidend logo"/></td><td class="metaTitleText"><h1 aria-labelledby="docStatus">Forskrift om inntak til videregående opplæring, Agder fylkeskommune</h1></td></tr></table><table class=" meta" style="width:100%"><tbody><tr class="odd"><th class=" metafieldLabel">Dato</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_dato">FOR-2026-12-15-3130</td></tr><tr class="even"><th class=" metafieldLabel">Ikrafttredelse</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_ikraft">01.01.2027</td></tr><tr class="odd"><th class=" metafieldLabel">Endrer</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_endrer"><a data-id="forskrift/2024-11-19-3677" class=" reference" href="/forskrift/2024-11-19-3677">FOR-2024-11-19-3677</a></td></tr><tr class="even"><th class=" metafieldLabel">Gjelder for</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_gjelder">Agder</td></tr><tr class="odd"><th class=" metafieldLabel">Hjemmel</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_hjemmel"><a data-id="lov/2023-06-09-30/§5-1" class=" reference" href="/lov/2023-06-09-30/%C2%A75-1">LOV-2023-06-09-30-§5-1</a>, <a data-id="forskrift/2024-06-03-900/§4-5" class=" reference" href="/forskrift/2024-06-03-900/%C2%A74-5">FOR-2024-06-03-900-§4-5</a></td></tr><tr class="even"><th class=" metafieldLabel">Kunngjort</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_kunngjort">22.12.2026   kl. 15.50</td></tr><tr class="odd"><th class=" metafieldLabel">Journalnr</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_journalfoert">2026-1897</td></tr></tbody></table></div><div class="metaBottom"></div><hr class="red"/><div id="documentBody"><p data-uid="0" class="morTag_mf small no-text-indent marg"><strong class=" ">Hjemmel:</strong> Fastsatt av Agder fylkesting 15. desember 2026 med hjemmel i <a data-id="lov/2023-06-09-30/§5-1" class=" reference" href="/lov/2023-06-09-30/%C2%A75-1">lov 9. juni 2023 nr. 30 om grunnskoleopplæringa og den vidaregåande opplæringa (opplæringslova) § 5-1</a> og <a data-id="forskrift/2024-06-03-900/§4-5" class=" reference" href="/forskrift/2024-06-03-900/%C2%A74-5">forskrift 3. juni 2024 nr. 900 om grunnskoleopplæringa og den vidaregåande opplæringa (opplæringsforskrifta) § 4-5</a>.</p><a class="documentPart_scrollMargin" name="§1"></a><a name="PARAGRAF_1"></a><div data-id="PARAGRAF_1" class="morTag_p paragraf" id="PARAGRAF_1"><h2 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 1.</span><span class=" paragrafTittel "><em class=" ">Formål</em></span></span></h2><p data-uid="0" class="morTag_a avsnitt">Forskriften gir utfyllende regler for inntak til videregående opplæring i Agder fylkeskommune.</p><p data-uid="0" class="morTag_a avsnitt">Formålet er å sikre en rettferdig og forutsigbar søknadsbehandling.</p><p data-uid="0" class="morTag_a avsnitt">Forskriften skal bidra til et bærekraftig utdanningstilbud som fremmer fullføring og samfunnsdeltakelse for ungdom i Agder.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTII/forskrift/2026-12-15-3130/§1" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§2"></a><a name="PARAGRAF_2"></a><div data-id="PARAGRAF_2" class="morTag_p paragraf" id="PARAGRAF_2"><h2 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 2.</span><span class=" paragrafTittel "><em class=" ">Virkeområde</em></span></span></h2><p data-uid="0" class="morTag_a avsnitt">Denne forskriften gjelder inntak av elever til fylkeskommunale videregående skoler i Agder.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTII/forskrift/2026-12-15-3130/§2" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§3"></a><a name="PARAGRAF_3"></a><div data-id="PARAGRAF_3" class="morTag_p paragraf" id="PARAGRAF_3"><h2 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 3.</span><span class=" paragrafTittel "><em class=" ">Inntaksområder og geografisk forrang (vg1)</em></span></span></h2><p data-uid="0" class="morTag_a avsnitt">I Agder er inntak til videregående skoler poengbasert. Karakterer fra grunnskolen omregnes til poeng.</p><p data-uid="0" class="morTag_a avsnitt">Agder fylkeskommune er i tillegg delt inn i geografiske inntaksområder.</p><p data-uid="0" class="morTag_a avsnitt">Formålet med inntaksområdene er å styrke søkernes mulighet til å få plass på en skole i nærheten av hjemmet, redusere reisevei og sikre skolene et mer forutsigbart elevtall.</p><p data-uid="0" class="morTag_a avsnitt">Ved søknad til vg1 har søkere geografisk forrang til skolen(e) i det inntaksområdet de er folkeregistrert i per 1. mars, men det kan søkes i hele Agder.</p><p data-uid="0" class="morTag_a avsnitt">Dersom et utdanningsprogram ikke tilbys i søkerens eget inntaksområde, gjelder forrangen ved alle skoler i Agder som har dette tilbudet.</p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><em class=" ">Inntaksområde Kristiansand</em></p><p data-uid="0" class="morTag_a avsnitt">Kommuner: Kristiansand (1) (2) (3).</p><p data-uid="0" class="morTag_a avsnitt">Skoler:</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">•</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Søgne videregående skole</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">•</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Kristiansand katedralskole Gimle</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">•</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Kvadraturen videregående skole</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">•</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Tangen videregående skole</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">•</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Vågsbygd videregående skole</td></tr></table><p data-uid="0" class="morTag_am no-text-indent avsnitt"><em class=" ">Inntaksområde Birkenes og Lillesand</em></p><p data-uid="0" class="morTag_a avsnitt">Kommuner: Lillesand og Birkenes (4).</p><p data-uid="0" class="morTag_a avsnitt">Skole:</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">•</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Lillesand videregående skole (3)</td></tr></table><p data-uid="0" class="morTag_am no-text-indent avsnitt"><em class=" ">Inntaksområde Grimstad</em></p><p data-uid="0" class="morTag_a avsnitt">Kommuner: Grimstad.</p><p data-uid="0" class="morTag_a avsnitt">Skole:</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">•</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Dahlske videregående skole</td></tr></table><p data-uid="0" class="morTag_am no-text-indent avsnitt"><em class=" ">Inntaksområde Indre Agder (4) (5) (6)</em></p><p data-uid="0" class="morTag_a avsnitt">Kommuner: Bygland, Iveland, Vennesla, Evje og Hornnes, Hægebostad (8) og Åseral.</p><p data-uid="0" class="morTag_a avsnitt">Skoler:</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">•</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Setesdal videregående skole, Hornnes</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">•</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Setesdal videregående skole, Hovden</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">•</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Setesdal videregående skole, Valle</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">•</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Vennesla videregående skole (1)</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">•</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Byremo videregående skole (2) (7)</td></tr></table><p data-uid="0" class="morTag_am no-text-indent avsnitt"><em class=" ">Inntaksområde Lindesnes</em></p><p data-uid="0" class="morTag_a avsnitt">Kommuner: Lindesnes (5).</p><p data-uid="0" class="morTag_a avsnitt">Skole:</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">•</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Mandal videregående skole (6)</td></tr></table><p data-uid="0" class="morTag_am no-text-indent avsnitt"><em class=" ">Inntaksområde Lyngdal, Farsund og Hægebostad</em></p><p data-uid="0" class="morTag_a avsnitt">Kommuner: Lyngdal (6), Farsund og Hægebostad (8).</p><p data-uid="0" class="morTag_a avsnitt">Skoler:</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">•</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Eilert Sundt videregående skole, Farsund</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">•</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Eilert Sundt videregående skole, Lyngdal</td></tr></table><p data-uid="0" class="morTag_am no-text-indent avsnitt"><em class=" ">Inntaksområde Sirdal, Flekkefjord og Kvinesdal</em></p><p data-uid="0" class="morTag_a avsnitt">Kommuner: Sirdal, Flekkefjord og Kvinesdal (7).</p><p data-uid="0" class="morTag_a avsnitt">Skoler:</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">•</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Flekkefjord videregående skole, Flekkefjord</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">•</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Flekkefjord videregående skole, Kvinesdal</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">•</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Sirdal videregående skole</td></tr></table><p data-uid="0" class="morTag_am no-text-indent avsnitt"><em class=" ">Inntaksområde Østre Agder</em></p><p data-uid="0" class="morTag_a avsnitt">Kommuner: Risør, Gjerstad, Tvedestrand, Vegårshei, Åmli, Arendal og Froland.</p><p data-uid="0" class="morTag_a avsnitt">Skole:</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">•</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Østre Agder videregående skole</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">•</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Arendal videregående skole</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">•</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Sam Eyde videregående skole</td></tr></table><p data-uid="0" class="morTag_am no-text-indent avsnitt"><em class=" ">Inntaksområde Agder</em></p><p data-uid="0" class="morTag_a avsnitt">Kommuner: Bykle og Valle.</p><p data-uid="0" class="morTag_a avsnitt">Skoler: Alle offentlige videregående skoler i Agder.</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">1.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Søkere med postnummer 4619 Mosby og 4618 Strai får også forrang ved Vennesla videregående skole.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">2.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Søkere med postnummer 4646 Finsland får også forrang ved Byremo videregående skole.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">3.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Søkere fra øst for Varoddbroa i Kristiansand kommune får også nærskolepoeng til Lillesand videregående skole.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">4.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Søkere fra Svaland, Engesland og Steinsland får også forrang i inntaksområde Indre Agder.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">5.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Søkere fra 4534 og 4535 Marnardal, 4532 Øyslebø og 4536 Bjelland får også forrang i inntaksområde Indre Agder.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">6.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Søkere fra 4525 Konsmo, 4529 Byremo og 4528 Kollungtveit får også forrang på Mandal videregående skole og skolene i inntaksområde Indre Agder.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">7.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Søkere fra øvre del av Kvinesdal (postnummer 4473 og 4480) får også forrang til Byremo videregående skole.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">8.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Søkere fra Hægebostad kommune har to inntaksområder: Indre Agder og Lyngdal, Farsund og Hægebostad.</td></tr></table><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTII/forskrift/2026-12-15-3130/§3" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§4"></a><a name="PARAGRAF_4"></a><div data-id="PARAGRAF_4" class="morTag_p paragraf" id="PARAGRAF_4"><h2 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 4.</span><span class=" paragrafTittel "><em class=" ">Behandling av søknader mottatt etter søknadsfrist</em></span></span></h2><p data-uid="0" class="morTag_a avsnitt">Ungdom med rett til opplæring som ikke har søkt innen fristen 1. mars, overføres til oppfølgingstjenesten (OT) for bistand.</p><p data-uid="0" class="morTag_a avsnitt">Søknad via OT må gjøres innen 1. mai og vil bli tatt hensyn til om det er mulig i inntaket. Etter 1. mai må søkeren kontakte skolene direkte i august for å høre om det er ledig plass.</p><p data-uid="0" class="morTag_a avsnitt">Søkere fra andre fylker som ikke har søkt i Agder kan søke etter fristen hvis de flytter til Agder med foresatte.</p><p data-uid="0" class="morTag_a avsnitt">Søknader om fortrinnsrett til en særskilt tilrettelagt skole som mottas etter 1. februar, og som i tillegg ikke er meldt fylkeskommunen innen 1. oktober vurderes i utgangspunktet ikke som mulig å behandle før inntaket kjøres i mars.</p><p data-uid="0" class="morTag_a avsnitt">Søknader som kommer etter at inntaket er kjørt kan ikke behandles.</p><p data-uid="0" class="morTag_a avsnitt">Unntak fra søknadsfristene gjelder kun for søkere under barnevernstiltak eller ved retur fra ufrivillig utenlandsopphold.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTII/forskrift/2026-12-15-3130/§4" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§5"></a><a name="PARAGRAF_5"></a><div data-id="PARAGRAF_5" class="morTag_p paragraf" id="PARAGRAF_5"><h2 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 5.</span><span class=" paragrafTittel "><em class=" ">Endring av søknad etter fristen</em></span></span></h2><p data-uid="0" class="morTag_a avsnitt">Hovedregelen er at søknader ikke endres etter søknadsfrist.</p><p data-uid="0" class="morTag_a avsnitt">Unntaksvis behandles ønsker om endring hvis det foreligger dokumenterte tungtveiende årsaker som har oppstått etter søknadsfrist.</p><p data-uid="0" class="morTag_a avsnitt">Siste frist for å sende ønske om endring er 15. juni. Disse søkerne likestilles med ordinære søkere i Agder.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTII/forskrift/2026-12-15-3130/§5" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§6"></a><a name="PARAGRAF_6"></a><div data-id="PARAGRAF_6" class="morTag_p paragraf" id="PARAGRAF_6"><h2 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 6.</span><span class=" paragrafTittel "><em class=" ">Flytting og dokumentasjon</em></span></span></h2><p data-uid="0" class="morTag_a avsnitt">Folkeregistrert adresse per 1. mars avgjør hvilket fylke som er søkerens hjemfylke, og hvilket inntaksområde søkere til vg1 får geografisk forrang til.</p><p data-uid="0" class="morTag_a avsnitt">Søkere som flytter til eller innenfor Agder etter 1. mars, har rett til å bli behandlet som hjemmehørende i Agder dersom de har søkt Agder fylkeskommune i Vigo innen 1. mars og krysset av for flytting i søknaden. Ny adresse må dokumenteres innen 15. juni.</p><p data-uid="0" class="morTag_a avsnitt">Som dokumentasjon på flytting godtas bekreftelse på meldt flytting til Folkeregisteret, eller bindende kjøps- eller leiekontrakt for bolig i fylket.</p><p data-uid="0" class="morTag_a avsnitt">Søkeren må være folkeregistrert på den nye adressen i Agder senest ved skolestart. Hvis flyttingen ikke er registrert i Folkeregisteret ved skolestart, kan søker miste sitt tilbud om skoleplass.</p><p data-uid="0" class="morTag_a avsnitt">Søkere fra andre fylkeskommuner som flytter etter 1. mars uten å oppfylle vilkårene i denne paragrafen, har ikke ungdomsrett i Agder for det kommende skoleåret.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTII/forskrift/2026-12-15-3130/§6" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§7"></a><a name="PARAGRAF_7"></a><div data-id="PARAGRAF_7" class="morTag_p paragraf" id="PARAGRAF_7"><h2 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 7.</span><span class=" paragrafTittel "><em class=" ">Inntak til videregående trinn 1 (vg1)</em></span></span></h2><p data-uid="0" class="morTag_a avsnitt">Søkere til vg1 må prioritere minst tre forskjellige utdanningsprogram i søknaden. Det kan prioriteres ulike skoler for hvert utdanningsprogram.</p><p data-uid="0" class="morTag_a avsnitt">Søker som ikke prioriterer minst tre forskjellige utdanningsprogram, vil få tilbud om plass på et utdanningsprogram på vg1 med ledig kapasitet, dersom søker ikke har tilstrekkelige konkurransepoeng til å komme inn på sine prioriterte ønsker.</p><p data-uid="0" class="morTag_a avsnitt">Dersom søkere har tre prioriterte utdanningsprogram på søknaden, men ikke tilstrekkelige karakterer og poeng til å komme inn på noen av sine prioriterte skoler, blir søkeren videresøkt til andre skoler som tilbyr de samme utdanningsprogrammene.</p><p data-uid="0" class="morTag_a avsnitt">For de som etter 1.–3. ledd står uten et tilbud, disponerer Agder fylkeskommune et begrenset antall plasser som ikke fordeles etter karakter og poeng. Plassering besluttes ut fra en helhetlig vurdering som skal ivareta retten til skoleplass. Momenter i helhetsvurderingen kan blant annet være reisevei, ønsker, mulighet for overbooking.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTII/forskrift/2026-12-15-3130/§7" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§8"></a><a name="PARAGRAF_8"></a><div data-id="PARAGRAF_8" class="morTag_p paragraf" id="PARAGRAF_8"><h2 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 8.</span><span class=" paragrafTittel "><em class=" ">Inntak til vg2 og vg3 (yrkesfaglig programområder)</em></span></span></h2><p data-uid="0" class="morTag_a avsnitt">Søkere kan prioritere samtlige programområder de er kvalifisert til ved innsøking til vg2 eller vg3.</p><p data-uid="0" class="morTag_a avsnitt">Dersom søker ikke har tilstrekkelige karakterer til å komme inn på noen av sine prioriterte ønsker, blir søkeren videresøkt til programområder søker er kvalifisert til.</p><p data-uid="0" class="morTag_a avsnitt">For de som etter 2. ledd står uten et tilbud, disponerer Agder fylkeskommune et begrenset antall plasser som ikke fordeles etter karakter og poeng. Plassering besluttes ut fra en helhetlig vurdering som skal ivareta retten til skoleplass. Momenter i helhetsvurderingen kan blant annet være reisevei, ønsker, mulighet for overbooking.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTII/forskrift/2026-12-15-3130/§8" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§9"></a><a name="PARAGRAF_9"></a><div data-id="PARAGRAF_9" class="morTag_p paragraf" id="PARAGRAF_9"><h2 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 9.</span><span class=" paragrafTittel "><em class=" ">Inntak til vg2 og vg3 (studieforberedende programområder)</em></span></span></h2><p data-uid="0" class="morTag_a avsnitt">Søkere som er kvalifisert for videregående trinn 2 (vg2) eller videregående trinn 3 (vg3) i et studieforberedende utdanningsprogram, har forrang til å fortsette på den skolen der de fullførte det foregående trinnet.</p><p data-uid="0" class="morTag_a avsnitt">Forrangen gjelder under forutsetning av at søkeren er kvalifisert, søker om inntak til samme programområde det påfølgende skoleåret, og at denne skolen er ført opp som førsteønske i søknaden.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTII/forskrift/2026-12-15-3130/§9" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§10"></a><a name="PARAGRAF_10"></a><div data-id="PARAGRAF_10" class="morTag_p paragraf" id="PARAGRAF_10"><h2 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 10.</span><span class=" paragrafTittel "><em class=" ">Inntak av søkere med individuell behandling</em></span></span></h2><p data-uid="0" class="morTag_a avsnitt">Søkere som har fått innvilget individuell behandling skal ikke konkurrere etter poeng og det skal ikke beregnes poengsum.</p><p data-uid="0" class="morTag_a avsnitt">Skoleplassering besluttes ut fra en helhetlig vurdering. Momenter i helhetsvurderingen kan blant annet være reisevei, skolenes faglige og spesialpedagogiske kompetanse, fysiske kapasitet og utstyr.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTII/forskrift/2026-12-15-3130/§10" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§11"></a><a name="PARAGRAF_11"></a><div data-id="PARAGRAF_11" class="morTag_p paragraf" id="PARAGRAF_11"><h2 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 11.</span><span class=" paragrafTittel "><em class=" ">Inntak av søkere med behov for en særskilt tilrettelagt skole</em></span></span></h2><p data-uid="0" class="morTag_a avsnitt">Det må søkes tre ulike utdanningsprogram.</p><p data-uid="0" class="morTag_a avsnitt">Flertallet av de videregående skolene i Agder er særskilt tilrettelagt for elever med sterkt nedsatt funksjonsevne.</p><p data-uid="0" class="morTag_a avsnitt">Skoleplassering besluttes ut fra en helhetlig vurdering. Momenter i helhetsvurderingen kan blant annet være barnets beste, reisevei, skolenes faglige og spesialpedagogiske kompetanse, fysiske kapasitet og utstyr.</p><p data-uid="0" class="morTag_a avsnitt">Dersom søkeren ikke har søkt tre ulike utdanningsprogrammer eller kun har søkt tilbud på en skole som ikke er særskilt tilrettelagt, vil fylkeskommunen tildele plass ved en særskilt tilrettelagt skole med ledig kapasitet, ut fra en helhetlig vurdering av de ovennevnte kriteriene.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTII/forskrift/2026-12-15-3130/§11" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§12"></a><a name="PARAGRAF_12"></a><div data-id="PARAGRAF_12" class="morTag_p paragraf" id="PARAGRAF_12"><h2 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 12.</span><span class=" paragrafTittel "><em class=" ">Inntak til vg1 musikk, dans og drama</em></span></span></h2><p data-uid="0" class="morTag_a avsnitt">Søkere som har vg1 musikk, dans og drama som sitt førsteønske, kan ta en ferdighetsprøve. Prøven avholdes i den fordypningen, og ved den skolen, som er satt opp som førsteønske.</p><p data-uid="0" class="morTag_a avsnitt">Inntil 50 prosent av plassene kan tildeles søkere som får tilleggspoeng etter ferdighetsprøven.</p><p data-uid="0" class="morTag_a avsnitt">Tilleggspoengene legges til søkerens karakterpoeng. Søkere som får godkjent tilleggspoeng, får også geografisk forrang ved den aktuelle skolen.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTII/forskrift/2026-12-15-3130/§12" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§13"></a><a name="PARAGRAF_13"></a><div data-id="PARAGRAF_13" class="morTag_p paragraf" id="PARAGRAF_13"><h2 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 13.</span><span class=" paragrafTittel "><em class=" ">Inntak til vg1 idrettsfag</em></span></span></h2><p data-uid="0" class="morTag_a avsnitt">Søkere som har vg1 idrettsfag som sitt førsteønske, kan få tilleggspoeng på grunnlag av dokumenterte idrettslige ferdigheter.</p><p data-uid="0" class="morTag_a avsnitt">Søkere som ønsker å bli vurdert for tilleggspoeng, må sende inn eget skjema og dokumentasjon til den skolen som er satt opp som førsteønske.</p><p data-uid="0" class="morTag_a avsnitt">Inntil 50 prosent av plassene kan tildeles søkere som får tilleggspoeng. Tilleggspoengene legges til søkerens karakterpoeng. Søkere som får godkjent tilleggspoeng, får også geografisk forrang ved den aktuelle skolen.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTII/forskrift/2026-12-15-3130/§13" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§14"></a><a name="PARAGRAF_14"></a><div data-id="PARAGRAF_14" class="morTag_p paragraf" id="PARAGRAF_14"><h2 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 14.</span><span class=" paragrafTittel "><em class=" ">Inntak til International Baccalaureate Diploma Programme (IB)</em></span></span></h2><p data-uid="0" class="morTag_a avsnitt">Søkere til International Baccalaureate (IB) må registrere en søknad på vigo.no, og i tillegg sende en søknad direkte til skolen innen 1. mars.</p><p data-uid="0" class="morTag_a avsnitt">Den aktuelle skolen vurderer søkernes kvalifikasjoner og sender sin anbefaling til inntakskontoret.</p><p data-uid="0" class="morTag_a avsnitt">Fylkeskommunedirektøren fatter det endelige vedtaket om inntak.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTII/forskrift/2026-12-15-3130/§14" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§15"></a><a name="PARAGRAF_15"></a><div data-id="PARAGRAF_15" class="morTag_p paragraf" id="PARAGRAF_15"><h2 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 15.</span><span class=" paragrafTittel "><em class=" ">Overgang mellom studieforberedende utdanningsprogram vg1 til studiespesialisering vg2</em></span></span></h2><p data-uid="0" class="morTag_a avsnitt">Søkere fra vg1 idrettsfag, vg1 kunst, design og arkitektur, vg1 musikk, dans og drama og vg1 medier og kommunikasjon kan søke overgang til vg2 studiespesialisering.</p><p data-uid="0" class="morTag_a avsnitt">Forutsetningen for overgangen er at søkeren har sluttvurdering i fagene geografi og samfunnsfag før inntaket kjøres.</p><p data-uid="0" class="morTag_a avsnitt">Søkere som gjør en slik overgang mellom utdanningsprogrammer på vg2, har ikke forrang etter § 9.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTII/forskrift/2026-12-15-3130/§15" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§16"></a><a name="PARAGRAF_16"></a><div data-id="PARAGRAF_16" class="morTag_p paragraf" id="PARAGRAF_16"><h2 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 16.</span><span class=" paragrafTittel "><em class=" ">Inntak etter utveksling</em></span></span></h2><p data-uid="0" class="morTag_a avsnitt">Søkere som har gjennomført vg2 i utlandet gjennom en godkjent utvekslingsorganisasjon, konkurrerer med vg1-karakterer om plass på vg3 ved den skolen der de fullførte vg1. De konkurrerer på lik linje med søkere som har gjennomført vg2 ved samme skole jf. § 9 i denne forskriften.</p><p data-uid="0" class="morTag_a avsnitt">Følgende forutsetninger må være oppfylt:</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">•</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Det foreligger en skriftlig forhåndsgodkjenning fra avgiverskolen før avreise.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">•</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Søknaden er sendt innen den ordinære søknadsfristen.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">•</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Søkeren er kvalifisert for neste trinn jf. § 19 i denne forskriften.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">•</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Det søkes om inntak til samme utdanningsprogram.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">•</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Det søkes om inntak for det påfølgende skoleåret.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">•</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Skolen søkeren gikk på før utvekslingen, er ført opp som førsteønske i søknaden.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">•</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Søkeren har standpunktkarakterer fra vg1 ved skolen de gikk på før utvekslingen.</td></tr></table><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTII/forskrift/2026-12-15-3130/§16" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§17"></a><a name="PARAGRAF_17"></a><div data-id="PARAGRAF_17" class="morTag_p paragraf" id="PARAGRAF_17"><h2 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 17.</span><span class=" paragrafTittel "><em class=" ">Inntak til landslinjer, landsdekkende tilbud og statlige videregående skoler</em></span></span></h2><p data-uid="0" class="morTag_a avsnitt">Søkere fra Agder til landslinjer og landsdekkende tilbud skal registrere sin søknad i Agder.</p><p data-uid="0" class="morTag_a avsnitt">Søknader til statlige videregående skoler registreres i det fylket hvor skolen ligger.</p><p data-uid="0" class="morTag_a avsnitt">Søkere fra hele landet deltar i inntaket på like vilkår basert på karakterpoeng.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTII/forskrift/2026-12-15-3130/§17" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§18"></a><a name="PARAGRAF_18"></a><div data-id="PARAGRAF_18" class="morTag_p paragraf" id="PARAGRAF_18"><h2 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 18.</span><span class=" paragrafTittel "><em class=" ">Grenseavtaler med Telemark og Rogaland fylkeskommuner</em></span></span></h2><p data-uid="0" class="morTag_a avsnitt">Søkere fra Telemark fylkeskommune bosatt i Nissedal kommune og Fyresdal kommune konkurrerer på lik linje med søkere fra Agder om skoleplass ved Østre Agder videregående skole.</p><p data-uid="0" class="morTag_a avsnitt">Søkere fra Rogaland fylkeskommune bosatt i Sokndal kommune og Lund kommune konkurrerer på lik linje med søkere fra Agder om skoleplass ved Flekkefjord og Sirdal videregående skole.</p><p data-uid="0" class="morTag_a avsnitt">Hjemfylket har ansvar for skyss for ungdommer som omfattes av denne paragrafen.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTII/forskrift/2026-12-15-3130/§18" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§19"></a><a name="PARAGRAF_19"></a><div data-id="PARAGRAF_19" class="morTag_p paragraf" id="PARAGRAF_19"><h2 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 19.</span><span class=" paragrafTittel "><em class=" ">Vurdering av om søker er kvalifisert for inntak til neste nivå</em></span></span></h2><p data-uid="0" class="morTag_a avsnitt">Agder fylkeskommune har følgende tillegg til <a data-id="forskrift/2024-06-03-900/§4-13" class=" reference" href="/forskrift/2024-06-03-900/%C2%A74-13">§ 4-13</a> i <a data-id="forskrift/2024-06-03-900" class=" reference" href="/forskrift/2024-06-03-900">forskrift til opplæringsloven</a>:</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">•</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Søkere med ett eller to ikke bestått / ikke vurderingsgrunnlag fra vg1 deltar i inntaket til vg2.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">•</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Søkere med ett eller to ikke bestått / ikke vurderingsgrunnlag fra vg2 deltar i inntaket til vg3.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">•</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Søkere med flere ikke bestått / ikke vurderingsgrunnlag kan etter individuell vurdering av rektor ved avgiverskolen, anbefales for fylkeskommunedirektøren, å løftes til neste nivå.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">•</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Søkere som ikke omfattes av kulepunktene over, kan likevel gis tilbud på et nivå de er kvalifisert for.</td></tr></table><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTII/forskrift/2026-12-15-3130/§19" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§20"></a><a name="PARAGRAF_20"></a><div data-id="PARAGRAF_20" class="morTag_p paragraf" id="PARAGRAF_20"><h2 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 20.</span><span class=" paragrafTittel "><em class=" ">Fremmøte første skoledag</em></span></span></h2><p data-uid="0" class="morTag_a avsnitt">Elever skal møte på skolen første skoledag.</p><p data-uid="0" class="morTag_a avsnitt">Elever som ikke møter uten gyldig grunn, kan miste skoleplassen. Ved fravær plikter eleven å gi beskjed til skolen snarest mulig, og senest innen skoletidens slutt første skoledag. Fraværet må dokumenteres.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTII/forskrift/2026-12-15-3130/§20" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§21"></a><a name="PARAGRAF_21"></a><div data-id="PARAGRAF_21" class="morTag_p paragraf" id="PARAGRAF_21"><h2 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 21.</span><span class=" paragrafTittel "><em class=" ">Delegering av inntaksarbeidet til rektor</em></span></span></h2><p data-uid="0" class="morTag_a avsnitt">Etter at fylkeskommunedirektøren har avsluttet inntaksarbeidet i begynnelsen av august, delegeres ansvaret for videre inntak til rektor. Rektor skal følge ventelistene ut inntaksperioden.</p><p data-uid="0" class="morTag_a avsnitt">Når alle søkere med ungdomsrett på venteliste har fått tilbud om skoleplass, kan rektor gi tilbud til søkere med ungdomsrett fra Agder som ikke står på venteliste. Deretter skjer inntak av søkere etter følgende prioritering:</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">1.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Søkere fra andre fylker med ungdomsrett som står på venteliste.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">2.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Søkere fra Agder med voksenrett som står på venteliste.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">3.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Søkere fra Agder med voksenrett som ikke står på venteliste.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">4.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Voksne med fullføringsrett fra Agder som står på venteliste.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">5.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Voksne med fullføringsrett fra Agder som ikke står på venteliste.</td></tr></table><p data-uid="0" class="morTag_a avsnitt">Søkere uten lovfestet opplæringsrett (ikke-rettssøkere) tas ikke inn på restplasser i videregående skoler i Agder.</p><p data-uid="0" class="morTag_a avsnitt">Inntaksperioden avsluttes 31. august.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTII/forskrift/2026-12-15-3130/§21" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§22"></a><a name="PARAGRAF_22"></a><div data-id="PARAGRAF_22" class="morTag_p paragraf" id="PARAGRAF_22"><h2 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 22.</span><span class=" paragrafTittel "><em class=" ">Søknadsskjema</em></span></span></h2><p data-uid="0" class="morTag_a avsnitt">Søkere skal registrere søknaden på vigo.no.</p><p data-uid="0" class="morTag_a avsnitt">Søknader som sendes inn etter fristen, skal registreres på eget skjema fastsatt av fylkeskommunen.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTII/forskrift/2026-12-15-3130/§22" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§23"></a><a name="PARAGRAF_23"></a><div data-id="PARAGRAF_23" class="morTag_p paragraf" id="PARAGRAF_23"><h2 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 23.</span><span class=" paragrafTittel "><em class=" ">Mindre endringer i forskriften</em></span></span></h2><p data-uid="0" class="morTag_a avsnitt">Fylkeskommunedirektøren har rett til å foreta mindre endringer i forskriften, så lenge dette ikke begrenser søkernes rettigheter.</p><p data-uid="0" class="morTag_a avsnitt">Ved endring av overordnet lovverk som påvirker innholdet i denne forskriften, skal fylkeskommunedirektøren foreta nødvendige endringer.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTII/forskrift/2026-12-15-3130/§23" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§24"></a><a name="PARAGRAF_24"></a><div data-id="PARAGRAF_24" class="morTag_p paragraf" id="PARAGRAF_24"><h2 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 24.</span><span class=" paragrafTittel "><em class=" ">Utfyllende retningslinjer</em></span></span></h2><p data-uid="0" class="morTag_a avsnitt">Fylkeskommunedirektøren utarbeider nærmere retningslinjer og rutinebeskrivelser som publiseres på fylkeskommunens nettside og <a class="link" href="https://www.vilbli.no">vilbli.no</a>.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTII/forskrift/2026-12-15-3130/§24" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§25"></a><a name="PARAGRAF_25"></a><div data-id="PARAGRAF_25" class="morTag_p paragraf" id="PARAGRAF_25"><h2 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 25.</span><span class=" paragrafTittel "><em class=" ">Ikrafttredelse</em></span></span></h2><p data-uid="0" class="morTag_a avsnitt">Forskriften trer i kraft 1. januar 2027. Fra samme tid oppheves forskrift 11. september 2024 nr. 3677<sup class=" fotnoteref"><a href="#fotnote_1" class="supAnchor fotnoteref" id="fotnoteref_1">​1</a></sup> om inntak til videregående opplæring og formidling til læreplass, Agder fylkeskommune.</p><table class="textList fotnote avsnitt liste" style="width:100%"><tr><td data-id="fotnote_1" class="morTag_fn fotnoteNummer"><span class="namedAnchor" data-id="fotnoteNummer_1"></span><a href="#fotnoteref_1" id="fotnote_1">1</a></td><td class="fotnote" data-id="fotnoteContent_1"><span class="namedAnchor" data-id="fotnoteContent_1"></span>Skal være <a data-id="forskrift/2024-11-19-3677" class=" reference" href="/forskrift/2024-11-19-3677">forskrift 19. november 2024 nr. 3677</a>. Lovtidend-redaksjonens anm.</td></tr></table><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTII/forskrift/2026-12-15-3130/§25" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div></div></div></div>
+		</div>
+	</div>
+	<ul class="pager">
+
+		<li class="previous">
+        
+		</li>
+				<li class="complete">
+
+				</li>
+		<li class="next ">
+
+		</li>
+	</ul>
+
+
+	</div> <!-- / Wrapper-->
+
+	<div class="modal fade" id="deleModal" tabindex="-1" role="dialog" aria-labelledby="del" aria-hidden="true">
+		<div class="modal-dialog">
+			<div class="modal-content">
+				<div class="modal-header">
+					<button type="button" class="close" data-dismiss="modal" aria-hidden="true">&times;</button>
+					<p id="del" class="modal-title">Del dokument</p>
+				</div>
+						<div class="modal-body">
+							<input id="urlTextInput" aria-label="Lenken som fører til denne siden" class="form-control dele-url" value="https://lovdata.no/LTII/forskrift/2026-12-15-3130" autoselect/>
+							<a class="btn btn-primary btn-block URL" tabindex="0" role="button">Kopier URL</a>
+							<a class="btn btn-primary btn-block twitter" href="" target="_blank" role="button">Del på X</a>
+							<a class="btn btn-primary btn-block facebook" href="" target="_blank" role="button">Del på Facebook</a>
+							<a class="btn btn-primary btn-block linkedin" href="" target="_blank" role="button">Del på LinkedIn</a>
+							<a class="btn btn-primary btn-block email" href="" role="button">Del på e-post</a>
+						</div>
+			</div>
+			<!-- /.modal-content -->
+		</div>
+		<!-- /.modal-dialog -->
+	</div><!-- /.modal -->
+
+</main>
+
+	<script type="text/javascript">
+		$('.btn.btn-primary.btn-block.URL').click(function () {
+			$(".btn.btn-primary.btn-block.URL").select();
+			// Copy text to clipboard
+			document.execCommand('copy');
+		});
+		$(document).ready(function () {
+			var isSafari = /Safari/.test(navigator.userAgent) && /Apple Computer/.test(navigator.vendor);
+			if (navigator.userAgent.match(/(iPhone|iPod|iPad)/i) || isSafari) { // iOS + Safari does not like to have this decoded
+			} else if (location.hash != '' && decodeURIComponent(location.hash) != location.hash) {
+				location.hash = decodeURIComponent(location.hash);
+			} else if (window.location.hash == '') {
+			}
+		});
+	</script>
+
+
+
+<aside role="region" aria-labelledby="faq" class="help closed hidden-xs">
+	<h1 class="sr-only" id="faq">Brukerveiledning</h1>
+	<div class="open-help">
+		<button aria-label="Åpne informasjon om brukerveiledning" aria-expanded="false">
+			<span aria-hidden="true" class="toggle-open ss-icon ss-symbolicons-block">&#x2753;</span>
+			<span aria-hidden="true" class="toggle-close ss-icon ss-symbolicons-block">&#x2421;</span>
+		</button>
+		<noscript>
+			<a aria-label="Gå til hjelpeside" class="open-help-noscript" href="/info/faq"></a>
+		</noscript>
+	</div>
+	<div class="help-container hiddenSidePanel" aria-hidden="true">
+		<h2>Trenger du brukerveiledning?</h2>
+		<p><a class="infolink" href="/info/faq">Få svar på ofte stilte spørsmål her (FAQ)</a></p>
+		<p>Lovdata kan dessverre ikke svare på spørsmål angående juridiske problemer. Lovdata kan heller ikke bidra med å tolke regelverket eller finne frem til rettsregler som passer i et bestemt tilfelle. Kontakt den offentlige etaten spørsmålet gjelder, eventuelt advokat eller rettshjelper hvis du har behov for slik bistand.</p>
+
+		<h2>Fant du ikke det du lette etter?</h2>
+		<p>Send en e-post til <a class="infolink" href="mailto:support@lovdata.no">support@lovdata.no</a></p>
+	</div>
+</aside>
+<footer class="footer">
+	<a href="/info/personvern#cookies" class="cookieInfo" aria-hidden="true"><i class="ss-icon ss-symbolicons-line">&#x1F36A;</i><span class="cookie-label">Om informasjonskapsler</span></a>
+	<ul class="footer-nav">
+		<li><a lang="en" href="/info/information_in_english">Information in English</a></li>
+		<li class="ld-hidden-xs"><p tabindex="0" class="popover-parent" data-placement="top" data-toggle="popover" data-trigger="focus hover" title="" data-content="Hold inne Ctrl-tasten (Cmd-tasten på Mac). Trykk samtidig på + for å forstørre eller - for å forminske.">Juster tekststørrelse<span class="sr-only">Hold inne Ctrl-tasten (Cmd-tasten på Mac). Trykk samtidig på + for å forstørre eller - for å forminske.</span></p></li>
+		<li class="visible-xs"><a href="/info/faq">Hjelp</a></li>
+		<li><a href="/info/kontakt">Kontakt</a></li>
+		<li><a href="/info/brukeravtale">Brukeravtale</a></li>
+	</ul>
+</footer>
+
+	</body>
+</html>
+

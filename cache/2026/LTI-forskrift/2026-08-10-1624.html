@@ -1,0 +1,472 @@
+
+<!DOCTYPE html
+>
+<html lang="no" class="no-js">
+
+<head>
+	
+	<!-- Le styles --><link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Caveat">
+	<!-- Modaal -->
+	<link rel="stylesheet" href="/resources/css/modaal.min.css"><!--[if lt IE 9]><![endif]--><!-- Le scripts --><script>
+			var dev = false;
+		</script>
+		<!-- Plausible -->
+		<script defer data-domain="lovdata.no" src="https://plausible.io/js/plausible.js"></script>
+		<!-- End Plausible --><!-- Modaal --><link rel="icon" href="/resources/img/logo/new/lovdata-logosymbol-stortingsrod.svg" type="image/svg+xml" sizes="16x16 32x32 48x48 64x64">
+	<link rel="apple-touch-icon-precomposed" href="/resources/img/logo/new/lovdata-logosymbol-stortingsrod.svg" type="image/svg+xml" sizes="152x152">
+	<link rel="apple-touch-icon" href="/resources/img/logo/new/lovdata-logosymbol-stortingsrod.svg" type="image/svg+xml" sizes="152x152">
+
+	<meta charset="utf-8">
+	<title>Forskrift om endring i forskrift om studium og eksamen ved Høgskulen på Vestlandet - Lovdata</title>
+	<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5">
+	<meta name="google-site-verification" content="ENJVlOsNC5zBiaC_PChgiRbBrUBjN6P-Owo6nwS9--Q"/>
+	<meta name="application-name" content="Lovdata"/>
+	<meta property="fb:admins" content="711945576, 714678011"/>
+		<meta name="robots" content="noodp">
+		<meta name="description" content="Forskrift om endring i forskrift om studium og eksamen ved Høgskulen på Vestlandet">
+		<meta name="twitter:card" content="summary"/>
+		<meta name="twitter:description" content="Forskrift om endring i forskrift om studium og eksamen ved Høgskulen på Vestlandet">
+		<meta name="twitter:site" content="@lovdata"/>
+		<meta name="twitter:title" content="Forskrift om endring i forskrift om studium og eksamen ved Høgskulen på Vestlandet"/>
+</head>
+
+	<body class="template-document">
+
+	<div aria-hidden="true" class="print-logo">
+		<img src="/resources/img/logo/new/lovdata-logo-primaer.svg" alt="Lovdata-logo"/>
+	</div>
+
+	<div id="skiplinks">
+		<a href="#main-content">Til hovedinnhold</a>
+	</div>
+
+<header>
+	<div class="ld-navbar" id="ld-navbar">
+
+		<a class="logo" href="/" aria-label="Til forsiden"></a>
+
+				<button class="open-search" aria-label="Åpne søk">
+			<i class="ss-icon ss-symbolicons-block" aria-hidden="true">&#x1F50D;</i>
+		</button>
+
+		<div class="middleContainer">
+			<a tabindex="0" role="button" aria-label="Åpne/lukk meny" class="menu_toggler" aria-expanded="false">
+				<span></span>
+			</a>
+
+			<form class="mainSearch" role="search" id="sok" action="/sok" METHOD="get">
+
+
+				<script>
+					document.addEventListener("DOMContentLoaded", function () {
+						const searchInput = document.getElementById("globSearch");
+						const form = document.querySelector("form");
+
+						form.addEventListener("submit", function () {
+							searchInput.classList.add("loading");
+						});
+
+						searchInput.addEventListener('keydown', event => { //Turn textarea into input.
+							if (event.code === 'Enter') {
+								event.preventDefault();
+								form.submit();
+								searchInput.classList.add("loading");
+							}
+						});
+					});
+
+					var searchInDocumentPlaceholder = '';
+					var searchInDocument = '';
+
+					// JavaScript function to monitor input and apply changes
+					document.addEventListener("DOMContentLoaded", function () {
+						const searchInput = document.getElementById("globSearch");
+						const form = document.getElementById("sok");
+						const wordCounter = document.getElementById("word-counter");
+						const freeSearchHelpText = document.getElementById("freesearch-help-text");
+						const bottomInfo = document.getElementById("search-bottom-info");
+
+						searchInput.placeholder = 'Søk med opp til fem søkeord eller skriv lengre for å gjøre et frisøk'
+
+						// Handle changes to the form class and action
+						searchInput.addEventListener("input", function () {
+							var startsWithQuote = (searchInput.value.startsWith("\"") || searchInput.value.startsWith("\'") || searchInput.value.startsWith("«"));
+							var blankSpaceCount = (searchInput.value.match(/ ./g) || []).length;
+							if (blankSpaceCount !== 0) {
+								blankSpaceCount += 1;
+							}
+
+							if (blankSpaceCount > 5 && !startsWithQuote) {
+								wordCounter.style.visibility = "visible"
+								searchInput.classList.add("expanded");
+
+								// Change the form action to "/frisok"
+								form.setAttribute("action", "/frisok");
+								form.setAttribute("method", "POST");
+								wordCounter.innerHTML = searchInput.value.length + "/500";
+								freeSearchHelpText.innerHTML = 'Nå gjør du et frisøk. Du kan stille et spørsmål, forklare en situasjon eller beskrive hva du leter etter.'
+								searchInput.classList.add("frisok-icon")
+							} else {
+								if (blankSpaceCount === 0) {
+									bottomInfo.style.display = "none"
+								} else {
+									bottomInfo.style.display = "flex"
+									wordCounter.innerHTML = blankSpaceCount + "/5";
+									freeSearchHelpText.innerHTML = 'Bruk mer enn fem søkeord for å gjøre et frisøk.'
+								}
+
+								searchInput.classList.remove("expanded");
+								searchInput.classList.remove("frisok-icon")
+
+								form.setAttribute("action", "/sok"); // Set the form action back to "/sok"
+								form.setAttribute("method", "GET");
+							}
+						});
+
+						const updateHeightOfSearchBox = () => {
+							var expandedSearchField = 0
+							searchInput.style.height = 'auto';
+							const newHeightOfInput = expandedSearchField + searchInput.scrollHeight;
+							searchInput.style.height = newHeightOfInput + 'px';
+						};
+						searchInput.addEventListener('input', updateHeightOfSearchBox);
+					});
+				</script>
+
+				<div class="search">
+					<label class="sr-only" for="globSearch">Søketekst</label>
+					<span class="search-box-container">
+						<div class="search-box-container-absolute">
+							<textarea class="search-input" type="text" id="globSearch" name="q"
+							
+							placeholder="Søk med opp til fem søkeord eller skriv lengre for å gjøre et frisøk"></textarea>
+							<div class="search-bottom-info" id="search-bottom-info">
+								<div class="freesearch-help-text" id="freesearch-help-text"></div>
+								<div class="word-counter" id="word-counter" title="Dersom du bruker mer enn fem søkeord vil du utføre et frisøk"></div>
+							</div>
+						</div>
+					</span>
+					<input type="submit" class="submit" value="Søk">
+					<div class="close-mobile-search">Avbryt</div>
+				</div>
+			</form>
+		</div>
+		<a class="pro-login" href="/pro&#x2f;LTI&#x2f;forskrift&#x2f;2026-08-10-1624" title="Logg inn"><span>Logg inn</span><i class="ss-icon ss-symbolicons-block">&#x1F512;</i></a>
+	</div>
+</header>
+	<nav aria-labelledby="menuHeader">
+		<h1 class="sr-only" id="menuHeader">Hovedmeny</h1>
+		<!-- Menu content -->
+		<div class="leftPanel">
+		<div class="left-menu" aria-hidden="true">
+			<div class="menu-item-container hidden">
+				<ul class="top-level-menu">
+					<li class="resIcon top-level">
+						<div class="gmi-container leftIcon">
+							<button class="gliding-menu-item menuTgl" aria-expanded="false">Rettskilder</button>
+						</div>
+						<ul class="second-level-menu hiddenSubMenu" aria-hidden="true">
+							<li class="lovIcon second-level-icon resources">
+								<div class="gmi-container leftIcon">
+									<a class="gliding-menu-item" href="/register/lover">Lover</a>
+								</div>
+							</li>
+							<li class="sntForIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/forskrifter">Sentrale forskrifter mv.</a></div>
+							</li>
+							<li class="lokForIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/lokaleForskrifter">Lokale forskrifter</a></div>
+							</li>
+							<li class="ltIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/lovtidend">Norsk Lovtidend</a></div>
+							</li>
+							<li class="storVedIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/stortingsvedtak">Stortingsvedtak</a></div>
+							</li>
+							<li class="eosIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/eosAvtalen">EØS-avtalen</a></div>
+							</li>
+							<li class="traIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/traktater">Norges traktater</a></div>
+							</li>
+							<li class="decIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/avgjørelser">Rettsavgjørelser</a></div>
+							</li>
+							<li class="trrIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/trygderetten">Trygderettssaker</a></div>
+							</li>
+							<li class="tarIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/tariffavtaler">Tariffavtaler</a></div>
+							</li>
+							<li class="forarbeidIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/husleietvistutvalget">Husleietvistutvalget</a></div>
+							</li>
+							<li class="forarbeidIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/personvernnemnda">Personvernnemnda</a></div>
+							</li>
+							<li class="sphIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/sph">Statens Personalhåndbok</a></div>
+							</li>
+							<li class="lovIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/loverEngelsk">Translated acts</a></div>
+							</li>
+							<li class="sntForIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/forskrifterEngelsk">Translated regulations</a></div>
+							</li>
+							<li class="decIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/avgjørelserEngelsk">Translated decisions</a></div>
+							</li>
+						</ul>
+					</li>
+					<li class="servIcon top-level">
+						<div class="gmi-container leftIcon">
+							<button class="gliding-menu-item menuTgl">Tjenester</button>
+						</div>
+						<ul class="second-level-menu hiddenSubMenu" aria-hidden="true">
+							<li class="proIcon second-level-icon">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="https://pro.lovdata.no">Lovdata Pro</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="https://www.europalov.no">Europalov.no</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/api">API</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/rss">RSS-feed</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/eli">ELI (beta)</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/publikasjoner">E-publikasjoner</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/tjenester/tidsskrift">Tidsskrifter</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="https://hjelp.lovdata.no/article/170-sokeoppdrag-og-utskrifter">Søkeoppdrag</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="http://hjelp.lovdata.no/article/97-kursinformasjon">Kurs</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/eksamen">Eksamen</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/landslov">Landsloven</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/22juli">22. juli-saken</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/advokater">Advokatoversikt</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/lenker">Lenker</a>
+								</div>
+							</li>
+						</ul>
+					</li>
+					<li class="infIcon top-level">
+						<div class="gmi-container leftIcon">
+							<button class="gliding-menu-item menuTgl">Om Lovdata</button>
+						</div>
+						<ul class="second-level-menu hiddenSubMenu" aria-hidden="true">
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/om_lovdata">Generell informasjon</a></div>
+							</li>
+							<li>
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/brukeravtale">Brukeravtale</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/redaktoransvar">Redaktøransvar</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/kontakt">Kontakt oss</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/milopolicy">Miljøpolicy</a></div>
+							</li>
+						</ul>
+					</li>
+				</ul>
+
+				<ul class="top-level-menu">
+					<li class="menuItm grlIcon top-level btmIcon">
+						<div class="gmi-container leftIcon"><a class="gliding-menu-item grl" href="https://grunnloven.lovdata.no">Grunnloven</a></div>
+					</li>
+					<li class="menuItm cookIcon top-level btmIcon">
+						<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/info/personvern">Personvern</a></div>
+					</li>
+					<li class="menuItm linkedinIcon top-level btmIcon">
+						<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="https://www.linkedin.com/company/lovdata/">Linkedin</a></div>
+					</li>
+				</ul>
+			</div>
+		</div>
+		</div>
+	</nav>
+
+<main id="main-content" class="docMain">
+
+
+	<script type="text/javascript">
+		var documentURL = "/dokument/LTI/forskrift/2026-08-10-1624";
+	</script>
+
+	<section aria-labelledby="toolHeader">
+		<h1 class="sr-only" id="toolHeader">Verktøylinje</h1>
+		<div class="fixed-header">
+			<div class="dropdown-wrap">
+				<div class="bgcDoc">
+					<p aria-hidden="true">Forskrift om endring i forskrift om studium og eksamen ved Høgskulen på Vestlandet</p>
+				</div>
+			</div>
+			<a class="open-meta-list open-meta-list-dropdown"><i class="ss-icon  ss-symbolicons-block">&#xEE00;</i></a>
+			<ul class="meta-list">
+				<li>
+					<a role="button" aria-label="Skriv ut" href="javascript:print()" class="tooltip-parent" data-toggle="tooltip" data-placement="bottom" title="Skriv ut"><i aria-hidden="true" class="ss-icon ss-symbolicons-block">&#x2399;</i></a>
+				</li>
+						<li>
+							<a role="button" tabindex="0" aria-label="Del dokument" class="tooltip-parent share-dokument" data-toggle="tooltip" data-placement="bottom" title="Del dokument" data-id="https://lovdata.no/LTI/forskrift/2026-08-10-1624"><i aria-hidden="true" class="ss-icon  ss-symbolicons-block">&#xF601;</i></a>
+						</li>
+			</ul>
+			<ul class="meta-list-dropdown">
+				<li class="mobile-only"><a><i class="ss-icon ss-symbolicons-block">&#x2399;</i>Skriv ut</a></li>
+						<li><a tabindex="0" role="button" class="share-dokument" data-id="https://lovdata.no/LTI/forskrift/2026-08-10-1624"><i aria-hidden="true" class="ss-icon  ss-symbolicons-block">&#xF601;</i>Del dokument</a></li>
+			</ul>
+		</div>
+
+	</section>
+
+
+	<div class="outer-main-content specialDoc gazetteBorder ">
+				<div class="docStatusBanner gazette"><p>Opprinnelig kunngjort versjon</p></div>
+				<div class="printDocStatusBanner gazette"><p>Opprinnelig kunngjort versjon</p></div>
+		<div class="lt-inner-main-content main-content" > 
+			<div class="header inner-max-width">
+				<p class="hjemmel small gray"></p>
+			</div>
+
+			<div id="map" class="map"></div>
+
+<div id="maincolOneColumn"><div id="lovdataDocument" class=" commentWidget desktop"><div class="lt-ajour-varsel"><a href="/static/lovtidend/ltavd1/2026/sf-20260810-1624.pdf" target="blank" role="button" class="btn btn-default docView"><img src="/resources/images/blue-document-pdf.png" alt="PDF-ikon" class="freeBtnIcon"/>PDF-versjon</a><a href="/static/lovtidend/ltavd1/2026/sf-20260810-1624.pdf.asc" target="blank" role="button" class="btn btn-default docView"><img src="/resources/images/lock.png" alt="Hengelås-ikon" class="freeBtnIcon"/>Signatur</a><a href="/xml/LTI/sf-20260810-1624.xml" target="blank" role="button" class="btn btn-default docView"><img src="/resources/images/blue-document-node.png" alt="Dokument-ikon" class="freeBtnIcon"/>XML-versjon</a></div><div class=" metaWrapper" id="documentMeta"><table style="width:100%" class="metaTitle"><tr><td class="metaTitleEmblem mediumIcons lightgray"><img width="40" style="background-size: 100%" src="/resources/images/document/lovtidend-skjold.png" alt="Norsk Lovtidend logo"/></td><td class="metaTitleText"><h1 aria-labelledby="docStatus">Forskrift om endring i forskrift om studium og eksamen ved Høgskulen på Vestlandet</h1></td></tr></table><table class=" meta" style="width:100%"><tbody><tr class="odd"><th class=" metafieldLabel">Dato</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_dato">FOR-2026-08-10-1624</td></tr><tr class="even"><th class=" metafieldLabel">Departement</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_departement">Kunnskapsdepartementet</td></tr><tr class="odd"><th class=" metafieldLabel">Ikrafttredelse</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_ikraft">10.08.2026</td></tr><tr class="even"><th class=" metafieldLabel">Endrer</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_endrer"><a data-id="forskrift/2025-06-12-1547" class=" reference" href="/forskrift/2025-06-12-1547">FOR-2025-06-12-1547</a></td></tr><tr class="odd"><th class=" metafieldLabel">Hjemmel</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_hjemmel"><a data-id="lov/2024-03-08-9/§4-7" class=" reference" href="/lov/2024-03-08-9/%C2%A74-7">LOV-2024-03-08-9-§4-7</a>, <a data-id="lov/2024-03-08-9/§10-5" class=" reference" href="/lov/2024-03-08-9/%C2%A710-5">LOV-2024-03-08-9-§10-5</a>, <a data-id="lov/2024-03-08-9/§10-6" class=" reference" href="/lov/2024-03-08-9/%C2%A710-6">LOV-2024-03-08-9-§10-6</a>, <a data-id="lov/2024-03-08-9/§11-4" class=" reference" href="/lov/2024-03-08-9/%C2%A711-4">LOV-2024-03-08-9-§11-4</a>, <a data-id="lov/2024-03-08-9/§12-3" class=" reference" href="/lov/2024-03-08-9/%C2%A712-3">LOV-2024-03-08-9-§12-3</a>, <a data-id="lov/2024-03-08-9/§12-4" class=" reference" href="/lov/2024-03-08-9/%C2%A712-4">LOV-2024-03-08-9-§12-4</a>, <a data-id="forskrift/2024-06-28-1392" class=" reference" href="/forskrift/2024-06-28-1392">FOR-2024-06-28-1392</a></td></tr><tr class="even"><th class=" metafieldLabel">Kunngjort</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_kunngjort">13.08.2026   kl. 14.15</td></tr><tr class="odd"><th class=" metafieldLabel">Journalnr</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_journalfoert">2026-0967</td></tr></tbody></table></div><div class="metaBottom"></div><hr class="red"/><div id="documentBody"><p data-uid="0" class="morTag_mf small no-text-indent marg"><strong class=" ">Heimel:</strong> Fastsett av styret ved Høgskulen på Vestlandet 10. august 2026 med heimel i <a data-id="lov/2024-03-08-9/§4-7" class=" reference" href="/lov/2024-03-08-9/%C2%A74-7">lov 8. mars 2024 nr. 9 om universiteter og høyskoler (universitets- og høyskoleloven) §§ 4-7</a>, <a data-id="lov/2024-03-08-9/§10-5" class=" reference" href="/lov/2024-03-08-9/%C2%A710-5">10-5</a>, <a data-id="lov/2024-03-08-9/§10-6" class=" reference" href="/lov/2024-03-08-9/%C2%A710-6">10-6</a>, <a data-id="lov/2024-03-08-9/§11-4" class=" reference" href="/lov/2024-03-08-9/%C2%A711-4">11-4</a>, <a data-id="lov/2024-03-08-9/§12-3" class=" reference" href="/lov/2024-03-08-9/%C2%A712-3">12-3</a>, <a data-id="lov/2024-03-08-9/§12-4" class=" reference" href="/lov/2024-03-08-9/%C2%A712-4">12-4</a> og <a data-id="forskrift/2024-06-28-1392" class=" reference" href="/forskrift/2024-06-28-1392">forskrift 28. juni 2024 nr. 1392 til universitets- og høyskoleloven (universitets- og høyskoleforskriften)</a>.</p><a class="namedAnchor" name="kapI"></a><a class="namedAnchor" name="kapi"></a><div data-level="1" data-id="KAPITTEL_1" data-refID="kapI" class="morTag_bz center kapittel" id="KAPITTEL_1"><h2 class="  ">I</h2><p data-uid="0" class="morTag_am no-text-indent avsnitt">I <a data-id="forskrift/2025-06-12-1547" class=" reference" href="/forskrift/2025-06-12-1547">forskrift 12. juni 2025 nr. 1547 om studium og eksamen ved Høgskulen på Vestlandet</a> skal det gjerast følgjande endringar:<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2025-06-12-1547/§7-4" class=" reference" href="/forskrift/2025-06-12-1547/%C2%A77-4">§ 7-4 sjette ledd</a> skal lyde:</p><a class="namedAnchor" name="a6"></a><a class="namedAnchor" name="AVSNITT_6"></a><table data-id="AVSNITT_6" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(6)</span> For studentar som oppfyller vilkåra i <a data-id="forskrift/2025-06-12-1547/§7-1" class=" reference" href="/forskrift/2025-06-12-1547/%C2%A77-1">§ 7-1</a> kan det innvilgast eigna tilrettelegging på munnleg, justerande munnleg eller praktisk eksamen.<span class="break">&nbsp;</span></td></tr></table><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2025-06-12-1547/§8-4" class=" reference" href="/forskrift/2025-06-12-1547/%C2%A78-4">§ 8-4</a> skal lyde:</p><a class="documentPart_scrollMargin" name="§8-4"></a><a name="PARAGRAF_8-4"></a><div data-id="PARAGRAF_8-4" class="morTag_xp display-only paragraf" id="PARAGRAF_8-4"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 8-4.</span><span class=" paragrafTittel "><em class=" ">Obligatoriske læringsaktivitetar</em></span></span></h3><a class="namedAnchor" name="a1"></a><a class="namedAnchor" name="AVSNITT_1"></a><table data-id="AVSNITT_1" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(1)</span> Obligatoriske læringsaktivitetar er alle krav som er sett som vilkår for å ha rett til å ta eksamen eller få framstille seg til sluttvurdering i praksisstudium. For praksisstudium gjeld eigne vilkår, sjå <a data-id="forskrift/2025-06-12-1547/kap10" class=" reference" href="/forskrift/2025-06-12-1547/kap10">kapittel 10</a>. Obligatoriske læringsaktivitetar blir vurdert til godkjent / ikkje godkjent og resultatet er ikkje del av karaktergrunnlaget i emnet.</td></tr></table><a class="namedAnchor" name="a2"></a><a class="namedAnchor" name="AVSNITT_2"></a><table data-id="AVSNITT_2" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(2)</span> Obligatoriske læringsaktivitetar blir fastsett i emneplanen.</td></tr></table><a class="namedAnchor" name="a3"></a><a class="namedAnchor" name="AVSNITT_3"></a><table data-id="AVSNITT_3" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(3)</span> Dersom ikkje emneplanen presiserer noko anna, er godkjende obligatoriske læringsaktivitetar gyldig utan tidsavgrensing.</td></tr></table><a class="namedAnchor" name="a4"></a><a class="namedAnchor" name="AVSNITT_4"></a><table data-id="AVSNITT_4" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(4)</span> Emneansvarleg fastset frist for når obligatoriske læringsaktivitetar skal vere fullført. Så langt det lar seg gjere, skal fristen vere slik at studenten har høve til å gjennomføre eit nytt forsøk på ikkje godkjente obligatoriske læringsaktivitetar, før godkjende og ikkje godkjende obligatoriske læringsaktivitetar skal registrerast for semesteret. Studenten har rett på grunngjeving av ikkje godkjente obligatoriske læringsaktivitetar. For obligatorisk deltaking i undervisning gjeld eigne vilkår, sjå <a data-id="forskrift/2025-06-12-1547/§8-5" class=" reference" href="/forskrift/2025-06-12-1547/%C2%A78-5">§ 8-5</a>.</td></tr></table><a class="namedAnchor" name="a5"></a><a class="namedAnchor" name="AVSNITT_5"></a><table data-id="AVSNITT_5" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(5)</span> Emneansvarleg er ansvarleg for å registrere godkjende og ikkje godkjende obligatoriske læringsaktivitetar seinast to veker før eksamen tek til. I emne som avsluttar undervisninga tett opp til eksamen skal obligatoriske læringsaktivitetar vere registrerte éin dag etter siste undervisningsdag. Alle obligatoriske læringsaktivitetar skal vere godkjende før eksamensdagen, før datoen for siste innlevering av skriftleg arbeid eller før sluttvurdering.<span class="break">&nbsp;</span></td></tr></table><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2025-06-12-1547/§8-5" class=" reference" href="/forskrift/2025-06-12-1547/%C2%A78-5">§ 8-5</a> skal lyde:</p></div><a class="documentPart_scrollMargin" name="§8-5"></a><a name="PARAGRAF_8-5"></a><div data-id="PARAGRAF_8-5" class="morTag_xp display-only paragraf" id="PARAGRAF_8-5"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 8-5.</span><span class=" paragrafTittel "><em class=" ">Obligatorisk deltaking i undervisning</em></span></span></h3><a class="namedAnchor" name="a1"></a><a class="namedAnchor" name="AVSNITT_1"></a><table data-id="AVSNITT_1" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(1)</span> I obligatoriske læringsaktivitetar som tek form som obligatorisk deltaking er kravet til frammøte 80 prosent om ikkje emneplanen seier noko anna. <a data-id="forskrift/2025-06-12-1547/§8-4" class=" reference" href="/forskrift/2025-06-12-1547/%C2%A78-4">§ 8-4</a> 1., 2., 3. og 5. ledd gjeld tilsvarande.</td></tr></table><a class="namedAnchor" name="a2"></a><a class="namedAnchor" name="AVSNITT_2"></a><table data-id="AVSNITT_2" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(2)</span> Ved dokumentert fråvær har høgskulen plikt til å vurdere om det er mogleg å tilby kompenserande tiltak. Det valte tiltaket må ikkje redusere dei faglege krava til utdanninga, eller vere ein uforholdsmessig byrde for høgskulen.</td></tr></table><a class="namedAnchor" name="a3"></a><a class="namedAnchor" name="AVSNITT_3"></a><table data-id="AVSNITT_3" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(3)</span> Høgskulen avgjer i kvart enkelt tilfelle kva som er gyldig fråvær. Døme på gyldig fråvær er:</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">a.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">eigen sjukdom eller eigne barn sin sjukdom</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">b.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">dødsfall i nær familie eller hos andre studenten har eit nært forhold til</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">c.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">gravferd eller bisetjing, jf. førre punkt</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">d.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">pålegg frå offentleg mynde om at studenten pliktar å møte fram ein annan stad</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">e.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">studentar med verv i Studenttinget på Vestlandet skal få gyldig fråvær ved møteplikt</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">f.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">forhold utanfor studenten sin kontroll som gjer det sterkt urimeleg å krevje at studenten deltek i den obligatoriske undervisninga.</td></tr></table><a class="namedAnchor" name="a4"></a><a class="namedAnchor" name="AVSNITT_4"></a><table data-id="AVSNITT_4" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(4)</span> Fråvær etter andre og tredje ledd må dokumenterast. Studenten må gi snarleg melding om fråvær til høgskulen. Dokumentasjonen må vere skriven og sendt til høgskulen seinast éi veke etter fråværsgrunnen oppstod.</td></tr></table><a class="namedAnchor" name="a5"></a><a class="namedAnchor" name="AVSNITT_5"></a><table data-id="AVSNITT_5" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(5)</span> Krav til dokumentasjon er:</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">a.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Sjukdom kan dokumenterast med ein attest frå lege, psykolog eller annan sakkunnig person, eller ved at studenten leverer eigenmelding. Attesten må opplyse om at den er gitt i høve fråvær frå obligatorisk deltaking, og at fråværet gjeld ein bestemt dag eller dagar. Det kan gis utfyllande retningslinjer og tidsfristar på den enkelte utdanninga.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">b.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Ved dødsfall, gravferd eller bisetjing må studenten oppgje kven som har gått bort og kva for relasjon studenten hadde til avdøde.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">c.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Andre omstende som blir rekna som gyldig fråvær må dokumenterast.<span class="break">&nbsp;</span></td></tr></table><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2025-06-12-1547/§8-6" class=" reference" href="/forskrift/2025-06-12-1547/%C2%A78-6">§ 8-6</a> skal lyde:</p></div><a class="documentPart_scrollMargin" name="§8-6"></a><a name="PARAGRAF_8-6"></a><div data-id="PARAGRAF_8-6" class="morTag_xp display-only paragraf" id="PARAGRAF_8-6"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 8-6.</span><span class=" paragrafTittel "><em class=" ">Undervisningsspråk</em></span></span></h3><a class="namedAnchor" name="a1"></a><a class="namedAnchor" name="AVSNITT_1"></a><table data-id="AVSNITT_1" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(1)</span> Undervisningsspråket ved Høgskulen på Vestlandet er norsk. Det kan gjerast unntak dersom det ligg føre faglege grunnar, jf. <a data-id="lov/2024-03-08-9/§2-3" class=" reference" href="/lov/2024-03-08-9/%C2%A72-3">universitets- og høyskoleloven § 2-3 tredje ledd</a>. Unntak kan vere varige, til dømes der dei faglege grunnane knyter seg til innhaldet i faget. Dette kan vere at studiet inneber opplæring i framandspråk eller primært rettar seg mot internasjonale studentar. Unntak kan også vere mellombelse, til dømes dersom det ikkje er tilgang på norskspråklege undervisarar med den naudsynte fagkompetansen.</td></tr></table><a class="namedAnchor" name="a2"></a><a class="namedAnchor" name="AVSNITT_2"></a><table data-id="AVSNITT_2" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(2)</span> Dersom faglege grunnar tilseier det, kan dekan fastsetje at undervisningsspråket i heile eller delar av eit emne skal vere engelsk eller eit anna skandinavisk språk enn norsk. Dersom undervisningsspråket ikkje er norsk, skal det informerast om det så tidleg som mogeleg.<span class="break">&nbsp;</span></td></tr></table><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2025-06-12-1547/§8-7" class=" reference" href="/forskrift/2025-06-12-1547/%C2%A78-7">§ 8-7</a> skal lyde:</p></div><a class="documentPart_scrollMargin" name="§8-7"></a><a name="PARAGRAF_8-7"></a><div data-id="PARAGRAF_8-7" class="morTag_xp display-only paragraf" id="PARAGRAF_8-7"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 8-7.</span><span class=" paragrafTittel "><em class=" ">Utstyr</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Studenten skal disponere eigen berbar datamaskin til undervisning, jf. <a data-id="forskrift/2024-06-28-1392/§4-7" class=" reference" href="/forskrift/2024-06-28-1392/%C2%A74-7">forskrift til universitets- og høyskoleloven § 4-7 tredje ledd</a>. Studenten er sjølv ansvarleg for å ha lasta ned nødvendig programvare for å kunne gjennomføre studium og eksamen.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2025-06-12-1547/§8-8" class=" reference" href="/forskrift/2025-06-12-1547/%C2%A78-8">§ 8-8</a> skal lyde:</p></div><a class="documentPart_scrollMargin" name="§8-8"></a><a name="PARAGRAF_8-8"></a><div data-id="PARAGRAF_8-8" class="morTag_xp display-only paragraf" id="PARAGRAF_8-8"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 8-8.</span><span class=" paragrafTittel "><em class=" ">Arbeidsomfang</em></span></span></h3><a class="namedAnchor" name="a1"></a><a class="namedAnchor" name="AVSNITT_1"></a><table data-id="AVSNITT_1" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(1)</span> Tal på studiepoeng skal gi uttrykk for arbeidsomfanget i studiet. Eitt års heiltidsstudium svarar til 60 studiepoeng.</td></tr></table><a class="namedAnchor" name="a2"></a><a class="namedAnchor" name="AVSNITT_2"></a><table data-id="AVSNITT_2" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(2)</span> Til grunn for emnestorleiken skal det reknast eit arbeidsomfang for studenten på 1&nbsp;600–1&nbsp;800 timar per studieår.<span class="break">&nbsp;</span></td></tr></table><p data-uid="0" class="morTag_am no-text-indent avsnitt">§ 8-9 skal lyde:</p></div><a class="documentPart_scrollMargin" name="§8-9"></a><a name="PARAGRAF_8-9"></a><div data-id="PARAGRAF_8-9" class="morTag_xp display-only paragraf" id="PARAGRAF_8-9"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 8-9.</span><span class=" paragrafTittel "><em class=" ">Skikkavurdering</em></span></span></h3><a class="namedAnchor" name="a1"></a><a class="namedAnchor" name="AVSNITT_1"></a><table data-id="AVSNITT_1" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(1)</span> Det skal gå fram av studieplanen om studieprogrammet har krav om at studentane er skikka for yrket, jf. <a data-id="forskrift/2024-06-28-1392/kap7" class=" reference" href="/forskrift/2024-06-28-1392/kap7">forskrift til universitets- og høyskoleloven kapittel 7</a>.</td></tr></table><a class="namedAnchor" name="a2"></a><a class="namedAnchor" name="AVSNITT_2"></a><table data-id="AVSNITT_2" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(2)</span> Om det blir reist sak for skikkavurderingsnemnda, har studenten rett til å få dekka bistand frå advokat, jf. <a data-id="lov/2024-03-08-9/§12-9" class=" reference" href="/lov/2024-03-08-9/%C2%A712-9">universitets- og høyskoleloven § 12-9</a>.<span class="break">&nbsp;</span></td></tr></table><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2025-06-12-1547/§10-9" class=" reference" href="/forskrift/2025-06-12-1547/%C2%A710-9">§ 10-9 femte ledd</a> skal lyde:</p><a class="namedAnchor" name="a5"></a><a class="namedAnchor" name="AVSNITT_5"></a><table data-id="AVSNITT_5" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(5)</span> Høgskulen og praksisstaden skal vurdere om det er grunnlag for å sende tvilsmelding til skikkaansvarleg når studenten går på eit utdanningsprogram med skikkavurdering.<span class="break">&nbsp;</span></td></tr></table><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2025-06-12-1547/§10-11" class=" reference" href="/forskrift/2025-06-12-1547/%C2%A710-11">§ 10-11</a> skal lyde:</p></div><a class="documentPart_scrollMargin" name="§10-11"></a><a name="PARAGRAF_10-11"></a><div data-id="PARAGRAF_10-11" class="morTag_xp display-only paragraf" id="PARAGRAF_10-11"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 10-11.</span><span class=" paragrafTittel "><em class=" ">Gyldig fråvær frå praksis</em></span></span></h3><a class="namedAnchor" name="a1"></a><a class="namedAnchor" name="AVSNITT_1"></a><table data-id="AVSNITT_1" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(1)</span> Gyldig fråvær senkar ikkje kravet til oppmøte, jf. <a data-id="forskrift/2025-06-12-1547/§10-6" class=" reference" href="/forskrift/2025-06-12-1547/%C2%A710-6">§ 10-6</a>. Ved gyldig fråvær har høgskulen plikt til å vurdere om det er mogleg å forlenge praksisperioden. Forlenginga må ikkje redusere dei faglege krava til utdanninga, eller vere ein uforholdsmessig byrde for høgskulen.</td></tr></table><a class="namedAnchor" name="a2"></a><a class="namedAnchor" name="AVSNITT_2"></a><table data-id="AVSNITT_2" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(2)</span> Høgskulen avgjer i kvart enkelt tilfelle kva som er gyldig fråvær. Døme på gyldig fråvær er:</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">a.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">eigen sjukdom eller eigne barn sin sjukdom</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">b.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">dødsfall i nær familie eller hos andre studenten har eit nært forhold til</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">c.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">gravferd eller bisetjing, jf. førre punkt</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">d.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">pålegg frå offentleg mynde om at studenten pliktar å møte fram ein annan stad</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">e.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">studentar med verv i Studenttinget skal få gyldig fråvær ved møteplikt</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">f.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">forhold utanfor studenten sin kontroll som gjer det sterkt urimeleg å krevje at studenten gjennomfører ein eller fleire dagar av praksisperioden.</td></tr></table><a class="namedAnchor" name="a3"></a><a class="namedAnchor" name="AVSNITT_3"></a><table data-id="AVSNITT_3" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(3)</span> Fråvær etter fyrste og andre ledd må dokumenterast. Studenten må gi snarleg melding om fråvær til høgskulen, og til praksisstaden om praksis har starta. Når studenten sin praksisperiode har starta må dokumentasjonen vere skriven og sendt til høgskulen seinast éi veke etter fråværsgrunnen oppstod.</td></tr></table><a class="namedAnchor" name="a4"></a><a class="namedAnchor" name="AVSNITT_4"></a><table data-id="AVSNITT_4" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(4)</span> Krav til dokumentasjon av gyldig fråvær:</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">a.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Sjukdom kan dokumenterast med ein attest frå lege, psykolog eller annan sakkunnig person, eller ved at studenten leverer eigenmelding. Attesten eller eigenmeldinga må opplyse om at den er skriven i samband med fråvær frå praksis arrangert av Høgskulen på Vestlandet, og at fråværet gjeld ein bestemt dag eller dagar. Det kan gis utfyllande retningslinjer og tidsfristar på den enkelte utdanninga.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">b.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Ved dødsfall, gravferd eller bisetjing må studenten oppgje kven som har gått bort og kva for relasjon studenten hadde til avdøde.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">c.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Andre omstende som blir rekna som gyldig fråvær må dokumenterast.<span class="break">&nbsp;</span></td></tr></table><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2025-06-12-1547/§10-13" class=" reference" href="/forskrift/2025-06-12-1547/%C2%A710-13">§ 10-13</a> skal lyde:</p></div><a class="documentPart_scrollMargin" name="§10-13"></a><a name="PARAGRAF_10-13"></a><div data-id="PARAGRAF_10-13" class="morTag_xp display-only paragraf" id="PARAGRAF_10-13"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 10-13.</span><span class=" paragrafTittel "><em class=" ">Tvilsmelding ved løpande skikkavurdering</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Ved ikkje bestått praksis skal høgskulen og praksisstaden vurdere om det er grunnlag for å sende tvilsmelding til skikkaansvarleg når studenten går på eit studieprogram underlagt skikkavurdering, jf. <a data-id="lov/2024-03-08-9/§12-3" class=" reference" href="/lov/2024-03-08-9/%C2%A712-3">universitets- og høyskoleloven § 12-3 andre ledd</a>.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2025-06-12-1547/§11-19a" class=" reference" href="/forskrift/2025-06-12-1547/%C2%A711-19a">§ 11-19a første ledd</a> skal lyde:</p><a class="namedAnchor" name="a1"></a><a class="namedAnchor" name="AVSNITT_1"></a><table data-id="AVSNITT_1" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(1)</span> Ein student som har fått bachelor- eller masteroppgåva si vurdert til ikkje bestått, kan levere ny eller forbetra versjon til sensur i løpet av dei to påfølgjande semestera. Ved særs tyngande sosiale eller medisinske tilhøve kan studenten søke fakultetet om å levere forbetra versjon etter dei to påfølgande semestera. Krav til dokumentasjon etter <a data-id="forskrift/2025-06-12-1547/§11-5" class=" reference" href="/forskrift/2025-06-12-1547/%C2%A711-5">§ 11-5 (3) bokstav c</a> gjeld tilsvarande. Det er berre mogleg å levere forbetra versjon éin gong.<span class="break">&nbsp;</span></td></tr></table><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2025-06-12-1547/§12-3" class=" reference" href="/forskrift/2025-06-12-1547/%C2%A712-3">§ 12-3 første ledd</a> skal lyde:</p><a class="namedAnchor" name="a1"></a><a class="namedAnchor" name="AVSNITT_1"></a><table data-id="AVSNITT_1" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(1)</span> Forsettleg eller grovt aktlaust fusk, forsettleg forsøk på fusk og forsettleg medverknad til fusk kan føre til annullering av eksamen og kursgodkjenning, og utestenging frå høgskulen og eksamenskarantene ved alle universitet og høgskular i inntil to semester. I særleg grove tilfelle kan studenten stengast ute og få eksamenskarantene frå alle universitet og høgskular i inntil fire semester jf. <a data-id="lov/2024-03-08-9/§12-4" class=" reference" href="/lov/2024-03-08-9/%C2%A712-4">universitets- og høyskoleloven § 12-4</a>.</td></tr></table></div></div><a class="namedAnchor" name="kapII"></a><a class="namedAnchor" name="kapii"></a><div data-level="1" data-id="KAPITTEL_2" data-refID="kapII" class="morTag_bz center kapittel" id="KAPITTEL_2"><h2 class="  ">II</h2><p data-uid="0" class="morTag_a avsnitt">Forskrifta trer i kraft straks.</p></div></div></div></div>
+		</div>
+	</div>
+	<ul class="pager">
+
+		<li class="previous">
+        
+		</li>
+				<li class="complete">
+
+				</li>
+		<li class="next ">
+
+		</li>
+	</ul>
+
+
+	</div> <!-- / Wrapper-->
+
+	<div class="modal fade" id="deleModal" tabindex="-1" role="dialog" aria-labelledby="del" aria-hidden="true">
+		<div class="modal-dialog">
+			<div class="modal-content">
+				<div class="modal-header">
+					<button type="button" class="close" data-dismiss="modal" aria-hidden="true">&times;</button>
+					<p id="del" class="modal-title">Del dokument</p>
+				</div>
+						<div class="modal-body">
+							<input id="urlTextInput" aria-label="Lenken som fører til denne siden" class="form-control dele-url" value="https://lovdata.no/LTI/forskrift/2026-08-10-1624" autoselect/>
+							<a class="btn btn-primary btn-block URL" tabindex="0" role="button">Kopier URL</a>
+							<a class="btn btn-primary btn-block twitter" href="" target="_blank" role="button">Del på X</a>
+							<a class="btn btn-primary btn-block facebook" href="" target="_blank" role="button">Del på Facebook</a>
+							<a class="btn btn-primary btn-block linkedin" href="" target="_blank" role="button">Del på LinkedIn</a>
+							<a class="btn btn-primary btn-block email" href="" role="button">Del på e-post</a>
+						</div>
+			</div>
+			<!-- /.modal-content -->
+		</div>
+		<!-- /.modal-dialog -->
+	</div><!-- /.modal -->
+
+</main>
+
+	<script type="text/javascript">
+		$('.btn.btn-primary.btn-block.URL').click(function () {
+			$(".btn.btn-primary.btn-block.URL").select();
+			// Copy text to clipboard
+			document.execCommand('copy');
+		});
+		$(document).ready(function () {
+			var isSafari = /Safari/.test(navigator.userAgent) && /Apple Computer/.test(navigator.vendor);
+			if (navigator.userAgent.match(/(iPhone|iPod|iPad)/i) || isSafari) { // iOS + Safari does not like to have this decoded
+			} else if (location.hash != '' && decodeURIComponent(location.hash) != location.hash) {
+				location.hash = decodeURIComponent(location.hash);
+			} else if (window.location.hash == '') {
+			}
+		});
+	</script>
+
+
+
+<aside role="region" aria-labelledby="faq" class="help closed hidden-xs">
+	<h1 class="sr-only" id="faq">Brukerveiledning</h1>
+	<div class="open-help">
+		<button aria-label="Åpne informasjon om brukerveiledning" aria-expanded="false">
+			<span aria-hidden="true" class="toggle-open ss-icon ss-symbolicons-block">&#x2753;</span>
+			<span aria-hidden="true" class="toggle-close ss-icon ss-symbolicons-block">&#x2421;</span>
+		</button>
+		<noscript>
+			<a aria-label="Gå til hjelpeside" class="open-help-noscript" href="/info/faq"></a>
+		</noscript>
+	</div>
+	<div class="help-container hiddenSidePanel" aria-hidden="true">
+		<h2>Trenger du brukerveiledning?</h2>
+		<p><a class="infolink" href="/info/faq">Få svar på ofte stilte spørsmål her (FAQ)</a></p>
+		<p>Lovdata kan dessverre ikke svare på spørsmål angående juridiske problemer. Lovdata kan heller ikke bidra med å tolke regelverket eller finne frem til rettsregler som passer i et bestemt tilfelle. Kontakt den offentlige etaten spørsmålet gjelder, eventuelt advokat eller rettshjelper hvis du har behov for slik bistand.</p>
+
+		<h2>Fant du ikke det du lette etter?</h2>
+		<p>Send en e-post til <a class="infolink" href="mailto:support@lovdata.no">support@lovdata.no</a></p>
+	</div>
+</aside>
+<footer class="footer">
+	<a href="/info/personvern#cookies" class="cookieInfo" aria-hidden="true"><i class="ss-icon ss-symbolicons-line">&#x1F36A;</i><span class="cookie-label">Om informasjonskapsler</span></a>
+	<ul class="footer-nav">
+		<li><a lang="en" href="/info/information_in_english">Information in English</a></li>
+		<li class="ld-hidden-xs"><p tabindex="0" class="popover-parent" data-placement="top" data-toggle="popover" data-trigger="focus hover" title="" data-content="Hold inne Ctrl-tasten (Cmd-tasten på Mac). Trykk samtidig på + for å forstørre eller - for å forminske.">Juster tekststørrelse<span class="sr-only">Hold inne Ctrl-tasten (Cmd-tasten på Mac). Trykk samtidig på + for å forstørre eller - for å forminske.</span></p></li>
+		<li class="visible-xs"><a href="/info/faq">Hjelp</a></li>
+		<li><a href="/info/kontakt">Kontakt</a></li>
+		<li><a href="/info/brukeravtale">Brukeravtale</a></li>
+	</ul>
+</footer>
+
+	</body>
+</html>
+

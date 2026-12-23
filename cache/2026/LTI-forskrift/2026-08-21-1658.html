@@ -1,0 +1,472 @@
+
+<!DOCTYPE html
+>
+<html lang="no" class="no-js">
+
+<head>
+	
+	<!-- Le styles --><link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Caveat">
+	<!-- Modaal -->
+	<link rel="stylesheet" href="/resources/css/modaal.min.css"><!--[if lt IE 9]><![endif]--><!-- Le scripts --><script>
+			var dev = false;
+		</script>
+		<!-- Plausible -->
+		<script defer data-domain="lovdata.no" src="https://plausible.io/js/plausible.js"></script>
+		<!-- End Plausible --><!-- Modaal --><link rel="icon" href="/resources/img/logo/new/lovdata-logosymbol-stortingsrod.svg" type="image/svg+xml" sizes="16x16 32x32 48x48 64x64">
+	<link rel="apple-touch-icon-precomposed" href="/resources/img/logo/new/lovdata-logosymbol-stortingsrod.svg" type="image/svg+xml" sizes="152x152">
+	<link rel="apple-touch-icon" href="/resources/img/logo/new/lovdata-logosymbol-stortingsrod.svg" type="image/svg+xml" sizes="152x152">
+
+	<meta charset="utf-8">
+	<title>Forskrift om unntak fra og tilpasninger til universitets- og høyskoleloven for Forsvarets høgskole (tilpasningsforskrift for FHS) - Lovdata</title>
+	<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5">
+	<meta name="google-site-verification" content="ENJVlOsNC5zBiaC_PChgiRbBrUBjN6P-Owo6nwS9--Q"/>
+	<meta name="application-name" content="Lovdata"/>
+	<meta property="fb:admins" content="711945576, 714678011"/>
+		<meta name="robots" content="noodp">
+		<meta name="description" content="Tilpasningsforskrift for FHS">
+		<meta name="twitter:card" content="summary"/>
+		<meta name="twitter:description" content="Tilpasningsforskrift for FHS">
+		<meta name="twitter:site" content="@lovdata"/>
+		<meta name="twitter:title" content="Forskrift om unntak fra og tilpasninger til universitets- og høyskoleloven for Forsvarets høgskole (tilpasningsforskrift for FHS)"/>
+</head>
+
+	<body class="template-document">
+
+	<div aria-hidden="true" class="print-logo">
+		<img src="/resources/img/logo/new/lovdata-logo-primaer.svg" alt="Lovdata-logo"/>
+	</div>
+
+	<div id="skiplinks">
+		<a href="#main-content">Til hovedinnhold</a>
+	</div>
+
+<header>
+	<div class="ld-navbar" id="ld-navbar">
+
+		<a class="logo" href="/" aria-label="Til forsiden"></a>
+
+				<button class="open-search" aria-label="Åpne søk">
+			<i class="ss-icon ss-symbolicons-block" aria-hidden="true">&#x1F50D;</i>
+		</button>
+
+		<div class="middleContainer">
+			<a tabindex="0" role="button" aria-label="Åpne/lukk meny" class="menu_toggler" aria-expanded="false">
+				<span></span>
+			</a>
+
+			<form class="mainSearch" role="search" id="sok" action="/sok" METHOD="get">
+
+
+				<script>
+					document.addEventListener("DOMContentLoaded", function () {
+						const searchInput = document.getElementById("globSearch");
+						const form = document.querySelector("form");
+
+						form.addEventListener("submit", function () {
+							searchInput.classList.add("loading");
+						});
+
+						searchInput.addEventListener('keydown', event => { //Turn textarea into input.
+							if (event.code === 'Enter') {
+								event.preventDefault();
+								form.submit();
+								searchInput.classList.add("loading");
+							}
+						});
+					});
+
+					var searchInDocumentPlaceholder = '';
+					var searchInDocument = '';
+
+					// JavaScript function to monitor input and apply changes
+					document.addEventListener("DOMContentLoaded", function () {
+						const searchInput = document.getElementById("globSearch");
+						const form = document.getElementById("sok");
+						const wordCounter = document.getElementById("word-counter");
+						const freeSearchHelpText = document.getElementById("freesearch-help-text");
+						const bottomInfo = document.getElementById("search-bottom-info");
+
+						searchInput.placeholder = 'Søk med opp til fem søkeord eller skriv lengre for å gjøre et frisøk'
+
+						// Handle changes to the form class and action
+						searchInput.addEventListener("input", function () {
+							var startsWithQuote = (searchInput.value.startsWith("\"") || searchInput.value.startsWith("\'") || searchInput.value.startsWith("«"));
+							var blankSpaceCount = (searchInput.value.match(/ ./g) || []).length;
+							if (blankSpaceCount !== 0) {
+								blankSpaceCount += 1;
+							}
+
+							if (blankSpaceCount > 5 && !startsWithQuote) {
+								wordCounter.style.visibility = "visible"
+								searchInput.classList.add("expanded");
+
+								// Change the form action to "/frisok"
+								form.setAttribute("action", "/frisok");
+								form.setAttribute("method", "POST");
+								wordCounter.innerHTML = searchInput.value.length + "/500";
+								freeSearchHelpText.innerHTML = 'Nå gjør du et frisøk. Du kan stille et spørsmål, forklare en situasjon eller beskrive hva du leter etter.'
+								searchInput.classList.add("frisok-icon")
+							} else {
+								if (blankSpaceCount === 0) {
+									bottomInfo.style.display = "none"
+								} else {
+									bottomInfo.style.display = "flex"
+									wordCounter.innerHTML = blankSpaceCount + "/5";
+									freeSearchHelpText.innerHTML = 'Bruk mer enn fem søkeord for å gjøre et frisøk.'
+								}
+
+								searchInput.classList.remove("expanded");
+								searchInput.classList.remove("frisok-icon")
+
+								form.setAttribute("action", "/sok"); // Set the form action back to "/sok"
+								form.setAttribute("method", "GET");
+							}
+						});
+
+						const updateHeightOfSearchBox = () => {
+							var expandedSearchField = 0
+							searchInput.style.height = 'auto';
+							const newHeightOfInput = expandedSearchField + searchInput.scrollHeight;
+							searchInput.style.height = newHeightOfInput + 'px';
+						};
+						searchInput.addEventListener('input', updateHeightOfSearchBox);
+					});
+				</script>
+
+				<div class="search">
+					<label class="sr-only" for="globSearch">Søketekst</label>
+					<span class="search-box-container">
+						<div class="search-box-container-absolute">
+							<textarea class="search-input" type="text" id="globSearch" name="q"
+							
+							placeholder="Søk med opp til fem søkeord eller skriv lengre for å gjøre et frisøk"></textarea>
+							<div class="search-bottom-info" id="search-bottom-info">
+								<div class="freesearch-help-text" id="freesearch-help-text"></div>
+								<div class="word-counter" id="word-counter" title="Dersom du bruker mer enn fem søkeord vil du utføre et frisøk"></div>
+							</div>
+						</div>
+					</span>
+					<input type="submit" class="submit" value="Søk">
+					<div class="close-mobile-search">Avbryt</div>
+				</div>
+			</form>
+		</div>
+		<a class="pro-login" href="/pro&#x2f;LTI&#x2f;forskrift&#x2f;2026-08-21-1658" title="Logg inn"><span>Logg inn</span><i class="ss-icon ss-symbolicons-block">&#x1F512;</i></a>
+	</div>
+</header>
+	<nav aria-labelledby="menuHeader">
+		<h1 class="sr-only" id="menuHeader">Hovedmeny</h1>
+		<!-- Menu content -->
+		<div class="leftPanel">
+		<div class="left-menu" aria-hidden="true">
+			<div class="menu-item-container hidden">
+				<ul class="top-level-menu">
+					<li class="resIcon top-level">
+						<div class="gmi-container leftIcon">
+							<button class="gliding-menu-item menuTgl" aria-expanded="false">Rettskilder</button>
+						</div>
+						<ul class="second-level-menu hiddenSubMenu" aria-hidden="true">
+							<li class="lovIcon second-level-icon resources">
+								<div class="gmi-container leftIcon">
+									<a class="gliding-menu-item" href="/register/lover">Lover</a>
+								</div>
+							</li>
+							<li class="sntForIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/forskrifter">Sentrale forskrifter mv.</a></div>
+							</li>
+							<li class="lokForIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/lokaleForskrifter">Lokale forskrifter</a></div>
+							</li>
+							<li class="ltIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/lovtidend">Norsk Lovtidend</a></div>
+							</li>
+							<li class="storVedIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/stortingsvedtak">Stortingsvedtak</a></div>
+							</li>
+							<li class="eosIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/eosAvtalen">EØS-avtalen</a></div>
+							</li>
+							<li class="traIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/traktater">Norges traktater</a></div>
+							</li>
+							<li class="decIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/avgjørelser">Rettsavgjørelser</a></div>
+							</li>
+							<li class="trrIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/trygderetten">Trygderettssaker</a></div>
+							</li>
+							<li class="tarIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/tariffavtaler">Tariffavtaler</a></div>
+							</li>
+							<li class="forarbeidIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/husleietvistutvalget">Husleietvistutvalget</a></div>
+							</li>
+							<li class="forarbeidIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/personvernnemnda">Personvernnemnda</a></div>
+							</li>
+							<li class="sphIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/sph">Statens Personalhåndbok</a></div>
+							</li>
+							<li class="lovIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/loverEngelsk">Translated acts</a></div>
+							</li>
+							<li class="sntForIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/forskrifterEngelsk">Translated regulations</a></div>
+							</li>
+							<li class="decIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/avgjørelserEngelsk">Translated decisions</a></div>
+							</li>
+						</ul>
+					</li>
+					<li class="servIcon top-level">
+						<div class="gmi-container leftIcon">
+							<button class="gliding-menu-item menuTgl">Tjenester</button>
+						</div>
+						<ul class="second-level-menu hiddenSubMenu" aria-hidden="true">
+							<li class="proIcon second-level-icon">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="https://pro.lovdata.no">Lovdata Pro</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="https://www.europalov.no">Europalov.no</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/api">API</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/rss">RSS-feed</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/eli">ELI (beta)</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/publikasjoner">E-publikasjoner</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/tjenester/tidsskrift">Tidsskrifter</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="https://hjelp.lovdata.no/article/170-sokeoppdrag-og-utskrifter">Søkeoppdrag</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="http://hjelp.lovdata.no/article/97-kursinformasjon">Kurs</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/eksamen">Eksamen</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/landslov">Landsloven</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/22juli">22. juli-saken</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/advokater">Advokatoversikt</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/lenker">Lenker</a>
+								</div>
+							</li>
+						</ul>
+					</li>
+					<li class="infIcon top-level">
+						<div class="gmi-container leftIcon">
+							<button class="gliding-menu-item menuTgl">Om Lovdata</button>
+						</div>
+						<ul class="second-level-menu hiddenSubMenu" aria-hidden="true">
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/om_lovdata">Generell informasjon</a></div>
+							</li>
+							<li>
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/brukeravtale">Brukeravtale</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/redaktoransvar">Redaktøransvar</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/kontakt">Kontakt oss</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/milopolicy">Miljøpolicy</a></div>
+							</li>
+						</ul>
+					</li>
+				</ul>
+
+				<ul class="top-level-menu">
+					<li class="menuItm grlIcon top-level btmIcon">
+						<div class="gmi-container leftIcon"><a class="gliding-menu-item grl" href="https://grunnloven.lovdata.no">Grunnloven</a></div>
+					</li>
+					<li class="menuItm cookIcon top-level btmIcon">
+						<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/info/personvern">Personvern</a></div>
+					</li>
+					<li class="menuItm linkedinIcon top-level btmIcon">
+						<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="https://www.linkedin.com/company/lovdata/">Linkedin</a></div>
+					</li>
+				</ul>
+			</div>
+		</div>
+		</div>
+	</nav>
+
+<main id="main-content" class="docMain">
+
+
+	<script type="text/javascript">
+		var documentURL = "/dokument/LTI/forskrift/2026-08-21-1658";
+	</script>
+
+	<section aria-labelledby="toolHeader">
+		<h1 class="sr-only" id="toolHeader">Verktøylinje</h1>
+		<div class="fixed-header">
+			<div class="dropdown-wrap">
+				<div class="bgcDoc">
+					<p aria-hidden="true">Forskrift om unntak fra og tilpasninger til universitets- og høyskoleloven for Forsvarets høgskole (tilpasningsforskrift for FHS)</p>
+				</div>
+			</div>
+			<a class="open-meta-list open-meta-list-dropdown"><i class="ss-icon  ss-symbolicons-block">&#xEE00;</i></a>
+			<ul class="meta-list">
+				<li>
+					<a role="button" aria-label="Skriv ut" href="javascript:print()" class="tooltip-parent" data-toggle="tooltip" data-placement="bottom" title="Skriv ut"><i aria-hidden="true" class="ss-icon ss-symbolicons-block">&#x2399;</i></a>
+				</li>
+						<li>
+							<a role="button" tabindex="0" aria-label="Del dokument" class="tooltip-parent share-dokument" data-toggle="tooltip" data-placement="bottom" title="Del dokument" data-id="https://lovdata.no/LTI/forskrift/2026-08-21-1658"><i aria-hidden="true" class="ss-icon  ss-symbolicons-block">&#xF601;</i></a>
+						</li>
+			</ul>
+			<ul class="meta-list-dropdown">
+				<li class="mobile-only"><a><i class="ss-icon ss-symbolicons-block">&#x2399;</i>Skriv ut</a></li>
+						<li><a tabindex="0" role="button" class="share-dokument" data-id="https://lovdata.no/LTI/forskrift/2026-08-21-1658"><i aria-hidden="true" class="ss-icon  ss-symbolicons-block">&#xF601;</i>Del dokument</a></li>
+			</ul>
+		</div>
+
+	</section>
+
+
+	<div class="outer-main-content specialDoc gazetteBorder ">
+				<div class="docStatusBanner gazette"><p>Opprinnelig kunngjort versjon</p></div>
+				<div class="printDocStatusBanner gazette"><p>Opprinnelig kunngjort versjon</p></div>
+		<div class="lt-inner-main-content main-content" > 
+			<div class="header inner-max-width">
+				<p class="hjemmel small gray"></p>
+			</div>
+
+			<div id="map" class="map"></div>
+
+<div id="maincolOneColumn"><div id="lovdataDocument" class=" commentWidget desktop"><div class="lt-ajour-varsel"><a href="/static/lovtidend/ltavd1/2026/sf-20260821-1658.pdf" target="blank" role="button" class="btn btn-default docView"><img src="/resources/images/blue-document-pdf.png" alt="PDF-ikon" class="freeBtnIcon"/>PDF-versjon</a><a href="/static/lovtidend/ltavd1/2026/sf-20260821-1658.pdf.asc" target="blank" role="button" class="btn btn-default docView"><img src="/resources/images/lock.png" alt="Hengelås-ikon" class="freeBtnIcon"/>Signatur</a><a href="/xml/LTI/sf-20260821-1658.xml" target="blank" role="button" class="btn btn-default docView"><img src="/resources/images/blue-document-node.png" alt="Dokument-ikon" class="freeBtnIcon"/>XML-versjon</a><a class="reference btn btn-default docView" href="/SF/forskrift/2026-08-21-1658">➦ Gå til ajourført versjon</a></div><div class=" metaWrapper" id="documentMeta"><table style="width:100%" class="metaTitle"><tr><td class="metaTitleEmblem mediumIcons lightgray"><img width="40" style="background-size: 100%" src="/resources/images/document/lovtidend-skjold.png" alt="Norsk Lovtidend logo"/></td><td class="metaTitleText"><h1 aria-labelledby="docStatus">Forskrift om unntak fra og tilpasninger til universitets- og høyskoleloven for Forsvarets høgskole (tilpasningsforskrift for FHS)</h1></td></tr></table><table class=" meta" style="width:100%"><tbody><tr class="odd"><th class=" metafieldLabel">Dato</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_dato">FOR-2026-08-21-1658</td></tr><tr class="even"><th class=" metafieldLabel">Departement</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_departement">Kunnskapsdepartementet</td></tr><tr class="odd"><th class=" metafieldLabel">Ikrafttredelse</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_ikraft">01.09.2026, 01.01.2027</td></tr><tr class="even"><th class=" metafieldLabel">Endrer</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_endrer"><a data-id="forskrift/2018-07-30-1211" class=" reference" href="/forskrift/2018-07-30-1211">FOR-2018-07-30-1211</a>, <a data-id="forskrift/2005-12-16-1575" class=" reference" href="/forskrift/2005-12-16-1575">FOR-2005-12-16-1575</a></td></tr><tr class="odd"><th class=" metafieldLabel">Hjemmel</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_hjemmel"><a data-id="lov/2024-03-08-9/§1-2" class=" reference" href="/lov/2024-03-08-9/%C2%A71-2">LOV-2024-03-08-9-§1-2</a></td></tr><tr class="even"><th class=" metafieldLabel">Kunngjort</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_kunngjort">24.08.2026   kl. 14.35</td></tr><tr class="odd"><th class=" metafieldLabel">Rettet</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_rettet">16.09.2026 (protokolltilførsler, se nederst).</td></tr><tr class="even"><th class=" metafieldLabel">Journalnr</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_journalfoert">2026-0979</td></tr><tr class="odd"><th class=" metafieldLabel">Korttittel</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_korttittel">Tilpasningsforskrift for FHS</td></tr></tbody></table></div><div class="metaBottom"></div><hr class="red"/><div id="documentBody"><p data-uid="0" class="morTag_mf small no-text-indent marg"><strong class=" ">Hjemmel:</strong> Fastsatt ved kgl.res. 21. august 2026 med hjemmel i <a data-id="lov/2024-03-08-9/§1-2" class=" reference" href="/lov/2024-03-08-9/%C2%A71-2">lov 8. mars 2024 nr. 9 om universiteter og høyskoler (universitets- og høyskoleloven) § 1-2 tredje ledd bokstav a</a>. Fremmet av Kunnskapsdepartementet.</p><a class="namedAnchor" name="kap1"></a><div data-level="1" data-id="KAPITTEL_1" data-refID="kap1" class="morTag_b kapittel" id="KAPITTEL_1"><h2 class="  ">Kapittel 1. Generelle bestemmelser</h2><a class="documentPart_scrollMargin" name="§1-1"></a><a name="PARAGRAF_1-1"></a><div data-id="PARAGRAF_1-1" class="morTag_p paragraf" id="PARAGRAF_1-1"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 1-1.</span><span class=" paragrafTittel "><em class=" ">Formål og virkeområde</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Forskriften gjør unntak fra og tilpasninger til <a data-id="lov/2024-03-08-9" class=" reference" href="/lov/2024-03-08-9">universitets- og høyskoleloven</a> med tilhørende forskrifter for Forsvarets høgskole. Formålet er å ivareta særskilte krav for at Forsvarets høgskole kan gi god og relevant høyere utdanning av høy kvalitet.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2026-08-21-1658/§1-1" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div></div><a class="namedAnchor" name="kap2"></a><div data-level="1" data-id="KAPITTEL_2" data-refID="kap2" class="morTag_b kapittel" id="KAPITTEL_2"><h2 class="  ">Kapittel 2. Unntak og tilpasninger til universitets- og høyskoleloven</h2><a class="documentPart_scrollMargin" name="§2-1"></a><a name="PARAGRAF_2-1"></a><div data-id="PARAGRAF_2-1" class="morTag_p paragraf" id="PARAGRAF_2-1"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 2-1.</span><span class=" paragrafTittel "><em class=" ">Styret</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Styret ved Forsvarets høgskole skal bestå av ni medlemmer med følgende sammensetning:</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">a.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Tre representanter skal velges blant institusjonens ansatte. Én av disse skal være teknisk eller administrativt ansatt, mens to skal være ansatt i forsknings- og undervisningsstillinger.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">b.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Én representant skal velges blant studentene. Studentene skal ha rett til å møte med ytterligere én student med tale- og forslagsrett.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">c.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Sjefene for de tre forsvarsgrenene Hæren, Sjøforsvaret og Luftforsvaret skal ha fast plass i styret i kraft av sine stillinger som grensjefer, for hele beordringens varighet. Grensjefene skal ha egne varaer.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">d.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">To representanter, inkludert styrets leder, skal være uten tilknytning til forsvarssektoren. Disse skal ha solid akademisk kompetanse og ledererfaring, lang erfaring fra universitets- og høyskolesektoren og erfaring fra forskningsarbeid.</td></tr></table><p data-uid="0" class="morTag_a avsnitt"><a data-id="lov/2024-03-08-9/§4-3" class=" reference" href="/lov/2024-03-08-9/%C2%A74-3">Universitets- og høyskoleloven § 4-3 andre</a> og <a data-id="lov/2024-03-08-9/§4-3" class=" reference" href="/lov/2024-03-08-9/%C2%A74-3">tredje ledd</a> gjelder ikke. Lovens § 4-4 første ledd siste punktum, fjerde ledd første punktum, femte og sjette ledd gjelder ikke for valgkretsen grensjefer.</p><p data-uid="0" class="morTag_a avsnitt">Forsvaret fastsetter godtgjøring etter <a data-id="lov/2024-03-08-9/§4-1" class=" reference" href="/lov/2024-03-08-9/%C2%A74-1">universitets- og høyskoleloven § 4-1 sjette ledd</a>. Forsvaret kan forlenge styrets funksjonsperiode og styremedlemmenes tjenestetid etter <a data-id="lov/2024-03-08-9/§4-4" class=" reference" href="/lov/2024-03-08-9/%C2%A74-4">§ 4-4 tredje ledd</a>, og oppnevne styreledere etter <a data-id="lov/2024-03-08-9/§4-4" class=" reference" href="/lov/2024-03-08-9/%C2%A74-4">§ 4-4 fjerde ledd</a>.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2026-08-21-1658/§2-1" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§2-2"></a><a name="PARAGRAF_2-2"></a><div data-id="PARAGRAF_2-2" class="morTag_p paragraf" id="PARAGRAF_2-2"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 2-2.</span><span class=" paragrafTittel "><em class=" ">Rektor</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Rektor ved Forsvarets høgskole ansettes i henhold til Forsvarets ansettelsesreglement. <a data-id="lov/2024-03-08-9/§4-5" class=" reference" href="/lov/2024-03-08-9/%C2%A74-5">Universitets- og høyskoleloven §§ 4-5 første ledd</a> og <a data-id="lov/2024-03-08-9/§4-6" class=" reference" href="/lov/2024-03-08-9/%C2%A74-6">4-6</a> gjelder ikke for Forsvarets høgskole.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2026-08-21-1658/§2-2" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§2-3"></a><a name="PARAGRAF_2-3"></a><div data-id="PARAGRAF_2-3" class="morTag_p paragraf" id="PARAGRAF_2-3"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 2-3.</span><span class=" paragrafTittel "><em class=" ">Ansettelser</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Ansatte ved Forsvarets høgskole som ikke er i sivile undervisnings- og forskningsstillinger ansettes i henhold til Forsvarets ansettelsesreglement.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2026-08-21-1658/§2-3" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§2-4"></a><a name="PARAGRAF_2-4"></a><div data-id="PARAGRAF_2-4" class="morTag_p paragraf" id="PARAGRAF_2-4"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 2-4.</span><span class=" paragrafTittel "><em class=" ">Klage på vedtak om ordensstraff, oppsigelse, suspensjon og avskjed</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Klage på vedtak om ordensstraff, oppsigelse, suspensjon og avskjed ved Forsvarets høgskole, jf. <a data-id="lov/2024-03-08-9/§7-10" class=" reference" href="/lov/2024-03-08-9/%C2%A77-10">universitets- og høyskoleloven § 7-10</a>, skal avgjøres av Forsvarsdepartementet.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2026-08-21-1658/§2-4" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§2-5"></a><a name="PARAGRAF_2-5"></a><div data-id="PARAGRAF_2-5" class="morTag_p paragraf" id="PARAGRAF_2-5"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 2-5.</span><span class=" paragrafTittel "><em class=" ">Unntak fra krav om arbeidsbelastning</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt"><a data-id="forskrift/2024-06-28-1392/§1-11" class=" reference" href="/forskrift/2024-06-28-1392/%C2%A71-11">Universitets- og høyskoleforskriften § 1-11 bokstav f</a> om studietilbudets samlede arbeidsomfang gjelder ikke for Forsvarets høgskole.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2026-08-21-1658/§2-5" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§2-6"></a><a name="PARAGRAF_2-6"></a><div data-id="PARAGRAF_2-6" class="morTag_p paragraf" id="PARAGRAF_2-6"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 2-6.</span><span class=" paragrafTittel "><em class=" ">Retten til å gå opp til eksamen</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Forsvaret kan gi forskrift om vilkår for å gå opp til eksamen. <a data-id="lov/2024-03-08-9/§11-4" class=" reference" href="/lov/2024-03-08-9/%C2%A711-4">Universitets- og høyskoleloven § 11-4 første ledd</a> gjelder ikke.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2026-08-21-1658/§2-6" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§2-7"></a><a name="PARAGRAF_2-7"></a><div data-id="PARAGRAF_2-7" class="morTag_p paragraf" id="PARAGRAF_2-7"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 2-7.</span><span class=" paragrafTittel "><em class=" ">Utestenging og bortvisning</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Hvis en student mister sikkerhetsklarering, eller får nedsatt sikkerhetsklarering til et nivå under klareringsnivået fastsatt for studiet, kan styret selv eller nemnda for studentsaker vedta at studenten utestenges fra utdanningen ved Forsvarets høgskole. Det samme gjelder dersom studenten ikke lenger oppfyller de medisinske kravene som stilles ved opptak til Forsvarets høgskole. Manglende oppfyllelse av medisinske krav må være varig.</p><p data-uid="0" class="morTag_a avsnitt">Hvis en student mister sin autorisasjon, eller får autorisasjonen nedsatt til et nivå under det som kreves for studiet, kan studenten bortvises inntil klareringsmyndigheten har tatt stilling til klareringsspørsmålet.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2026-08-21-1658/§2-7" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§2-8"></a><a name="PARAGRAF_2-8"></a><div data-id="PARAGRAF_2-8" class="morTag_p paragraf" id="PARAGRAF_2-8"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">2-8.</span><span class=" paragrafTittel "><em class=" ">Unntak fra registrering i register for informasjonsutveksling om reaksjoner</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Plikten til å registrere vedtak om reaksjoner overfor studenter og søkere etter <a data-id="lov/2024-03-08-9/§12-11" class=" reference" href="/lov/2024-03-08-9/%C2%A712-11">universitets- og høyskoleloven § 12-11</a> om register for informasjonsutveksling om reaksjoner gjelder ikke for vedtak om utestenging etter denne forskrift § 2-7. Plikten gjelder heller ikke for vedtak om utestenging på bakgrunn av skikkethetsvurdering, dersom vedtaket alene bygger på de særlige skikkethetskriteriene som fremgår av denne forskrift § 4-2 første ledd. Det samme gjelder vedtak om reaksjoner som gjelder studenter som er skjermet av sikkerhetshensyn.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2026-08-21-1658/§2-8" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§2-9"></a><a name="PARAGRAF_2-9"></a><div data-id="PARAGRAF_2-9" class="morTag_p paragraf" id="PARAGRAF_2-9"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 2-9.</span><span class=" paragrafTittel "><em class=" ">Unntak fra samordning av vedtak om godkjenning av utenlandsk høyere utdanning</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt"><a data-id="lov/2024-03-08-9/§9-9" class=" reference" href="/lov/2024-03-08-9/%C2%A79-9">Universitets- og høyskoleloven § 9-9</a> om samordning av vedtak om godkjenning av utenlandsk høyere utdanning skal ikke gjelde for Forsvarets høgskole.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2026-08-21-1658/§2-9" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§2-10"></a><a name="PARAGRAF_2-10"></a><div data-id="PARAGRAF_2-10" class="morTag_p paragraf" id="PARAGRAF_2-10"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 2-10.</span><span class=" paragrafTittel "><em class=" ">Unntak fra samarbeid med studentsamskipnad</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt"><a data-id="lov/2024-03-08-9/§10-1" class=" reference" href="/lov/2024-03-08-9/%C2%A710-1">Universitets- og høyskoleloven § 10-1 fjerde ledd</a> om at institusjonen skal samarbeide med studentsamskipnaden gjelder ikke for Forsvarets høgskole.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2026-08-21-1658/§2-10" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§2-11"></a><a name="PARAGRAF_2-11"></a><div data-id="PARAGRAF_2-11" class="morTag_p paragraf" id="PARAGRAF_2-11"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 2-11.</span><span class=" paragrafTittel "><em class=" ">Forholdet til universitets- og høyskoleloven i krig, når krig truer, eller ved styrkeoppbygging</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">I krig eller når krig truer, eller ved styrkeoppbygging etter <a data-id="lov/2016-08-12-77" class=" reference" href="/lov/2016-08-12-77">forsvarsloven</a>, og dersom det er nødvendig, kan forsvarssjefen bestemme at det gjøres unntak fra deler av <a data-id="lov/2024-03-08-9" class=" reference" href="/lov/2024-03-08-9">universitets- og høyskoleloven</a> for Forsvarets høgskole. Kvalitetskravene til en akkreditert høyskole skal oppfylles så langt det er mulig.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2026-08-21-1658/§2-11" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div></div><a class="namedAnchor" name="kap3"></a><div data-level="1" data-id="KAPITTEL_3" data-refID="kap3" class="morTag_b kapittel" id="KAPITTEL_3"><h2 class="  ">Kapittel 3. Særlige regler om opptak til Forsvarets høgskole</h2><a class="documentPart_scrollMargin" name="§3-1"></a><a name="PARAGRAF_3-1"></a><div data-id="PARAGRAF_3-1" class="morTag_p paragraf" id="PARAGRAF_3-1"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 3-1.</span><span class=" paragrafTittel "><em class=" ">Unntak fra samordnet opptak</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt"><a data-id="lov/2024-03-08-9/§8-5" class=" reference" href="/lov/2024-03-08-9/%C2%A78-5">Universitets- og høyskoleloven § 8-5 første ledd</a> om nasjonal samordning av opptak gjelder ikke for Forsvarets høgskole.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2026-08-21-1658/§3-1" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§3-2"></a><a name="PARAGRAF_3-2"></a><div data-id="PARAGRAF_3-2" class="morTag_p paragraf" id="PARAGRAF_3-2"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 3-2.</span><span class=" paragrafTittel "><em class=" ">Unntak fra opptaksforskriften</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt"><a data-id="forskrift/2025-09-11-1850" class=" reference" href="/forskrift/2025-09-11-1850">Forskrift 11. september 2025 nr. 1850 om opptak til høgare utdanning (opptaksforskrifta)</a> gjelder for opptak til Forsvarets høgskole, med de særregler som er fastsatt i denne forskriften.</p><p data-uid="0" class="morTag_a avsnitt">Forsvaret kan fastsette forskrift</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">a.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">om unntak fra kravet om generell studiekompetanse for enkelte studier eller emner</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">b.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">om at Forsvarets høgskole i særskilte tilfeller kan gi søkere dispensasjon fra kravet om generell studiekompetanse ved opptak til et enkelt studium dersom søkerne har de nødvendige faglige forutsetningene for det aktuelle studiet.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">c.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">om spesielle opptakskrav dersom hensynet til gjennomføringen av studiet eller utøvelsen av yrket gjør det nødvendig.</td></tr></table><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2026-08-21-1658/§3-2" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§3-3"></a><a name="PARAGRAF_3-3"></a><div data-id="PARAGRAF_3-3" class="morTag_p paragraf" id="PARAGRAF_3-3"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 3-3.</span><span class=" paragrafTittel "><em class=" ">Rangering av søkere</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Søkere til utdanning ved Forsvarets høgskole som har opptaksprøve som spesielt opptakskrav, skal rangeres</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">a.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">etter <a data-id="forskrift/2025-09-11-1850" class=" reference" href="/forskrift/2025-09-11-1850">opptaksforskrifta</a></td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">b.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">på grunnlag av opptaksprøver, eller</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">c.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">på grunnlag av en kombinasjon av bokstav a og b.</td></tr></table><p data-uid="0" class="morTag_a avsnitt">Forsvaret fastsetter hvilket alternativ som skal følges for den enkelte utdanningen. Fastsatte kvoter for førstegangsvitnemål gjelder med mindre Forsvaret har fastsatt unntak.</p><p data-uid="0" class="morTag_a avsnitt">Tjeneste i Forsvaret utover førstegangstjenesten gir ett tilleggspoeng ved opptak til Forsvarets høgskole.</p><p data-uid="0" class="morTag_a avsnitt">Forsvaret kan fastsette tilleggspoeng for det underrepresenterte kjønn etter opptaksforskriften <a data-id="forskrift/2017-01-06-13/§7-9" class=" reference" href="/forskrift/2017-01-06-13/%C2%A77-9">§ 7-9</a>. Stiller to søkere likt eller tilnærmet likt ved opptak til videregående offisersutdanning, skal søkeren av det kjønn som er underrepresentert blant studentene ved utdanningen, rangeres først.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2026-08-21-1658/§3-3" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§3-4"></a><a name="PARAGRAF_3-4"></a><div data-id="PARAGRAF_3-4" class="morTag_p paragraf" id="PARAGRAF_3-4"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 3-4.</span><span class=" paragrafTittel "><em class=" ">Kvoter for søkere med regional tilknytning</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Når særskilte omstendigheter gjør det ønskelig, og det er i tråd med <a data-id="lov/1992-11-27-109/eøsl" class=" reference" href="/lov/1992-11-27-109/eøsl">EØS-avtalen</a>, kan Forsvaret fastsette kvoter på studier for søkere med tilknytning til Nord-Norge for å sikre at et visst antall studenter med denne tilknytningen er representert på studiet og i yrket.</p><p data-uid="0" class="morTag_a avsnitt">For å kunne bli tatt opp i kvoten, må søkeren legge frem dokumentasjon på tilknytning til Nord-Norge fra offentlig myndighet. Dokumentasjonen skal vise at søkeren har bodd i Nord-Norge de siste ti årene, og fremdeles bor der. Dersom søkeren ikke har bodd i Nord-Norge de siste 10 årene, kan søkeren likevel konkurrere i kvoten dersom søkeren kan dokumentere minst to av følgende punkter:</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">a.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">vitnemål fra videregående opplæring eller fag- eller svennebrev i regionen</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">b.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">vitnemål fra grunnskoleopplæring i regionen</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">c.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">at vedkommende har bodd i Nord-Norge minst ti år totalt.</td></tr></table><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2026-08-21-1658/§3-4" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§3-5"></a><a name="PARAGRAF_3-5"></a><div data-id="PARAGRAF_3-5" class="morTag_p paragraf" id="PARAGRAF_3-5"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 3-5.</span><span class=" paragrafTittel "><em class=" ">Klage på opptak</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Nemnd for studentsaker ved Forsvarets høgskole behandler klager over</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">a.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">faglige vurderinger om opptak etter unntak fra krav om generell studiekompetanse etter <a data-id="forskrift/2025-09-11-1850/§3-1" class=" reference" href="/forskrift/2025-09-11-1850/%C2%A73-1">opptaksforskrifta §§ 3-1</a> til <a data-id="forskrift/2025-09-11-1850/§3-5" class=" reference" href="/forskrift/2025-09-11-1850/%C2%A73-5">3-5</a> og <a data-id="forskrift/2025-09-11-1850/§3-9" class=" reference" href="/forskrift/2025-09-11-1850/%C2%A73-9">§ 3-9</a></td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">b.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">formelle feil ved gjennomføringen av spesielle opptakskrav som gjelder ferdigheter eller opptaksprøver fastsatt av Forsvaret. Faglige vurderinger av søkerens prestasjoner kan ikke påklages</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">c.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">opptak til høyere grads studier.</td></tr></table><p data-uid="0" class="morTag_a avsnitt">Andre klager på enkeltvedtak knyttet til opptak til akkrediterte utdanninger behandles av klagenemnda for Forsvarets høgskole.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2026-08-21-1658/§3-5" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div></div><a class="namedAnchor" name="kap4"></a><div data-level="1" data-id="KAPITTEL_4" data-refID="kap4" class="morTag_b kapittel" id="KAPITTEL_4"><h2 class="  ">Kapittel 4. Skikkethet</h2><a class="documentPart_scrollMargin" name="§4-1"></a><a name="PARAGRAF_4-1"></a><div data-id="PARAGRAF_4-1" class="morTag_p paragraf" id="PARAGRAF_4-1"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 4-1.</span><span class=" paragrafTittel "><em class=" ">Skikkethetsvurdering ved Forsvarets høgskole</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Studenter ved Forsvarets høgskole skal vurderes om er skikket for yrket som offiser, befal eller spesialist i Forsvaret, jf. <a data-id="lov/2024-03-08-9/§12-3" class=" reference" href="/lov/2024-03-08-9/%C2%A712-3">universitetets- og høyskoleloven § 12-3</a>. Vurderingen skal være en helhetsvurdering av studentens forutsetninger for å kunne fungere i yrket.</p><p data-uid="0" class="morTag_a avsnitt"><a data-id="forskrift/2024-06-28-1392/kap7" class=" reference" href="/forskrift/2024-06-28-1392/kap7">Universitets- og høyskoleforskriften kapittel 7</a> gjelder for skikkethetsvurderinger ved Forsvarets høgskole, med de tilpasninger som følger av kapittelet her.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2026-08-21-1658/§4-1" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§4-2"></a><a name="PARAGRAF_4-2"></a><div data-id="PARAGRAF_4-2" class="morTag_p paragraf" id="PARAGRAF_4-2"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 4-2.</span><span class=" paragrafTittel "><em class=" ">Vurderingen av om en student er skikket</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">I vurderingen av om en student er skikket, skal det legges vekt på kriteriene i <a data-id="forskrift/2024-06-28-1392/§7-3" class=" reference" href="/forskrift/2024-06-28-1392/%C2%A77-3">universitets- og høgskoleforskriften § 7-3</a>, og på følgende kriterier:</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">a.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">studenten viser holdninger eller atferd som strider mot kjerneverdiene i Forsvarets verdigrunnlag eller mot Forsvarets grunnsyn på ledelse</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">b.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">studenten er ilagt refselse etter <a data-id="lov/2016-08-12-77/§65" class=" reference" href="/lov/2016-08-12-77/%C2%A765">forsvarsloven § 65</a>.</td></tr></table><p data-uid="0" class="morTag_a avsnitt">Vurderingskriteriene gjelder for både løpende og særskilt skikkethetsvurdering.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2026-08-21-1658/§4-2" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§4-3"></a><a name="PARAGRAF_4-3"></a><div data-id="PARAGRAF_4-3" class="morTag_p paragraf" id="PARAGRAF_4-3"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 4-3.</span><span class=" paragrafTittel "><em class=" ">Skikkethetsnemnd for Forsvarets høgskole</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Styret ved Forsvarets høgskole skal oppnevne en skikkethetsnemnd. Skikkethetsnemnda skal ha ni medlemmer med personlige varamedlemmer, og være sammensatt slik:</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">a.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">en leder, som skal inneha en ledende stilling ved Forsvarets høgskole</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">b.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">en representant fra hver av de tre forsvarsgrenene, Hæren, Sjøforsvaret og Luftforsvaret.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">c.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">to faglærere, hvorav en skal være offiser og en sivil</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">d.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">to studentrepresentanter</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">e.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">en ekstern jurist, jf. <a data-id="lov/2022-05-12-28/§67" class=" reference" href="/lov/2022-05-12-28/%C2%A767">advokatloven § 67</a>.</td></tr></table><p data-uid="0" class="morTag_a avsnitt">Medlemmene kan gjenoppnevnes én gang.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2026-08-21-1658/§4-3" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§4-4"></a><a name="PARAGRAF_4-4"></a><div data-id="PARAGRAF_4-4" class="morTag_p paragraf" id="PARAGRAF_4-4"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 4-4.</span><span class=" paragrafTittel "><em class=" ">Tvilsmelding ved saker som avgjøres av militær disiplinærmyndighet</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Dersom militær disiplinærmyndighet konstaterer brudd på avholdsplikten etter <a data-id="lov/2016-08-12-77/§62" class=" reference" href="/lov/2016-08-12-77/%C2%A762">forsvarsloven § 62</a> eller ilegger refselse etter <a data-id="lov/2016-08-12-77/§65" class=" reference" href="/lov/2016-08-12-77/%C2%A765">§ 65</a>, skal tvilsmelding sendes til skikkethetsansvarlig.</p><p data-uid="0" class="morTag_a avsnitt">Dersom skikkethetsansvarlig kommer til at en tvilsmelding etter første ledd ikke skal tas til behandling, skal begrunnelsen nedtegnes og arkiveres.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2026-08-21-1658/§4-4" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div></div><a class="namedAnchor" name="kap5"></a><div data-level="1" data-id="KAPITTEL_5" data-refID="kap5" class="morTag_b kapittel" id="KAPITTEL_5"><h2 class="  ">Kapittel 5. Forsvarets høgskoles nemnder</h2><a class="documentPart_scrollMargin" name="§5-1"></a><a name="PARAGRAF_5-1"></a><div data-id="PARAGRAF_5-1" class="morTag_p paragraf" id="PARAGRAF_5-1"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 5-1.</span><span class=" paragrafTittel "><em class=" ">Forsvarets høgskoles nemnd for studentsaker</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">For Forsvarets høgskoles nemnd for studentsaker gjelder ikke begrensningen i <a data-id="lov/2024-03-08-9/§14-1" class=" reference" href="/lov/2024-03-08-9/%C2%A714-1">universitets- og høyskoleloven § 14-1 fjerde ledd femte punktum</a>.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2026-08-21-1658/§5-1" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§5-2"></a><a name="PARAGRAF_5-2"></a><div data-id="PARAGRAF_5-2" class="morTag_p paragraf" id="PARAGRAF_5-2"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 5-2.</span><span class=" paragrafTittel "><em class=" ">Klagenemnda for Forsvarets høgskole</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Klagenemnda for Forsvarets høgskole oppnevnes av Forsvarsdepartementet.</p><p data-uid="0" class="morTag_a avsnitt">Klagenemnda skal ha fem medlemmer og være sammensatt slik:</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">a.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Leder og leders vara skal være jurister, jf. <a data-id="lov/2022-05-12-28/§67" class=" reference" href="/lov/2022-05-12-28/%C2%A767">advokatloven § 67</a>, og kan ikke være ansatt i Forsvarsdepartementet eller underliggende etater.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">b.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Ett medlem med ett personlig varamedlem skal ha erfaring fra eller kjennskap til vitenskapelig eller studieadministrativt arbeid ved Forsvarets høgskole.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">c.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Ett medlem med ett personlig varamedlem skal være militært ansatt.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">d.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">To medlemmer med personlige varamedlemmer skal være studenter. Medlemmene skal oppnevnes i samsvar med forslag fra representative studentorganisasjoner.</td></tr></table><p data-uid="0" class="morTag_a avsnitt">Medlemmene oppnevnes for inntil fire år, med unntak av studentrepresentantene som oppnevnes for inntil to år. Medlemmene kan gjenoppnevnes én gang. Personer som har vært varamedlemmer, kan oppnevnes i to perioder som fast medlem.</p><p data-uid="0" class="morTag_a avsnitt">Kravene i <a data-id="lov/2017-06-16-51/§28" class=" reference" href="/lov/2017-06-16-51/%C2%A728">likestillings- og diskrimineringsloven § 28 første ledd</a> skal oppfylles for studentrepresentantene og de øvrige medlemmene hver for seg.</p><p data-uid="0" class="morTag_a avsnitt">Klagenemnda er vedtaksfør når lederen eller varamedlemmet for lederen og minst to andre medlemmer, herav en studentrepresentant, deltar i behandlingen. Ved stemmelikhet avgjør lederens stemme.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2026-08-21-1658/§5-2" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§5-3"></a><a name="PARAGRAF_5-3"></a><div data-id="PARAGRAF_5-3" class="morTag_p paragraf" id="PARAGRAF_5-3"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 5-3.</span><span class=" paragrafTittel "><em class=" ">Klagenemndas oppgaver</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Klagenemnda for Forsvarets høgskole er klageinstans for enkeltvedtak truffet med hjemmel i følgende bestemmelser i <a data-id="lov/2024-03-08-9" class=" reference" href="/lov/2024-03-08-9">universitetets- og høyskoleloven</a>:</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">a.</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><a data-id="lov/2024-03-08-9/§12-1" class=" reference" href="/lov/2024-03-08-9/%C2%A712-1">§ 12-1</a> om inndragning av dokumenter, karantenetid, utestenging og annullering av opptak eller godkjenning som følge av bruk av falske dokumenter</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">b.</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><a data-id="lov/2024-03-08-9/§12-2" class=" reference" href="/lov/2024-03-08-9/%C2%A712-2">§ 12-2</a> om utestenging som følge av straffbare forhold</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">c.</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><a data-id="lov/2024-03-08-9/§12-3" class=" reference" href="/lov/2024-03-08-9/%C2%A712-3">§ 12-3</a> om skikkethet og utestenging som følge av skikkethetsvurdering, jf. denne forskrift kapittel IV</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">d.</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><a data-id="lov/2024-03-08-9/§12-4" class=" reference" href="/lov/2024-03-08-9/%C2%A712-4">§ 12-4</a> om annullering av eksamen eller prøve, utestenging og fratakelse av retten til å gå opp til eksamen som følge av uredelig opptreden og fusk</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">e.</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><a data-id="lov/2024-03-08-9/§12-5" class=" reference" href="/lov/2024-03-08-9/%C2%A712-5">§ 12-5</a> om bortvisning, utestenging og fratakelse av retten til å gå opp til eksamen som følge av forstyrrende opptreden</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">f.</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><a data-id="lov/2024-03-08-9/§12-9" class=" reference" href="/lov/2024-03-08-9/%C2%A712-9">§ 12-9</a> om salærnedsettelse</td></tr></table><p data-uid="0" class="morTag_a avsnitt">Klagenemnda er også klageinstans for enkeltvedtak om utestenging eller bortvisning truffet med hjemmel i denne forskriften § 2-7.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2026-08-21-1658/§5-3" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div></div><a class="namedAnchor" name="kap6"></a><div data-level="1" data-id="KAPITTEL_6" data-refID="kap6" class="morTag_b kapittel" id="KAPITTEL_6"><h2 class="  ">Kapittel 6. Ikrafttredelses- og overgangsbestemmelser</h2><a class="documentPart_scrollMargin" name="§6-1"></a><a name="PARAGRAF_6-1"></a><div data-id="PARAGRAF_6-1" class="morTag_p paragraf" id="PARAGRAF_6-1"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 6-1.</span><span class=" paragrafTittel "><em class=" ">Ikrafttredelse og overgangsbestemmelser</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Forskriften trer i kraft 1. september 2026. Fra samme tidspunkt oppheves <a data-id="forskrift/2018-07-30-1211" class=" reference" href="/forskrift/2018-07-30-1211">forskrift 30. juli 2018 nr. 1211 om delvis anvendelse av universitets- og høyskoleloven for Forsvarets høgskole og om nemnder</a> og <a data-id="forskrift/2005-12-16-1575" class=" reference" href="/forskrift/2005-12-16-1575">forskrift 16. desember 2005 nr. 1575 om delvis innlemming av Forsvarets etterretningshøgskole under lov 1. april 2005 nr. 15 om universiteter og høyskoler</a>.</p><p data-uid="0" class="morTag_a avsnitt">Forskriften kapittel 3 om opptak gjelder fra 1. januar 2027. Til den tid gjelder reglene om opptak i <a data-id="forskrift/2018-07-30-1211" class=" reference" href="/forskrift/2018-07-30-1211">forskrift 30. juli 2018 nr. 1211 om delvis anvendelse av universitets- og høyskoleloven for Forsvarets høgskole og om nemnder</a>.</p><p data-uid="0" class="morTag_a avsnitt">Forskriften §§ 4-3 første ledd bokstav b og 5-2 tredje ledd om studentrepresentanter gjelder fra utløpet av perioden til sittende medlemmer i valgkretsen ved ikrafttredelse av denne forskriften.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2026-08-21-1658/§6-1" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div></div><a class="namedAnchor" name=""></a><div data-level="1" data-id="KAPITTEL_7" data-refID="" class="morTag_b kapittel" id="KAPITTEL_7"><h2 class="  ">Rettelser</h2><p data-uid="0" class="morTag_amf small no-text-indent avsnitt">Det som er rettet er satt i kursiv.<span class="break">&nbsp;</span></p><p data-container="true" type="rettelse" dato="2026-09-16" data-uid="0" class="morTag_ltnote avsnitt"><p data-uid="0" class="morTag_am no-text-indent avsnitt">Først i paragraftittelen «2-8. Unntak fra registrering i register for informasjonsutveksling om reaksjoner» tilføyes et paragraftegn.</p><span class="break">&nbsp;</span><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2026-08-21-1658/§4-1" class=" reference" href="/forskrift/2026-08-21-1658/%C2%A74-1">§ 4-1 første ledd første punktum</a> skal lyde:</p><p data-uid="0" class="morTag_a avsnitt">Studenter ved Forsvarets høgskole skal vurderes om er skikket for yrket som offiser, befal eller spesialist i Forsvaret, jf. <a data-id="lov/2024-03-08-9/§12-3" class=" reference" href="/lov/2024-03-08-9/%C2%A712-3"><em class=" ">universitets-</em> og høyskoleloven § 12-3</a>.</p><span class="break">&nbsp;</span><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2026-08-21-1658/§5-3" class=" reference" href="/forskrift/2026-08-21-1658/%C2%A75-3">§ 5-3 første ledd</a> innledningen skal lyde:</p><p data-uid="0" class="morTag_a avsnitt">Klagenemnda for Forsvarets høgskole er klageinstans for enkeltvedtak truffet med hjemmel i følgende bestemmelser i <a data-id="lov/2024-03-08-9" class=" reference" href="/lov/2024-03-08-9"><em class=" ">universitets-</em> og høyskoleloven</a>:</p></p></div></div></div></div>
+		</div>
+	</div>
+	<ul class="pager">
+
+		<li class="previous">
+        
+		</li>
+				<li class="complete">
+
+				</li>
+		<li class="next ">
+
+		</li>
+	</ul>
+
+
+	</div> <!-- / Wrapper-->
+
+	<div class="modal fade" id="deleModal" tabindex="-1" role="dialog" aria-labelledby="del" aria-hidden="true">
+		<div class="modal-dialog">
+			<div class="modal-content">
+				<div class="modal-header">
+					<button type="button" class="close" data-dismiss="modal" aria-hidden="true">&times;</button>
+					<p id="del" class="modal-title">Del dokument</p>
+				</div>
+						<div class="modal-body">
+							<input id="urlTextInput" aria-label="Lenken som fører til denne siden" class="form-control dele-url" value="https://lovdata.no/LTI/forskrift/2026-08-21-1658" autoselect/>
+							<a class="btn btn-primary btn-block URL" tabindex="0" role="button">Kopier URL</a>
+							<a class="btn btn-primary btn-block twitter" href="" target="_blank" role="button">Del på X</a>
+							<a class="btn btn-primary btn-block facebook" href="" target="_blank" role="button">Del på Facebook</a>
+							<a class="btn btn-primary btn-block linkedin" href="" target="_blank" role="button">Del på LinkedIn</a>
+							<a class="btn btn-primary btn-block email" href="" role="button">Del på e-post</a>
+						</div>
+			</div>
+			<!-- /.modal-content -->
+		</div>
+		<!-- /.modal-dialog -->
+	</div><!-- /.modal -->
+
+</main>
+
+	<script type="text/javascript">
+		$('.btn.btn-primary.btn-block.URL').click(function () {
+			$(".btn.btn-primary.btn-block.URL").select();
+			// Copy text to clipboard
+			document.execCommand('copy');
+		});
+		$(document).ready(function () {
+			var isSafari = /Safari/.test(navigator.userAgent) && /Apple Computer/.test(navigator.vendor);
+			if (navigator.userAgent.match(/(iPhone|iPod|iPad)/i) || isSafari) { // iOS + Safari does not like to have this decoded
+			} else if (location.hash != '' && decodeURIComponent(location.hash) != location.hash) {
+				location.hash = decodeURIComponent(location.hash);
+			} else if (window.location.hash == '') {
+			}
+		});
+	</script>
+
+
+
+<aside role="region" aria-labelledby="faq" class="help closed hidden-xs">
+	<h1 class="sr-only" id="faq">Brukerveiledning</h1>
+	<div class="open-help">
+		<button aria-label="Åpne informasjon om brukerveiledning" aria-expanded="false">
+			<span aria-hidden="true" class="toggle-open ss-icon ss-symbolicons-block">&#x2753;</span>
+			<span aria-hidden="true" class="toggle-close ss-icon ss-symbolicons-block">&#x2421;</span>
+		</button>
+		<noscript>
+			<a aria-label="Gå til hjelpeside" class="open-help-noscript" href="/info/faq"></a>
+		</noscript>
+	</div>
+	<div class="help-container hiddenSidePanel" aria-hidden="true">
+		<h2>Trenger du brukerveiledning?</h2>
+		<p><a class="infolink" href="/info/faq">Få svar på ofte stilte spørsmål her (FAQ)</a></p>
+		<p>Lovdata kan dessverre ikke svare på spørsmål angående juridiske problemer. Lovdata kan heller ikke bidra med å tolke regelverket eller finne frem til rettsregler som passer i et bestemt tilfelle. Kontakt den offentlige etaten spørsmålet gjelder, eventuelt advokat eller rettshjelper hvis du har behov for slik bistand.</p>
+
+		<h2>Fant du ikke det du lette etter?</h2>
+		<p>Send en e-post til <a class="infolink" href="mailto:support@lovdata.no">support@lovdata.no</a></p>
+	</div>
+</aside>
+<footer class="footer">
+	<a href="/info/personvern#cookies" class="cookieInfo" aria-hidden="true"><i class="ss-icon ss-symbolicons-line">&#x1F36A;</i><span class="cookie-label">Om informasjonskapsler</span></a>
+	<ul class="footer-nav">
+		<li><a lang="en" href="/info/information_in_english">Information in English</a></li>
+		<li class="ld-hidden-xs"><p tabindex="0" class="popover-parent" data-placement="top" data-toggle="popover" data-trigger="focus hover" title="" data-content="Hold inne Ctrl-tasten (Cmd-tasten på Mac). Trykk samtidig på + for å forstørre eller - for å forminske.">Juster tekststørrelse<span class="sr-only">Hold inne Ctrl-tasten (Cmd-tasten på Mac). Trykk samtidig på + for å forstørre eller - for å forminske.</span></p></li>
+		<li class="visible-xs"><a href="/info/faq">Hjelp</a></li>
+		<li><a href="/info/kontakt">Kontakt</a></li>
+		<li><a href="/info/brukeravtale">Brukeravtale</a></li>
+	</ul>
+</footer>
+
+	</body>
+</html>
+

@@ -1,0 +1,472 @@
+
+<!DOCTYPE html
+>
+<html lang="no" class="no-js">
+
+<head>
+	
+	<!-- Le styles --><link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Caveat">
+	<!-- Modaal -->
+	<link rel="stylesheet" href="/resources/css/modaal.min.css"><!--[if lt IE 9]><![endif]--><!-- Le scripts --><script>
+			var dev = false;
+		</script>
+		<!-- Plausible -->
+		<script defer data-domain="lovdata.no" src="https://plausible.io/js/plausible.js"></script>
+		<!-- End Plausible --><!-- Modaal --><link rel="icon" href="/resources/img/logo/new/lovdata-logosymbol-stortingsrod.svg" type="image/svg+xml" sizes="16x16 32x32 48x48 64x64">
+	<link rel="apple-touch-icon-precomposed" href="/resources/img/logo/new/lovdata-logosymbol-stortingsrod.svg" type="image/svg+xml" sizes="152x152">
+	<link rel="apple-touch-icon" href="/resources/img/logo/new/lovdata-logosymbol-stortingsrod.svg" type="image/svg+xml" sizes="152x152">
+
+	<meta charset="utf-8">
+	<title>Forskrift om endring i forskrift om etterutdanning og regodkjenning av trafikklærere (trafikklærerforskriften) - Lovdata</title>
+	<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5">
+	<meta name="google-site-verification" content="ENJVlOsNC5zBiaC_PChgiRbBrUBjN6P-Owo6nwS9--Q"/>
+	<meta name="application-name" content="Lovdata"/>
+	<meta property="fb:admins" content="711945576, 714678011"/>
+		<meta name="robots" content="noodp">
+		<meta name="description" content="Endr. i trafikklærerforskriften">
+		<meta name="twitter:card" content="summary"/>
+		<meta name="twitter:description" content="Endr. i trafikklærerforskriften">
+		<meta name="twitter:site" content="@lovdata"/>
+		<meta name="twitter:title" content="Forskrift om endring i forskrift om etterutdanning og regodkjenning av trafikklærere (trafikklærerforskriften)"/>
+</head>
+
+	<body class="template-document">
+
+	<div aria-hidden="true" class="print-logo">
+		<img src="/resources/img/logo/new/lovdata-logo-primaer.svg" alt="Lovdata-logo"/>
+	</div>
+
+	<div id="skiplinks">
+		<a href="#main-content">Til hovedinnhold</a>
+	</div>
+
+<header>
+	<div class="ld-navbar" id="ld-navbar">
+
+		<a class="logo" href="/" aria-label="Til forsiden"></a>
+
+				<button class="open-search" aria-label="Åpne søk">
+			<i class="ss-icon ss-symbolicons-block" aria-hidden="true">&#x1F50D;</i>
+		</button>
+
+		<div class="middleContainer">
+			<a tabindex="0" role="button" aria-label="Åpne/lukk meny" class="menu_toggler" aria-expanded="false">
+				<span></span>
+			</a>
+
+			<form class="mainSearch" role="search" id="sok" action="/sok" METHOD="get">
+
+
+				<script>
+					document.addEventListener("DOMContentLoaded", function () {
+						const searchInput = document.getElementById("globSearch");
+						const form = document.querySelector("form");
+
+						form.addEventListener("submit", function () {
+							searchInput.classList.add("loading");
+						});
+
+						searchInput.addEventListener('keydown', event => { //Turn textarea into input.
+							if (event.code === 'Enter') {
+								event.preventDefault();
+								form.submit();
+								searchInput.classList.add("loading");
+							}
+						});
+					});
+
+					var searchInDocumentPlaceholder = '';
+					var searchInDocument = '';
+
+					// JavaScript function to monitor input and apply changes
+					document.addEventListener("DOMContentLoaded", function () {
+						const searchInput = document.getElementById("globSearch");
+						const form = document.getElementById("sok");
+						const wordCounter = document.getElementById("word-counter");
+						const freeSearchHelpText = document.getElementById("freesearch-help-text");
+						const bottomInfo = document.getElementById("search-bottom-info");
+
+						searchInput.placeholder = 'Søk med opp til fem søkeord eller skriv lengre for å gjøre et frisøk'
+
+						// Handle changes to the form class and action
+						searchInput.addEventListener("input", function () {
+							var startsWithQuote = (searchInput.value.startsWith("\"") || searchInput.value.startsWith("\'") || searchInput.value.startsWith("«"));
+							var blankSpaceCount = (searchInput.value.match(/ ./g) || []).length;
+							if (blankSpaceCount !== 0) {
+								blankSpaceCount += 1;
+							}
+
+							if (blankSpaceCount > 5 && !startsWithQuote) {
+								wordCounter.style.visibility = "visible"
+								searchInput.classList.add("expanded");
+
+								// Change the form action to "/frisok"
+								form.setAttribute("action", "/frisok");
+								form.setAttribute("method", "POST");
+								wordCounter.innerHTML = searchInput.value.length + "/500";
+								freeSearchHelpText.innerHTML = 'Nå gjør du et frisøk. Du kan stille et spørsmål, forklare en situasjon eller beskrive hva du leter etter.'
+								searchInput.classList.add("frisok-icon")
+							} else {
+								if (blankSpaceCount === 0) {
+									bottomInfo.style.display = "none"
+								} else {
+									bottomInfo.style.display = "flex"
+									wordCounter.innerHTML = blankSpaceCount + "/5";
+									freeSearchHelpText.innerHTML = 'Bruk mer enn fem søkeord for å gjøre et frisøk.'
+								}
+
+								searchInput.classList.remove("expanded");
+								searchInput.classList.remove("frisok-icon")
+
+								form.setAttribute("action", "/sok"); // Set the form action back to "/sok"
+								form.setAttribute("method", "GET");
+							}
+						});
+
+						const updateHeightOfSearchBox = () => {
+							var expandedSearchField = 0
+							searchInput.style.height = 'auto';
+							const newHeightOfInput = expandedSearchField + searchInput.scrollHeight;
+							searchInput.style.height = newHeightOfInput + 'px';
+						};
+						searchInput.addEventListener('input', updateHeightOfSearchBox);
+					});
+				</script>
+
+				<div class="search">
+					<label class="sr-only" for="globSearch">Søketekst</label>
+					<span class="search-box-container">
+						<div class="search-box-container-absolute">
+							<textarea class="search-input" type="text" id="globSearch" name="q"
+							
+							placeholder="Søk med opp til fem søkeord eller skriv lengre for å gjøre et frisøk"></textarea>
+							<div class="search-bottom-info" id="search-bottom-info">
+								<div class="freesearch-help-text" id="freesearch-help-text"></div>
+								<div class="word-counter" id="word-counter" title="Dersom du bruker mer enn fem søkeord vil du utføre et frisøk"></div>
+							</div>
+						</div>
+					</span>
+					<input type="submit" class="submit" value="Søk">
+					<div class="close-mobile-search">Avbryt</div>
+				</div>
+			</form>
+		</div>
+		<a class="pro-login" href="/pro&#x2f;LTI&#x2f;forskrift&#x2f;2026-02-25-277" title="Logg inn"><span>Logg inn</span><i class="ss-icon ss-symbolicons-block">&#x1F512;</i></a>
+	</div>
+</header>
+	<nav aria-labelledby="menuHeader">
+		<h1 class="sr-only" id="menuHeader">Hovedmeny</h1>
+		<!-- Menu content -->
+		<div class="leftPanel">
+		<div class="left-menu" aria-hidden="true">
+			<div class="menu-item-container hidden">
+				<ul class="top-level-menu">
+					<li class="resIcon top-level">
+						<div class="gmi-container leftIcon">
+							<button class="gliding-menu-item menuTgl" aria-expanded="false">Rettskilder</button>
+						</div>
+						<ul class="second-level-menu hiddenSubMenu" aria-hidden="true">
+							<li class="lovIcon second-level-icon resources">
+								<div class="gmi-container leftIcon">
+									<a class="gliding-menu-item" href="/register/lover">Lover</a>
+								</div>
+							</li>
+							<li class="sntForIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/forskrifter">Sentrale forskrifter mv.</a></div>
+							</li>
+							<li class="lokForIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/lokaleForskrifter">Lokale forskrifter</a></div>
+							</li>
+							<li class="ltIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/lovtidend">Norsk Lovtidend</a></div>
+							</li>
+							<li class="storVedIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/stortingsvedtak">Stortingsvedtak</a></div>
+							</li>
+							<li class="eosIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/eosAvtalen">EØS-avtalen</a></div>
+							</li>
+							<li class="traIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/traktater">Norges traktater</a></div>
+							</li>
+							<li class="decIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/avgjørelser">Rettsavgjørelser</a></div>
+							</li>
+							<li class="trrIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/trygderetten">Trygderettssaker</a></div>
+							</li>
+							<li class="tarIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/tariffavtaler">Tariffavtaler</a></div>
+							</li>
+							<li class="forarbeidIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/husleietvistutvalget">Husleietvistutvalget</a></div>
+							</li>
+							<li class="forarbeidIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/personvernnemnda">Personvernnemnda</a></div>
+							</li>
+							<li class="sphIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/sph">Statens Personalhåndbok</a></div>
+							</li>
+							<li class="lovIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/loverEngelsk">Translated acts</a></div>
+							</li>
+							<li class="sntForIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/forskrifterEngelsk">Translated regulations</a></div>
+							</li>
+							<li class="decIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/avgjørelserEngelsk">Translated decisions</a></div>
+							</li>
+						</ul>
+					</li>
+					<li class="servIcon top-level">
+						<div class="gmi-container leftIcon">
+							<button class="gliding-menu-item menuTgl">Tjenester</button>
+						</div>
+						<ul class="second-level-menu hiddenSubMenu" aria-hidden="true">
+							<li class="proIcon second-level-icon">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="https://pro.lovdata.no">Lovdata Pro</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="https://www.europalov.no">Europalov.no</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/api">API</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/rss">RSS-feed</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/eli">ELI (beta)</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/publikasjoner">E-publikasjoner</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/tjenester/tidsskrift">Tidsskrifter</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="https://hjelp.lovdata.no/article/170-sokeoppdrag-og-utskrifter">Søkeoppdrag</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="http://hjelp.lovdata.no/article/97-kursinformasjon">Kurs</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/eksamen">Eksamen</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/landslov">Landsloven</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/22juli">22. juli-saken</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/advokater">Advokatoversikt</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/lenker">Lenker</a>
+								</div>
+							</li>
+						</ul>
+					</li>
+					<li class="infIcon top-level">
+						<div class="gmi-container leftIcon">
+							<button class="gliding-menu-item menuTgl">Om Lovdata</button>
+						</div>
+						<ul class="second-level-menu hiddenSubMenu" aria-hidden="true">
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/om_lovdata">Generell informasjon</a></div>
+							</li>
+							<li>
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/brukeravtale">Brukeravtale</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/redaktoransvar">Redaktøransvar</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/kontakt">Kontakt oss</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/milopolicy">Miljøpolicy</a></div>
+							</li>
+						</ul>
+					</li>
+				</ul>
+
+				<ul class="top-level-menu">
+					<li class="menuItm grlIcon top-level btmIcon">
+						<div class="gmi-container leftIcon"><a class="gliding-menu-item grl" href="https://grunnloven.lovdata.no">Grunnloven</a></div>
+					</li>
+					<li class="menuItm cookIcon top-level btmIcon">
+						<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/info/personvern">Personvern</a></div>
+					</li>
+					<li class="menuItm linkedinIcon top-level btmIcon">
+						<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="https://www.linkedin.com/company/lovdata/">Linkedin</a></div>
+					</li>
+				</ul>
+			</div>
+		</div>
+		</div>
+	</nav>
+
+<main id="main-content" class="docMain">
+
+
+	<script type="text/javascript">
+		var documentURL = "/dokument/LTI/forskrift/2026-02-25-277";
+	</script>
+
+	<section aria-labelledby="toolHeader">
+		<h1 class="sr-only" id="toolHeader">Verktøylinje</h1>
+		<div class="fixed-header">
+			<div class="dropdown-wrap">
+				<div class="bgcDoc">
+					<p aria-hidden="true">Forskrift om endring i forskrift om etterutdanning og regodkjenning av trafikklærere (trafikklærerforskriften)</p>
+				</div>
+			</div>
+			<a class="open-meta-list open-meta-list-dropdown"><i class="ss-icon  ss-symbolicons-block">&#xEE00;</i></a>
+			<ul class="meta-list">
+				<li>
+					<a role="button" aria-label="Skriv ut" href="javascript:print()" class="tooltip-parent" data-toggle="tooltip" data-placement="bottom" title="Skriv ut"><i aria-hidden="true" class="ss-icon ss-symbolicons-block">&#x2399;</i></a>
+				</li>
+						<li>
+							<a role="button" tabindex="0" aria-label="Del dokument" class="tooltip-parent share-dokument" data-toggle="tooltip" data-placement="bottom" title="Del dokument" data-id="https://lovdata.no/LTI/forskrift/2026-02-25-277"><i aria-hidden="true" class="ss-icon  ss-symbolicons-block">&#xF601;</i></a>
+						</li>
+			</ul>
+			<ul class="meta-list-dropdown">
+				<li class="mobile-only"><a><i class="ss-icon ss-symbolicons-block">&#x2399;</i>Skriv ut</a></li>
+						<li><a tabindex="0" role="button" class="share-dokument" data-id="https://lovdata.no/LTI/forskrift/2026-02-25-277"><i aria-hidden="true" class="ss-icon  ss-symbolicons-block">&#xF601;</i>Del dokument</a></li>
+			</ul>
+		</div>
+
+	</section>
+
+
+	<div class="outer-main-content specialDoc gazetteBorder ">
+				<div class="docStatusBanner gazette"><p>Opprinnelig kunngjort versjon</p></div>
+				<div class="printDocStatusBanner gazette"><p>Opprinnelig kunngjort versjon</p></div>
+		<div class="lt-inner-main-content main-content" > 
+			<div class="header inner-max-width">
+				<p class="hjemmel small gray"></p>
+			</div>
+
+			<div id="map" class="map"></div>
+
+<div id="maincolOneColumn"><div id="lovdataDocument" class=" commentWidget desktop"><div class="lt-ajour-varsel"><a href="/static/lovtidend/ltavd1/2026/sf-20260225-0277.pdf" target="blank" role="button" class="btn btn-default docView"><img src="/resources/images/blue-document-pdf.png" alt="PDF-ikon" class="freeBtnIcon"/>PDF-versjon</a><a href="/static/lovtidend/ltavd1/2026/sf-20260225-0277.pdf.asc" target="blank" role="button" class="btn btn-default docView"><img src="/resources/images/lock.png" alt="Hengelås-ikon" class="freeBtnIcon"/>Signatur</a><a href="/xml/LTI/sf-20260225-0277.xml" target="blank" role="button" class="btn btn-default docView"><img src="/resources/images/blue-document-node.png" alt="Dokument-ikon" class="freeBtnIcon"/>XML-versjon</a></div><div class=" metaWrapper" id="documentMeta"><table style="width:100%" class="metaTitle"><tr><td class="metaTitleEmblem mediumIcons lightgray"><img width="40" style="background-size: 100%" src="/resources/images/document/lovtidend-skjold.png" alt="Norsk Lovtidend logo"/></td><td class="metaTitleText"><h1 aria-labelledby="docStatus">Forskrift om endring i forskrift om etterutdanning og regodkjenning av trafikklærere (trafikklærerforskriften)</h1></td></tr></table><table class=" meta" style="width:100%"><tbody><tr class="odd"><th class=" metafieldLabel">Dato</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_dato">FOR-2026-02-25-277</td></tr><tr class="even"><th class=" metafieldLabel">Departement</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_departement">Samferdselsdepartementet</td></tr><tr class="odd"><th class=" metafieldLabel">Ikrafttredelse</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_ikraft">01.03.2026</td></tr><tr class="even"><th class=" metafieldLabel">Endrer</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_endrer"><a data-id="forskrift/2024-10-15-2556" class=" reference" href="/forskrift/2024-10-15-2556">FOR-2024-10-15-2556</a></td></tr><tr class="odd"><th class=" metafieldLabel">Hjemmel</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_hjemmel"><a data-id="lov/1965-06-18-4/§27" class=" reference" href="/lov/1965-06-18-4/%C2%A727">LOV-1965-06-18-4-§27</a>, <a data-id="forskrift/2003-09-29-1196" class=" reference" href="/forskrift/2003-09-29-1196">FOR-2003-09-29-1196</a></td></tr><tr class="even"><th class=" metafieldLabel">Kunngjort</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_kunngjort">26.02.2026   kl. 13.45</td></tr><tr class="odd"><th class=" metafieldLabel">Journalnr</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_journalfoert">2026-0211</td></tr><tr class="even"><th class=" metafieldLabel">Korttittel</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_korttittel">Endr. i trafikklærerforskriften</td></tr></tbody></table></div><div class="metaBottom"></div><hr class="red"/><div id="documentBody"><p data-uid="0" class="morTag_mf small no-text-indent marg"><strong class=" ">Hjemmel:</strong> Fastsatt av Vegdirektoratet 25. februar 2026 med hjemmel i <a data-id="lov/1965-06-18-4/§27" class=" reference" href="/lov/1965-06-18-4/%C2%A727">lov 18. juni 1965 nr. 4 om vegtrafikk (vegtrafikkloven) § 27</a> og <a data-id="forskrift/2003-09-29-1196" class=" reference" href="/forskrift/2003-09-29-1196">delegeringsvedtak 29. september 2003 nr. 1196</a>.</p><a class="namedAnchor" name="kapI"></a><a class="namedAnchor" name="kapi"></a><div data-level="1" data-id="KAPITTEL_1" data-refID="kapI" class="morTag_bz center kapittel" id="KAPITTEL_1"><h2 class="  ">I</h2><p data-uid="0" class="morTag_am no-text-indent avsnitt">I <a data-id="forskrift/2024-10-15-2556" class=" reference" href="/forskrift/2024-10-15-2556">forskrift 15. oktober 2024 nr. 2556 om etterutdanning og regodkjenning av trafikklærere (trafikklærerforskriften)</a> gjøres følgende endringer:<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt">Ny tittel skal lyde:</p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><em class=" ">Forskrift om krav til utdanning, etterutdanning og godkjenning av trafikklærere (trafikklærerforskriften)</em><span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt">Tittel på <a data-id="forskrift/2024-10-15-2556/kap1" class=" reference" href="/forskrift/2024-10-15-2556/kap1">kapittel 1</a> skal lyde:</p><div data-level="1" data-id="KAPITTEL_1-1" class="morTag_xb display-only kapittel" id="KAPITTEL_1-1"><h2 class="  ">Kapittel 1. Innledende bestemmelser<span class="break">&nbsp;</span></h2><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2024-10-15-2556/kap1" class=" reference" href="/forskrift/2024-10-15-2556/kap1">Kapittel 1</a> skal inneholde endringsforskriftens <a data-id="forskrift/2024-10-15-2556/§1" class=" reference" href="/forskrift/2024-10-15-2556/%C2%A71">§ 1</a> og <a data-id="forskrift/2024-10-15-2556/§2" class=" reference" href="/forskrift/2024-10-15-2556/%C2%A72">§ 2</a>.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2024-10-15-2556/§1" class=" reference" href="/forskrift/2024-10-15-2556/%C2%A71">§ 1 første ledd</a> skal lyde:</p><p data-uid="0" class="morTag_a avsnitt">Forskriften omhandler krav til utdanning og godkjenning av trafikklærer og faglig leder.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt">Nåværende første og andre ledd blir henholdsvis andre og tredje.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2024-10-15-2556/§2" class=" reference" href="/forskrift/2024-10-15-2556/%C2%A72">§ 2 bokstav a</a> skal lyde:</p><p data-uid="0" class="morTag_a avsnitt">I denne forskriften menes:</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">a.</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Trafikklærer:</em></td></tr></table><table data-level="2" class="morTag_nn leftMargin_2 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="2" class="morTag_nn leftMargin_2 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent10">1.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">godkjent trafikklærer på grunnlag av <a data-id="forskrift/2024-10-15-2556/§4" class=" reference" href="/forskrift/2024-10-15-2556/%C2%A74">§ 4 andre ledd bokstav c</a>, eller</td></tr></table><table data-level="2" class="morTag_nn leftMargin_2 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="2" class="morTag_nn leftMargin_2 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent10">2.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">godkjent trafikklærer på grunnlag av <a data-id="forskrift/2024-10-15-2556/§4" class=" reference" href="/forskrift/2024-10-15-2556/%C2%A74">§ 4 fjerde</a> og <a data-id="forskrift/2024-10-15-2556/§4" class=" reference" href="/forskrift/2024-10-15-2556/%C2%A74">femte ledd</a>, eller</td></tr></table><table data-level="2" class="morTag_nn leftMargin_2 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="2" class="morTag_nn leftMargin_2 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent10">3.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">personer med offentlig godkjenning for å drive trafikkopplæring ved en trafikkskole i henhold til tidligere forskrifter, jf. <a data-id="forskrift/2004-10-01-1339/§31-1" class=" reference" href="/forskrift/2004-10-01-1339/%C2%A731-1">trafikkopplæringsforskriften § 31-1 første ledd</a>.<span class="break">&nbsp;</span></td></tr></table><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2024-10-15-2556/§2" class=" reference" href="/forskrift/2024-10-15-2556/%C2%A72">§ 2 bokstav f</a> skal lyde:</p><p data-uid="0" class="morTag_a avsnitt"><em class=" ">Kursarrangører:</em> tilbydere av den generelle delen av etterutdanning, jf. § 23 tredje ledd, etterutdanning i tilleggsklassene, jf. § 24, og etterutdanning for faglig leder, jf. § 25. Med kursarrangører menes utdanningsinstitusjoner for trafikklærere, og bransjeforbund som har minimum femti medlemsskoler.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2024-10-15-2556/§2" class=" reference" href="/forskrift/2024-10-15-2556/%C2%A72">§ 2 bokstav g</a> skal lyde:</p><p data-uid="0" class="morTag_a avsnitt"><em class=" ">Kurstilbydere:</em> Andre arrangører av forhåndsgodkjente etterutdanningskurs og konferanser, jf. <a data-id="forskrift/2024-10-15-2556/§22" class=" reference" href="/forskrift/2024-10-15-2556/%C2%A722">§ 22 fjerde ledd</a>.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt">Tittel på <a data-id="forskrift/2024-10-15-2556/kap2" class=" reference" href="/forskrift/2024-10-15-2556/kap2">kapittel 2</a> skal lyde:</p></div><div data-level="1" data-id="KAPITTEL_1-2" class="morTag_xb display-only kapittel" id="KAPITTEL_1-2"><h2 class="  ">Kapittel 2. Grunnutdanning, godkjenning og reaksjoner<span class="break">&nbsp;</span></h2><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2024-10-15-2556/kap2" class=" reference" href="/forskrift/2024-10-15-2556/kap2">Kapittel 2</a> skal inneholde endringsforskriftens <a data-id="forskrift/2024-10-15-2556/§3" class=" reference" href="/forskrift/2024-10-15-2556/%C2%A73">§ 3</a> til <a data-id="forskrift/2024-10-15-2556/§6" class=" reference" href="/forskrift/2024-10-15-2556/%C2%A76">§ 6</a>.</p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2024-10-15-2556/§3" class=" reference" href="/forskrift/2024-10-15-2556/%C2%A73">§ 3</a> skal lyde:</p><a class="documentPart_scrollMargin" name="§3"></a><a name="PARAGRAF_3"></a><div data-id="PARAGRAF_3" class="morTag_xp display-only paragraf" id="PARAGRAF_3"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 3.</span><span class=" paragrafTittel "><em class=" ">Generelle krav til trafikklærer</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Trafikklærer er ansvarlig for at opplæringen drives i samsvar med gjeldende regelverk og er av forsvarlig pedagogisk karakter.</p><p data-uid="0" class="morTag_a avsnitt">Trafikklærer må ha førerett for den klassen og den koden som det skal gis undervisning i.</p><p data-uid="0" class="morTag_a avsnitt">Trafikklærer må følge med i den faglige utviklingen og kan pålegges å delta i offentlig godkjente kurs. Fortsatt godkjenning kan gjøres betinget av at læreren består eventuelle prøver i samband med slike kurs.</p><p data-uid="0" class="morTag_a avsnitt">Trafikklærer må ha tilstrekkelige norskkunnskaper til å kunne utføre yrket sitt på en tilfredsstillende og forsvarlig måte.</p><p data-uid="0" class="morTag_a avsnitt">Undervisning i plikter ved trafikkuhell og førstehjelp punkt 5 og 6, jf. <a data-id="forskrift/2004-10-01-1339/§8-3" class=" reference" href="/forskrift/2004-10-01-1339/%C2%A78-3">trafikkopplæringsforskriften § 8-3 andre ledd</a>, kan bare gis av personer med instruktørgodkjenning fra Norsk Førstehjelpsråd.</p><p data-uid="0" class="morTag_a avsnitt">Trafikklærer plikter å si ifra til Statens vegvesen dersom vilkårene for å inneha godkjenning som trafikklærer ikke lengre er oppfylt, jf. <a data-id="forskrift/2024-10-15-2556/§4" class=" reference" href="/forskrift/2024-10-15-2556/%C2%A74">§ 4</a> andre ledd bokstav a og b.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2024-10-15-2556/§4" class=" reference" href="/forskrift/2024-10-15-2556/%C2%A74">§ 4</a> skal lyde:</p></div><a class="documentPart_scrollMargin" name="§4"></a><a name="PARAGRAF_4"></a><div data-id="PARAGRAF_4" class="morTag_xp display-only paragraf" id="PARAGRAF_4"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 4.</span><span class=" paragrafTittel "><em class=" ">Godkjenning av trafikklærer</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Den som skal ha godkjenning som trafikklærer må være edruelig og tilfredsstille kravet i <a data-id="lov/1965-06-18-4/§27" class=" reference" href="/lov/1965-06-18-4/%C2%A727">vegtrafikkloven § 27 første ledd</a>.</p><p data-uid="0" class="morTag_a avsnitt">I tillegg må den som skal ha godkjenning som trafikklærer</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">a.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">ha full førerett i den klassen det skal gis undervisning i og ha hatt slik førerett i minst tre år sammenhengende, eventuelt minst ett år dersom vedkommende har hatt førerett begrenset med kode 78 sammenhengende i de to foregående årene,</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">b.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">fylle de helsekrav som er fastsatt for å kunne få førerett i klasse D, jf. <a data-id="forskrift/2004-01-19-298" class=" reference" href="/forskrift/2004-01-19-298">førerkortforskriften</a>,</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">c.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">ha grunnutdanning for trafikklærere og bestått eksamen fra Nord universitet eller tilsvarende og</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">d.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">ha tilstrekkelige norskkunnskaper til å kunne utføre yrket sitt på en tilfredsstillende og forsvarlig måte og</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">e.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">være fylt 21 år.</td></tr></table><p data-uid="0" class="morTag_a avsnitt">Godkjenning som trafikklærer gis av Statens vegvesen.</p><p data-uid="0" class="morTag_a avsnitt">Statens vegvesen kan også godkjenne trafikklærere på bakgrunn av yrkeskvalifikasjoner ervervet i annen EØS-stat eller Sveits, jf. <a data-id="lov/2017-06-16-69" class=" reference" href="/lov/2017-06-16-69">yrkeskvalifikasjonsloven</a> og <a data-id="forskrift/2017-12-22-2384" class=" reference" href="/forskrift/2017-12-22-2384">forskrift 22. desember 2017 nr. 2384 om godkjenning av yrkeskvalifikasjoner</a>.</p><p data-uid="0" class="morTag_a avsnitt">Statens vegvesen kan i tillegg godkjenne utdanning og praksis fra øvrige land. Godkjenning forutsetter bestått egnethetsprøve. Det kan også settes vilkår om gjennomføring av prøveperiode.</p><p data-uid="0" class="morTag_a avsnitt">Statens vegvesen registrerer godkjenningen i TSK-registeret.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2024-10-15-2556/§5" class=" reference" href="/forskrift/2024-10-15-2556/%C2%A75">§ 5</a> skal lyde:</p></div><a class="documentPart_scrollMargin" name="§5"></a><a name="PARAGRAF_5"></a><div data-id="PARAGRAF_5" class="morTag_xp display-only paragraf" id="PARAGRAF_5"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 5.</span><span class=" paragrafTittel "><em class=" ">Godkjenning av faglige ledere</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Faglig leder av en trafikkskole skal ha godkjenning som trafikklærer, ha minst tre års lærerpraksis som hovedyrke ved en trafikkskole etter grunnutdanning for trafikklærere, og ha gjennomgått faglig lederkurs ved Nord universitet eller ha annen tilsvarende lederutdanning.</p><p data-uid="0" class="morTag_a avsnitt">Godkjenning som faglig leder gis av Statens vegvesen.</p><p data-uid="0" class="morTag_a avsnitt">Statens vegvesen kan også godkjenne faglig leder på bakgrunn av yrkeskvalifikasjoner ervervet i annen EØS-stat eller Sveits, jf. <a data-id="lov/2017-06-16-69" class=" reference" href="/lov/2017-06-16-69">yrkeskvalifikasjonsloven</a> og <a data-id="forskrift/2017-12-22-2384" class=" reference" href="/forskrift/2017-12-22-2384">forskrift 22. desember 2017 nr. 2384 om godkjenning av yrkeskvalifikasjoner</a>.</p><p data-uid="0" class="morTag_a avsnitt">Statens vegvesen kan i tillegg godkjenne utdanning og praksis fra øvrige land. Godkjenning forutsetter bestått egnethetsprøve. Det kan også settes vilkår om gjennomføring av prøveperiode.</p><p data-uid="0" class="morTag_a avsnitt">Statens vegvesen registrerer godkjenningen i TSK-registeret.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2024-10-15-2556/§6" class=" reference" href="/forskrift/2024-10-15-2556/%C2%A76">§ 6</a> skal lyde:</p></div><a class="documentPart_scrollMargin" name="§6"></a><a name="PARAGRAF_6"></a><div data-id="PARAGRAF_6" class="morTag_xp display-only paragraf" id="PARAGRAF_6"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 6.</span><span class=" paragrafTittel "><em class=" ">Reaksjoner overfor trafikklærer og faglig leder</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Statens vegvesen skal tilbakekalle godkjenningen som trafikklærer og faglig leder når vedkommende ikke lenger oppfyller vilkårene for å være godkjent. Ny godkjenning kan ikke gis før vilkårene igjen er oppfylt.</p><p data-uid="0" class="morTag_a avsnitt">Dersom helsekravene i <a data-id="forskrift/2024-10-15-2556/§4" class=" reference" href="/forskrift/2024-10-15-2556/%C2%A74">§ 4 andre ledd bokstav b</a> ikke er oppfylt, kan godkjenningen som trafikklærer tilbakekalles delvis.</p><p data-uid="0" class="morTag_a avsnitt">Politiet eller Statens vegvesen kan nedlegge midlertidig forbud mot trafikkopplæringsvirksomhet dersom politiet finner at trafikklæreren med skjellig grunn er mistenkt for straffbart forhold. Politiet kan også nedlegge midlertidig forbud dersom politiet finner at det foreligger andre forhold som kan medføre tilbakekalling av godkjenningen, eller dersom hensynet til trafikksikkerheten eller allmenne hensyn ellers tilsier det. Dersom det er politiet som nedlegger midlertidig forbud, skal politiet gi melding om forbudet til Statens vegvesen.</p><p data-uid="0" class="morTag_a avsnitt">Dersom det nedlegges forbud mot trafikkopplæringsvirksomhet etter tredje ledd eller godkjenningen tilbakekalles etter første ledd, skal Statens vegvesen registrere forbudet eller tilbakekallingen i IMI (Internal Market Information System) innen tre dager. Det samme gjelder når det foreligger en rettskraftig dom knyttet til falsk dokumentasjon, jf. <a data-id="lov/2017-06-16-69/§20" class=" reference" href="/lov/2017-06-16-69/%C2%A720">yrkeskvalifikasjonsloven § 20</a>. Dersom vedtaket eller dom opphører, skal varslingen i IMI slettes i løpet av tre dager, jf. <a data-id="forskrift/2017-12-22-2384/§7-1" class=" reference" href="/forskrift/2017-12-22-2384/%C2%A77-1">forskrift 22. desember 2017 nr. 2384 om godkjenning av yrkeskvalifikasjoner § 7-1</a>.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt">Tittel på <a data-id="forskrift/2024-10-15-2556/kap3" class=" reference" href="/forskrift/2024-10-15-2556/kap3">kapittel 3</a> skal lyde:</p></div></div><div data-level="1" data-id="KAPITTEL_1-3" class="morTag_xb display-only kapittel" id="KAPITTEL_1-3"><h2 class="  ">Kapittel 3. Spesialutdanning<span class="break">&nbsp;</span></h2><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2024-10-15-2556/kap3" class=" reference" href="/forskrift/2024-10-15-2556/kap3">Kapittel 3</a> skal inneholde endringsforskriftens <a data-id="forskrift/2024-10-15-2556/§7" class=" reference" href="/forskrift/2024-10-15-2556/%C2%A77">§ 7</a> til <a data-id="forskrift/2024-10-15-2556/§17" class=" reference" href="/forskrift/2024-10-15-2556/%C2%A717">§ 17</a>.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2024-10-15-2556/§7" class=" reference" href="/forskrift/2024-10-15-2556/%C2%A77">§ 7</a> skal lyde:</p><a class="documentPart_scrollMargin" name="§7"></a><a name="PARAGRAF_7"></a><div data-id="PARAGRAF_7" class="morTag_xp display-only paragraf" id="PARAGRAF_7"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 7.</span><span class=" paragrafTittel "><em class=" ">Spesielle krav til trafikklærer – klassene A1, A2 og A</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Den som skal undervise i klassene A1, A2 eller A skal være godkjent trafikklærer, ha førerett i klasse A og spesialutdanning i klasse A1, A2 og A fra Nord universitet eller tilsvarende utdanning godkjent av Statens vegvesen.</p><p data-uid="0" class="morTag_a avsnitt">Den som skal undervise i obligatoriske kurs ved utvidelse fra klasse A1 til A2, jf. <a data-id="forskrift/2004-10-01-1339/§9-21" class=" reference" href="/forskrift/2004-10-01-1339/%C2%A79-21">trafikkopplæringsforskriften § 9-21</a>, eller obligatorisk kurs ved utvidelse fra klasse A2 til A, jf. <a data-id="forskrift/2004-10-01-1339/§9-24" class=" reference" href="/forskrift/2004-10-01-1339/%C2%A79-24">trafikkopplæringsforskriften § 9-24</a>, skal være godkjent trafikklærer i klasse A og ha tilleggsutdanning godkjent av Statens vegvesen.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2024-10-15-2556/§8" class=" reference" href="/forskrift/2024-10-15-2556/%C2%A78">§ 8</a> skal lyde:</p></div><a class="documentPart_scrollMargin" name="§8"></a><a name="PARAGRAF_8"></a><div data-id="PARAGRAF_8" class="morTag_xp display-only paragraf" id="PARAGRAF_8"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 8.</span><span class=" paragrafTittel "><em class=" ">Spesielle krav til trafikklærer – klasse AM 146</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Den som skal undervise på tohjuls moped ved en trafikkskole skal være godkjent trafikklærer og ha spesialutdanning for klasse AM 146 godkjent av Statens vegvesen.</p><p data-uid="0" class="morTag_a avsnitt">I tillegg kreves førerett i minst 2 år i klasse A1, A2 eller A.</p><p data-uid="0" class="morTag_a avsnitt">Trafikklærere som fikk sin godkjenning i klasse AM 146 før 1. august 2026, trenger ikke å ta spesialutdanning for AM 146. Disse må imidlertid gjennomføre etterutdanning i tråd med kravene for denne klassen for å kunne regodkjennes i klassen.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2024-10-15-2556/§9" class=" reference" href="/forskrift/2024-10-15-2556/%C2%A79">§ 9</a> skal lyde:</p></div><a class="documentPart_scrollMargin" name="§9"></a><a name="PARAGRAF_9"></a><div data-id="PARAGRAF_9" class="morTag_xp display-only paragraf" id="PARAGRAF_9"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 9.</span><span class=" paragrafTittel "><em class=" ">Spesielle krav til trafikklærer – klasse BE</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Den som skal undervise i klasse BE må ha godkjenning som trafikklærer og ha spesialutdanning i klassene B kode 96 og BE fra Nord universitet eller tilsvarende utdanning godkjent av Statens vegvesen. I tillegg må trafikklærer ha gjennomført kurs slik dette følger av <a data-id="forskrift/2024-10-15-2556/§13" class=" reference" href="/forskrift/2024-10-15-2556/%C2%A713">§ 13</a>. Kun godkjent trafikklærer i klasse BE kan undervise i klasse B kode 96.</p><p data-uid="0" class="morTag_a avsnitt">Trafikklærer som er godkjent i klasse BE før 15. mars 2025, må kun gjennomføre etterutdanning i henhold til denne forskriften for å oppfylle vilkårene om spesialutdanning i første ledd. Lærer som ikke har gjennomført kurs i sikring av last for klassene C1 og C, jf. <a data-id="forskrift/2024-10-15-2556/§13" class=" reference" href="/forskrift/2024-10-15-2556/%C2%A713">§ 13</a> må likevel gjennomføre dette før regodkjenning gis.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2024-10-15-2556/§10" class=" reference" href="/forskrift/2024-10-15-2556/%C2%A710">§ 10</a> skal lyde:</p></div><a class="documentPart_scrollMargin" name="§10"></a><a name="PARAGRAF_10"></a><div data-id="PARAGRAF_10" class="morTag_xp display-only paragraf" id="PARAGRAF_10"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 10.</span><span class=" paragrafTittel "><em class=" ">Spesielle krav til trafikklærer – tunge klasser</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Den som skal undervise i klassene C1, C1E, C, CE, D1, D1E, D og DE må ha godkjenning som trafikklærer og ha spesialutdanning for opplæring på tunge kjøretøy fra Nord universitet eller tilsvarende utdanning godkjent av Statens vegvesen.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2024-10-15-2556/§11" class=" reference" href="/forskrift/2024-10-15-2556/%C2%A711">§ 11</a> skal lyde:</p></div><a class="documentPart_scrollMargin" name="§11"></a><a name="PARAGRAF_11"></a><div data-id="PARAGRAF_11" class="morTag_xp display-only paragraf" id="PARAGRAF_11"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 11.</span><span class=" paragrafTittel "><em class=" ">Spesielle krav til trafikklærer – klasse S</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Den som skal undervise i klasse S må ha godkjenning som trafikklærer og ha spesialutdanning for klasse S fra Nord universitet eller tilsvarende utdanning godkjent av Statens vegvesen.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2024-10-15-2556/§12" class=" reference" href="/forskrift/2024-10-15-2556/%C2%A712">§ 12</a> skal lyde:</p></div><a class="documentPart_scrollMargin" name="§12"></a><a name="PARAGRAF_12"></a><div data-id="PARAGRAF_12" class="morTag_xp display-only paragraf" id="PARAGRAF_12"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 12.</span><span class=" paragrafTittel "><em class=" ">Spesielle krav til trafikklærer – klasse T</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Den som skal undervise i klasse T må ha godkjenning som trafikklærer, ha førerett i klasse T etter bestått førerprøve eller klasse T med kode 142 i minst tre år, og ha spesialutdanning for klasse T fra Nord universitet eller tilsvarende godkjent av Statens vegvesen.</p><p data-uid="0" class="morTag_a avsnitt">Den som skal undervise på sikkerhetskurs klasse T kode 141 og klasse T kode 148 skal, i tillegg til å oppfylle kravene i første ledd, ha spesialutdanning for hurtigkjørende traktor godkjent av Statens vegvesen.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2024-10-15-2556/§13" class=" reference" href="/forskrift/2024-10-15-2556/%C2%A713">§ 13</a> skal lyde:</p></div><a class="documentPart_scrollMargin" name="§13"></a><a name="PARAGRAF_13"></a><div data-id="PARAGRAF_13" class="morTag_xp display-only paragraf" id="PARAGRAF_13"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 13.</span><span class=" paragrafTittel "><em class=" ">Spesielle krav til trafikklærer – kurs i sikring og merking av last for klassene B kode 96, BE, D1E, DE og T</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Den som underviser på kurs i sikring og merking av last for klassene B kode 96, BE, D1E, DE og T skal være godkjent trafikklærer i minst en av klassene og ha gjennomført kurs i sikring av last for klassene C1 og C, jf. <a data-id="forskrift/2004-10-01-1339/§27-2" class=" reference" href="/forskrift/2004-10-01-1339/%C2%A727-2">trafikkopplæringsforskriften § 27-2</a>.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2024-10-15-2556/§14" class=" reference" href="/forskrift/2024-10-15-2556/%C2%A714">§ 14</a> skal lyde:</p></div><a class="documentPart_scrollMargin" name="§14"></a><a name="PARAGRAF_14"></a><div data-id="PARAGRAF_14" class="morTag_xp display-only paragraf" id="PARAGRAF_14"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 14.</span><span class=" paragrafTittel "><em class=" ">Spesielle krav til trafikklærer – kurs i sikring av last for klassene C1 og C</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Den som underviser på kurs i sikring av last for klassene C1 og C må ha godkjenning som trafikklærer på tunge kjøretøy og ha spesialutdanning fra Nord universitet eller tilsvarende godkjent av Statens vegvesen.</p><p data-uid="0" class="morTag_a avsnitt">I tillegg skal en person som har førerett i klasse C samt kranfører- eller truckførerbevis, assistere ved demonstrasjonene og ved de praktiske øvelsene.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2024-10-15-2556/§15" class=" reference" href="/forskrift/2024-10-15-2556/%C2%A715">§ 15</a> skal lyde:</p></div><a class="documentPart_scrollMargin" name="§15"></a><a name="PARAGRAF_15"></a><div data-id="PARAGRAF_15" class="morTag_xp display-only paragraf" id="PARAGRAF_15"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 15.</span><span class=" paragrafTittel "><em class=" ">Spesielle krav til trafikklærer – kurs i ulykkesberedskap</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Den som underviser på kurs i ulykkesberedskap må ha godkjenning som trafikklærer for tunge klasser og ha spesialutdanning i brannberedskap, skadestedsledelse og førstehjelp fra Nord universitet eller tilsvarende godkjent av Statens vegvesen.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2024-10-15-2556/§16" class=" reference" href="/forskrift/2024-10-15-2556/%C2%A716">§ 16</a> skal lyde:</p></div><a class="documentPart_scrollMargin" name="§16"></a><a name="PARAGRAF_16"></a><div data-id="PARAGRAF_16" class="morTag_xp display-only paragraf" id="PARAGRAF_16"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 16.</span><span class=" paragrafTittel "><em class=" ">Spesielle krav til trafikklærer i sikkerhetskurs på bane for klassene C, CE og D</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Den som underviser ved sikkerhetskurs på bane for klassene C, CE og D må ha godkjenning som trafikklærer på tunge kjøretøy.</p><p data-uid="0" class="morTag_a avsnitt">På hvert kurs skal det være minst en trafikklærer som nevnt i første ledd, og som er godkjent instruktør etter å ha undervist på minst 15 obligatoriske kurs på bane tidligere. Slik godkjenning gis av Statens vegvesen etter søknad.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2024-10-15-2556/§17" class=" reference" href="/forskrift/2024-10-15-2556/%C2%A717">§ 17</a> skal lyde:</p></div><a class="documentPart_scrollMargin" name="§17"></a><a name="PARAGRAF_17"></a><div data-id="PARAGRAF_17" class="morTag_xp display-only paragraf" id="PARAGRAF_17"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 17.</span><span class=" paragrafTittel "><em class=" ">Spesielle krav til trafikklærer – trafikalt grunnkurs</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Den som skal undervise på trafikalt grunnkurs del 1 til 4 og 7, jf. <a data-id="forskrift/2004-10-01-1339/§8-3" class=" reference" href="/forskrift/2004-10-01-1339/%C2%A78-3">trafikkopplæringsforskriften § 8-3 andre ledd</a>, ved en trafikkskole må ha godkjenning som trafikklærer i klasse B.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt">Tittel på <a data-id="forskrift/2024-10-15-2556/kap4" class=" reference" href="/forskrift/2024-10-15-2556/kap4">kapittel 4</a> skal lyde:</p></div></div><div data-level="1" data-id="KAPITTEL_1-4" class="morTag_xb display-only kapittel" id="KAPITTEL_1-4"><h2 class="  ">Kapittel 4. Regodkjenning og mistet godkjenning<span class="break">&nbsp;</span></h2><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2024-10-15-2556/kap4" class=" reference" href="/forskrift/2024-10-15-2556/kap4">Kapittel 4</a> skal inneholde endringsforskriftens <a data-id="forskrift/2024-10-15-2556/§18" class=" reference" href="/forskrift/2024-10-15-2556/%C2%A718">§ 18</a> til <a data-id="forskrift/2024-10-15-2556/§21" class=" reference" href="/forskrift/2024-10-15-2556/%C2%A721">§ 21</a>.</p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2024-10-15-2556/§18" class=" reference" href="/forskrift/2024-10-15-2556/%C2%A718">§ 18</a> skal lyde:</p><a class="documentPart_scrollMargin" name="§18"></a><a name="PARAGRAF_18"></a><div data-id="PARAGRAF_18" class="morTag_xp display-only paragraf" id="PARAGRAF_18"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 18.</span><span class=" paragrafTittel "><em class=" ">Regodkjenning av trafikklærer og faglig leder</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">For å kunne regodkjennes som trafikklærer, herunder også i tilleggsklassene og som faglig leder, skal etterutdanning gjennomføres hvert femte år.</p><p data-uid="0" class="morTag_a avsnitt">For å kunne regodkjennes som trafikklærer i klasse B og AM147, skal det gjennomføres etterutdanning i henhold til § 23.</p><p data-uid="0" class="morTag_a avsnitt">For å kunne regodkjennes som trafikklærer i andre klasser enn B og AM147, skal det gjennomføres etterutdanning i henhold til § 24.</p><p data-uid="0" class="morTag_a avsnitt">For å kunne regodkjennes som faglig leder, skal det gjennomføres etterutdanning i henhold til § 25.</p><p data-uid="0" class="morTag_a avsnitt">For å kunne regodkjennes skal det hvert femte år, i tillegg til det som framgår av første til fjerde ledd, framvises helseattest som viser at trafikklærer oppfyller de helsekrav som er fastsatt for å kunne få førerett i klasse D, jf. <a data-id="forskrift/2004-01-19-298/vedlegg1" class=" reference" href="/forskrift/2004-01-19-298/vedlegg1">forskrift 19. januar 2004 nr. 298 om førerkort m.m. (førerkortforskriften) vedlegg 1</a>. Helseattesten skal leveres i løpet av de siste 6 månedene av godkjenningsperioden. Den må ikke være eldre enn 3 måneder.</p><p data-uid="0" class="morTag_a avsnitt">Når vilkårene i første til sjette ledd er oppfylt gis fornyet godkjenning med fem år fra utløpet av gjeldende godkjenningsperiode (fra 1. januar påfølgende kalenderår). Godkjenningen fremgår i TSK-registeret.</p><p data-uid="0" class="morTag_a avsnitt">Ansvaret for å gjennomføre etterutdanning i henhold til forskriften, med tilhørende retningslinjer, tillegges den enkelte trafikklærer.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2024-10-15-2556/§19" class=" reference" href="/forskrift/2024-10-15-2556/%C2%A719">§ 19</a> skal lyde:</p></div><a class="documentPart_scrollMargin" name="§19"></a><a name="PARAGRAF_19"></a><div data-id="PARAGRAF_19" class="morTag_xp display-only paragraf" id="PARAGRAF_19"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 19.</span><span class=" paragrafTittel "><em class=" ">Ikke gjennomført etterutdanning</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Dersom trafikklærer ikke har gjennomført den generelle delen av etterutdanning i henhold til § 23 innenfor godkjenningsperioden, mister trafikklærer godkjenningen.</p><p data-uid="0" class="morTag_a avsnitt">Dersom trafikklærer ikke har gjennomført klassespesifikk etterutdanning i henhold til § 24 innenfor godkjenningsperioden, mister trafikklærer godkjenningen i de aktuelle klassene.</p><p data-uid="0" class="morTag_a avsnitt">Dersom faglig leder ikke har gjennomført etterutdanning i henhold til § 25 innenfor godkjenningsperioden, mister faglig leder godkjenningen.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2024-10-15-2556/§20" class=" reference" href="/forskrift/2024-10-15-2556/%C2%A720">§ 20</a> skal lyde:</p></div><a class="documentPart_scrollMargin" name="§20"></a><a name="PARAGRAF_20"></a><div data-id="PARAGRAF_20" class="morTag_xp display-only paragraf" id="PARAGRAF_20"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 20.</span><span class=" paragrafTittel "><em class=" ">Manglende oppfyllelse av helsekrav</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Dersom trafikklærer ikke oppfyller kravene til helseattest, se <a data-id="forskrift/2024-10-15-2556/§18" class=" reference" href="/forskrift/2024-10-15-2556/%C2%A718">§ 18 femte ledd</a>, mister vedkommende godkjenningen som trafikklærer. Det samme gjelder for faglig leder.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2024-10-15-2556/§21" class=" reference" href="/forskrift/2024-10-15-2556/%C2%A721">§ 21</a> skal lyde:</p></div><a class="documentPart_scrollMargin" name="§21"></a><a name="PARAGRAF_21"></a><div data-id="PARAGRAF_21" class="morTag_xp display-only paragraf" id="PARAGRAF_21"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 21.</span><span class=" paragrafTittel "><em class=" ">Regodkjenning etter mistet godkjenning</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Trafikklærer som har mistet godkjenningen, jf. <a data-id="forskrift/2024-10-15-2556/§18" class=" reference" href="/forskrift/2024-10-15-2556/%C2%A718">§ 18</a>, <a data-id="forskrift/2024-10-15-2556/§19" class=" reference" href="/forskrift/2024-10-15-2556/%C2%A719">§ 19</a> eller <a data-id="forskrift/2024-10-15-2556/§20" class=" reference" href="/forskrift/2024-10-15-2556/%C2%A720">§ 20</a>, må regodkjennes før vedkommende kan virke som trafikklærer igjen i de aktuelle klassene og som faglig leder.</p><p data-uid="0" class="morTag_a avsnitt">Trafikklærer regodkjennes når vedkommende oppfyller kravene i <a data-id="forskrift/2024-10-15-2556/§18" class=" reference" href="/forskrift/2024-10-15-2556/%C2%A718">§ 18</a> samt aktuelle bestemmelser i <a data-id="forskrift/2004-10-01-1339/kap6" class=" reference" href="/forskrift/2004-10-01-1339/kap6">trafikkopplæringsforskriften kapittel 6</a>.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt">Tittel på <a data-id="forskrift/2024-10-15-2556/kap5" class=" reference" href="/forskrift/2024-10-15-2556/kap5">kapittel 5</a> skal lyde:</p></div></div><div data-level="1" data-id="KAPITTEL_1-5" class="morTag_xb display-only kapittel" id="KAPITTEL_1-5"><h2 class="  ">Kapittel 5. Etterutdanning<span class="break">&nbsp;</span></h2><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2024-10-15-2556/kap5" class=" reference" href="/forskrift/2024-10-15-2556/kap5">Kapittel 5</a> skal inneholde endringsforskriftens <a data-id="forskrift/2024-10-15-2556/§22" class=" reference" href="/forskrift/2024-10-15-2556/%C2%A722">§ 22</a> til § 25.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2024-10-15-2556/§22" class=" reference" href="/forskrift/2024-10-15-2556/%C2%A722">§ 22</a> skal lyde:</p><a class="documentPart_scrollMargin" name="§22"></a><a name="PARAGRAF_22"></a><div data-id="PARAGRAF_22" class="morTag_xp display-only paragraf" id="PARAGRAF_22"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 22.</span><span class=" paragrafTittel "><em class=" ">Om etterutdanningen</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Etterutdanningen innebærer at trafikklærer innenfor godkjenningsperioden gjennomgår forhåndsgodkjent utdanning hos en godkjent kursarrangør. Trafikklærer skal i samme tidsrom også delta på andre forhåndsgodkjente kompetansehevende kurs og/eller konferanser hos kursarrangører eller andre kurstilbydere.</p><p data-uid="0" class="morTag_a avsnitt">Statens vegvesen forhåndsgodkjenner kursarrangør og innholdet i etterutdanningen.</p><p data-uid="0" class="morTag_a avsnitt">Statens vegvesen forhåndsgodkjenner andre kurstilbydere og deres kompetansehevende kurs og/eller konferanser.</p><p data-uid="0" class="morTag_a avsnitt">Trafikklærer skal delta på all etterutdanning. Ved fravær må tilsvarende del av etterutdanningen gjennomføres for å få godkjent etterutdanningen. Kursarrangør eller kurstilbyder plikter å føre fravær.</p><p data-uid="0" class="morTag_a avsnitt">I perioden hvor godkjenningen som trafikklærer eller faglig leder er trukket tilbake, jf. <a data-id="forskrift/2004-10-01-1339/kap6" class=" reference" href="/forskrift/2004-10-01-1339/kap6">trafikkopplæringsforskriften kapittel 6</a>, vil det ikke være mulig å gjennomføre etterutdanning.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt">Ny § 23 skal lyde:</p></div><a class="documentPart_scrollMargin" name="§23"></a><a name="PARAGRAF_23"></a><div data-id="PARAGRAF_23" class="morTag_xp display-only paragraf" id="PARAGRAF_23"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 23.</span><span class=" paragrafTittel "><em class=" ">Den generelle delen av etterutdanningen</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">For å få ny godkjenning som trafikklærer er det krav om at generell etterutdanning må gjennomføres innenfor godkjenningsperioden.</p><p data-uid="0" class="morTag_a avsnitt">Den generelle delen av etterutdanningen skal være fem dager á sju undervisningstimer, 35 timer totalt. Det er ikke krav om at etterutdanningen må tas sammenhengende, men den skal gjennomføres i sin helhet i løpet av godkjenningsperioden.</p><p data-uid="0" class="morTag_a avsnitt">Av de fem dagene, skal tre dager gjennomføres sammenhengende hos en kursarrangør og denne delen av etterutdanningen har et fastlagt innhold. Det åpnes for at inntil én dag kan gjennomføres som nettbasert undervisning.</p><p data-uid="0" class="morTag_a avsnitt">De to resterende dagene kan trafikklæreren selv bestemme hvilke kompetansehevende kurs og/eller konferanser vedkommende ønsker å delta på hos en kursarrangør eller kurstilbyder. Det åpnes for både fysisk og nettbasert undervisning.</p><p data-uid="0" class="morTag_a avsnitt">Etterutdanning etter denne bestemmelsens tredje ledd skal gjennomføres før det eventuelt gjennomføres etterutdanning i henhold til § 24 og § 25.</p><p data-uid="0" class="morTag_a avsnitt">Når denne delen av etterutdanningen er gjennomført, gis ny godkjenning som trafikklærer i klassene B og AM147<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt">Ny § 24 skal lyde:</p></div><a class="documentPart_scrollMargin" name="§24"></a><a name="PARAGRAF_24"></a><div data-id="PARAGRAF_24" class="morTag_xp display-only paragraf" id="PARAGRAF_24"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 24.</span><span class=" paragrafTittel "><em class=" ">Etterutdanningens obligatoriske klassespesifikke tillegg</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">For å få ny godkjenning som trafikklærer i andre klasser, må klassespesifikk etterutdanning gjennomføres sammenhengende innenfor godkjenningsperioden.</p><p data-uid="0" class="morTag_a avsnitt">I tillegg til å gjennomføre fem dager generell etterutdanning, jf. § 23, må trafikklærer som ønsker å opprettholde godkjenningen i andre klasser enn klasse B og AM147, gjennomføre etterutdanning i klassene:</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">1.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">A1, A2 og A</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">2.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">AM 146</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">3.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">BE</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">4.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">C1, C1E, C, CE, D1, D1E, D og DE</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">5.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">S</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">6.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">T.</td></tr></table><p data-uid="0" class="morTag_a avsnitt">Etterutdanning etter andre ledd nr. 1 til nr. 6 skal hver for seg være to dager á sju undervisningstimer, 14 timer totalt. Begge dagene skal gjennomføres hos en kursarrangør. Det åpnes ikke for nettbasert undervisning.</p><p data-uid="0" class="morTag_a avsnitt">Når denne delen av etterutdanningen er gjennomført, gis ny godkjenning som trafikklærer i klassene det er gjennomført etterutdanning i.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt">Ny § 25 skal lyde:</p></div><a class="documentPart_scrollMargin" name="§25"></a><a name="PARAGRAF_25"></a><div data-id="PARAGRAF_25" class="morTag_xp display-only paragraf" id="PARAGRAF_25"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 25.</span><span class=" paragrafTittel "><em class=" ">Krav til etterutdanning for faglig leder</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">For å få ny godkjenning som faglig leder, er det krav om at etterutdanning som gjelder spesifikt for disse også må gjennomføres sammenhengende innenfor godkjenningsperioden. Dette kommer i tillegg til å gjennomføre generell etterutdanning og eventuell klassespesifikk etterutdanning etter § 23 og § 24.</p><p data-uid="0" class="morTag_a avsnitt">Etterutdanningen skal være tre dager á sju undervisningstimer, 21 timer totalt. Alle tre dagene skal gjennomføres hos en kursarrangør. Det åpnes for at inntil en dag kan gjennomføres som nettbasert undervisning.</p><p data-uid="0" class="morTag_a avsnitt">Når denne delen av etterutdanningen er gjennomført, gis vedkommende ny godkjenning som faglig leder.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt">Tittel på <a data-id="forskrift/2024-10-15-2556/kap6" class=" reference" href="/forskrift/2024-10-15-2556/kap6">kapittel 6</a> skal lyde:</p></div></div><div data-level="1" data-id="KAPITTEL_1-6" class="morTag_xb display-only kapittel" id="KAPITTEL_1-6"><h2 class="  ">Kapittel 6. Etterutdanningens faglige innhold<span class="break">&nbsp;</span></h2><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2024-10-15-2556/kap6" class=" reference" href="/forskrift/2024-10-15-2556/kap6">Kapittel 6</a> skal inneholde endringsforskriftens § 26.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt">Ny § 26 skal lyde:</p><a class="documentPart_scrollMargin" name="§26"></a><a name="PARAGRAF_26"></a><div data-id="PARAGRAF_26" class="morTag_xp display-only paragraf" id="PARAGRAF_26"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 26.</span><span class=" paragrafTittel "><em class=" ">Faglig innhold</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Etterutdanningen skal bidra til oppdatering, utdyping og repetisjon av utdanningen som ligger til grunn og som er vesentlig for yrkesutøvelsen. Utdanningens nærmere innhold følger av retningslinjer fastsatt av Statens vegvesen.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt">Tittel på <a data-id="forskrift/2024-10-15-2556/kap7" class=" reference" href="/forskrift/2024-10-15-2556/kap7">kapittel 7</a> skal lyde:</p></div></div><div data-level="1" data-id="KAPITTEL_1-7" class="morTag_xb display-only kapittel" id="KAPITTEL_1-7"><h2 class="  ">Kapittel 7. Tilbydere av etterutdanning<span class="break">&nbsp;</span></h2><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2024-10-15-2556/kap7" class=" reference" href="/forskrift/2024-10-15-2556/kap7">Kapittel 7</a> skal inneholde endringsforskriftens § 27 til § 29.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt">Ny § 27 skal lyde:</p><a class="documentPart_scrollMargin" name="§27"></a><a name="PARAGRAF_27"></a><div data-id="PARAGRAF_27" class="morTag_xp display-only paragraf" id="PARAGRAF_27"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 27.</span><span class=" paragrafTittel "><em class=" ">Kursarrangører</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Kursarrangører skal forhåndsgodkjennes av Statens vegvesen, jf. <a data-id="forskrift/2024-10-15-2556/§2" class=" reference" href="/forskrift/2024-10-15-2556/%C2%A72">§ 2 bokstav f</a>.</p><p data-uid="0" class="morTag_a avsnitt">Statens vegvesen forhåndsgodkjenner juridiske personer som kursarrangører.</p><p data-uid="0" class="morTag_a avsnitt">Det må framlegges dokumentasjon som viser at søkeren oppfyller faglige og administrative forutsetninger for å kunne tilby etterutdanning i samsvar med forskriften med tilhørende retningslinjer. Det skal være en nær sammenheng mellom søkerens eksisterende aktivitet og undervisningens innhold.</p><p data-uid="0" class="morTag_a avsnitt">Det er et vilkår for godkjenning at kursarrangør ikke primært tilbyr trafikkopplæring.</p><p data-uid="0" class="morTag_a avsnitt">Statens vegvesen godkjenner innholdet i utdanningen. Godkjenning gis etter skriftlig og dokumentert søknad. I søknaden skal det, i tillegg til det som følger av <a data-id="forskrift/2024-10-15-2556/§2" class=" reference" href="/forskrift/2024-10-15-2556/%C2%A72">§ 2 bokstav h</a>, framgå</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">1.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">hvilke deler av etterutdanningen det søkes om godkjenning for,</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">2.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">den eller de som skal undervise ved etterutdanningen sine kvalifikasjoner og faglige bakgrunn,</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">3.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">opplysninger om kurset som skal gjennomføres, herunder timeplan, faglig innhold og undervisningslokaler,</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">4.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">hvilket relevant undervisningsmateriell og utstyr som skal benyttes og som er nødvendig for et faglig godt utbytte hos kursdeltakerne, og</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">5.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">hvilken undervisningsform og arbeidsmåte som benyttes, og maksantall for deltakere.</td></tr></table><p data-uid="0" class="morTag_a avsnitt">Kursarrangør skal ha en undervisningsansvarlig. Den undervisningsansvarliges kompetanse skal være i tråd med etterutdanningens innhold. Manglende formell kompetanse kan kompenseres med realkompetanse.</p><p data-uid="0" class="morTag_a avsnitt">Det kan knyttes ytterligere vilkår til godkjenningen.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt">Ny § 28 skal lyde:</p></div><a class="documentPart_scrollMargin" name="§28"></a><a name="PARAGRAF_28"></a><div data-id="PARAGRAF_28" class="morTag_xp display-only paragraf" id="PARAGRAF_28"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 28.</span><span class=" paragrafTittel "><em class=" ">Kurstilbydere</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Andre kurstilbydere av kompetansehevende kurs og konferanser skal forhåndsgodkjennes av Statens vegvesen, jf. <a data-id="forskrift/2024-10-15-2556/§2" class=" reference" href="/forskrift/2024-10-15-2556/%C2%A72">§ 2 bokstav g</a>.</p><p data-uid="0" class="morTag_a avsnitt">Statens vegvesen forhåndsgodkjenner juridiske personer som kurstilbydere.</p><p data-uid="0" class="morTag_a avsnitt">Det må framlegges dokumentasjon som viser at søkeren oppfyller faglige og administrative forutsetninger for å kunne tilby etterutdanning i samsvar med forskriften med tilhørende retningslinjer. Det skal være en nær sammenheng mellom søkerens eksisterende aktivitet og undervisningens innhold.</p><p data-uid="0" class="morTag_a avsnitt">Statens vegvesen godkjenner innholdet i de kompetansehevende kursene og konferansene, herunder om undervisningen kan gjennomføres som nettbasert undervisning.</p><p data-uid="0" class="morTag_a avsnitt">Hvor lenge godkjenningen som kurstilbyder gjelder, vil variere alt ettersom hvilke kurs eller konferanse som tilbys.</p><p data-uid="0" class="morTag_a avsnitt">Kurstilbyder skal ha en undervisningsansvarlig. Den undervisningsansvarliges kompetanse skal være i tråd med etterutdanningens innhold. Manglende formell kompetanse kan kompenseres med realkompetanse.</p><p data-uid="0" class="morTag_a avsnitt">Det kan knyttes ytterligere vilkår til godkjenningen.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt">Ny § 29 skal lyde:</p></div><a class="documentPart_scrollMargin" name="§29"></a><a name="PARAGRAF_29"></a><div data-id="PARAGRAF_29" class="morTag_xp display-only paragraf" id="PARAGRAF_29"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 29.</span><span class=" paragrafTittel "><em class=" ">Registrering og krav til dokumentasjon</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Kursarrangører, jf. § 27, melder inn til Statens vegvesen når den generelle delen av etterutdanning er gjennomført, jf. § 23. Dette gjelder også for klassespesifikk etterutdanning, jf. § 24, og etterutdanning for faglige ledere, jf. § 25.</p><p data-uid="0" class="morTag_a avsnitt">Kurstilbydere, jf. § 28, melder inn til Statens vegvesen når den valgfrie delen av den generelle etterutdanning er gjennomført.</p><p data-uid="0" class="morTag_a avsnitt">Innmelding skal skje elektronisk via TSK-registeret senest innen tre virkedager etter at etterutdanningen er gjennomført.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt">Tittel på <a data-id="forskrift/2024-10-15-2556/kap8" class=" reference" href="/forskrift/2024-10-15-2556/kap8">kapittel 8</a> skal lyde:</p></div></div><div data-level="1" data-id="KAPITTEL_1-8" class="morTag_xb display-only kapittel" id="KAPITTEL_1-8"><h2 class="  ">Kapittel 8. Avsluttende bestemmelser<span class="break">&nbsp;</span></h2><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2024-10-15-2556/kap8" class=" reference" href="/forskrift/2024-10-15-2556/kap8">Kapittel 8</a> skal inneholde endringsforskriftens § 30 til § 34.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt">Ny § 30 skal lyde:</p><a class="documentPart_scrollMargin" name="§30"></a><a name="PARAGRAF_30"></a><div data-id="PARAGRAF_30" class="morTag_xp display-only paragraf" id="PARAGRAF_30"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 30.</span><span class=" paragrafTittel "><em class=" ">Unntak</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Statens vegvesen kan, ved enkeltvedtak, gjøre unntak fra bestemmelsene i denne forskriften når det foreligger særlig tungtveiende grunner.</p><p data-uid="0" class="morTag_a avsnitt">I særlige tilfeller gis det generelt unntak fra at etterutdanningen må være gjennomført innenfor godkjennings- og etterutdanningsperioden. Unntaket gis ved alminnelig foreldrepermisjon og langvarig sykdom. Dokumentasjon kreves. Unntak medfører forlengelse av godkjennings- og etterutdanningsperioden på ett år. Dersom det er behov for ytterligere forlengelse, må det søkes om dette i henhold til første ledd.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt">Ny § 31 skal lyde:</p></div><a class="documentPart_scrollMargin" name="§31"></a><a name="PARAGRAF_31"></a><div data-id="PARAGRAF_31" class="morTag_xp display-only paragraf" id="PARAGRAF_31"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 31.</span><span class=" paragrafTittel "><em class=" ">Saksbehandlingsregler</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">For vedtak som fattes med hjemmel i denne forskriften, gjelder <a data-id="lov/1967-02-10" class=" reference" href="/lov/1967-02-10">lov 10. februar 1967 om behandlingsmåten i forvaltningssaker (forvaltningsloven)</a>.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt">Ny § 32 skal lyde:</p></div><a class="documentPart_scrollMargin" name="§32"></a><a name="PARAGRAF_32"></a><div data-id="PARAGRAF_32" class="morTag_xp display-only paragraf" id="PARAGRAF_32"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 32.</span><span class=" paragrafTittel "><em class=" ">Utfyllende bestemmelse</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Statens vegvesen kan gi utfyllende retningslinjer.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt">Ny § 33 skal lyde:</p></div><a class="documentPart_scrollMargin" name="§33"></a><a name="PARAGRAF_33"></a><div data-id="PARAGRAF_33" class="morTag_xp display-only paragraf" id="PARAGRAF_33"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 33.</span><span class=" paragrafTittel "><em class=" ">Gebyr</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Ved førstegangsbehandling av søknad om godkjenning som trafikklærer eller faglig leder, skal det betales et gebyr etter satsene i <a data-id="forskrift/2023-10-10-1650/§10-1" class=" reference" href="/forskrift/2023-10-10-1650/%C2%A710-1">forskrift 10. oktober 2023 nr. 1650 om gebyr på tjenester utført av Statens vegvesen på trafikant- og kjøretøyområdet § 10-1</a>.</p><p data-uid="0" class="morTag_a avsnitt">Ved utvidelse av godkjenningen som trafikklærer, skal det betales et gebyr etter satsene i <a data-id="forskrift/2023-10-10-1650/§10-1" class=" reference" href="/forskrift/2023-10-10-1650/%C2%A710-1">forskrift 10. oktober 2023 nr. 1650 om gebyr på tjenester utført av Statens vegvesen på trafikant- og kjøretøyområdet § 10-1</a>.</p><p data-uid="0" class="morTag_a avsnitt">Ved behandling av søknad om godkjenning som trafikklærer eller faglig leder på bakgrunn av yrkeskvalifikasjoner ervervet i annen EØS-stat eller Sveits, jf. <a data-id="lov/2017-06-16-69" class=" reference" href="/lov/2017-06-16-69">yrkeskvalifikasjonsloven</a>, skal det betales et gebyr etter satsene i <a data-id="forskrift/2023-10-10-1650/§10-1" class=" reference" href="/forskrift/2023-10-10-1650/%C2%A710-1">forskrift 10. oktober 2023 nr. 1650 om gebyr på tjenester utført av Statens vegvesen på trafikant- og kjøretøyområdet § 10-1</a>. Ved gjennomføring av prøveperiode for trafikklærer og faglig leder, skal det før oppstart betales et gebyr etter satsene i <a data-id="forskrift/2023-10-10-1650/§10-1" class=" reference" href="/forskrift/2023-10-10-1650/%C2%A710-1">forskrift 10. oktober 2023 nr. 1650 om gebyr på tjenester utført av Statens vegvesen på trafikant- og kjøretøyområdet § 10-1</a>.</p><p data-uid="0" class="morTag_a avsnitt">Ved regodkjenning av trafikklærer og faglig leder etter gjennomført etterutdanning skal det betales et gebyr etter satsene i <a data-id="forskrift/2023-10-10-1650/§10-1" class=" reference" href="/forskrift/2023-10-10-1650/%C2%A710-1">forskrift 10. oktober 2023 nr. 1650 om gebyr på tjenester utført av Statens vegvesen på trafikant- og kjøretøyområdet § 10-1</a> nr. X.</p><p data-uid="0" class="morTag_a avsnitt">Ved regodkjenning av trafikklærer hvor godkjenningen har vært mistet skal det betales et gebyr etter satsene i <a data-id="forskrift/2023-10-10-1650/§10-1" class=" reference" href="/forskrift/2023-10-10-1650/%C2%A710-1">forskrift 10. oktober 2023 nr. 1650 om gebyr på tjenester utført av Statens vegvesen på trafikant- og kjøretøyområdet § 10-1</a> nr. X.</p><p data-uid="0" class="morTag_a avsnitt">For godkjenning som kursarrangør eller kurstilbyder av etterutdanning skal det betales et gebyr etter satsene i <a data-id="forskrift/2023-10-10-1650/§10-1" class=" reference" href="/forskrift/2023-10-10-1650/%C2%A710-1">forskrift 10. oktober 2023 nr. 1650 om gebyr på tjenester utført av Statens vegvesen på trafikant- og kjøretøyområdet § 10-1</a> nr. X.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt">Ny § 34 skal lyde:</p></div><a class="documentPart_scrollMargin" name="§34"></a><a name="PARAGRAF_34"></a><div data-id="PARAGRAF_34" class="morTag_xp display-only paragraf" id="PARAGRAF_34"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 34.</span><span class=" paragrafTittel "><em class=" ">Ikrafttredelse</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Forskriften trer i kraft 1. januar 2025.</p><p data-uid="0" class="morTag_a avsnitt">§ 33 om gebyr trer i kraft 1. april 2025.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt">Tittel på kapittel 9 skal lyde:</p></div></div><div data-level="1" data-id="KAPITTEL_1-9" class="morTag_xb display-only kapittel" id="KAPITTEL_1-9"><h2 class="  ">Kapittel 9. Overgangsregler<span class="break">&nbsp;</span></h2><p data-uid="0" class="morTag_am no-text-indent avsnitt">Kapittel 9 skal inneholde endringsforskriftens § 35 til § 37.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt">Ny § 35 skal lyde:</p><a class="documentPart_scrollMargin" name="§35"></a><a name="PARAGRAF_35"></a><div data-id="PARAGRAF_35" class="morTag_xp display-only paragraf" id="PARAGRAF_35"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 35.</span><span class=" paragrafTittel "><em class=" ">Innføring</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Alle trafikklærere og faglige ledere som er registrert ved en trafikkskole skal inngå i en godkjenningsperiode fra 1. januar 2025. Alle deles inn i fem grupper, jf. § 36.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt">Ny § 36 skal lyde:</p></div><a class="documentPart_scrollMargin" name="§36"></a><a name="PARAGRAF_36"></a><div data-id="PARAGRAF_36" class="morTag_xp display-only paragraf" id="PARAGRAF_36"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 36.</span><span class=" paragrafTittel "><em class=" ">Første etterutdanningsperiode</em></span></span></h3><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">1.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">I perioden 1. januar 2025 til 31. desember 2026 skal gruppe 1 gjennomføre etterutdanning i henhold til denne forskriften.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">2.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">I perioden 1. januar 2026 til 31. desember 2027 skal gruppe 2 gjennomføre etterutdanning i henhold til denne forskriften.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">3.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">I perioden 1. januar 2027 til 31. desember 2028 skal gruppe 3 gjennomføre etterutdanning i henhold til denne forskriften.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">4.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">I perioden 1. januar 2028 til 31. desember 2029 skal gruppe 4 gjennomføre etterutdanning i henhold til denne forskriften.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">5.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">I perioden 1. januar 2029 til 31. desember 2030 skal gruppe 5 gjennomføre etterutdanning i henhold til denne forskriften.<span class="break">&nbsp;</span></td></tr></table><p data-uid="0" class="morTag_am no-text-indent avsnitt">Ny § 37 skal lyde:</p></div><a class="documentPart_scrollMargin" name="§37"></a><a name="PARAGRAF_37"></a><div data-id="PARAGRAF_37" class="morTag_xp display-only paragraf" id="PARAGRAF_37"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 37.</span><span class=" paragrafTittel "><em class=" ">Opphør</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Kapittel 9 gjelder ikke etter 31. desember 2030.</p></div></div></div><a class="namedAnchor" name="kapII"></a><a class="namedAnchor" name="kapii"></a><div data-level="1" data-id="KAPITTEL_2" data-refID="kapII" class="morTag_bz center kapittel" id="KAPITTEL_2"><h2 class="  ">II</h2><p data-uid="0" class="morTag_a avsnitt">Endringene trer i kraft 1. mars 2026.</p></div></div></div></div>
+		</div>
+	</div>
+	<ul class="pager">
+
+		<li class="previous">
+        
+		</li>
+				<li class="complete">
+
+				</li>
+		<li class="next ">
+
+		</li>
+	</ul>
+
+
+	</div> <!-- / Wrapper-->
+
+	<div class="modal fade" id="deleModal" tabindex="-1" role="dialog" aria-labelledby="del" aria-hidden="true">
+		<div class="modal-dialog">
+			<div class="modal-content">
+				<div class="modal-header">
+					<button type="button" class="close" data-dismiss="modal" aria-hidden="true">&times;</button>
+					<p id="del" class="modal-title">Del dokument</p>
+				</div>
+						<div class="modal-body">
+							<input id="urlTextInput" aria-label="Lenken som fører til denne siden" class="form-control dele-url" value="https://lovdata.no/LTI/forskrift/2026-02-25-277" autoselect/>
+							<a class="btn btn-primary btn-block URL" tabindex="0" role="button">Kopier URL</a>
+							<a class="btn btn-primary btn-block twitter" href="" target="_blank" role="button">Del på X</a>
+							<a class="btn btn-primary btn-block facebook" href="" target="_blank" role="button">Del på Facebook</a>
+							<a class="btn btn-primary btn-block linkedin" href="" target="_blank" role="button">Del på LinkedIn</a>
+							<a class="btn btn-primary btn-block email" href="" role="button">Del på e-post</a>
+						</div>
+			</div>
+			<!-- /.modal-content -->
+		</div>
+		<!-- /.modal-dialog -->
+	</div><!-- /.modal -->
+
+</main>
+
+	<script type="text/javascript">
+		$('.btn.btn-primary.btn-block.URL').click(function () {
+			$(".btn.btn-primary.btn-block.URL").select();
+			// Copy text to clipboard
+			document.execCommand('copy');
+		});
+		$(document).ready(function () {
+			var isSafari = /Safari/.test(navigator.userAgent) && /Apple Computer/.test(navigator.vendor);
+			if (navigator.userAgent.match(/(iPhone|iPod|iPad)/i) || isSafari) { // iOS + Safari does not like to have this decoded
+			} else if (location.hash != '' && decodeURIComponent(location.hash) != location.hash) {
+				location.hash = decodeURIComponent(location.hash);
+			} else if (window.location.hash == '') {
+			}
+		});
+	</script>
+
+
+
+<aside role="region" aria-labelledby="faq" class="help closed hidden-xs">
+	<h1 class="sr-only" id="faq">Brukerveiledning</h1>
+	<div class="open-help">
+		<button aria-label="Åpne informasjon om brukerveiledning" aria-expanded="false">
+			<span aria-hidden="true" class="toggle-open ss-icon ss-symbolicons-block">&#x2753;</span>
+			<span aria-hidden="true" class="toggle-close ss-icon ss-symbolicons-block">&#x2421;</span>
+		</button>
+		<noscript>
+			<a aria-label="Gå til hjelpeside" class="open-help-noscript" href="/info/faq"></a>
+		</noscript>
+	</div>
+	<div class="help-container hiddenSidePanel" aria-hidden="true">
+		<h2>Trenger du brukerveiledning?</h2>
+		<p><a class="infolink" href="/info/faq">Få svar på ofte stilte spørsmål her (FAQ)</a></p>
+		<p>Lovdata kan dessverre ikke svare på spørsmål angående juridiske problemer. Lovdata kan heller ikke bidra med å tolke regelverket eller finne frem til rettsregler som passer i et bestemt tilfelle. Kontakt den offentlige etaten spørsmålet gjelder, eventuelt advokat eller rettshjelper hvis du har behov for slik bistand.</p>
+
+		<h2>Fant du ikke det du lette etter?</h2>
+		<p>Send en e-post til <a class="infolink" href="mailto:support@lovdata.no">support@lovdata.no</a></p>
+	</div>
+</aside>
+<footer class="footer">
+	<a href="/info/personvern#cookies" class="cookieInfo" aria-hidden="true"><i class="ss-icon ss-symbolicons-line">&#x1F36A;</i><span class="cookie-label">Om informasjonskapsler</span></a>
+	<ul class="footer-nav">
+		<li><a lang="en" href="/info/information_in_english">Information in English</a></li>
+		<li class="ld-hidden-xs"><p tabindex="0" class="popover-parent" data-placement="top" data-toggle="popover" data-trigger="focus hover" title="" data-content="Hold inne Ctrl-tasten (Cmd-tasten på Mac). Trykk samtidig på + for å forstørre eller - for å forminske.">Juster tekststørrelse<span class="sr-only">Hold inne Ctrl-tasten (Cmd-tasten på Mac). Trykk samtidig på + for å forstørre eller - for å forminske.</span></p></li>
+		<li class="visible-xs"><a href="/info/faq">Hjelp</a></li>
+		<li><a href="/info/kontakt">Kontakt</a></li>
+		<li><a href="/info/brukeravtale">Brukeravtale</a></li>
+	</ul>
+</footer>
+
+	</body>
+</html>
+

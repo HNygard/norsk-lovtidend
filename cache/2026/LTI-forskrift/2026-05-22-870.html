@@ -1,0 +1,472 @@
+
+<!DOCTYPE html
+>
+<html lang="no" class="no-js">
+
+<head>
+	
+	<!-- Le styles --><link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Caveat">
+	<!-- Modaal -->
+	<link rel="stylesheet" href="/resources/css/modaal.min.css"><!--[if lt IE 9]><![endif]--><!-- Le scripts --><script>
+			var dev = false;
+		</script>
+		<!-- Plausible -->
+		<script defer data-domain="lovdata.no" src="https://plausible.io/js/plausible.js"></script>
+		<!-- End Plausible --><!-- Modaal --><link rel="icon" href="/resources/img/logo/new/lovdata-logosymbol-stortingsrod.svg" type="image/svg+xml" sizes="16x16 32x32 48x48 64x64">
+	<link rel="apple-touch-icon-precomposed" href="/resources/img/logo/new/lovdata-logosymbol-stortingsrod.svg" type="image/svg+xml" sizes="152x152">
+	<link rel="apple-touch-icon" href="/resources/img/logo/new/lovdata-logosymbol-stortingsrod.svg" type="image/svg+xml" sizes="152x152">
+
+	<meta charset="utf-8">
+	<title>Forskrift til oreigningslova (oreigningsforskrifta) - Lovdata</title>
+	<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5">
+	<meta name="google-site-verification" content="ENJVlOsNC5zBiaC_PChgiRbBrUBjN6P-Owo6nwS9--Q"/>
+	<meta name="application-name" content="Lovdata"/>
+	<meta property="fb:admins" content="711945576, 714678011"/>
+		<meta name="robots" content="noodp">
+		<meta name="description" content="Oreigningsforskrifta">
+		<meta name="twitter:card" content="summary"/>
+		<meta name="twitter:description" content="Oreigningsforskrifta">
+		<meta name="twitter:site" content="@lovdata"/>
+		<meta name="twitter:title" content="Forskrift til oreigningslova (oreigningsforskrifta)"/>
+</head>
+
+	<body class="template-document">
+
+	<div aria-hidden="true" class="print-logo">
+		<img src="/resources/img/logo/new/lovdata-logo-primaer.svg" alt="Lovdata-logo"/>
+	</div>
+
+	<div id="skiplinks">
+		<a href="#main-content">Til hovedinnhold</a>
+	</div>
+
+<header>
+	<div class="ld-navbar" id="ld-navbar">
+
+		<a class="logo" href="/" aria-label="Til forsiden"></a>
+
+				<button class="open-search" aria-label="Åpne søk">
+			<i class="ss-icon ss-symbolicons-block" aria-hidden="true">&#x1F50D;</i>
+		</button>
+
+		<div class="middleContainer">
+			<a tabindex="0" role="button" aria-label="Åpne/lukk meny" class="menu_toggler" aria-expanded="false">
+				<span></span>
+			</a>
+
+			<form class="mainSearch" role="search" id="sok" action="/sok" METHOD="get">
+
+
+				<script>
+					document.addEventListener("DOMContentLoaded", function () {
+						const searchInput = document.getElementById("globSearch");
+						const form = document.querySelector("form");
+
+						form.addEventListener("submit", function () {
+							searchInput.classList.add("loading");
+						});
+
+						searchInput.addEventListener('keydown', event => { //Turn textarea into input.
+							if (event.code === 'Enter') {
+								event.preventDefault();
+								form.submit();
+								searchInput.classList.add("loading");
+							}
+						});
+					});
+
+					var searchInDocumentPlaceholder = '';
+					var searchInDocument = '';
+
+					// JavaScript function to monitor input and apply changes
+					document.addEventListener("DOMContentLoaded", function () {
+						const searchInput = document.getElementById("globSearch");
+						const form = document.getElementById("sok");
+						const wordCounter = document.getElementById("word-counter");
+						const freeSearchHelpText = document.getElementById("freesearch-help-text");
+						const bottomInfo = document.getElementById("search-bottom-info");
+
+						searchInput.placeholder = 'Søk med opp til fem søkeord eller skriv lengre for å gjøre et frisøk'
+
+						// Handle changes to the form class and action
+						searchInput.addEventListener("input", function () {
+							var startsWithQuote = (searchInput.value.startsWith("\"") || searchInput.value.startsWith("\'") || searchInput.value.startsWith("«"));
+							var blankSpaceCount = (searchInput.value.match(/ ./g) || []).length;
+							if (blankSpaceCount !== 0) {
+								blankSpaceCount += 1;
+							}
+
+							if (blankSpaceCount > 5 && !startsWithQuote) {
+								wordCounter.style.visibility = "visible"
+								searchInput.classList.add("expanded");
+
+								// Change the form action to "/frisok"
+								form.setAttribute("action", "/frisok");
+								form.setAttribute("method", "POST");
+								wordCounter.innerHTML = searchInput.value.length + "/500";
+								freeSearchHelpText.innerHTML = 'Nå gjør du et frisøk. Du kan stille et spørsmål, forklare en situasjon eller beskrive hva du leter etter.'
+								searchInput.classList.add("frisok-icon")
+							} else {
+								if (blankSpaceCount === 0) {
+									bottomInfo.style.display = "none"
+								} else {
+									bottomInfo.style.display = "flex"
+									wordCounter.innerHTML = blankSpaceCount + "/5";
+									freeSearchHelpText.innerHTML = 'Bruk mer enn fem søkeord for å gjøre et frisøk.'
+								}
+
+								searchInput.classList.remove("expanded");
+								searchInput.classList.remove("frisok-icon")
+
+								form.setAttribute("action", "/sok"); // Set the form action back to "/sok"
+								form.setAttribute("method", "GET");
+							}
+						});
+
+						const updateHeightOfSearchBox = () => {
+							var expandedSearchField = 0
+							searchInput.style.height = 'auto';
+							const newHeightOfInput = expandedSearchField + searchInput.scrollHeight;
+							searchInput.style.height = newHeightOfInput + 'px';
+						};
+						searchInput.addEventListener('input', updateHeightOfSearchBox);
+					});
+				</script>
+
+				<div class="search">
+					<label class="sr-only" for="globSearch">Søketekst</label>
+					<span class="search-box-container">
+						<div class="search-box-container-absolute">
+							<textarea class="search-input" type="text" id="globSearch" name="q"
+							
+							placeholder="Søk med opp til fem søkeord eller skriv lengre for å gjøre et frisøk"></textarea>
+							<div class="search-bottom-info" id="search-bottom-info">
+								<div class="freesearch-help-text" id="freesearch-help-text"></div>
+								<div class="word-counter" id="word-counter" title="Dersom du bruker mer enn fem søkeord vil du utføre et frisøk"></div>
+							</div>
+						</div>
+					</span>
+					<input type="submit" class="submit" value="Søk">
+					<div class="close-mobile-search">Avbryt</div>
+				</div>
+			</form>
+		</div>
+		<a class="pro-login" href="/pro&#x2f;LTI&#x2f;forskrift&#x2f;2026-05-22-870" title="Logg inn"><span>Logg inn</span><i class="ss-icon ss-symbolicons-block">&#x1F512;</i></a>
+	</div>
+</header>
+	<nav aria-labelledby="menuHeader">
+		<h1 class="sr-only" id="menuHeader">Hovedmeny</h1>
+		<!-- Menu content -->
+		<div class="leftPanel">
+		<div class="left-menu" aria-hidden="true">
+			<div class="menu-item-container hidden">
+				<ul class="top-level-menu">
+					<li class="resIcon top-level">
+						<div class="gmi-container leftIcon">
+							<button class="gliding-menu-item menuTgl" aria-expanded="false">Rettskilder</button>
+						</div>
+						<ul class="second-level-menu hiddenSubMenu" aria-hidden="true">
+							<li class="lovIcon second-level-icon resources">
+								<div class="gmi-container leftIcon">
+									<a class="gliding-menu-item" href="/register/lover">Lover</a>
+								</div>
+							</li>
+							<li class="sntForIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/forskrifter">Sentrale forskrifter mv.</a></div>
+							</li>
+							<li class="lokForIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/lokaleForskrifter">Lokale forskrifter</a></div>
+							</li>
+							<li class="ltIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/lovtidend">Norsk Lovtidend</a></div>
+							</li>
+							<li class="storVedIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/stortingsvedtak">Stortingsvedtak</a></div>
+							</li>
+							<li class="eosIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/eosAvtalen">EØS-avtalen</a></div>
+							</li>
+							<li class="traIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/traktater">Norges traktater</a></div>
+							</li>
+							<li class="decIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/avgjørelser">Rettsavgjørelser</a></div>
+							</li>
+							<li class="trrIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/trygderetten">Trygderettssaker</a></div>
+							</li>
+							<li class="tarIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/tariffavtaler">Tariffavtaler</a></div>
+							</li>
+							<li class="forarbeidIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/husleietvistutvalget">Husleietvistutvalget</a></div>
+							</li>
+							<li class="forarbeidIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/personvernnemnda">Personvernnemnda</a></div>
+							</li>
+							<li class="sphIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/sph">Statens Personalhåndbok</a></div>
+							</li>
+							<li class="lovIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/loverEngelsk">Translated acts</a></div>
+							</li>
+							<li class="sntForIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/forskrifterEngelsk">Translated regulations</a></div>
+							</li>
+							<li class="decIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/avgjørelserEngelsk">Translated decisions</a></div>
+							</li>
+						</ul>
+					</li>
+					<li class="servIcon top-level">
+						<div class="gmi-container leftIcon">
+							<button class="gliding-menu-item menuTgl">Tjenester</button>
+						</div>
+						<ul class="second-level-menu hiddenSubMenu" aria-hidden="true">
+							<li class="proIcon second-level-icon">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="https://pro.lovdata.no">Lovdata Pro</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="https://www.europalov.no">Europalov.no</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/api">API</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/rss">RSS-feed</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/eli">ELI (beta)</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/publikasjoner">E-publikasjoner</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/tjenester/tidsskrift">Tidsskrifter</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="https://hjelp.lovdata.no/article/170-sokeoppdrag-og-utskrifter">Søkeoppdrag</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="http://hjelp.lovdata.no/article/97-kursinformasjon">Kurs</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/eksamen">Eksamen</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/landslov">Landsloven</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/22juli">22. juli-saken</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/advokater">Advokatoversikt</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/lenker">Lenker</a>
+								</div>
+							</li>
+						</ul>
+					</li>
+					<li class="infIcon top-level">
+						<div class="gmi-container leftIcon">
+							<button class="gliding-menu-item menuTgl">Om Lovdata</button>
+						</div>
+						<ul class="second-level-menu hiddenSubMenu" aria-hidden="true">
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/om_lovdata">Generell informasjon</a></div>
+							</li>
+							<li>
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/brukeravtale">Brukeravtale</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/redaktoransvar">Redaktøransvar</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/kontakt">Kontakt oss</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/milopolicy">Miljøpolicy</a></div>
+							</li>
+						</ul>
+					</li>
+				</ul>
+
+				<ul class="top-level-menu">
+					<li class="menuItm grlIcon top-level btmIcon">
+						<div class="gmi-container leftIcon"><a class="gliding-menu-item grl" href="https://grunnloven.lovdata.no">Grunnloven</a></div>
+					</li>
+					<li class="menuItm cookIcon top-level btmIcon">
+						<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/info/personvern">Personvern</a></div>
+					</li>
+					<li class="menuItm linkedinIcon top-level btmIcon">
+						<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="https://www.linkedin.com/company/lovdata/">Linkedin</a></div>
+					</li>
+				</ul>
+			</div>
+		</div>
+		</div>
+	</nav>
+
+<main id="main-content" class="docMain">
+
+
+	<script type="text/javascript">
+		var documentURL = "/dokument/LTI/forskrift/2026-05-22-870";
+	</script>
+
+	<section aria-labelledby="toolHeader">
+		<h1 class="sr-only" id="toolHeader">Verktøylinje</h1>
+		<div class="fixed-header">
+			<div class="dropdown-wrap">
+				<div class="bgcDoc">
+					<p aria-hidden="true">Forskrift til oreigningslova (oreigningsforskrifta)</p>
+				</div>
+			</div>
+			<a class="open-meta-list open-meta-list-dropdown"><i class="ss-icon  ss-symbolicons-block">&#xEE00;</i></a>
+			<ul class="meta-list">
+				<li>
+					<a role="button" aria-label="Skriv ut" href="javascript:print()" class="tooltip-parent" data-toggle="tooltip" data-placement="bottom" title="Skriv ut"><i aria-hidden="true" class="ss-icon ss-symbolicons-block">&#x2399;</i></a>
+				</li>
+						<li>
+							<a role="button" tabindex="0" aria-label="Del dokument" class="tooltip-parent share-dokument" data-toggle="tooltip" data-placement="bottom" title="Del dokument" data-id="https://lovdata.no/LTI/forskrift/2026-05-22-870"><i aria-hidden="true" class="ss-icon  ss-symbolicons-block">&#xF601;</i></a>
+						</li>
+			</ul>
+			<ul class="meta-list-dropdown">
+				<li class="mobile-only"><a><i class="ss-icon ss-symbolicons-block">&#x2399;</i>Skriv ut</a></li>
+						<li><a tabindex="0" role="button" class="share-dokument" data-id="https://lovdata.no/LTI/forskrift/2026-05-22-870"><i aria-hidden="true" class="ss-icon  ss-symbolicons-block">&#xF601;</i>Del dokument</a></li>
+			</ul>
+		</div>
+
+	</section>
+
+
+	<div class="outer-main-content specialDoc gazetteBorder ">
+				<div class="docStatusBanner gazette"><p>Opprinnelig kunngjort versjon</p></div>
+				<div class="printDocStatusBanner gazette"><p>Opprinnelig kunngjort versjon</p></div>
+		<div class="lt-inner-main-content main-content" > 
+			<div class="header inner-max-width">
+				<p class="hjemmel small gray"></p>
+			</div>
+
+			<div id="map" class="map"></div>
+
+<div id="maincolOneColumn"><div id="lovdataDocument" class=" commentWidget desktop"><div class="lt-ajour-varsel"><a href="/static/lovtidend/ltavd1/2026/sf-20260522-0870.pdf" target="blank" role="button" class="btn btn-default docView"><img src="/resources/images/blue-document-pdf.png" alt="PDF-ikon" class="freeBtnIcon"/>PDF-versjon</a><a href="/static/lovtidend/ltavd1/2026/sf-20260522-0870.pdf.asc" target="blank" role="button" class="btn btn-default docView"><img src="/resources/images/lock.png" alt="Hengelås-ikon" class="freeBtnIcon"/>Signatur</a><a href="/xml/LTI/sf-20260522-0870.xml" target="blank" role="button" class="btn btn-default docView"><img src="/resources/images/blue-document-node.png" alt="Dokument-ikon" class="freeBtnIcon"/>XML-versjon</a><a class="reference btn btn-default docView" href="/SF/forskrift/2026-05-22-870">➦ Gå til ajourført versjon</a></div><div class=" metaWrapper" id="documentMeta"><table style="width:100%" class="metaTitle"><tr><td class="metaTitleEmblem mediumIcons lightgray"><img width="40" style="background-size: 100%" src="/resources/images/document/lovtidend-skjold.png" alt="Norsk Lovtidend logo"/></td><td class="metaTitleText"><h1 aria-labelledby="docStatus">Forskrift til oreigningslova (oreigningsforskrifta)</h1></td></tr></table><table class=" meta" style="width:100%"><tbody><tr class="odd"><th class=" metafieldLabel">Dato</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_dato">FOR-2026-05-22-870</td></tr><tr class="even"><th class=" metafieldLabel">Departement</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_departement">Justis- og beredskapsdepartementet</td></tr><tr class="odd"><th class=" metafieldLabel">Ikrafttredelse</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_ikraft">01.06.2026</td></tr><tr class="even"><th class=" metafieldLabel">Endrer</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_endrer"><a data-id="forskrift/1960-06-02-1" class=" reference" href="/forskrift/1960-06-02-1">FOR-1960-06-02-1</a> <a data-id="forskrift/1960-06-02-2" class=" reference" href="/forskrift/1960-06-02-2">FOR-1960-06-02-2</a>, <a data-id="forskrift/1960-06-02-4" class=" reference" href="/forskrift/1960-06-02-4">FOR-1960-06-02-4</a>, <a data-id="forskrift/1977-04-15-3" class=" reference" href="/forskrift/1977-04-15-3">FOR-1977-04-15-3</a>, <a data-id="forskrift/1983-07-08-1245" class=" reference" href="/forskrift/1983-07-08-1245">FOR-1983-07-08-1245</a>, <a data-id="forskrift/1983-07-08-1250" class=" reference" href="/forskrift/1983-07-08-1250">FOR-1983-07-08-1250</a>, <a data-id="forskrift/1983-08-19-2150" class=" reference" href="/forskrift/1983-08-19-2150">FOR-1983-08-19-2150</a>, <a data-id="forskrift/1984-10-19-1800" class=" reference" href="/forskrift/1984-10-19-1800">FOR-1984-10-19-1800</a>, <a data-id="forskrift/1984-12-07-1957" class=" reference" href="/forskrift/1984-12-07-1957">FOR-1984-12-07-1957</a>, <a data-id="forskrift/1987-10-02-776" class=" reference" href="/forskrift/1987-10-02-776">FOR-1987-10-02-776</a>, <a data-id="forskrift/1989-03-17-4286" class=" reference" href="/forskrift/1989-03-17-4286">FOR-1989-03-17-4286</a>, <a data-id="forskrift/1989-07-14-565" class=" reference" href="/forskrift/1989-07-14-565">FOR-1989-07-14-565</a>, <a data-id="forskrift/1991-03-08-138" class=" reference" href="/forskrift/1991-03-08-138">FOR-1991-03-08-138</a>, <a data-id="forskrift/1995-01-20-102" class=" reference" href="/forskrift/1995-01-20-102">FOR-1995-01-20-102</a>, <a data-id="forskrift/1997-06-27-646" class=" reference" href="/forskrift/1997-06-27-646">FOR-1997-06-27-646</a>, <a data-id="forskrift/2000-07-07-733" class=" reference" href="/forskrift/2000-07-07-733">FOR-2000-07-07-733</a>, <a data-id="forskrift/2000-09-01-883" class=" reference" href="/forskrift/2000-09-01-883">FOR-2000-09-01-883</a>, <a data-id="forskrift/2001-04-06-389" class=" reference" href="/forskrift/2001-04-06-389">FOR-2001-04-06-389</a>, <a data-id="forskrift/2003-03-21-348" class=" reference" href="/forskrift/2003-03-21-348">FOR-2003-03-21-348</a>, <a data-id="forskrift/2003-06-27-794" class=" reference" href="/forskrift/2003-06-27-794">FOR-2003-06-27-794</a>, <a data-id="forskrift/2012-06-15-524" class=" reference" href="/forskrift/2012-06-15-524">FOR-2012-06-15-524</a>, <a data-id="forskrift/2013-03-15-283" class=" reference" href="/forskrift/2013-03-15-283">FOR-2013-03-15-283</a></td></tr><tr class="odd"><th class=" metafieldLabel">Hjemmel</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_hjemmel"><a data-id="lov/1959-10-23-3/§3" class=" reference" href="/lov/1959-10-23-3/%C2%A73">LOV-1959-10-23-3-§3</a>, <a data-id="lov/1959-10-23-3/§4" class=" reference" href="/lov/1959-10-23-3/%C2%A74">LOV-1959-10-23-3-§4</a>, <a data-id="lov/1959-10-23-3/§5" class=" reference" href="/lov/1959-10-23-3/%C2%A75">LOV-1959-10-23-3-§5</a>, <a data-id="lov/1959-10-23-3/§29" class=" reference" href="/lov/1959-10-23-3/%C2%A729">LOV-1959-10-23-3-§29</a>, <a data-id="lov/1967-02-10/§28" class=" reference" href="/lov/1967-02-10/%C2%A728">LOV-1967-02-10-§28</a></td></tr><tr class="even"><th class=" metafieldLabel">Kunngjort</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_kunngjort">22.05.2026   kl. 14.10</td></tr><tr class="odd"><th class=" metafieldLabel">Journalnr</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_journalfoert">2026-0550</td></tr><tr class="even"><th class=" metafieldLabel">Korttittel</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_korttittel">Oreigningsforskrifta</td></tr></tbody></table></div><div class="metaBottom"></div><hr class="red"/><div id="documentBody"><p data-uid="0" class="morTag_mf small no-text-indent marg"><strong class=" ">Heimel:</strong> Fastsett ved kgl.res. 22. mai 2026 med heimel i <a data-id="lov/1959-10-23-3/§3" class=" reference" href="/lov/1959-10-23-3/%C2%A73">lov 23. oktober 1959 nr. 3 om oreigning av fast eigedom (oreigningslova) §§ 3</a>, <a data-id="lov/1959-10-23-3/§4" class=" reference" href="/lov/1959-10-23-3/%C2%A74">4</a>, <a data-id="lov/1959-10-23-3/§5" class=" reference" href="/lov/1959-10-23-3/%C2%A75">5</a> og <a data-id="lov/1959-10-23-3/§29" class=" reference" href="/lov/1959-10-23-3/%C2%A729">29</a> og <a data-id="lov/1967-02-10/§28" class=" reference" href="/lov/1967-02-10/%C2%A728">lov 10. februar 1967 om behandlingsmåten i forvaltningssaker (forvaltningsloven) § 28 fjerde ledd</a>. Fremja av Justis- og beredskapsdepartementet.</p><a class="documentPart_scrollMargin" name="§1"></a><a name="PARAGRAF_1"></a><div data-id="PARAGRAF_1" class="morTag_p paragraf" id="PARAGRAF_1"><h2 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 1.</span><span class=" paragrafTittel "><em class=" ">Delegering av mynde til å gjere vedtak om eller å gje samtykke til oreigningsinngrep</em></span></span></h2><p data-uid="0" class="morTag_a avsnitt">Kongen delegerer sitt mynde til å gjere vedtak om eller å gje samtykke til oreigningsinngrep etter</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">a.</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><a data-id="lov/1959-10-23-3/§2" class=" reference" href="/lov/1959-10-23-3/%C2%A72">oreigningslova § 2 første ledd nr. 1</a> til Barne- og familiedepartementet for gravplassar</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">b.</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><a data-id="lov/1959-10-23-3/§2" class=" reference" href="/lov/1959-10-23-3/%C2%A72">oreigningslova § 2 første ledd nr. 2</a> til Kunnskapsdepartementet</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">c.</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><a data-id="lov/1959-10-23-3/§2" class=" reference" href="/lov/1959-10-23-3/%C2%A72">oreigningslova § 2 første ledd nr. 4</a> til Kultur- og likestillingsdepartementet</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">d.</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><a data-id="lov/1959-10-23-3/§2" class=" reference" href="/lov/1959-10-23-3/%C2%A72">oreigningslova § 2 første ledd nr. 5</a> til Kultur- og likestillingsdepartementet</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">e.</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><a data-id="lov/1959-10-23-3/§2" class=" reference" href="/lov/1959-10-23-3/%C2%A72">oreigningslova § 2 første ledd nr. 7</a> til Samferdselsdepartementet</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">f.</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><a data-id="lov/1959-10-23-3/§2" class=" reference" href="/lov/1959-10-23-3/%C2%A72">oreigningslova § 2 første ledd</a> nr. 13 til Justis- og beredskapsdepartementet</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">g.</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><a data-id="lov/1959-10-23-3/§2" class=" reference" href="/lov/1959-10-23-3/%C2%A72">oreigningslova § 2 første ledd</a> nr. 15 til Forsvarsdepartementet for å utvide og drifte eksisterande anlegg</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">h.</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><a data-id="lov/1959-10-23-3/§2" class=" reference" href="/lov/1959-10-23-3/%C2%A72">oreigningslova § 2 første ledd</a> nr. 17 til Jernbanedirektoratet for å utvide og drifte eksisterande og å etablere vedtekne statlege jernbanar, og til statsforvaltaren til å samtykke til oreigningsinngrep for å drifte, utvide og etablere andre vedtekne sporbundne transportmiddel og til veggfester for kontaktleidning for sporveg</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">i.</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><a data-id="lov/1959-10-23-3/§2" class=" reference" href="/lov/1959-10-23-3/%C2%A72">oreigningslova § 2 første ledd</a> nr. 19 til Noregs vassdrags- og energidirektorat</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">j.</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><a data-id="lov/1959-10-23-3/§2" class=" reference" href="/lov/1959-10-23-3/%C2%A72">oreigningslova § 2 første ledd</a> nr. 20 til Energidepartementet</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">k.</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><a data-id="lov/1959-10-23-3/§2" class=" reference" href="/lov/1959-10-23-3/%C2%A72">oreigningslova § 2 første ledd</a> nr. 21 til Nærings- og fiskeridepartementet og til Forsvarsdepartementet for tiltak som gjeld militære anlegg, militære forbodsområde eller andre område til bruk for forsvarssektoren</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">l.</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><a data-id="lov/1959-10-23-3/§2" class=" reference" href="/lov/1959-10-23-3/%C2%A72">oreigningslova § 2 første ledd</a> nr. 23 til Statsbygg</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">m.</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><a data-id="lov/1959-10-23-3/§2" class=" reference" href="/lov/1959-10-23-3/%C2%A72">oreigningslova § 2 første ledd</a> nr. 27 til Landbruks- og matdepartementet for samvirketiltak til jordbruk, skogbruk eller handel</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">n.</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><a data-id="lov/1959-10-23-3/§2" class=" reference" href="/lov/1959-10-23-3/%C2%A72">oreigningslova § 2 første ledd</a> nr. 29 til Landbruks- og matdepartementet for velte- og opplagsplass til skogsvirke og til det forvaltningsorganet som gjev konsesjon etter <a data-id="lov/2000-11-24-82" class=" reference" href="/lov/2000-11-24-82">vannressursloven</a> for fløytetiltak som krev konsesjon, men til statsforvaltaren til å samtykke til oreigningsinngrep når fløytetiltak kan settast i verk utan konsesjon eller etter konsesjon frå kommunen</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">o.</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><a data-id="lov/1959-10-23-3/§2" class=" reference" href="/lov/1959-10-23-3/%C2%A72">oreigningslova § 2 første ledd</a> nr. 30 til Landbruks- og matdepartementet</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">p.</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><a data-id="lov/1959-10-23-3/§2" class=" reference" href="/lov/1959-10-23-3/%C2%A72">oreigningslova § 2 første ledd</a> nr. 32 til Nærings- og fiskeridepartementet</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">q.</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><a data-id="lov/1959-10-23-3/§2" class=" reference" href="/lov/1959-10-23-3/%C2%A72">oreigningslova § 2 første ledd</a> nr. 34 til Kultur- og likestillingsdepartementet</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">r.</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><a data-id="lov/1959-10-23-3/§2" class=" reference" href="/lov/1959-10-23-3/%C2%A72">oreigningslova § 2 første ledd</a> nr. 35 til Barne- og familiedepartementet for leikeplass og liknande institusjonar som høyrer inn under dette departementet, og til Kunnskapsdepartementet for barnehage</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">s.</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><a data-id="lov/1959-10-23-3/§2" class=" reference" href="/lov/1959-10-23-3/%C2%A72">oreigningslova § 2 første ledd</a> nr. 37 til Miljødirektoratet</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">t.</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><a data-id="lov/1959-10-23-3/§2" class=" reference" href="/lov/1959-10-23-3/%C2%A72">oreigningslova § 2 første ledd</a> nr. 43 til Landbruks- og matdepartementet</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">u.</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><a data-id="lov/1959-10-23-3/§2" class=" reference" href="/lov/1959-10-23-3/%C2%A72">oreigningslova § 2 første ledd</a> nr. 45 til Energidepartementet og til Noregs vassdrags- og energidirektorat for å etablere røyrleidningar for å overføre og distribuere naturgass med anlegg som høyrer til, slik som anlegg for å forsyne og lagre naturgass og sikringsfelt for slike, som er regulerte av <a data-id="lov/2002-06-28-61" class=" reference" href="/lov/2002-06-28-61">naturgassloven</a></td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">v.</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><a data-id="lov/1959-10-23-3/§2" class=" reference" href="/lov/1959-10-23-3/%C2%A72">oreigningslova § 2 første ledd</a> nr. 47 til Noregs vassdrags- og energidirektorat i saker som er tillate i eller med heimel i <a data-id="lov/2000-11-24-82" class=" reference" href="/lov/2000-11-24-82">vannressursloven</a>, men til statsforvaltaren til å samtykke til oreigningsinngrep når vassforsyningstiltak kan setjast i verk utan konsesjon, eller når det er kommunen som gjev konsesjon, og til vassforsyningstiltak og avløp som ikkje er regulert i <a data-id="lov/2000-11-24-82" class=" reference" href="/lov/2000-11-24-82">vannressursloven</a></td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">w.</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><a data-id="lov/1959-10-23-3/§2" class=" reference" href="/lov/1959-10-23-3/%C2%A72">oreigningslova § 2 første ledd</a> nr. 48 til Noregs vassdrags- og energidirektorat</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">x.</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><a data-id="lov/1959-10-23-3/§2" class=" reference" href="/lov/1959-10-23-3/%C2%A72">oreigningslova § 2 første ledd</a> nr. 50 til 54 til Noregs vassdrags- og energidirektorat i saker som er tillate i eller med heimel i <a data-id="lov/1917-12-14-16" class=" reference" href="/lov/1917-12-14-16">vannfallrettighetsloven</a>, <a data-id="lov/1917-12-14-17" class=" reference" href="/lov/1917-12-14-17">vassdragsreguleringsloven</a> eller <a data-id="lov/2000-11-24-82" class=" reference" href="/lov/2000-11-24-82">vannressursloven</a>, eller til forvaltningsorgan som har mynde til å godkjenne planar eller pålegge tiltak etter eller med heimel i desse lovene, men til statsforvaltaren til å samtykke til oreigningsinngrep for tiltak der det er kommunen som gjev konsesjon etter de tre lovene eller har slik mynde som nemnt over</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">y.</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><a data-id="lov/1959-10-23-3/§2" class=" reference" href="/lov/1959-10-23-3/%C2%A72">oreigningslova § 2 første ledd nr. 3</a>, 10, 11, 12, 18, 25, 28, 31, 33, 36, 38, 39 og 42 til statsforvaltaren til å samtykke til oreigningsinngrep, og nr. 40 til statsforvaltaren til å samtykke til oreigningsinngrep for skyttarlag tilslutta Det frivillige Skyttervesen.</td></tr></table><p data-uid="0" class="morTag_a avsnitt">Det ansvarlege fagdepartementet har fullt mynde som overordna organ der direktorat, tilsyn eller statsforvaltaren har mynde etter første ledd. Kan statsforvaltaren samtykke til oreigningsinngrep etter første ledd, har det ansvarlege fagdepartementet mynde til å gjere vedtak om oreigningsinngrep. Skal eit departement bruke myndet sjølv, skal det raskt og tydeleg informere om det til det underordna organet og dei saka gjeld.</p><p data-uid="0" class="morTag_a avsnitt">Statsforvaltaren kan ikkje samtykke til oreigningsinngrep dersom saka skal leggjast fram for statsforvaltaren etter <a data-id="lov/1959-10-23-3/§12" class=" reference" href="/lov/1959-10-23-3/%C2%A712">oreigningslova § 12 første ledd andre punktum</a>, vedkjem fleire statsforvaltarar eller reiser vesentlege prinsipielle spørsmål. Statsforvaltaren skal då sende saka og si vurdering til departementet, som avgjer om det skal gjevast samtykke til oreigningsinngrepet. Når statsforvaltaren har mynde etter første ledd bokstav v, eller mynde etter bokstav y i saker etter <a data-id="lov/1959-10-23-3/§2" class=" reference" href="/lov/1959-10-23-3/%C2%A72">oreigningslova § 2 første ledd</a> nr. 42, skal statsforvaltaren likevel sende saka og si vurdering til Miljødirektoratet, som avgjer om det skal gjevast samtykke til oreigningsinngrep.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2026-05-22-870/§1" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§2"></a><a name="PARAGRAF_2"></a><div data-id="PARAGRAF_2" class="morTag_p paragraf" id="PARAGRAF_2"><h2 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 2.</span><span class=" paragrafTittel "><em class=" ">Kven som kan gjere oreigningsinngrep etter oreigningslova § 2</em></span></span></h2><p data-uid="0" class="morTag_a avsnitt">Kongen gjev mynde til å gjere eigedomsinngrep etter</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">a.</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><a data-id="lov/1959-10-23-3/§2" class=" reference" href="/lov/1959-10-23-3/%C2%A72">oreigningslova § 2 første ledd nr. 5</a> til Norsk rikskringkasting AS</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">b.</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><a data-id="lov/1959-10-23-3/§2" class=" reference" href="/lov/1959-10-23-3/%C2%A72">oreigningslova § 2 første ledd</a> nr. 10 til eigaren og operatøren av ei hamn</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">c.</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><a data-id="lov/1959-10-23-3/§2" class=" reference" href="/lov/1959-10-23-3/%C2%A72">oreigningslova § 2 første ledd</a> nr. 17 til den som har eller får godkjenning til å drive jernbane, sporveg, kabelbane eller hengjebane som inngrepet er til fordel for</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">d.</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><a data-id="lov/1959-10-23-3/§2" class=" reference" href="/lov/1959-10-23-3/%C2%A72">oreigningslova § 2 første ledd</a> <a data-id="lov/1959-10-23-3/§2" class=" reference" href="/lov/1959-10-23-3/%C2%A72">oreigningslova § 2 første ledd</a> nr. 18 til den som har eller får løyve til ei bilrute som inngrepet er til fordel for</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">e.</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><a data-id="lov/1959-10-23-3/§2" class=" reference" href="/lov/1959-10-23-3/%C2%A72">oreigningslova § 2 første ledd</a> nr. 24 til den som har apotekkonsesjon etter <a data-id="lov/2000-06-02-39" class=" reference" href="/lov/2000-06-02-39">apotekloven</a></td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">f.</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><a data-id="lov/1959-10-23-3/§2" class=" reference" href="/lov/1959-10-23-3/%C2%A72">oreigningslova § 2 første ledd</a> nr. 25 til helseføretaka, men ikkje til helseføretak som er eigd av helseføretak</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">g.</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><a data-id="lov/1959-10-23-3/§2" class=" reference" href="/lov/1959-10-23-3/%C2%A72">oreigningslova § 2 første ledd</a> nr. 27 til fylkesfiskarlag og til jordbruks-, skogbruks- og handelssamvirkelag</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">h.</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><a data-id="lov/1959-10-23-3/§2" class=" reference" href="/lov/1959-10-23-3/%C2%A72">oreigningslova § 2 første ledd</a> nr. 31 til bustadbyggjelag, burettslag, aksjeselskap ein eller fleire kommunar til saman eig meir enn 50 prosent av aksjekapitalen i og som skal fremje bustadbygging, og til andre når det gjeld å stifte, endre, overføre eller avløyse servituttar eller til å erverve eigedomsrett eller bruksrett til grunn når ein huseigar ikkje eig grunnen huset står på</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">i.</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><a data-id="lov/1959-10-23-3/§2" class=" reference" href="/lov/1959-10-23-3/%C2%A72">oreigningslova § 2 første ledd</a> nr. 35 til bustadbyggjelag og burettslag</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">j.</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><a data-id="lov/1959-10-23-3/§2" class=" reference" href="/lov/1959-10-23-3/%C2%A72">oreigningslova § 2 første ledd</a> nr. 40 til skyttarlag tilslutta Det frivillige Skyttervesen</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">k.</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><a data-id="lov/1959-10-23-3/§2" class=" reference" href="/lov/1959-10-23-3/%C2%A72">oreigningslova § 2 første ledd</a> nr. 11, 19, 20, 21, 28, 29, 30, 32, 33, 42, 45, 47, 48, 50, 51, 52, 53 og 54 til kvar og ein.</td></tr></table><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2026-05-22-870/§2" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§3"></a><a name="PARAGRAF_3"></a><div data-id="PARAGRAF_3" class="morTag_p paragraf" id="PARAGRAF_3"><h2 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 3.</span><span class=" paragrafTittel "><em class=" ">Plassering av mynde etter oreigningslova § 4 om forundersøking, § 20 om allmannastemning og § 25 om iverksetting før skjønn</em></span></span></h2><p data-uid="0" class="morTag_a avsnitt">Kongen delegerer sitt mynde etter <a data-id="lov/1959-10-23-3/§4" class=" reference" href="/lov/1959-10-23-3/%C2%A74">oreigningslova § 4 første ledd</a> til statsforvaltaren med unntak av mynde som Kongen</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">a.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">tildeler fylkeskommunen for fylkesvegar og kommunen for kommunale vegar i saker etter <a data-id="lov/1963-06-21-23" class=" reference" href="/lov/1963-06-21-23">veglova</a></td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">b.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">delegerer til Statens vegvesen for riksvegar i saker etter <a data-id="lov/1963-06-21-23" class=" reference" href="/lov/1963-06-21-23">veglova</a></td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">c.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">delegerer til Noregs vassdrags- og energidirektorat i saker der direktoratet i § 1 har fått mynde etter <a data-id="lov/1959-10-23-3/§2" class=" reference" href="/lov/1959-10-23-3/%C2%A72">oreigningslova § 2</a> nr. 19, 45, 47, 48 og 50 til 54.</td></tr></table><p data-uid="0" class="morTag_a avsnitt">Organ som har fått mynde etter § 1 første ledd i forskrifta her, kan samtykke til allmannastemning etter <a data-id="lov/1959-10-23-3/§20" class=" reference" href="/lov/1959-10-23-3/%C2%A720">oreigningslova § 20 første ledd</a> og til førehandstiltreding etter <a data-id="lov/1959-10-23-3/§25" class=" reference" href="/lov/1959-10-23-3/%C2%A725">oreigningslova § 25 første ledd</a>.</p><p data-uid="0" class="morTag_a avsnitt">Kongen delegerer sitt mynde etter <a data-id="lov/1959-10-23-3/§20" class=" reference" href="/lov/1959-10-23-3/%C2%A720">oreigningslova § 20</a> og <a data-id="lov/1959-10-23-3/§25" class=" reference" href="/lov/1959-10-23-3/%C2%A725">§ 25 første ledd</a> til</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">a.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Vegdirektoratet i saker etter <a data-id="lov/1963-06-21-23" class=" reference" href="/lov/1963-06-21-23">veglova</a></td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">b.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Noregs vassdrags- og energidirektorat i saker som også blir regulert etter <a data-id="lov/1917-12-14-16" class=" reference" href="/lov/1917-12-14-16">vannfallrettighetsloven</a>, <a data-id="lov/1917-12-14-17" class=" reference" href="/lov/1917-12-14-17">vassdragsreguleringsloven</a> og <a data-id="lov/2000-11-24-82" class=" reference" href="/lov/2000-11-24-82">vannressursloven</a>, også i saker der Kongen eller departementet alt har gitt konsesjon etter desse reglene.</td></tr></table><p data-uid="0" class="morTag_a avsnitt">Kongen delegerer sitt mynde etter <a data-id="lov/1959-10-23-3/§25" class=" reference" href="/lov/1959-10-23-3/%C2%A725">oreigningslova § 25 første ledd</a> til statsforvaltaren i saker etter <a data-id="lov/2008-06-27-71" class=" reference" href="/lov/2008-06-27-71">plan- og bygningsloven</a>.</p><p data-uid="0" class="morTag_a avsnitt">Det ansvarlege fagdepartementet har fullt mynde som overordna organ. Skal eit departement bruke myndet sjølv, skal det raskt og tydeleg informere om det til organet etter første til fjerde ledd og til dei saka gjeld.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2026-05-22-870/§3" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§4"></a><a name="PARAGRAF_4"></a><div data-id="PARAGRAF_4" class="morTag_p paragraf" id="PARAGRAF_4"><h2 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 4.</span><span class=" paragrafTittel "><em class=" ">Plikt for offentlege organ mfl. til å utgreie saka før dei søkjer om oreigning</em></span></span></h2><p data-uid="0" class="morTag_a avsnitt">Ein kommune, ein fylkeskommune, eit statleg organ eller eit statleg kontrollert sjølvstendig rettssubjekt skal innhente uttale etter <a data-id="lov/1959-10-23-3/§12" class=" reference" href="/lov/1959-10-23-3/%C2%A712">oreigningslova § 12 første</a> og <a data-id="lov/1959-10-23-3/§12" class=" reference" href="/lov/1959-10-23-3/%C2%A712">andre ledd</a> før det blir søkt om samtykke til oreigningsinngrep eller sett fram spørsmål om oreigning på staten si rekning. Uttalene skal følgje med saka når ho blir sendt til avgjerd.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2026-05-22-870/§4" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§5"></a><a name="PARAGRAF_5"></a><div data-id="PARAGRAF_5" class="morTag_p paragraf" id="PARAGRAF_5"><h2 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 5.</span><span class=" paragrafTittel "><em class=" ">Justering av årlege vederlag for oreigningsinngrep</em></span></span></h2><p data-uid="0" class="morTag_a avsnitt">Er det fastsett årlege vederlag for eit oreigningsinngrep, skal vederlaget justerast kvart femte år ut frå endringane i konsumprisindeksen, sjølv om rettshavaren ikkje krev det. Det første justerte vederlaget reknast ut ved å dele indekstalet for det siste kalenderåret i femårsperioden på indekstalet for kalenderåret vederlaget vart fastsett, eller det året eigedomen vart teken over eller teken i bruk, om det hende først, og deretter gonge talet man får med gjeldande vederlag. Seinare justeringar skal fastsetjast ved å dele indekstalet for det siste kalenderåret i femårsperioden på indekstalet for det siste kalenderåret i førre femårsperiode og deretter gonge talet man får med gjeldande vederlag. Det gjennomsnittlege indekstalet for kvart heile kalenderår skal brukast i begge utrekningane.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2026-05-22-870/§5" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§6"></a><a name="PARAGRAF_6"></a><div data-id="PARAGRAF_6" class="morTag_p paragraf" id="PARAGRAF_6"><h2 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 6.</span><span class=" paragrafTittel "><em class=" ">Dekning av kostnadar etter oreigningslova § 15 andre ledd</em></span></span></h2><p data-uid="0" class="morTag_a avsnitt">Spørsmålet om å dekkje kostnadar i ei sak etter <a data-id="lov/1959-10-23-3/§15" class=" reference" href="/lov/1959-10-23-3/%C2%A715">oreigningslova § 15 andre ledd tredje punktum</a> og <a data-id="lov/1959-10-23-3/§15" class=" reference" href="/lov/1959-10-23-3/%C2%A715">tredje ledd andre punktum</a> skal avgjerast av det organet som behandlar eller har behandla sjølve oreigningssaka. Dersom same organ både er oreignar og kan gjera vedtak om oreigningsinngrep i saka, skal statsforvaltaren behandle spørsmålet om å dekkje kostnadane til motparten.</p><p data-uid="0" class="morTag_a avsnitt">Blir vedtaket i oreigningssaka påklaga, skal klageinstansen avgjere spørsmålet om å dekkje kostnadane. Er statsforvaltaren klageinstans i ei sak som nemnt i første ledd andre punktum, skal ein annan statsforvaltar avgjere spørsmålet om å dekkje kostnadane til motparten.</p><p data-uid="0" class="morTag_a avsnitt">Behandlar Kongen oreigningssaka, skal spørsmålet om sakskostnadar avgjerast av det departementet som saka høyrer under.</p><p data-uid="0" class="morTag_a avsnitt">Klagereglene i <a data-id="lov/1967-02-10" class=" reference" href="/lov/1967-02-10">forvaltningsloven</a> gjeld elles for saker om klage over vedtak i saker om å dekkje kostnadar etter <a data-id="lov/1959-10-23-3/§15" class=" reference" href="/lov/1959-10-23-3/%C2%A715">oreigningslova § 15</a>.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2026-05-22-870/§6" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§7"></a><a name="PARAGRAF_7"></a><div data-id="PARAGRAF_7" class="morTag_p paragraf" id="PARAGRAF_7"><h2 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 7.</span><span class=" paragrafTittel "><em class=" ">Oreigningsinngrep som råkar kommunale og fylkeskommunale interesser</em></span></span></h2><p data-uid="0" class="morTag_a avsnitt">Råkar eit oreigningsinngrep kommunale eller fylkeskommunale interesser, skal kommunen eller fylkeskommunen få underretning om at det er gjort vedtak om eller gjeve samtykke til inngrepet.</p><p data-uid="0" class="morTag_a avsnitt">Kommunar og fylkeskommunar har klagerett etter klagereglene i <a data-id="lov/1967-02-10" class=" reference" href="/lov/1967-02-10">forvaltningsloven</a> når eit vedtak om eller samtykke til eit oreigningsinngrep direkte gjeld kommunen eller fylkeskommunen, eller når kommunen eller fylkeskommunen har rettsleg klageinteresse.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2026-05-22-870/§7" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§8"></a><a name="PARAGRAF_8"></a><div data-id="PARAGRAF_8" class="morTag_p paragraf" id="PARAGRAF_8"><h2 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 8.</span><span class=" paragrafTittel "><em class=" ">Særlege klageinstansar i oreigningssaker</em></span></span></h2><p data-uid="0" class="morTag_a avsnitt">Miljødirektoratet er klageinstans for vedtak frå statsforvaltaren om samtykke til oreigningsinngrep til grunn for vassforsyning og avløp og for opplagsplass eller destruksjonsverk for avfall, jf. § 1 første ledd bokstav v og y.</p><p data-uid="0" class="morTag_a avsnitt">Politidirektoratet er klageinstans for vedtak frå statsforvaltaren etter søknad frå skyttarlag tilslutta Det frivillige Skyttervesen om samtykke til oreigningsinngrep til grunn for skytebane, jf. § 1 første ledd bokstav y.</p><p data-uid="0" class="morTag_a avsnitt">Vegdirektoratet er klageinstans for vedtak frå fylkeskommunane og kommunane etter <a data-id="lov/1959-10-23-3/§4" class=" reference" href="/lov/1959-10-23-3/%C2%A74">oreigningslova § 4</a> om mæling, utstikking og andre førehandsundersøkingar til bruk for eit påtenkt oreigningsinngrep, jf. § 3 første ledd bokstav a.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2026-05-22-870/§8" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§9"></a><a name="PARAGRAF_9"></a><div data-id="PARAGRAF_9" class="morTag_p paragraf" id="PARAGRAF_9"><h2 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 9.</span><span class=" paragrafTittel "><em class=" ">Mynde etter forskrifta kan ikkje delegerast vidare</em></span></span></h2><p data-uid="0" class="morTag_a avsnitt">Mynde etter forskrifta kan ikkje delegerast vidare utan at det blir fastsett i forskrifta her.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2026-05-22-870/§9" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§10"></a><a name="PARAGRAF_10"></a><div data-id="PARAGRAF_10" class="morTag_p paragraf" id="PARAGRAF_10"><h2 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 10.</span><span class=" paragrafTittel "><em class=" ">Iverksetjing</em></span></span></h2><p data-uid="0" class="morTag_a avsnitt">Forskrifta tek til å gjelde 1. juni 2026.</p><p data-uid="0" class="morTag_a avsnitt">Frå same tid blir desse forskriftene og delegeringane oppheva:</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">-</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><a data-id="forskrift/1960-06-02-1" class=" reference" href="/forskrift/1960-06-02-1">forskrift 2. juni 1960 nr. 1 i medhold av oreigningslovens § 5 om rett til å gjøre vedtak om eller gi samtykke til eiendomsinngrep</a></td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">-</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><a data-id="forskrift/1960-06-02-2" class=" reference" href="/forskrift/1960-06-02-2">forskrift 2. juni 1960 nr. 2 i medhold av oreigningslovens § 3 om rett til å foreta eiendomsinngrep</a></td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">-</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><a data-id="forskrift/1960-06-02-4" class=" reference" href="/forskrift/1960-06-02-4">forskrift 2. juni 1960 nr. 4 i medhold av oreigningsloven § 29</a></td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">-</td><td class=" morTableVerticalAlignTop morTableAlignLeft">kongelig resolusjon 2. juni 1960 del II til VII</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">-</td><td class=" morTableVerticalAlignTop morTableAlignLeft">kongelig resolusjon 15. desember 1972 om delegering av myndighet etter oreigningslova</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">-</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><a data-id="forskrift/1977-04-15-3" class=" reference" href="/forskrift/1977-04-15-3">kongelig resolusjon 15. april 1977 nr. 3 om delegasjon til fylkesmannen i oreigningssaker m.m.</a></td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">-</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><a data-id="forskrift/1983-07-08-1250" class=" reference" href="/forskrift/1983-07-08-1250">forskrift 8. juli 1983 nr. 1250 om rett til å foreta eiendomsinngrep etter oreigningsloven</a></td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">-</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><a data-id="forskrift/1983-08-19-2150" class=" reference" href="/forskrift/1983-08-19-2150">forskrift 19. august 1983 nr. 2150 om delegering av myndighet til fylkesmannen etter oreigningslovens § 5 til å gi oreigningsløyve etter lovens § 2</a></td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">-</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><a data-id="forskrift/1984-10-19-1800" class=" reference" href="/forskrift/1984-10-19-1800">forskrift 19. oktober 1984 nr. 1800 om delegering til fylkesmannen av myndighet til å gi samtykke til ekspropriasjon av grunn m.v. til skytebaner</a></td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">-</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><a data-id="forskrift/1984-12-07-1957" class=" reference" href="/forskrift/1984-12-07-1957">forskrift 7. desember 1984 nr. 1957 om justering av årlige erstatninger fastsatt i medhold av oreigningsloven</a></td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">-</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><a data-id="forskrift/1987-10-02-776" class=" reference" href="/forskrift/1987-10-02-776">forskrift 2. oktober 1987 nr. 776 om delegering av myndighet etter § 25 i oreigningsloven ved ekspropriasjon etter plan- og bygningsloven</a></td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">-</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><a data-id="forskrift/1989-03-17-4286" class=" reference" href="/forskrift/1989-03-17-4286">kongelig resolusjon 17. mars 1989 nr. 4286 om delegering av myndighet til Direktoratet for naturforvaltning etter oreigningslova § 2 nr. 37</a></td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">-</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><a data-id="forskrift/1989-07-14-565" class=" reference" href="/forskrift/1989-07-14-565">forskrift 14. juli 1989 nr. 565 om hvem som kan få rett til å foreta eiendomsinngrep etter lov om oreigning av fast eigedom</a></td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">-</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><a data-id="forskrift/1991-03-08-138" class=" reference" href="/forskrift/1991-03-08-138">kongelig resolusjon 8. mars 1991 nr. 138 om delegering av myndighet til Energidepartementet etter oreigningsloven</a></td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">-</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><a data-id="forskrift/1997-06-27-646" class=" reference" href="/forskrift/1997-06-27-646">kongelig resolusjon 27. juni 1997 nr. 646 om delegering av myndighet etter lov om oreigning av fast eigedom</a></td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">-</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><a data-id="forskrift/2000-07-07-733" class=" reference" href="/forskrift/2000-07-07-733">kronprinsregentens resolusjon 7. juli 2000 nr. 733 om delegering av myndighet til Energidepartementet etter lov om oreigning av fast eigedom § 2 første ledd nr. 19</a></td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">-</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><a data-id="forskrift/2000-09-01-883" class=" reference" href="/forskrift/2000-09-01-883">kongelig resolusjon 1. september 2000 nr. 883 om overføring av myndighet fra Samferdselsdepartementet til Nærings- og handelsdepartementet etter oreigningslova § 2 nr. 33</a></td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">-</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><a data-id="forskrift/2001-04-06-389" class=" reference" href="/forskrift/2001-04-06-389">kongelig resolusjon 6. april 2001 nr. 389 om delegering av myndighet til Energidepartementet etter lov av 23. oktober 1959 nr. 3 om oreigning av fast eigedom § 20 og § 25 samt delegering av myndighet i tilknytning til konsesjoner gitt etter lov av 15. mars 1940 nr. 3 om vassdragene</a></td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">-</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><a data-id="forskrift/2003-03-21-348" class=" reference" href="/forskrift/2003-03-21-348">kongelig resolusjon 21. mars 2003 nr. 348 om delegering av myndighet til Norges vassdrags- og energidirektorat etter lov om oreigning av fast eigedom § 2 nr. 45</a></td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">-</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><a data-id="forskrift/2003-06-27-794" class=" reference" href="/forskrift/2003-06-27-794">kongelig resolusjon 27. juni 2003 nr. 794 om delegering av myndighet til Energidepartementet og Norges vassdrags- og energidirektorat etter lov om oreigning av fast eigedom § 2 nr. 48</a></td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">-</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><a data-id="forskrift/2012-06-15-524" class=" reference" href="/forskrift/2012-06-15-524">kongelig resolusjon 15. juni 2012 nr. 524 om delegering av Kongens myndighet til å samtykke til forhåndstiltredelse etter § 25 i oreigningsloven ved ekspropriasjon etter plan- og bygningsloven</a></td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">-</td><td class=" morTableVerticalAlignTop morTableAlignLeft">kongelig resolusjon 15. desember 2017 tilrådningen punkt 3 om delegering av Kongens myndighet etter oreigningslova §§ 20 og 25 til Energidepartementet</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">-</td><td class=" morTableVerticalAlignTop morTableAlignLeft">alle vidaredelegeringar av mynde som til no er delegert etter <a data-id="lov/1959-10-23-3" class=" reference" href="/lov/1959-10-23-3">oreigningslova</a></td></tr></table><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2026-05-22-870/§10" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div></div></div></div>
+		</div>
+	</div>
+	<ul class="pager">
+
+		<li class="previous">
+        
+		</li>
+				<li class="complete">
+
+				</li>
+		<li class="next ">
+
+		</li>
+	</ul>
+
+
+	</div> <!-- / Wrapper-->
+
+	<div class="modal fade" id="deleModal" tabindex="-1" role="dialog" aria-labelledby="del" aria-hidden="true">
+		<div class="modal-dialog">
+			<div class="modal-content">
+				<div class="modal-header">
+					<button type="button" class="close" data-dismiss="modal" aria-hidden="true">&times;</button>
+					<p id="del" class="modal-title">Del dokument</p>
+				</div>
+						<div class="modal-body">
+							<input id="urlTextInput" aria-label="Lenken som fører til denne siden" class="form-control dele-url" value="https://lovdata.no/LTI/forskrift/2026-05-22-870" autoselect/>
+							<a class="btn btn-primary btn-block URL" tabindex="0" role="button">Kopier URL</a>
+							<a class="btn btn-primary btn-block twitter" href="" target="_blank" role="button">Del på X</a>
+							<a class="btn btn-primary btn-block facebook" href="" target="_blank" role="button">Del på Facebook</a>
+							<a class="btn btn-primary btn-block linkedin" href="" target="_blank" role="button">Del på LinkedIn</a>
+							<a class="btn btn-primary btn-block email" href="" role="button">Del på e-post</a>
+						</div>
+			</div>
+			<!-- /.modal-content -->
+		</div>
+		<!-- /.modal-dialog -->
+	</div><!-- /.modal -->
+
+</main>
+
+	<script type="text/javascript">
+		$('.btn.btn-primary.btn-block.URL').click(function () {
+			$(".btn.btn-primary.btn-block.URL").select();
+			// Copy text to clipboard
+			document.execCommand('copy');
+		});
+		$(document).ready(function () {
+			var isSafari = /Safari/.test(navigator.userAgent) && /Apple Computer/.test(navigator.vendor);
+			if (navigator.userAgent.match(/(iPhone|iPod|iPad)/i) || isSafari) { // iOS + Safari does not like to have this decoded
+			} else if (location.hash != '' && decodeURIComponent(location.hash) != location.hash) {
+				location.hash = decodeURIComponent(location.hash);
+			} else if (window.location.hash == '') {
+			}
+		});
+	</script>
+
+
+
+<aside role="region" aria-labelledby="faq" class="help closed hidden-xs">
+	<h1 class="sr-only" id="faq">Brukerveiledning</h1>
+	<div class="open-help">
+		<button aria-label="Åpne informasjon om brukerveiledning" aria-expanded="false">
+			<span aria-hidden="true" class="toggle-open ss-icon ss-symbolicons-block">&#x2753;</span>
+			<span aria-hidden="true" class="toggle-close ss-icon ss-symbolicons-block">&#x2421;</span>
+		</button>
+		<noscript>
+			<a aria-label="Gå til hjelpeside" class="open-help-noscript" href="/info/faq"></a>
+		</noscript>
+	</div>
+	<div class="help-container hiddenSidePanel" aria-hidden="true">
+		<h2>Trenger du brukerveiledning?</h2>
+		<p><a class="infolink" href="/info/faq">Få svar på ofte stilte spørsmål her (FAQ)</a></p>
+		<p>Lovdata kan dessverre ikke svare på spørsmål angående juridiske problemer. Lovdata kan heller ikke bidra med å tolke regelverket eller finne frem til rettsregler som passer i et bestemt tilfelle. Kontakt den offentlige etaten spørsmålet gjelder, eventuelt advokat eller rettshjelper hvis du har behov for slik bistand.</p>
+
+		<h2>Fant du ikke det du lette etter?</h2>
+		<p>Send en e-post til <a class="infolink" href="mailto:support@lovdata.no">support@lovdata.no</a></p>
+	</div>
+</aside>
+<footer class="footer">
+	<a href="/info/personvern#cookies" class="cookieInfo" aria-hidden="true"><i class="ss-icon ss-symbolicons-line">&#x1F36A;</i><span class="cookie-label">Om informasjonskapsler</span></a>
+	<ul class="footer-nav">
+		<li><a lang="en" href="/info/information_in_english">Information in English</a></li>
+		<li class="ld-hidden-xs"><p tabindex="0" class="popover-parent" data-placement="top" data-toggle="popover" data-trigger="focus hover" title="" data-content="Hold inne Ctrl-tasten (Cmd-tasten på Mac). Trykk samtidig på + for å forstørre eller - for å forminske.">Juster tekststørrelse<span class="sr-only">Hold inne Ctrl-tasten (Cmd-tasten på Mac). Trykk samtidig på + for å forstørre eller - for å forminske.</span></p></li>
+		<li class="visible-xs"><a href="/info/faq">Hjelp</a></li>
+		<li><a href="/info/kontakt">Kontakt</a></li>
+		<li><a href="/info/brukeravtale">Brukeravtale</a></li>
+	</ul>
+</footer>
+
+	</body>
+</html>
+

@@ -1,0 +1,472 @@
+
+<!DOCTYPE html
+>
+<html lang="no" class="no-js">
+
+<head>
+	
+	<!-- Le styles --><link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Caveat">
+	<!-- Modaal -->
+	<link rel="stylesheet" href="/resources/css/modaal.min.css"><!--[if lt IE 9]><![endif]--><!-- Le scripts --><script>
+			var dev = false;
+		</script>
+		<!-- Plausible -->
+		<script defer data-domain="lovdata.no" src="https://plausible.io/js/plausible.js"></script>
+		<!-- End Plausible --><!-- Modaal --><link rel="icon" href="/resources/img/logo/new/lovdata-logosymbol-stortingsrod.svg" type="image/svg+xml" sizes="16x16 32x32 48x48 64x64">
+	<link rel="apple-touch-icon-precomposed" href="/resources/img/logo/new/lovdata-logosymbol-stortingsrod.svg" type="image/svg+xml" sizes="152x152">
+	<link rel="apple-touch-icon" href="/resources/img/logo/new/lovdata-logosymbol-stortingsrod.svg" type="image/svg+xml" sizes="152x152">
+
+	<meta charset="utf-8">
+	<title>Forskrift om endring i forskrift om tilskudd til inkludering av barn og unge - Lovdata</title>
+	<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5">
+	<meta name="google-site-verification" content="ENJVlOsNC5zBiaC_PChgiRbBrUBjN6P-Owo6nwS9--Q"/>
+	<meta name="application-name" content="Lovdata"/>
+	<meta property="fb:admins" content="711945576, 714678011"/>
+		<meta name="robots" content="noodp">
+		<meta name="description" content="Forskrift om endring i forskrift om tilskudd til inkludering av barn og unge">
+		<meta name="twitter:card" content="summary"/>
+		<meta name="twitter:description" content="Forskrift om endring i forskrift om tilskudd til inkludering av barn og unge">
+		<meta name="twitter:site" content="@lovdata"/>
+		<meta name="twitter:title" content="Forskrift om endring i forskrift om tilskudd til inkludering av barn og unge"/>
+</head>
+
+	<body class="template-document">
+
+	<div aria-hidden="true" class="print-logo">
+		<img src="/resources/img/logo/new/lovdata-logo-primaer.svg" alt="Lovdata-logo"/>
+	</div>
+
+	<div id="skiplinks">
+		<a href="#main-content">Til hovedinnhold</a>
+	</div>
+
+<header>
+	<div class="ld-navbar" id="ld-navbar">
+
+		<a class="logo" href="/" aria-label="Til forsiden"></a>
+
+				<button class="open-search" aria-label="Åpne søk">
+			<i class="ss-icon ss-symbolicons-block" aria-hidden="true">&#x1F50D;</i>
+		</button>
+
+		<div class="middleContainer">
+			<a tabindex="0" role="button" aria-label="Åpne/lukk meny" class="menu_toggler" aria-expanded="false">
+				<span></span>
+			</a>
+
+			<form class="mainSearch" role="search" id="sok" action="/sok" METHOD="get">
+
+
+				<script>
+					document.addEventListener("DOMContentLoaded", function () {
+						const searchInput = document.getElementById("globSearch");
+						const form = document.querySelector("form");
+
+						form.addEventListener("submit", function () {
+							searchInput.classList.add("loading");
+						});
+
+						searchInput.addEventListener('keydown', event => { //Turn textarea into input.
+							if (event.code === 'Enter') {
+								event.preventDefault();
+								form.submit();
+								searchInput.classList.add("loading");
+							}
+						});
+					});
+
+					var searchInDocumentPlaceholder = '';
+					var searchInDocument = '';
+
+					// JavaScript function to monitor input and apply changes
+					document.addEventListener("DOMContentLoaded", function () {
+						const searchInput = document.getElementById("globSearch");
+						const form = document.getElementById("sok");
+						const wordCounter = document.getElementById("word-counter");
+						const freeSearchHelpText = document.getElementById("freesearch-help-text");
+						const bottomInfo = document.getElementById("search-bottom-info");
+
+						searchInput.placeholder = 'Søk med opp til fem søkeord eller skriv lengre for å gjøre et frisøk'
+
+						// Handle changes to the form class and action
+						searchInput.addEventListener("input", function () {
+							var startsWithQuote = (searchInput.value.startsWith("\"") || searchInput.value.startsWith("\'") || searchInput.value.startsWith("«"));
+							var blankSpaceCount = (searchInput.value.match(/ ./g) || []).length;
+							if (blankSpaceCount !== 0) {
+								blankSpaceCount += 1;
+							}
+
+							if (blankSpaceCount > 5 && !startsWithQuote) {
+								wordCounter.style.visibility = "visible"
+								searchInput.classList.add("expanded");
+
+								// Change the form action to "/frisok"
+								form.setAttribute("action", "/frisok");
+								form.setAttribute("method", "POST");
+								wordCounter.innerHTML = searchInput.value.length + "/500";
+								freeSearchHelpText.innerHTML = 'Nå gjør du et frisøk. Du kan stille et spørsmål, forklare en situasjon eller beskrive hva du leter etter.'
+								searchInput.classList.add("frisok-icon")
+							} else {
+								if (blankSpaceCount === 0) {
+									bottomInfo.style.display = "none"
+								} else {
+									bottomInfo.style.display = "flex"
+									wordCounter.innerHTML = blankSpaceCount + "/5";
+									freeSearchHelpText.innerHTML = 'Bruk mer enn fem søkeord for å gjøre et frisøk.'
+								}
+
+								searchInput.classList.remove("expanded");
+								searchInput.classList.remove("frisok-icon")
+
+								form.setAttribute("action", "/sok"); // Set the form action back to "/sok"
+								form.setAttribute("method", "GET");
+							}
+						});
+
+						const updateHeightOfSearchBox = () => {
+							var expandedSearchField = 0
+							searchInput.style.height = 'auto';
+							const newHeightOfInput = expandedSearchField + searchInput.scrollHeight;
+							searchInput.style.height = newHeightOfInput + 'px';
+						};
+						searchInput.addEventListener('input', updateHeightOfSearchBox);
+					});
+				</script>
+
+				<div class="search">
+					<label class="sr-only" for="globSearch">Søketekst</label>
+					<span class="search-box-container">
+						<div class="search-box-container-absolute">
+							<textarea class="search-input" type="text" id="globSearch" name="q"
+							
+							placeholder="Søk med opp til fem søkeord eller skriv lengre for å gjøre et frisøk"></textarea>
+							<div class="search-bottom-info" id="search-bottom-info">
+								<div class="freesearch-help-text" id="freesearch-help-text"></div>
+								<div class="word-counter" id="word-counter" title="Dersom du bruker mer enn fem søkeord vil du utføre et frisøk"></div>
+							</div>
+						</div>
+					</span>
+					<input type="submit" class="submit" value="Søk">
+					<div class="close-mobile-search">Avbryt</div>
+				</div>
+			</form>
+		</div>
+		<a class="pro-login" href="/pro&#x2f;LTI&#x2f;forskrift&#x2f;2026-10-16-2078" title="Logg inn"><span>Logg inn</span><i class="ss-icon ss-symbolicons-block">&#x1F512;</i></a>
+	</div>
+</header>
+	<nav aria-labelledby="menuHeader">
+		<h1 class="sr-only" id="menuHeader">Hovedmeny</h1>
+		<!-- Menu content -->
+		<div class="leftPanel">
+		<div class="left-menu" aria-hidden="true">
+			<div class="menu-item-container hidden">
+				<ul class="top-level-menu">
+					<li class="resIcon top-level">
+						<div class="gmi-container leftIcon">
+							<button class="gliding-menu-item menuTgl" aria-expanded="false">Rettskilder</button>
+						</div>
+						<ul class="second-level-menu hiddenSubMenu" aria-hidden="true">
+							<li class="lovIcon second-level-icon resources">
+								<div class="gmi-container leftIcon">
+									<a class="gliding-menu-item" href="/register/lover">Lover</a>
+								</div>
+							</li>
+							<li class="sntForIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/forskrifter">Sentrale forskrifter mv.</a></div>
+							</li>
+							<li class="lokForIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/lokaleForskrifter">Lokale forskrifter</a></div>
+							</li>
+							<li class="ltIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/lovtidend">Norsk Lovtidend</a></div>
+							</li>
+							<li class="storVedIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/stortingsvedtak">Stortingsvedtak</a></div>
+							</li>
+							<li class="eosIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/eosAvtalen">EØS-avtalen</a></div>
+							</li>
+							<li class="traIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/traktater">Norges traktater</a></div>
+							</li>
+							<li class="decIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/avgjørelser">Rettsavgjørelser</a></div>
+							</li>
+							<li class="trrIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/trygderetten">Trygderettssaker</a></div>
+							</li>
+							<li class="tarIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/tariffavtaler">Tariffavtaler</a></div>
+							</li>
+							<li class="forarbeidIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/husleietvistutvalget">Husleietvistutvalget</a></div>
+							</li>
+							<li class="forarbeidIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/personvernnemnda">Personvernnemnda</a></div>
+							</li>
+							<li class="sphIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/sph">Statens Personalhåndbok</a></div>
+							</li>
+							<li class="lovIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/loverEngelsk">Translated acts</a></div>
+							</li>
+							<li class="sntForIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/forskrifterEngelsk">Translated regulations</a></div>
+							</li>
+							<li class="decIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/avgjørelserEngelsk">Translated decisions</a></div>
+							</li>
+						</ul>
+					</li>
+					<li class="servIcon top-level">
+						<div class="gmi-container leftIcon">
+							<button class="gliding-menu-item menuTgl">Tjenester</button>
+						</div>
+						<ul class="second-level-menu hiddenSubMenu" aria-hidden="true">
+							<li class="proIcon second-level-icon">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="https://pro.lovdata.no">Lovdata Pro</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="https://www.europalov.no">Europalov.no</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/api">API</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/rss">RSS-feed</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/eli">ELI (beta)</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/publikasjoner">E-publikasjoner</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/tjenester/tidsskrift">Tidsskrifter</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="https://hjelp.lovdata.no/article/170-sokeoppdrag-og-utskrifter">Søkeoppdrag</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="http://hjelp.lovdata.no/article/97-kursinformasjon">Kurs</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/eksamen">Eksamen</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/landslov">Landsloven</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/22juli">22. juli-saken</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/advokater">Advokatoversikt</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/lenker">Lenker</a>
+								</div>
+							</li>
+						</ul>
+					</li>
+					<li class="infIcon top-level">
+						<div class="gmi-container leftIcon">
+							<button class="gliding-menu-item menuTgl">Om Lovdata</button>
+						</div>
+						<ul class="second-level-menu hiddenSubMenu" aria-hidden="true">
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/om_lovdata">Generell informasjon</a></div>
+							</li>
+							<li>
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/brukeravtale">Brukeravtale</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/redaktoransvar">Redaktøransvar</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/kontakt">Kontakt oss</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/milopolicy">Miljøpolicy</a></div>
+							</li>
+						</ul>
+					</li>
+				</ul>
+
+				<ul class="top-level-menu">
+					<li class="menuItm grlIcon top-level btmIcon">
+						<div class="gmi-container leftIcon"><a class="gliding-menu-item grl" href="https://grunnloven.lovdata.no">Grunnloven</a></div>
+					</li>
+					<li class="menuItm cookIcon top-level btmIcon">
+						<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/info/personvern">Personvern</a></div>
+					</li>
+					<li class="menuItm linkedinIcon top-level btmIcon">
+						<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="https://www.linkedin.com/company/lovdata/">Linkedin</a></div>
+					</li>
+				</ul>
+			</div>
+		</div>
+		</div>
+	</nav>
+
+<main id="main-content" class="docMain">
+
+
+	<script type="text/javascript">
+		var documentURL = "/dokument/LTI/forskrift/2026-10-16-2078";
+	</script>
+
+	<section aria-labelledby="toolHeader">
+		<h1 class="sr-only" id="toolHeader">Verktøylinje</h1>
+		<div class="fixed-header">
+			<div class="dropdown-wrap">
+				<div class="bgcDoc">
+					<p aria-hidden="true">Forskrift om endring i forskrift om tilskudd til inkludering av barn og unge</p>
+				</div>
+			</div>
+			<a class="open-meta-list open-meta-list-dropdown"><i class="ss-icon  ss-symbolicons-block">&#xEE00;</i></a>
+			<ul class="meta-list">
+				<li>
+					<a role="button" aria-label="Skriv ut" href="javascript:print()" class="tooltip-parent" data-toggle="tooltip" data-placement="bottom" title="Skriv ut"><i aria-hidden="true" class="ss-icon ss-symbolicons-block">&#x2399;</i></a>
+				</li>
+						<li>
+							<a role="button" tabindex="0" aria-label="Del dokument" class="tooltip-parent share-dokument" data-toggle="tooltip" data-placement="bottom" title="Del dokument" data-id="https://lovdata.no/LTI/forskrift/2026-10-16-2078"><i aria-hidden="true" class="ss-icon  ss-symbolicons-block">&#xF601;</i></a>
+						</li>
+			</ul>
+			<ul class="meta-list-dropdown">
+				<li class="mobile-only"><a><i class="ss-icon ss-symbolicons-block">&#x2399;</i>Skriv ut</a></li>
+						<li><a tabindex="0" role="button" class="share-dokument" data-id="https://lovdata.no/LTI/forskrift/2026-10-16-2078"><i aria-hidden="true" class="ss-icon  ss-symbolicons-block">&#xF601;</i>Del dokument</a></li>
+			</ul>
+		</div>
+
+	</section>
+
+
+	<div class="outer-main-content specialDoc gazetteBorder ">
+				<div class="docStatusBanner gazette"><p>Opprinnelig kunngjort versjon</p></div>
+				<div class="printDocStatusBanner gazette"><p>Opprinnelig kunngjort versjon</p></div>
+		<div class="lt-inner-main-content main-content" > 
+			<div class="header inner-max-width">
+				<p class="hjemmel small gray"></p>
+			</div>
+
+			<div id="map" class="map"></div>
+
+<div id="maincolOneColumn"><div id="lovdataDocument" class=" commentWidget desktop"><div class="lt-ajour-varsel"><a href="/static/lovtidend/ltavd1/2026/sf-20261016-2078.pdf" target="blank" role="button" class="btn btn-default docView"><img src="/resources/images/blue-document-pdf.png" alt="PDF-ikon" class="freeBtnIcon"/>PDF-versjon</a><a href="/static/lovtidend/ltavd1/2026/sf-20261016-2078.pdf.asc" target="blank" role="button" class="btn btn-default docView"><img src="/resources/images/lock.png" alt="Hengelås-ikon" class="freeBtnIcon"/>Signatur</a><a href="/xml/LTI/sf-20261016-2078.xml" target="blank" role="button" class="btn btn-default docView"><img src="/resources/images/blue-document-node.png" alt="Dokument-ikon" class="freeBtnIcon"/>XML-versjon</a><a class="reference btn btn-default docView" href="/SF/forskrift/2026-10-16-2078">➦ Gå til ajourført versjon</a></div><div class=" metaWrapper" id="documentMeta"><table style="width:100%" class="metaTitle"><tr><td class="metaTitleEmblem mediumIcons lightgray"><img width="40" style="background-size: 100%" src="/resources/images/document/lovtidend-skjold.png" alt="Norsk Lovtidend logo"/></td><td class="metaTitleText"><h1 aria-labelledby="docStatus">Forskrift om endring i forskrift om tilskudd til inkludering av barn og unge</h1></td></tr></table><table class=" meta" style="width:100%"><tbody><tr class="odd"><th class=" metafieldLabel">Dato</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_dato">FOR-2026-10-16-2078</td></tr><tr class="even"><th class=" metafieldLabel">Departement</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_departement">Barne- og familiedepartementet</td></tr><tr class="odd"><th class=" metafieldLabel">Ikrafttredelse</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_ikraft">01.01.2027</td></tr><tr class="even"><th class=" metafieldLabel">Endrer</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_endrer"><a data-id="forskrift/2021-11-23-3261" class=" reference" href="/forskrift/2021-11-23-3261">FOR-2021-11-23-3261</a></td></tr><tr class="odd"><th class=" metafieldLabel">Hjemmel</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_hjemmel">Stortingets budsjettvedtak</td></tr><tr class="even"><th class=" metafieldLabel">Kunngjort</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_kunngjort">19.10.2026   kl. 14.25</td></tr><tr class="odd"><th class=" metafieldLabel">Journalnr</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_journalfoert">2026-1170</td></tr></tbody></table></div><div class="metaBottom"></div><hr class="red"/><div id="documentBody"><p data-uid="0" class="morTag_mf small no-text-indent marg"><strong class=" ">Hjemmel:</strong> Fastsatt av Barne- og familiedepartementet 16. oktober 2026 til oppfølging av Stortingets budsjettvedtak på kapittel 846, post 72.</p><a class="namedAnchor" name="kapI"></a><a class="namedAnchor" name="kapi"></a><div data-level="1" data-id="KAPITTEL_1" data-refID="kapI" class="morTag_bz center kapittel" id="KAPITTEL_1"><h2 class="  ">I</h2><p data-uid="0" class="morTag_am no-text-indent avsnitt">I <a data-id="forskrift/2021-11-23-3261" class=" reference" href="/forskrift/2021-11-23-3261">forskrift 23. november 2021 nr. 3261 om tilskudd til inkludering av barn og unge</a> gjøres disse endringene:<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2021-11-23-3261/§1-1" class=" reference" href="/forskrift/2021-11-23-3261/%C2%A71-1">§ 1-1</a> skal lyde:</p><a class="documentPart_scrollMargin" name="§1-1"></a><a name="PARAGRAF_1-1"></a><div data-id="PARAGRAF_1-1" class="morTag_xp display-only paragraf" id="PARAGRAF_1-1"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 1-1.</span><span class=" paragrafTittel "><em class=" ">Mål</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Målet med tilskuddsordningen er å legge til rette for at alle barn og unge skal ha mulighet til mestring og samfunnsdeltakelse. Tilskuddsordningen skal bidra til utvikling av åpne møteplasser, deltakelse i ferie- og fritidsaktiviteter og tilbud om sommer- og deltidsjobb.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2021-11-23-3261/§1-2" class=" reference" href="/forskrift/2021-11-23-3261/%C2%A71-2">§ 1-2 annet punktum</a> oppheves.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt">Nåværende <a data-id="forskrift/2021-11-23-3261/§3-2" class=" reference" href="/forskrift/2021-11-23-3261/%C2%A73-2">§ 3-2</a> blir ny <a data-id="forskrift/2021-11-23-3261/§1-3" class=" reference" href="/forskrift/2021-11-23-3261/%C2%A71-3">§ 1-3</a> og skal lyde:</p></div><a class="documentPart_scrollMargin" name="§1-3"></a><a name="PARAGRAF_1-3"></a><div data-id="PARAGRAF_1-3" class="morTag_xp display-only paragraf" id="PARAGRAF_1-3"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 1-3.</span><span class=" paragrafTittel "><em class=" ">Aktiviteter det kan søkes om midler til</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Tilskuddet skal benyttes til prosjekter som støtter opp under tilskuddsordningens mål. Aktivitetstypene det kan søkes tilskudd til følger av <a data-id="forskrift/2021-11-23-3261/kap4" class=" reference" href="/forskrift/2021-11-23-3261/kap4">kapittel 4</a>.</p><p data-uid="0" class="morTag_a avsnitt">Aktivitetstypene etter <a data-id="forskrift/2021-11-23-3261/§4-4" class=" reference" href="/forskrift/2021-11-23-3261/%C2%A74-4">§ 4-4</a>. Lokal fritidskasse og <a data-id="forskrift/2021-11-23-3261/§4-5" class=" reference" href="/forskrift/2021-11-23-3261/%C2%A74-5">§ 4-5</a>. Aktivitetsguide retter seg bare mot ordningens målgruppe. For de øvrige aktivitetstypene skal målgruppen prioriteres, men barn og unge utenfor målgruppen kan også delta. Familien til barn og unge i og utenfor målgruppen kan også inkluderes i prosjekter som omhandler aktivitetstypene etter <a data-id="forskrift/2021-11-23-3261/§4-1" class=" reference" href="/forskrift/2021-11-23-3261/%C2%A74-1">§ 4-1</a>. Fritids- og ferieaktivitet, <a data-id="forskrift/2021-11-23-3261/§4-3" class=" reference" href="/forskrift/2021-11-23-3261/%C2%A74-3">§ 4-3</a>. Utstyrssentral og <a data-id="forskrift/2021-11-23-3261/§4-8" class=" reference" href="/forskrift/2021-11-23-3261/%C2%A74-8">§ 4-8</a>. Sentralledd i virksomheter med aktivitet og rekruttering i minst ti kommuner.</p><p data-uid="0" class="morTag_a avsnitt">Det skal sendes inn én søknad for hver aktivitetstype. Når det gjelder aktivitetstypene etter <a data-id="forskrift/2021-11-23-3261/§4-1" class=" reference" href="/forskrift/2021-11-23-3261/%C2%A74-1">§ 4-1</a>, Fritids- og ferieaktiviteter, <a data-id="forskrift/2021-11-23-3261/§4-3" class=" reference" href="/forskrift/2021-11-23-3261/%C2%A74-3">§ 4-3</a> Utstyrssentral og <a data-id="forskrift/2021-11-23-3261/§4-6" class=" reference" href="/forskrift/2021-11-23-3261/%C2%A74-6">§ 4-6</a> Åpen møteplass kan disse kombineres med aktivitetstypen etter <a data-id="forskrift/2021-11-23-3261/§4-2" class=" reference" href="/forskrift/2021-11-23-3261/%C2%A74-2">§ 4-2</a> Jobbtilbud i samme søknadsskjema, dersom jobbtilbud for målgruppen inngår som en del av prosjektet.</p><p data-uid="0" class="morTag_a avsnitt">Målgruppen bør gis anledning til å medvirke i utvikling og gjennomføring av prosjektene.</p><p data-uid="0" class="morTag_a avsnitt">Det kan søkes om midler for en treårsperiode (ett til tre år).</p><p data-uid="0" class="morTag_a avsnitt">Innvilgelse av tilskuddsmidler utover ett år gjøres med forbehold om videreføring i statsbudsjettet påfølgende år.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt">Nåværende <a data-id="forskrift/2021-11-23-3261/§1-3" class=" reference" href="/forskrift/2021-11-23-3261/%C2%A71-3">§ 1-3</a> blir <a data-id="forskrift/2021-11-23-3261/§1-4" class=" reference" href="/forskrift/2021-11-23-3261/%C2%A71-4">§ 1-4</a> og skal lyde:</p></div><a class="documentPart_scrollMargin" name="§1-4"></a><a name="PARAGRAF_1-4"></a><div data-id="PARAGRAF_1-4" class="morTag_xp display-only paragraf" id="PARAGRAF_1-4"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 1-4.</span><span class=" paragrafTittel "><em class=" ">Kriterier for måloppnåelse</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Måloppnåelse skal vurderes ut fra om, eller i hvilken grad, tilskuddsmottaker har gjennomført tiltak som støtter opp under målet med ordningen. Bufdir er ansvarlig for å rapportere til departementet på måloppnåelse for ordningen. Bufdir innhenter opplysninger om måloppnåelse gjennom tilgjengelige kilder og rapportering fra tilskuddsmottakerne.</p><p data-uid="0" class="morTag_a avsnitt">Kriteriene for måloppnåelse er:</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">a.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Flere i målgruppen har deltatt på en åpen møteplass</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">b.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Flere i målgruppen har deltatt i fritids- og ferieaktiviteter</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">c.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Flere i målgruppen har deltatt i et jobbprosjekt</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">d.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Flere i målgruppen har lånt utstyr til deltakelse i fritidsaktiviteter</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">e.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Flere i målgruppen har fått økonomisk støtte til deltakelse i organiserte fritidsaktiviteter</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">f.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Flere i målgruppen har benyttet seg av aktivitetsguide</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">g.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Mer samarbeid mellom aktører som arbeider med og for målgruppen.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">h.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Mer inkluderende og tilgjengelige tilbud til målgruppen.<span class="break">&nbsp;</span></td></tr></table><p data-uid="0" class="morTag_am no-text-indent avsnitt">Nåværende <a data-id="forskrift/2021-11-23-3261/§1-4" class=" reference" href="/forskrift/2021-11-23-3261/%C2%A71-4">§ 1-4</a> blir <a data-id="forskrift/2021-11-23-3261/§1-5" class=" reference" href="/forskrift/2021-11-23-3261/%C2%A71-5">§ 1-5</a> og skal lyde:</p></div><a class="documentPart_scrollMargin" name="§1-5"></a><a name="PARAGRAF_1-5"></a><div data-id="PARAGRAF_1-5" class="morTag_xp display-only paragraf" id="PARAGRAF_1-5"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 1-5.</span><span class=" paragrafTittel "><em class=" ">Hvem kan søke</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Frivillige organisasjoner og andre aktører som er registrert i Frivillighetsregisteret på søknadstidspunktet kan søke om tilskudd.</p><p data-uid="0" class="morTag_a avsnitt">Virksomheter må ha eget organisasjonsnummer, hatt aktivitet og vært registret i Enhetsregisteret i minimum to år før søknadstidspunktet for å kunne søke om tilskudd.</p><p data-uid="0" class="morTag_a avsnitt">Bufdir kan be om virksomhetens vedtekter, årsmelding og årsregnskap for de to årene.</p><p data-uid="0" class="morTag_a avsnitt">Tilskuddsmottaker må være registrert i Frivillighetsregisteret så lenge virksomheten mottar tilskudd over ordningen.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt">Nåværende <a data-id="forskrift/2021-11-23-3261/§1-5" class=" reference" href="/forskrift/2021-11-23-3261/%C2%A71-5">§ 1-5</a> blir § 1-6 og skal lyde:</p></div><a class="documentPart_scrollMargin" name="§1-6"></a><a name="PARAGRAF_1-6"></a><div data-id="PARAGRAF_1-6" class="morTag_xp display-only paragraf" id="PARAGRAF_1-6"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 1-6.</span><span class=" paragrafTittel "><em class=" ">Definisjoner</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">I denne forskriften betyr:</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">a.</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><em class=" ">tilskuddsbrev:</em> brev fra Bufdir til tilskuddsmottaker som inneholder vedtak om og vilkår for tilskudd.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">b.</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><em class=" ">tilskuddsperiode:</em> hele perioden tildelingen gjelder for.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">c.</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><em class=" ">tilskuddsår:</em> det kalenderåret søknaden gjelder og tilskuddet utbetales for.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">d.</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><em class=" ">aktivitetstype:</em> type aktivitet man kan søke om tilskudd til.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">e.</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><em class=" ">samfunnsdeltakelse:</em> tilknytning til fritidsaktiviteter, kulturliv, utdanning, organisasjonsliv og arbeidsliv, samt demokratisk deltagelse.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">f.</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><em class=" ">sentralledd:</em> sentralleddet er virksomhetens hovedsete eller sekretariat.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">g.</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><em class=" ">egenfinansiering:</em> økonomiske midler som søker bidrar med inn i prosjektet.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">h.</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><em class=" ">deltakende kommune:</em> kommune eller bydel i Oslo kommune som har bekreftet deltakelse og som oppfyller krav for å delta i ordningen.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">i.</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><em class=" ">fritid:</em> tiden der barn og unge ikke oppholder seg i barnehage og skole; ettermiddag og kveld, helger og ferier</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">j.</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><em class=" ">nærstående parter:</em> personer eller virksomheter som har en nær tilknytning til tilskuddsmottakeren.<span class="break">&nbsp;</span></td></tr></table><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2021-11-23-3261/kap2" class=" reference" href="/forskrift/2021-11-23-3261/kap2">Kapittel 2</a> overskriften skal lyde:</p></div><div data-level="1" data-id="KAPITTEL_1-1" class="morTag_xb display-only kapittel" id="KAPITTEL_1-1"><h2 class="  ">Kapittel 2. Kommunal tilknytning<span class="break">&nbsp;</span></h2><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2021-11-23-3261/§2-1" class=" reference" href="/forskrift/2021-11-23-3261/%C2%A72-1">§ 2-1</a> skal lyde:</p><a class="documentPart_scrollMargin" name="§2-1"></a><a name="PARAGRAF_2-1"></a><div data-id="PARAGRAF_2-1" class="morTag_xp display-only paragraf" id="PARAGRAF_2-1"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 2-1.</span><span class=" paragrafTittel "><em class=" ">Krav til deltakende kommune</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">For at en søknad fra frivillige organisasjoner og andre aktører skal bli behandlet av Bufdir, må den knyttes til en deltakende kommune. Bydelene i Oslo kommune er sidestilt med kommuner.</p><p data-uid="0" class="morTag_a avsnitt">En deltakende kommune må oppfylle og dokumentere følgende krav:</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">a.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">kommunen forplikter seg til å rangere søknader fra frivillige organisasjoner og andre aktører,</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">b.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">kommunen har en kontaktperson for tilskuddsordningen.</td></tr></table><p data-uid="0" class="morTag_a avsnitt">Bekreftelse etter annet ledd skal sendes gjennom Bufdirs søknadsportal for tilskudd innen frist fastsatt av Bufdir, med mindre annet er avtalt med Bufdir.</p><p data-uid="0" class="morTag_a avsnitt">Søknader om tilskudd etter <a data-id="forskrift/2021-11-23-3261/§4-7" class=" reference" href="/forskrift/2021-11-23-3261/%C2%A74-7">§ 4-7</a> Utprøving av arbeidsmodeller <a data-id="forskrift/2021-11-23-3261/§4-8" class=" reference" href="/forskrift/2021-11-23-3261/%C2%A74-8">§ 4-8</a> Sentralledd i virksomheter med aktivitet og rekruttering i minst 10 kommuner, skal ikke knyttes til en deltakende kommune.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2021-11-23-3261/§2-2" class=" reference" href="/forskrift/2021-11-23-3261/%C2%A72-2">§ 2-2</a> oppheves.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt">Nåværende <a data-id="forskrift/2021-11-23-3261/§2-3" class=" reference" href="/forskrift/2021-11-23-3261/%C2%A72-3">§ 2-3</a> blir <a data-id="forskrift/2021-11-23-3261/§2-2" class=" reference" href="/forskrift/2021-11-23-3261/%C2%A72-2">§ 2-2</a> og skal lyde:</p></div><a class="documentPart_scrollMargin" name="§2-2"></a><a name="PARAGRAF_2-2"></a><div data-id="PARAGRAF_2-2" class="morTag_xp display-only paragraf" id="PARAGRAF_2-2"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 2-2.</span><span class=" paragrafTittel "><em class=" ">Rangering av søknader</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Søknader som er sendt inn og knyttet til en kommune skal rangeres av kommunen. Rangeringen inngår som en viktig del av sakens beslutningsgrunnlag, men er ikke avgjørende for Bufdirs prioriteringer eller vedtak.</p><p data-uid="0" class="morTag_a avsnitt">Bufdir skal gjøre søknadene tilgjengelig for kommunen etter at søknadsfristen er utløpt.</p><p data-uid="0" class="morTag_a avsnitt">Rangering av søknadene skal være forankret på besluttende politisk eller administrativt nivå i kommunen. Ved rangeringen bør kommunen vurdere i hvilken grad de innkomne søknadene er i tråd med lokale behov, kommunens planer og konkrete målsettinger for barne- og ungdomsarbeidet i kommunen.</p><p data-uid="0" class="morTag_a avsnitt">Ungdomsrådet skal gis anledning til å uttale seg om rangeringen, og uttalelsen bør tillegges vekt.</p><p data-uid="0" class="morTag_a avsnitt">Bufdir fastsetter frist for kommunens rangering. Hvis fristen ikke overholdes, kan søknader fra frivillige organisasjoner og andre aktører avvises.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2021-11-23-3261/§2-4" class=" reference" href="/forskrift/2021-11-23-3261/%C2%A72-4">§ 2-4</a> oppheves.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt">Nåværende <a data-id="forskrift/2021-11-23-3261/§2-5" class=" reference" href="/forskrift/2021-11-23-3261/%C2%A72-5">§ 2-5</a> blir <a data-id="forskrift/2021-11-23-3261/§2-3" class=" reference" href="/forskrift/2021-11-23-3261/%C2%A72-3">§ 2-3</a> og skal lyde:</p></div><a class="documentPart_scrollMargin" name="§2-3"></a><a name="PARAGRAF_2-3"></a><div data-id="PARAGRAF_2-3" class="morTag_xp display-only paragraf" id="PARAGRAF_2-3"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 2-3.</span><span class=" paragrafTittel "><em class=" ">Kontaktperson i kommunen</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Kommunen skal oppnevne en kontaktperson for tilskuddsordningen som er et kontaktpunkt for Bufdir. Bufdir tilgjengeliggjør kontaktinformasjonen til innmeldte kontaktpersoner på egnet sted. Kommunens rangering skal legges inn av kommunens kontaktperson i Bufdirs søknadsportal for tilskudd.</p><p data-uid="0" class="morTag_a avsnitt">På forespørsel skal kontaktpersonen veilede søkere i søknadsprosessen.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt">Nåværende <a data-id="forskrift/2021-11-23-3261/§2-6" class=" reference" href="/forskrift/2021-11-23-3261/%C2%A72-6">§ 2-6</a> blir <a data-id="forskrift/2021-11-23-3261/§2-4" class=" reference" href="/forskrift/2021-11-23-3261/%C2%A72-4">§ 2-4</a> og skal lyde:</p></div><a class="documentPart_scrollMargin" name="§2-4"></a><a name="PARAGRAF_2-4"></a><div data-id="PARAGRAF_2-4" class="morTag_xp display-only paragraf" id="PARAGRAF_2-4"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 2-4.</span><span class=" paragrafTittel "><em class=" ">Vedtak</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Bufdir fatter vedtak etter å ha mottatt kommunenes rangering av søknadene.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2021-11-23-3261/§3-1" class=" reference" href="/forskrift/2021-11-23-3261/%C2%A73-1">§ 3-1</a> skal lyde:</p></div><a class="documentPart_scrollMargin" name="§3-1"></a><a name="PARAGRAF_3-1"></a><div data-id="PARAGRAF_3-1" class="morTag_xp display-only paragraf" id="PARAGRAF_3-1"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 3-1.</span><span class=" paragrafTittel "><em class=" ">Søknadsfrist og krav til søknaden</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Søknad om tilskudd sendes til direktoratet på fastsatt søknadsskjema i Bufdirs søknadsportal.</p><p data-uid="0" class="morTag_a avsnitt">Søknadsfristen fastsettes årlig av Bufdir.</p><p data-uid="0" class="morTag_a avsnitt">Søknader som kommer inn etter fristen kan avvises.</p><p data-uid="0" class="morTag_a avsnitt">Dersom søknaden eller vedlegg har mangler, kan Bufdir sette en rimelig frist for retting. Bufdir kan kreve ytterligere dokumentasjon dersom det er nødvendig for å vurdere søknaden.</p><p data-uid="0" class="morTag_a avsnitt">Søker skal bidra med egenfinansiering som tilsvarer minst 5 prosent av tilskuddsbeløpet per år.</p><p data-uid="0" class="morTag_a avsnitt">Laveste tildelingsbeløp er 50&nbsp;000 kroner per tilskuddsår. For aktivitetstype <a data-id="forskrift/2021-11-23-3261/§4-8" class=" reference" href="/forskrift/2021-11-23-3261/%C2%A74-8">§ 4-8</a>. Sentralledd i virksomheter med aktivitet og rekruttering i ti kommuner, er laveste tildelingsbeløp 500&nbsp;000 kroner.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt">Ny <a data-id="forskrift/2021-11-23-3261/§3-2" class=" reference" href="/forskrift/2021-11-23-3261/%C2%A73-2">§ 3-2</a> skal lyde:</p></div><a class="documentPart_scrollMargin" name="§3-2"></a><a name="PARAGRAF_3-2"></a><div data-id="PARAGRAF_3-2" class="morTag_xp display-only paragraf" id="PARAGRAF_3-2"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 3-2.</span><span class=" paragrafTittel "><em class=" ">Tilknytning av søknad til kommune</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Søkers plan for rekruttering av deltakere til prosjektet avgjør hvilken kommune søknaden skal tilknyttes og hvor mange søknader som må sendes inn.</p><p data-uid="0" class="morTag_a avsnitt">En søknad skal knyttes til den deltakende kommunen der hoveddelen av deltakerne rekrutteres. Dersom prosjektet aktivt rekrutterer deltakere fra andre kommuner, skal det sendes én søknad for hver kommune det rekrutteres fra.</p><p data-uid="0" class="morTag_a avsnitt">Søknader om prosjekter i Oslo kommune skal knyttes til den bydelen der hoveddelen av deltakerne rekrutteres. Prosjekter som rekrutterer deltakere fra hele Oslo kommune, skal knyttes til Oslo kommune sentralt.</p><p data-uid="0" class="morTag_a avsnitt">Søknader om tilskudd etter <a data-id="forskrift/2021-11-23-3261/§4-7" class=" reference" href="/forskrift/2021-11-23-3261/%C2%A74-7">§ 4-7</a> Utprøving av arbeidsmodeller og <a data-id="forskrift/2021-11-23-3261/§4-8" class=" reference" href="/forskrift/2021-11-23-3261/%C2%A74-8">§ 4-8</a> Sentralledd i virksomheter med aktivitet og rekruttering i ti kommuner skal ikke knyttes til en deltakende kommune. Ved søknader etter <a data-id="forskrift/2021-11-23-3261/§4-8" class=" reference" href="/forskrift/2021-11-23-3261/%C2%A74-8">§ 4-8</a> regnes Oslo kommune som én kommune, uavhengig av hvor mange bydeler virksomheten har aktivitet eller rekruttering i.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2021-11-23-3261/§3-3" class=" reference" href="/forskrift/2021-11-23-3261/%C2%A73-3">§ 3-3</a> Aktivitet som ikke dekkes av tilskuddsmidler bokstav c skal lyde:</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">c.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">stiller krav om politisk ståsted eller religiøs bakgrunn for å delta.<span class="break">&nbsp;</span></td></tr></table><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2021-11-23-3261/§3-4" class=" reference" href="/forskrift/2021-11-23-3261/%C2%A73-4">§ 3-4</a> skal lyde:</p></div><a class="documentPart_scrollMargin" name="§3-4"></a><a name="PARAGRAF_3-4"></a><div data-id="PARAGRAF_3-4" class="morTag_xp display-only paragraf" id="PARAGRAF_3-4"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 3-4.</span><span class=" paragrafTittel "><em class=" ">Fordeling av midler</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Bufdir skal ved den overordnete fordelingen av midler</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">a.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">bruke indikatorer for omfang av utenforskap blant barn og unge i kommunene,</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">b.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">ta hensyn til antall barn og unge i kommunene,</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">c.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">sørge for at midlene fordeles med god geografisk spredning, og</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">d.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">sørge for at midlene fordeles mellom de ulike aktivitetstypene.<span class="break">&nbsp;</span></td></tr></table><p data-uid="0" class="morTag_am no-text-indent avsnitt">Ny <a data-id="forskrift/2021-11-23-3261/§3-5" class=" reference" href="/forskrift/2021-11-23-3261/%C2%A73-5">§ 3-5</a> skal lyde:</p></div><a class="documentPart_scrollMargin" name="§3-5"></a><a name="PARAGRAF_3-5"></a><div data-id="PARAGRAF_3-5" class="morTag_xp display-only paragraf" id="PARAGRAF_3-5"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 3-5.</span><span class=" paragrafTittel "><em class=" ">Vurderingskriterier</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Bufdir skal i behandlingen av de enkelte søknadene</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">a.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">vurdere kvaliteten og forventet måloppnåelse,</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">b.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">legge vekt på kommunens rangering, og</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">c.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">vurdere søknadsbeløp opp mot forventet måloppnåelse.<span class="break">&nbsp;</span></td></tr></table><p data-uid="0" class="morTag_am no-text-indent avsnitt">Ny <a data-id="forskrift/2021-11-23-3261/§3-6" class=" reference" href="/forskrift/2021-11-23-3261/%C2%A73-6">§ 3-6</a> skal lyde:</p></div><a class="documentPart_scrollMargin" name="§3-6"></a><a name="PARAGRAF_3-6"></a><div data-id="PARAGRAF_3-6" class="morTag_xp display-only paragraf" id="PARAGRAF_3-6"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 3-6.</span><span class=" paragrafTittel "><em class=" ">Prioriteringer</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Ved oversøkning kan Bufdir i behandling av de enkelte søknadene</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">a.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">gi lavere prioritet til nye søknader fra aktører som allerede mottar flerårig tilskudd,</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">b.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">gi lavere prioritet til søknader om tilskudd til prosjekter eller søkere som har egne tilskuddsordninger eller annen finansiering over statsbudsjettet, og</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">c.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">gi høyere prioritet til søknader om etablering av nye prosjekter.<span class="break">&nbsp;</span></td></tr></table><p data-uid="0" class="morTag_am no-text-indent avsnitt">Ny § 3-7 skal lyde:</p></div><a class="documentPart_scrollMargin" name="§3-7"></a><a name="PARAGRAF_3-7"></a><div data-id="PARAGRAF_3-7" class="morTag_xp display-only paragraf" id="PARAGRAF_3-7"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 3-7.</span><span class=" paragrafTittel "><em class=" ">Forsvarlig drift</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Det er et vilkår for å motta tilskudd at virksomheten og tiltaket drives på en forsvarlig måte. Virksomheten skal ha skriftlige etiske retningslinjer, rutiner som ivaretar rettighetene og tryggheten til barn og unge og andre sårbare grupper, skriftlige rutiner for å forebygge, håndtere, dokumentere og følge opp uønskede hendelser, og nødvendig opplæring i rutiner og retningslinjer. Virksomheten må ha systemer og rutiner for å håndtere personopplysninger.</p><p data-uid="0" class="morTag_a avsnitt">Virksomheten skal innhente politiattest for personer som skal utføre oppgaver som innebærer et tillits- eller ansvarsforhold overfor mindreårige eller personer med utviklingshemming. Dette gjelder uavhengig av om oppgavene som skal utføres er lønnet eller ulønnet.</p><p data-uid="0" class="morTag_a avsnitt">Alle arrangementer og tiltak som får støtte fra Bufdir skal være rusfrie. Dersom tiltaket eller arrangementet omfatter overnatting, skal lederdeltakelsen ivareta deltakernes trygghet, og det skal alltid være mer enn én voksen leder til stede.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt">Nåværende <a data-id="forskrift/2021-11-23-3261/§3-5" class=" reference" href="/forskrift/2021-11-23-3261/%C2%A73-5">§ 3-5</a> blir § 3-8 og skal lyde:</p></div><a class="documentPart_scrollMargin" name="§3-8"></a><a name="PARAGRAF_3-8"></a><div data-id="PARAGRAF_3-8" class="morTag_xp display-only paragraf" id="PARAGRAF_3-8"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 3-8.</span><span class=" paragrafTittel "><em class=" ">Bruk av tilskuddet</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Tilskuddsåret varer fra 1. januar til 31. desember.</p><p data-uid="0" class="morTag_a avsnitt">Tilskuddet skal brukes innen utgangen av tilskuddsåret, med mindre noe annet fremgår av tilskuddsbrevet.</p><p data-uid="0" class="morTag_a avsnitt">Tilskuddet skal brukes som fastsatt i forskriften og forutsetningene i Bufdirs tilskuddsbrev.</p><p data-uid="0" class="morTag_a avsnitt">Mindre avvik fra søknaden gjøres uten søknad til Bufdir.</p><p data-uid="0" class="morTag_a avsnitt">Alle transaksjoner eller avtaler med nærstående parter skal skje på markedsmessige vilkår. Det skal kunne dokumenteres at betingelsene ikke avviker fra det som ville vært avtalt mellom uavhengige parter. Transaksjonene må kunne etterprøves i ettertid.</p><p data-uid="0" class="morTag_a avsnitt">Før slike transaksjoner inngås, skal tilskuddsmottaker ta kontakt med Bufdir for en forhåndsvurdering. Dette gjelder uavhengig av beløp eller type transaksjon.</p><p data-uid="0" class="morTag_a avsnitt">Tilskuddsmidler skal ikke benyttes på en måte som direkte eller indirekte gir økonomisk fordel for tilskuddsmottaker eller nærstående parter. Dette gjelder også der midlene bidrar til å dekke kostnader, redusere tap eller styrke den økonomiske stillingen til nærstående parter.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt">Ny § 3-9 skal lyde:</p></div><a class="documentPart_scrollMargin" name="§3-9"></a><a name="PARAGRAF_3-9"></a><div data-id="PARAGRAF_3-9" class="morTag_xp display-only paragraf" id="PARAGRAF_3-9"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 3-9.</span><span class=" paragrafTittel "><em class=" ">Endringer i tiltaket (omdisponering) og utsatt prosjektperiode</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Tilskuddsmottaker må søke direktoratet om godkjenning dersom det er behov for vesentlige endringer i tiltaket, budsjettet eller dersom prosjektperioden må utsettes. Søknaden skal sendes gjennom direktoratets søknadsportal, og direktoratet kan sette frister for når søknaden senest må være sendt inn. Fristene skal fremgå av tilskuddsbrevet. Tilskuddsperioden kan forlenges etter søknad om utvidet prosjektperiode.</p><p data-uid="0" class="morTag_a avsnitt">Søknader om omdisponering fremsatt etter fristen skal som hovedregel avvises. For sent fremsatte søknader om utsatt prosjektperiode skal som hovedregel avslås. Søknader som ikke er sendt gjennom søknadsportalen skal som hovedregel avvises.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt">Nåværende <a data-id="forskrift/2021-11-23-3261/§3-6" class=" reference" href="/forskrift/2021-11-23-3261/%C2%A73-6">§ 3-6</a> blir § 3-10 og skal lyde:</p></div><a class="documentPart_scrollMargin" name="§3-10"></a><a name="PARAGRAF_3-10"></a><div data-id="PARAGRAF_3-10" class="morTag_xp display-only paragraf" id="PARAGRAF_3-10"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 3-10.</span><span class=" paragrafTittel "><em class=" ">Informasjon om fordeling av tilskudd</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Bufdir skal offentliggjøre oversikter over alle tildelte tilskudd på egnet måte så snart fordelingen er gjort.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2021-11-23-3261/§4-1" class=" reference" href="/forskrift/2021-11-23-3261/%C2%A74-1">§ 4-1</a> skal lyde:</p></div><a class="documentPart_scrollMargin" name="§4-1"></a><a name="PARAGRAF_4-1"></a><div data-id="PARAGRAF_4-1" class="morTag_xp display-only paragraf" id="PARAGRAF_4-1"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 4-1.</span><span class=" paragrafTittel "><em class=" ">Fritids- og ferieaktivitet</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Søker skal:</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">a.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">gjennomføre fritids- eller ferieaktiviteter for målgruppen, organisert som et gruppetilbud,</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">b.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">avholde aktiviteten i deltakernes fritid og ha lave eller ingen kostnader for målgruppen.</td></tr></table><p data-uid="0" class="morTag_a avsnitt">Tilbudet kan inkludere barn og unge utenfor målgruppen. Familien til barn og unge i og utenfor målgruppen kan også delta i aktivitetene.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2021-11-23-3261/§4-2" class=" reference" href="/forskrift/2021-11-23-3261/%C2%A74-2">§ 4-2</a> skal lyde:</p></div><a class="documentPart_scrollMargin" name="§4-2"></a><a name="PARAGRAF_4-2"></a><div data-id="PARAGRAF_4-2" class="morTag_xp display-only paragraf" id="PARAGRAF_4-2"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 4-2.</span><span class=" paragrafTittel "><em class=" ">Jobbtilbud</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Søker skal:</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">a.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">gjennomføre tilbud om deltidsjobb, sommerjobb, jobbforberedende aktiviteter, veiledning eller kurs for målgruppen i deltakernes fritid,</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">b.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">ha en plan for oppfølging av deltakere og eventuelle arbeidsgivere i perioden aktiviteten pågår.</td></tr></table><p data-uid="0" class="morTag_a avsnitt">Tilbudet kan inkludere barn og unge utenfor målgruppen.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2021-11-23-3261/§4-3" class=" reference" href="/forskrift/2021-11-23-3261/%C2%A74-3">§ 4-3</a> skal lyde:</p></div><a class="documentPart_scrollMargin" name="§4-3"></a><a name="PARAGRAF_4-3"></a><div data-id="PARAGRAF_4-3" class="morTag_xp display-only paragraf" id="PARAGRAF_4-3"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 4-3.</span><span class=" paragrafTittel "><em class=" ">Utstyrssentral</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Søker skal:</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">a.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">låne ut utstyr for å legge til rette for deltakelse i fritids- eller ferieaktiviteter for målgruppen,</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">b.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">sørge for at utstyret er lett tilgjengelig, i målgruppens fritid,</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">c.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">låne ut utstyr midlertidig, gratis eller til svært lave kostnader for målgruppen.</td></tr></table><p data-uid="0" class="morTag_a avsnitt">Tilbudet kan inkludere barn og unge utenfor målgruppen. Familien til barn og unge i og utenfor målgruppen kan også delta i aktivitetene.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2021-11-23-3261/§4-4" class=" reference" href="/forskrift/2021-11-23-3261/%C2%A74-4">§ 4-4</a> skal lyde:</p></div><a class="documentPart_scrollMargin" name="§4-4"></a><a name="PARAGRAF_4-4"></a><div data-id="PARAGRAF_4-4" class="morTag_xp display-only paragraf" id="PARAGRAF_4-4"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 4-4.</span><span class=" paragrafTittel "><em class=" ">Lokal fritidskasse</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Søker skal:</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">a.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">opprette en lokal fritidskasse til å dekke kostnader forbundet med deltakelse i faste, organiserte fritidsaktiviteter for målgruppen,</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">b.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">benytte midler fra fritidskassen til å dekke kostnader til utstyr, reiser til fritidsaktiviteter, eller utgifter i forbindelse med cup eller leir,</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">c.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">informere og samarbeide med kommunen om å nå målgruppen,</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">d.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">ikke stille krav til dokumentasjon av privatøkonomi eller lignende ved organisering av fritidskassen,</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">e.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">påse at fritidskassen er organisert slik at målgruppen ikke opplever det som stigmatiserende å benytte kassen,</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">f.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">ikke betale ut penger direkte til målgruppen,</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">g.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">ikke benytte midler til å dekke medlems- og treningsavgifter i faste, organiserte fritidsaktiviteter.<span class="break">&nbsp;</span></td></tr></table><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2021-11-23-3261/§4-5" class=" reference" href="/forskrift/2021-11-23-3261/%C2%A74-5">§ 4-5</a> oppheves.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt">Nåværende <a data-id="forskrift/2021-11-23-3261/§4-6" class=" reference" href="/forskrift/2021-11-23-3261/%C2%A74-6">§ 4-6</a> blir <a data-id="forskrift/2021-11-23-3261/§4-5" class=" reference" href="/forskrift/2021-11-23-3261/%C2%A74-5">§ 4-5</a> og skal lyde:</p></div><a class="documentPart_scrollMargin" name="§4-5"></a><a name="PARAGRAF_4-5"></a><div data-id="PARAGRAF_4-5" class="morTag_xp display-only paragraf" id="PARAGRAF_4-5"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 4-5.</span><span class=" paragrafTittel "><em class=" ">Aktivitetsguide</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Søker skal:</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">a.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">engasjere en aktivitetsguide som skal hjelpe målgruppen med å finne veien inn i en fritidsaktivitet,</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">b.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">påse at aktivitetsguiden setter det enkelte barn/ungdom/families ønsker og behov i sentrum for bistanden,</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">c.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">påse at aktivitetsguiden har direkte og personlig kontakt med det enkelte barn/ungdom i målgruppen, og fungerer som et bindeledd mellom aktivitetstilbydere, familien og offentlige instanser.<span class="break">&nbsp;</span></td></tr></table><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2021-11-23-3261/§4-7" class=" reference" href="/forskrift/2021-11-23-3261/%C2%A74-7">§ 4-7</a> oppheves.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt">Nåværende <a data-id="forskrift/2021-11-23-3261/§4-8" class=" reference" href="/forskrift/2021-11-23-3261/%C2%A74-8">§ 4-8</a> blir <a data-id="forskrift/2021-11-23-3261/§4-6" class=" reference" href="/forskrift/2021-11-23-3261/%C2%A74-6">§ 4-6</a> og skal lyde:</p></div><a class="documentPart_scrollMargin" name="§4-6"></a><a name="PARAGRAF_4-6"></a><div data-id="PARAGRAF_4-6" class="morTag_xp display-only paragraf" id="PARAGRAF_4-6"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 4-6.</span><span class=" paragrafTittel "><em class=" ">Åpen møteplass</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Søker skal:</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">a.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">etablere, videreutvikle eller drive fritidsklubb/ungdomshus for barn og unge i målgruppen mellom 10 og 24 år,</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">b.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">sikre at møteplassen fungerer som en sosial arena der målgruppen kan møtes jevnlig på fritiden,</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">c.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">sikre at møteplassen har regelmessige åpningstider og et fast tilholdssted eller lokale,</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">d.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">sikre at møteplassen er et lavterskeltilbud og at det ikke stilles krav til forhåndspåmelding eller deltakelse i fellesaktiviteter,</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">e.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">sikre at møteplassen inneholder mer enn rene aktivitetsgrupper, og at deltakerne har mulighet til å møtes enten for å gjøre forskjellige valgfrie aktiviteter eller bare for sosialt samvær,</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">f.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">sikre at deltakelse på møteplassen er gratis eller har lave kostnader for målgruppen,</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">g.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">sikre at voksne ansatte/frivillige ivaretar gode rammer for møteplassen.</td></tr></table><p data-uid="0" class="morTag_a avsnitt">Tilbudet kan inkludere barn og unge utenfor målgruppen.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt">Nåværende <a data-id="forskrift/2021-11-23-3261/§4-9" class=" reference" href="/forskrift/2021-11-23-3261/%C2%A74-9">§ 4-9</a> blir <a data-id="forskrift/2021-11-23-3261/§4-7" class=" reference" href="/forskrift/2021-11-23-3261/%C2%A74-7">§ 4-7</a> og skal lyde:</p></div><a class="documentPart_scrollMargin" name="§4-7"></a><a name="PARAGRAF_4-7"></a><div data-id="PARAGRAF_4-7" class="morTag_xp display-only paragraf" id="PARAGRAF_4-7"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 4-7.</span><span class=" paragrafTittel "><em class=" ">Utprøving av arbeidsmodeller</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Søker skal:</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">a.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">prøve ut en arbeidsmodell med mål om å øke deltakelsen i fritidsaktiviteter for målgruppen,</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">b.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">prøve ut arbeidsmodellen i tett samarbeid med en eller flere aktører fra en annen sektor (offentlig eller privat), og sikre at utprøvingen av arbeidsmodellen fører til økt samarbeid mellom aktører som arbeider med målgruppen,</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">c.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">påse at det er en plan for organisering av samarbeidet,</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">d.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">påse at utprøvingen bidrar til å fjerne barrierer for deltakelse,</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">e.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">sikre at prosjektet ikke er avgrenset til et tilbud om bare aktivitet til målgruppen eller aktivitetsguide.<span class="break">&nbsp;</span></td></tr></table><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2021-11-23-3261/§4-10" class=" reference" href="/forskrift/2021-11-23-3261/%C2%A74-10">§ 4-10</a> oppheves.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2021-11-23-3261/§4-11" class=" reference" href="/forskrift/2021-11-23-3261/%C2%A74-11">§ 4-11</a> oppheves.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt">Nåværende <a data-id="forskrift/2021-11-23-3261/§4-12" class=" reference" href="/forskrift/2021-11-23-3261/%C2%A74-12">§ 4-12</a> blir <a data-id="forskrift/2021-11-23-3261/§4-8" class=" reference" href="/forskrift/2021-11-23-3261/%C2%A74-8">§ 4-8</a> og skal lyde:</p></div><a class="documentPart_scrollMargin" name="§4-8"></a><a name="PARAGRAF_4-8"></a><div data-id="PARAGRAF_4-8" class="morTag_xp display-only paragraf" id="PARAGRAF_4-8"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 4-8.</span><span class=" paragrafTittel "><em class=" ">Sentralledd i virksomheter med aktivitet og rekruttering i minst ti kommuner</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Søker skal:</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">a.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">gjennomføre aktivitet i målgruppens fritid i minst ti kommuner, organisert som et gruppetilbud,</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">b.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">rekrutterer deltakere fra målgruppen i minst ti kommuner,</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">c.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">sikre at prosjektet inneholder fritids- eller ferieaktivitet eller aktivitet tilsvarende <a data-id="forskrift/2021-11-23-3261/§4-2" class=" reference" href="/forskrift/2021-11-23-3261/%C2%A74-2">§ 4-2</a> Jobbtilbud, <a data-id="forskrift/2021-11-23-3261/§4-3" class=" reference" href="/forskrift/2021-11-23-3261/%C2%A74-3">§ 4-3</a> Utstyrssentral eller <a data-id="forskrift/2021-11-23-3261/§4-5" class=" reference" href="/forskrift/2021-11-23-3261/%C2%A74-5">§ 4-5</a> Aktivitetsguide,</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">d.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">ikke søke om tilskudd til aktivitet tilsvarende <a data-id="forskrift/2021-11-23-3261/§4-4" class=" reference" href="/forskrift/2021-11-23-3261/%C2%A74-4">§ 4-4</a> Lokal fritidskasse,</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">e.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">søke om minst 500&nbsp;000 kroner per år.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">f.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">sikre at underliggende ledd i virksomheten ikke søker om eller mottar tilskudd til samme prosjekt gjennom denne tilskuddsordningen.</td></tr></table><p data-uid="0" class="morTag_a avsnitt">Tilbudet kan inkludere barn og unge utenfor målgruppen. Familien til barn og unge i og utenfor målgruppen kan også delta i aktivitetene.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2021-11-23-3261/§5-1" class=" reference" href="/forskrift/2021-11-23-3261/%C2%A75-1">§ 5-1</a> skal lyde:</p></div><a class="documentPart_scrollMargin" name="§5-1"></a><a name="PARAGRAF_5-1"></a><div data-id="PARAGRAF_5-1" class="morTag_xp display-only paragraf" id="PARAGRAF_5-1"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 5-1.</span><span class=" paragrafTittel "><em class=" ">Rapportering og prosjektregnskap</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Tilskuddsmottaker skal levere rapport og prosjektregnskap til Bufdir om hvordan tilskuddet har blitt brukt.</p><p data-uid="0" class="morTag_a avsnitt">Frist for å sende inn prosjektregnskap og rapport fastsettes av Bufdir, og fremgår av tilskuddsbrevet.</p><p data-uid="0" class="morTag_a avsnitt">Rapporten skal gjøre rede for bruken av tilskuddet og hvilke resultater tilskuddsmottakeren har oppnådd. Det skal rapporteres på avvik fra beskrivelsen av aktiviteten i søknaden, og andre krav som fremgår av tilskuddsbrevet.</p><p data-uid="0" class="morTag_a avsnitt">Tilskuddsmottaker skal fremlegge nødvendige opplysninger som viser at prosjektet er gjennomført som forutsatt, og at tilskuddsmidlene er benyttet i henhold til bestemmelsene. Mangelfull oppfølging av krav om rapportering og prosjektregnskap kan også medføre konsekvenser for fremtidige søknader om tilskudd.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2021-11-23-3261/§5-2" class=" reference" href="/forskrift/2021-11-23-3261/%C2%A75-2">§ 5-2</a> skal lyde:</p></div><a class="documentPart_scrollMargin" name="§5-2"></a><a name="PARAGRAF_5-2"></a><div data-id="PARAGRAF_5-2" class="morTag_xp display-only paragraf" id="PARAGRAF_5-2"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 5-2.</span><span class=" paragrafTittel "><em class=" ">Kontroll</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Bufdir og Riksrevisjonen kan iverksette kontroll og ettergå at tildelte midler benyttes i samsvar med målene for ordningen, tilskuddsvedtak og forskriften etter <a data-id="forskrift/2005-05-26-876/§10" class=" reference" href="/forskrift/2005-05-26-876/%C2%A710">Bevilgningsreglementet § 10 annet ledd</a> og <a data-id="lov/2024-12-13-77/§6-1" class=" reference" href="/lov/2024-12-13-77/%C2%A76-1">lov om Riksrevisjonen § 6-1 tredje ledd</a>.</p><p data-uid="0" class="morTag_a avsnitt">Tilskuddsmottaker skal legge fram opplysninger på forespørsel, og skal bidra til å muliggjøre og lette kontrollarbeidet. Virksomheten har ansvaret for å kunne dokumentere opplysningene som er oppgitt i søknaden og rapporten, herunder underbilag til prosjektregnskapet med kontoutskrifter.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2021-11-23-3261/§5-3" class=" reference" href="/forskrift/2021-11-23-3261/%C2%A75-3">§ 5-3</a> skal lyde:</p></div><a class="documentPart_scrollMargin" name="§5-3"></a><a name="PARAGRAF_5-3"></a><div data-id="PARAGRAF_5-3" class="morTag_xp display-only paragraf" id="PARAGRAF_5-3"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 5-3.</span><span class=" paragrafTittel "><em class=" ">Reaksjoner ved brudd på regelverket</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Bufdir kan stanse videre utbetalinger, omgjøre vedtaket og kreve tilskuddet helt eller delvis tilbakebetalt dersom:</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">a.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">virksomheten har gitt uriktige, villedende eller ufullstendige opplysninger i forbindelse med en søknad om tilskudd.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">b.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">virksomheten på annen måte har brutt bestemmelsene i forskriften eller forutsetninger og vilkår i tilskuddsbrevet.<span class="break">&nbsp;</span></td></tr></table><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2021-11-23-3261/§5-4" class=" reference" href="/forskrift/2021-11-23-3261/%C2%A75-4">§ 5-4</a> skal lyde:</p></div><a class="documentPart_scrollMargin" name="§5-4"></a><a name="PARAGRAF_5-4"></a><div data-id="PARAGRAF_5-4" class="morTag_xp display-only paragraf" id="PARAGRAF_5-4"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 5-4.</span><span class=" paragrafTittel "><em class=" ">Tilbakebetaling av midler</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Dersom et tiltak har ubenyttede tilskuddsmidler etter at alle inntekter og utgifter er regnet med, eller tiltaket ikke er gjennomført, skal disse tilskuddsmidlene tilbakebetales til Bufdir.</p><p data-uid="0" class="morTag_a avsnitt">Egenfinansierte midler og eventuelle inntekter fra prosjektet, må benyttes i sin helhet før tilskuddsmidlene.</p><p data-uid="0" class="morTag_a avsnitt">Ved mottatt prosjekttilskudd fra andre til samme prosjekt, krever Bufdir tilbake en forholdsmessig andel av de ubrukte midlene. Beløpet som kreves tilbake skal baseres på hvilken andel tilskuddet fra Bufdir utgjør av det totale tilskuddet til prosjektet.</p><p data-uid="0" class="morTag_a avsnitt">Dersom det utbetales et for høyt tilskudd på grunn av feil i beregninger fra Bufdirs side, kan det for mye utbetalte kreves tilbakebetalt.</p><p data-uid="0" class="morTag_a avsnitt">Dersom rapporteringen ikke godkjennes eller ikke foreligger innen fristen, kan tilskuddet helt eller delvis kreves tilbake.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2021-11-23-3261/§5-5" class=" reference" href="/forskrift/2021-11-23-3261/%C2%A75-5">§ 5-5</a> Klageadgang første punktum skal lyde:</p><p data-uid="0" class="morTag_a avsnitt">Enkeltvedtak kan påklages til Barne- og familiedepartementet.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2021-11-23-3261/§6-2" class=" reference" href="/forskrift/2021-11-23-3261/%C2%A76-2">§ 6-2</a> skal lyde:</p></div><a class="documentPart_scrollMargin" name="§6-2"></a><a name="PARAGRAF_6-2"></a><div data-id="PARAGRAF_6-2" class="morTag_xp display-only paragraf" id="PARAGRAF_6-2"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 6-2.</span><span class=" paragrafTittel "><em class=" ">Overgangsregler</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Tilskuddsmottakere som har fått innvilget tilskudd tidligere år kan motta tilskudd ut tilskuddsperioden. Dette gjelder også tilskuddsmottakere som ikke omfattes av <a data-id="forskrift/2021-11-23-3261/§1-5" class=" reference" href="/forskrift/2021-11-23-3261/%C2%A71-5">§ 1-5</a>. Hvem kan søke.</p></div></div></div><a class="namedAnchor" name="kapII"></a><a class="namedAnchor" name="kapii"></a><div data-level="1" data-id="KAPITTEL_2" data-refID="kapII" class="morTag_bz center kapittel" id="KAPITTEL_2"><h2 class="  ">II</h2><p data-uid="0" class="morTag_a avsnitt">Endringene trer i kraft 1. januar 2027.</p></div></div></div></div>
+		</div>
+	</div>
+	<ul class="pager">
+
+		<li class="previous">
+        
+		</li>
+				<li class="complete">
+
+				</li>
+		<li class="next ">
+
+		</li>
+	</ul>
+
+
+	</div> <!-- / Wrapper-->
+
+	<div class="modal fade" id="deleModal" tabindex="-1" role="dialog" aria-labelledby="del" aria-hidden="true">
+		<div class="modal-dialog">
+			<div class="modal-content">
+				<div class="modal-header">
+					<button type="button" class="close" data-dismiss="modal" aria-hidden="true">&times;</button>
+					<p id="del" class="modal-title">Del dokument</p>
+				</div>
+						<div class="modal-body">
+							<input id="urlTextInput" aria-label="Lenken som fører til denne siden" class="form-control dele-url" value="https://lovdata.no/LTI/forskrift/2026-10-16-2078" autoselect/>
+							<a class="btn btn-primary btn-block URL" tabindex="0" role="button">Kopier URL</a>
+							<a class="btn btn-primary btn-block twitter" href="" target="_blank" role="button">Del på X</a>
+							<a class="btn btn-primary btn-block facebook" href="" target="_blank" role="button">Del på Facebook</a>
+							<a class="btn btn-primary btn-block linkedin" href="" target="_blank" role="button">Del på LinkedIn</a>
+							<a class="btn btn-primary btn-block email" href="" role="button">Del på e-post</a>
+						</div>
+			</div>
+			<!-- /.modal-content -->
+		</div>
+		<!-- /.modal-dialog -->
+	</div><!-- /.modal -->
+
+</main>
+
+	<script type="text/javascript">
+		$('.btn.btn-primary.btn-block.URL').click(function () {
+			$(".btn.btn-primary.btn-block.URL").select();
+			// Copy text to clipboard
+			document.execCommand('copy');
+		});
+		$(document).ready(function () {
+			var isSafari = /Safari/.test(navigator.userAgent) && /Apple Computer/.test(navigator.vendor);
+			if (navigator.userAgent.match(/(iPhone|iPod|iPad)/i) || isSafari) { // iOS + Safari does not like to have this decoded
+			} else if (location.hash != '' && decodeURIComponent(location.hash) != location.hash) {
+				location.hash = decodeURIComponent(location.hash);
+			} else if (window.location.hash == '') {
+			}
+		});
+	</script>
+
+
+
+<aside role="region" aria-labelledby="faq" class="help closed hidden-xs">
+	<h1 class="sr-only" id="faq">Brukerveiledning</h1>
+	<div class="open-help">
+		<button aria-label="Åpne informasjon om brukerveiledning" aria-expanded="false">
+			<span aria-hidden="true" class="toggle-open ss-icon ss-symbolicons-block">&#x2753;</span>
+			<span aria-hidden="true" class="toggle-close ss-icon ss-symbolicons-block">&#x2421;</span>
+		</button>
+		<noscript>
+			<a aria-label="Gå til hjelpeside" class="open-help-noscript" href="/info/faq"></a>
+		</noscript>
+	</div>
+	<div class="help-container hiddenSidePanel" aria-hidden="true">
+		<h2>Trenger du brukerveiledning?</h2>
+		<p><a class="infolink" href="/info/faq">Få svar på ofte stilte spørsmål her (FAQ)</a></p>
+		<p>Lovdata kan dessverre ikke svare på spørsmål angående juridiske problemer. Lovdata kan heller ikke bidra med å tolke regelverket eller finne frem til rettsregler som passer i et bestemt tilfelle. Kontakt den offentlige etaten spørsmålet gjelder, eventuelt advokat eller rettshjelper hvis du har behov for slik bistand.</p>
+
+		<h2>Fant du ikke det du lette etter?</h2>
+		<p>Send en e-post til <a class="infolink" href="mailto:support@lovdata.no">support@lovdata.no</a></p>
+	</div>
+</aside>
+<footer class="footer">
+	<a href="/info/personvern#cookies" class="cookieInfo" aria-hidden="true"><i class="ss-icon ss-symbolicons-line">&#x1F36A;</i><span class="cookie-label">Om informasjonskapsler</span></a>
+	<ul class="footer-nav">
+		<li><a lang="en" href="/info/information_in_english">Information in English</a></li>
+		<li class="ld-hidden-xs"><p tabindex="0" class="popover-parent" data-placement="top" data-toggle="popover" data-trigger="focus hover" title="" data-content="Hold inne Ctrl-tasten (Cmd-tasten på Mac). Trykk samtidig på + for å forstørre eller - for å forminske.">Juster tekststørrelse<span class="sr-only">Hold inne Ctrl-tasten (Cmd-tasten på Mac). Trykk samtidig på + for å forstørre eller - for å forminske.</span></p></li>
+		<li class="visible-xs"><a href="/info/faq">Hjelp</a></li>
+		<li><a href="/info/kontakt">Kontakt</a></li>
+		<li><a href="/info/brukeravtale">Brukeravtale</a></li>
+	</ul>
+</footer>
+
+	</body>
+</html>
+

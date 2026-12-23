@@ -1,0 +1,472 @@
+
+<!DOCTYPE html
+>
+<html lang="no" class="no-js">
+
+<head>
+	
+	<!-- Le styles --><link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Caveat">
+	<!-- Modaal -->
+	<link rel="stylesheet" href="/resources/css/modaal.min.css"><!--[if lt IE 9]><![endif]--><!-- Le scripts --><script>
+			var dev = false;
+		</script>
+		<!-- Plausible -->
+		<script defer data-domain="lovdata.no" src="https://plausible.io/js/plausible.js"></script>
+		<!-- End Plausible --><!-- Modaal --><link rel="icon" href="/resources/img/logo/new/lovdata-logosymbol-stortingsrod.svg" type="image/svg+xml" sizes="16x16 32x32 48x48 64x64">
+	<link rel="apple-touch-icon-precomposed" href="/resources/img/logo/new/lovdata-logosymbol-stortingsrod.svg" type="image/svg+xml" sizes="152x152">
+	<link rel="apple-touch-icon" href="/resources/img/logo/new/lovdata-logosymbol-stortingsrod.svg" type="image/svg+xml" sizes="152x152">
+
+	<meta charset="utf-8">
+	<title>Lov om endringer i utlendingsloven (overføring av driften av utlendingsinternatet fra politiet til kriminalomsorgen, restriksjoner under oppholdet mv.) - Lovdata</title>
+	<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5">
+	<meta name="google-site-verification" content="ENJVlOsNC5zBiaC_PChgiRbBrUBjN6P-Owo6nwS9--Q"/>
+	<meta name="application-name" content="Lovdata"/>
+	<meta property="fb:admins" content="711945576, 714678011"/>
+		<meta name="robots" content="noodp">
+		<meta name="description" content="Endringslov til utlendingsloven">
+		<meta name="twitter:card" content="summary"/>
+		<meta name="twitter:description" content="Endringslov til utlendingsloven">
+		<meta name="twitter:site" content="@lovdata"/>
+		<meta name="twitter:title" content="Lov om endringer i utlendingsloven (overføring av driften av utlendingsinternatet fra politiet til kriminalomsorgen, restriksjoner under oppholdet mv.)"/>
+</head>
+
+	<body class="template-document">
+
+	<div aria-hidden="true" class="print-logo">
+		<img src="/resources/img/logo/new/lovdata-logo-primaer.svg" alt="Lovdata-logo"/>
+	</div>
+
+	<div id="skiplinks">
+		<a href="#main-content">Til hovedinnhold</a>
+	</div>
+
+<header>
+	<div class="ld-navbar" id="ld-navbar">
+
+		<a class="logo" href="/" aria-label="Til forsiden"></a>
+
+				<button class="open-search" aria-label="Åpne søk">
+			<i class="ss-icon ss-symbolicons-block" aria-hidden="true">&#x1F50D;</i>
+		</button>
+
+		<div class="middleContainer">
+			<a tabindex="0" role="button" aria-label="Åpne/lukk meny" class="menu_toggler" aria-expanded="false">
+				<span></span>
+			</a>
+
+			<form class="mainSearch" role="search" id="sok" action="/sok" METHOD="get">
+
+
+				<script>
+					document.addEventListener("DOMContentLoaded", function () {
+						const searchInput = document.getElementById("globSearch");
+						const form = document.querySelector("form");
+
+						form.addEventListener("submit", function () {
+							searchInput.classList.add("loading");
+						});
+
+						searchInput.addEventListener('keydown', event => { //Turn textarea into input.
+							if (event.code === 'Enter') {
+								event.preventDefault();
+								form.submit();
+								searchInput.classList.add("loading");
+							}
+						});
+					});
+
+					var searchInDocumentPlaceholder = '';
+					var searchInDocument = '';
+
+					// JavaScript function to monitor input and apply changes
+					document.addEventListener("DOMContentLoaded", function () {
+						const searchInput = document.getElementById("globSearch");
+						const form = document.getElementById("sok");
+						const wordCounter = document.getElementById("word-counter");
+						const freeSearchHelpText = document.getElementById("freesearch-help-text");
+						const bottomInfo = document.getElementById("search-bottom-info");
+
+						searchInput.placeholder = 'Søk med opp til fem søkeord eller skriv lengre for å gjøre et frisøk'
+
+						// Handle changes to the form class and action
+						searchInput.addEventListener("input", function () {
+							var startsWithQuote = (searchInput.value.startsWith("\"") || searchInput.value.startsWith("\'") || searchInput.value.startsWith("«"));
+							var blankSpaceCount = (searchInput.value.match(/ ./g) || []).length;
+							if (blankSpaceCount !== 0) {
+								blankSpaceCount += 1;
+							}
+
+							if (blankSpaceCount > 5 && !startsWithQuote) {
+								wordCounter.style.visibility = "visible"
+								searchInput.classList.add("expanded");
+
+								// Change the form action to "/frisok"
+								form.setAttribute("action", "/frisok");
+								form.setAttribute("method", "POST");
+								wordCounter.innerHTML = searchInput.value.length + "/500";
+								freeSearchHelpText.innerHTML = 'Nå gjør du et frisøk. Du kan stille et spørsmål, forklare en situasjon eller beskrive hva du leter etter.'
+								searchInput.classList.add("frisok-icon")
+							} else {
+								if (blankSpaceCount === 0) {
+									bottomInfo.style.display = "none"
+								} else {
+									bottomInfo.style.display = "flex"
+									wordCounter.innerHTML = blankSpaceCount + "/5";
+									freeSearchHelpText.innerHTML = 'Bruk mer enn fem søkeord for å gjøre et frisøk.'
+								}
+
+								searchInput.classList.remove("expanded");
+								searchInput.classList.remove("frisok-icon")
+
+								form.setAttribute("action", "/sok"); // Set the form action back to "/sok"
+								form.setAttribute("method", "GET");
+							}
+						});
+
+						const updateHeightOfSearchBox = () => {
+							var expandedSearchField = 0
+							searchInput.style.height = 'auto';
+							const newHeightOfInput = expandedSearchField + searchInput.scrollHeight;
+							searchInput.style.height = newHeightOfInput + 'px';
+						};
+						searchInput.addEventListener('input', updateHeightOfSearchBox);
+					});
+				</script>
+
+				<div class="search">
+					<label class="sr-only" for="globSearch">Søketekst</label>
+					<span class="search-box-container">
+						<div class="search-box-container-absolute">
+							<textarea class="search-input" type="text" id="globSearch" name="q"
+							
+							placeholder="Søk med opp til fem søkeord eller skriv lengre for å gjøre et frisøk"></textarea>
+							<div class="search-bottom-info" id="search-bottom-info">
+								<div class="freesearch-help-text" id="freesearch-help-text"></div>
+								<div class="word-counter" id="word-counter" title="Dersom du bruker mer enn fem søkeord vil du utføre et frisøk"></div>
+							</div>
+						</div>
+					</span>
+					<input type="submit" class="submit" value="Søk">
+					<div class="close-mobile-search">Avbryt</div>
+				</div>
+			</form>
+		</div>
+		<a class="pro-login" href="/pro&#x2f;LTI&#x2f;lov&#x2f;2026-12-18-90" title="Logg inn"><span>Logg inn</span><i class="ss-icon ss-symbolicons-block">&#x1F512;</i></a>
+	</div>
+</header>
+	<nav aria-labelledby="menuHeader">
+		<h1 class="sr-only" id="menuHeader">Hovedmeny</h1>
+		<!-- Menu content -->
+		<div class="leftPanel">
+		<div class="left-menu" aria-hidden="true">
+			<div class="menu-item-container hidden">
+				<ul class="top-level-menu">
+					<li class="resIcon top-level">
+						<div class="gmi-container leftIcon">
+							<button class="gliding-menu-item menuTgl" aria-expanded="false">Rettskilder</button>
+						</div>
+						<ul class="second-level-menu hiddenSubMenu" aria-hidden="true">
+							<li class="lovIcon second-level-icon resources">
+								<div class="gmi-container leftIcon">
+									<a class="gliding-menu-item" href="/register/lover">Lover</a>
+								</div>
+							</li>
+							<li class="sntForIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/forskrifter">Sentrale forskrifter mv.</a></div>
+							</li>
+							<li class="lokForIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/lokaleForskrifter">Lokale forskrifter</a></div>
+							</li>
+							<li class="ltIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/lovtidend">Norsk Lovtidend</a></div>
+							</li>
+							<li class="storVedIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/stortingsvedtak">Stortingsvedtak</a></div>
+							</li>
+							<li class="eosIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/eosAvtalen">EØS-avtalen</a></div>
+							</li>
+							<li class="traIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/traktater">Norges traktater</a></div>
+							</li>
+							<li class="decIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/avgjørelser">Rettsavgjørelser</a></div>
+							</li>
+							<li class="trrIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/trygderetten">Trygderettssaker</a></div>
+							</li>
+							<li class="tarIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/tariffavtaler">Tariffavtaler</a></div>
+							</li>
+							<li class="forarbeidIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/husleietvistutvalget">Husleietvistutvalget</a></div>
+							</li>
+							<li class="forarbeidIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/personvernnemnda">Personvernnemnda</a></div>
+							</li>
+							<li class="sphIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/sph">Statens Personalhåndbok</a></div>
+							</li>
+							<li class="lovIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/loverEngelsk">Translated acts</a></div>
+							</li>
+							<li class="sntForIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/forskrifterEngelsk">Translated regulations</a></div>
+							</li>
+							<li class="decIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/avgjørelserEngelsk">Translated decisions</a></div>
+							</li>
+						</ul>
+					</li>
+					<li class="servIcon top-level">
+						<div class="gmi-container leftIcon">
+							<button class="gliding-menu-item menuTgl">Tjenester</button>
+						</div>
+						<ul class="second-level-menu hiddenSubMenu" aria-hidden="true">
+							<li class="proIcon second-level-icon">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="https://pro.lovdata.no">Lovdata Pro</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="https://www.europalov.no">Europalov.no</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/api">API</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/rss">RSS-feed</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/eli">ELI (beta)</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/publikasjoner">E-publikasjoner</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/tjenester/tidsskrift">Tidsskrifter</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="https://hjelp.lovdata.no/article/170-sokeoppdrag-og-utskrifter">Søkeoppdrag</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="http://hjelp.lovdata.no/article/97-kursinformasjon">Kurs</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/eksamen">Eksamen</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/landslov">Landsloven</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/22juli">22. juli-saken</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/advokater">Advokatoversikt</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/lenker">Lenker</a>
+								</div>
+							</li>
+						</ul>
+					</li>
+					<li class="infIcon top-level">
+						<div class="gmi-container leftIcon">
+							<button class="gliding-menu-item menuTgl">Om Lovdata</button>
+						</div>
+						<ul class="second-level-menu hiddenSubMenu" aria-hidden="true">
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/om_lovdata">Generell informasjon</a></div>
+							</li>
+							<li>
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/brukeravtale">Brukeravtale</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/redaktoransvar">Redaktøransvar</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/kontakt">Kontakt oss</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/milopolicy">Miljøpolicy</a></div>
+							</li>
+						</ul>
+					</li>
+				</ul>
+
+				<ul class="top-level-menu">
+					<li class="menuItm grlIcon top-level btmIcon">
+						<div class="gmi-container leftIcon"><a class="gliding-menu-item grl" href="https://grunnloven.lovdata.no">Grunnloven</a></div>
+					</li>
+					<li class="menuItm cookIcon top-level btmIcon">
+						<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/info/personvern">Personvern</a></div>
+					</li>
+					<li class="menuItm linkedinIcon top-level btmIcon">
+						<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="https://www.linkedin.com/company/lovdata/">Linkedin</a></div>
+					</li>
+				</ul>
+			</div>
+		</div>
+		</div>
+	</nav>
+
+<main id="main-content" class="docMain">
+
+
+	<script type="text/javascript">
+		var documentURL = "/dokument/LTI/lov/2026-12-18-90";
+	</script>
+
+	<section aria-labelledby="toolHeader">
+		<h1 class="sr-only" id="toolHeader">Verktøylinje</h1>
+		<div class="fixed-header">
+			<div class="dropdown-wrap">
+				<div class="bgcDoc">
+					<p aria-hidden="true">Lov om endringer i utlendingsloven (overføring av driften av utlendingsinternatet fra politiet til kriminalomsorgen, restriksjoner under oppholdet mv.)</p>
+				</div>
+			</div>
+			<a class="open-meta-list open-meta-list-dropdown"><i class="ss-icon  ss-symbolicons-block">&#xEE00;</i></a>
+			<ul class="meta-list">
+				<li>
+					<a role="button" aria-label="Skriv ut" href="javascript:print()" class="tooltip-parent" data-toggle="tooltip" data-placement="bottom" title="Skriv ut"><i aria-hidden="true" class="ss-icon ss-symbolicons-block">&#x2399;</i></a>
+				</li>
+						<li>
+							<a role="button" tabindex="0" aria-label="Del dokument" class="tooltip-parent share-dokument" data-toggle="tooltip" data-placement="bottom" title="Del dokument" data-id="https://lovdata.no/LTI/lov/2026-12-18-90"><i aria-hidden="true" class="ss-icon  ss-symbolicons-block">&#xF601;</i></a>
+						</li>
+			</ul>
+			<ul class="meta-list-dropdown">
+				<li class="mobile-only"><a><i class="ss-icon ss-symbolicons-block">&#x2399;</i>Skriv ut</a></li>
+						<li><a tabindex="0" role="button" class="share-dokument" data-id="https://lovdata.no/LTI/lov/2026-12-18-90"><i aria-hidden="true" class="ss-icon  ss-symbolicons-block">&#xF601;</i>Del dokument</a></li>
+			</ul>
+		</div>
+
+	</section>
+
+
+	<div class="outer-main-content specialDoc gazetteBorder ">
+				<div class="docStatusBanner gazette"><p>Opprinnelig kunngjort versjon</p></div>
+				<div class="printDocStatusBanner gazette"><p>Opprinnelig kunngjort versjon</p></div>
+		<div class="lt-inner-main-content main-content" > 
+			<div class="header inner-max-width">
+				<p class="hjemmel small gray"></p>
+			</div>
+
+			<div id="map" class="map"></div>
+
+<div id="maincolOneColumn"><div id="lovdataDocument" class=" commentWidget desktop"><div class="lt-ajour-varsel"><a href="/static/lovtidend/ltavd1/2026/nl-20261218-090.pdf" target="blank" role="button" class="btn btn-default docView"><img src="/resources/images/blue-document-pdf.png" alt="PDF-ikon" class="freeBtnIcon"/>PDF-versjon</a><a href="/static/lovtidend/ltavd1/2026/nl-20261218-090.pdf.asc" target="blank" role="button" class="btn btn-default docView"><img src="/resources/images/lock.png" alt="Hengelås-ikon" class="freeBtnIcon"/>Signatur</a><a href="/xml/LTI/nl-20261218-090.xml" target="blank" role="button" class="btn btn-default docView"><img src="/resources/images/blue-document-node.png" alt="Dokument-ikon" class="freeBtnIcon"/>XML-versjon</a><a class="reference btn btn-default docView" href="/NL/lov/2026-12-18-90">➦ Gå til ajourført versjon</a></div><div class=" metaWrapper" id="documentMeta"><table style="width:100%" class="metaTitle"><tr><td class="metaTitleEmblem mediumIcons lightgray"><img width="40" style="background-size: 100%" src="/resources/images/document/lovtidend-skjold.png" alt="Norsk Lovtidend logo"/></td><td class="metaTitleText"><h1 aria-labelledby="docStatus">Lov om endringer i utlendingsloven (overføring av driften av utlendingsinternatet fra politiet til kriminalomsorgen, restriksjoner under oppholdet mv.)</h1></td></tr></table><table class=" meta" style="width:100%"><tbody><tr class="odd"><th class=" metafieldLabel">Dato</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_dato">LOV-2026-12-18-90</td></tr><tr class="even"><th class=" metafieldLabel">Departement</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_departement">Justis- og beredskapsdepartementet</td></tr><tr class="odd"><th class=" metafieldLabel">Ikrafttredelse</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_ikraft">Kongen bestemmer</td></tr><tr class="even"><th class=" metafieldLabel">Endrer</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_endrer"><a data-id="lov/2008-05-15-35" class=" reference" href="/lov/2008-05-15-35">LOV-2008-05-15-35</a></td></tr><tr class="odd"><th class=" metafieldLabel">Kunngjort</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_kunngjort">18.12.2026   kl. 13.00</td></tr><tr class="even"><th class=" metafieldLabel">Journalnr</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_journalfoert">2026-1493</td></tr><tr class="odd"><th class=" metafieldLabel">Korttittel</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_korttittel">Endringslov til utlendingsloven</td></tr></tbody></table></div><div class="metaBottom"></div><hr class="red"/><div id="documentBody"><p data-uid="0" class="morTag_mf small no-text-indent marg"><a data-id="forarbeid/prop-2-l-202627" class=" reference" href="/forarbeid/prop-2-l-202627">Prop. 2 L (2026–2027)</a>, <a data-id="forarbeid/inns-88-l-202627" class=" reference" href="/forarbeid/inns-88-l-202627">Innst. 88 L (2026–2027)</a>, <a data-id="forarbeid/lovvedtak-15-202627" class=" reference" href="/forarbeid/lovvedtak-15-202627">Lovvedtak 15 (2026–2027)</a>. Stortingets første og andre gangs behandling hhv. 10. og 14. desember 2026. Fremmet av Justis- og beredskapsdepartementet.</p><p data-uid="0" class="morTag_amf small no-text-indent avsnitt">Endringer i følgende lov:</p><table data-level="1" class="morTag_nf small leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_nf small leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5"></td><td class=" morTableVerticalAlignTop morTableAlignLeft"><a data-id="lov/2008-05-15-35" class=" reference" href="/lov/2008-05-15-35">Lov 15. mai 2008 nr. 35 om utlendingers adgang til riket og deres opphold her (utlendingsloven)</a>.</td></tr></table><a class="namedAnchor" name="kapI"></a><a class="namedAnchor" name="kapi"></a><div data-level="1" data-id="KAPITTEL_1" data-refID="kapI" class="morTag_bz center kapittel" id="KAPITTEL_1"><h2 class="  ">I</h2><div classid="" container="true" class="morTag_dokumentendring" data-document="lov/2008-05-15-35"><p data-uid="0" class="morTag_am no-text-indent avsnitt">I <a data-id="lov/2008-05-15-35" class=" reference" href="/lov/2008-05-15-35">lov 15. mai 2008 nr. 35 om utlendingers adgang til riket og deres opphold her</a> gjøres følgende endringer:<span class="break">&nbsp;</span></p><div classid="" container="true" class="morTag_endring" data-add-new-part="lov/2008-05-15-35/§84/ledd/1/bokstav/l"><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/2008-05-15-35/§84" class=" reference" href="/lov/2008-05-15-35/%C2%A784">§ 84 første ledd ny bokstav l</a> skal lyde:</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">l.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">kriminalomsorgen<span class="break">&nbsp;</span></td></tr></table></div><div classid="" container="true" class="morTag_endring" data-add-new-part="lov/2008-05-15-35/§84c"><p data-uid="0" class="morTag_am no-text-indent avsnitt">Ny § 84 c skal lyde:</p><a class="documentPart_scrollMargin" name="§84c"></a><a name="PARAGRAF_84c"></a><div data-id="PARAGRAF_84c" class="morTag_xp display-only paragraf" id="PARAGRAF_84c"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 84 c.</span><span class=" paragrafTittel "><em class=" ">Opplysningsplikt og unntak fra taushetsplikt for opplysninger om utlendinger i utlendingsinternat</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Kriminalomsorgen skal etter anmodning gi politiet opplysninger om en utlending i utlendingsinternat til bruk i sak etter loven her, herunder om forhold av betydning for å avklare utlendingens identitet og andre opplysninger som er nødvendige for iverksetting av et vedtak som pålegger en utreiseplikt, jf. <a data-id="lov/2008-05-15-35/§90" class=" reference" href="/lov/2008-05-15-35/%C2%A790">§ 90</a>. Kriminalomsorgen har adgang til å gi opplysninger om utlendingen uten anmodning som nevnt i første punktum. Opplysninger etter første og annet punktum kan gis uten hinder av lovbestemt taushetsplikt.</p><p data-uid="0" class="morTag_a avsnitt">Kongen kan gi forskrift om hvilke opplysninger som skal gis etter denne bestemmelsen, om fremgangsmåten for innhenting av opplysninger og den videre behandling av de innhentede opplysninger.</p></div><span class="break">&nbsp;</span></div><div classid="" container="true" class="morTag_endring" data-change-part="lov/2008-05-15-35/§107"><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/2008-05-15-35/§107" class=" reference" href="/lov/2008-05-15-35/%C2%A7107">§ 107</a> skal lyde:</p><a class="documentPart_scrollMargin" name="§107"></a><a name="PARAGRAF_107"></a><div data-id="PARAGRAF_107" class="morTag_xp display-only paragraf" id="PARAGRAF_107"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 107.</span><span class=" paragrafTittel "><em class=" ">Utlendingsinternat</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">En utlending som pågripes og interneres i medhold av <a data-id="lov/2008-05-15-35/§106" class=" reference" href="/lov/2008-05-15-35/%C2%A7106">§ 106 første ledd</a>, skal som hovedregel anbringes i utlendingsinternat eller på annet særskilt tilrettelagt innkvarteringssted. På særskilt tilrettelagt innkvarteringssted som nevnt i første punktum gjelder denne bestemmelsen og <a data-id="lov/2008-05-15-35/§107a" class=" reference" href="/lov/2008-05-15-35/%C2%A7107a">§ 107 a</a> til <a data-id="lov/2008-05-15-35/§107" class=" reference" href="/lov/2008-05-15-35/%C2%A7107">§ 107</a> i så langt de passer.</p><p data-uid="0" class="morTag_a avsnitt">Formålet med utlendingsinternat er å tjene som oppholdssted for utlendinger som er internert, og legge til rette for politiets arbeid med å avklare identitet og returnere utlendinger uten lovlig opphold i Norge.</p><p data-uid="0" class="morTag_a avsnitt">Utlendingsinternat kan være lukket. For øvrig kan det ikke besluttes eller iverksettes begrensninger i utlendingens frihet eller rettigheter ut over det som har hjemmel i lov eller i forskrift i medhold av lov. Ved alle beslutninger og handlinger som berører barn, skal barnets beste være et grunnleggende hensyn.</p><p data-uid="0" class="morTag_a avsnitt">Barn skal holdes adskilt fra voksne med mindre det motsatte anses å være det beste for barnet.</p><p data-uid="0" class="morTag_a avsnitt">Kriminalomsorgen skal gjennom samarbeid med andre offentlige etater legge til rette for at utlendingen mottar de tjenester som lovgivningen gir krav på.</p><p data-uid="0" class="morTag_a avsnitt">Utlendingsinternatets fellesområder kan overvåkes med kamera.</p><p data-uid="0" class="morTag_a avsnitt">Kriminalomsorgen kan behandle personopplysninger, herunder personopplysninger som nevnt i <a data-id="lov/2018-06-15-38/gdpr/a9" class=" reference" href="/lov/2018-06-15-38/gdpr/a9">personvernforordningen artikkel 9</a> og <a data-id="lov/2018-06-15-38/gdpr/a10" class=" reference" href="/lov/2018-06-15-38/gdpr/a10">10</a>, når dette er nødvendig for å utøve myndighet eller utføre andre oppgaver etter <a data-id="lov/2008-05-15-35/§107" class=" reference" href="/lov/2008-05-15-35/%C2%A7107">§ 107</a> til § 107 i.</p><p data-uid="0" class="morTag_a avsnitt">For å ivareta formålet med oppholdet på internatet og overholdelse av utlendingens rettigheter skal kriminalomsorgen føre register med opplysninger om beslutninger som tas, ankomster, gjennomførte kontrolltiltak, bruk av makt og maktmidler, hendelser, interne flyttinger, utpasseringer, tidspunkt for tilsyn og behandling fra helsepersonell.</p><p data-uid="0" class="morTag_a avsnitt">Kongen kan gi utfyllende bestemmelser i forskrift til <a data-id="lov/2008-05-15-35/§107" class=" reference" href="/lov/2008-05-15-35/%C2%A7107">§ 107</a> til § 107 i.</p></div><span class="break">&nbsp;</span></div><div classid="" container="true" class="morTag_endring" data-change-part="lov/2008-05-15-35/§107a"><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/2008-05-15-35/§107a" class=" reference" href="/lov/2008-05-15-35/%C2%A7107a">§ 107 a</a> skal lyde:</p><a class="documentPart_scrollMargin" name="§107a"></a><a name="PARAGRAF_107a"></a><div data-id="PARAGRAF_107a" class="morTag_xp display-only paragraf" id="PARAGRAF_107a"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 107 a.</span><span class=" paragrafTittel "><em class=" ">Begrensninger i utlendingens bevegelsesfrihet</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Kriminalomsorgen kan gi generelle anvisninger for hvor utlendingene kan oppholde seg innenfor utlendinginternatets område.</p><p data-uid="0" class="morTag_a avsnitt">Når det er nødvendig for å opprettholde ro eller sikkerhet ved internatet, kan kriminalomsorgen låse utlendingene inn på eget rom om natten.</p><p data-uid="0" class="morTag_a avsnitt">Dersom det er forhold ved den enkelte som gjør innlåsing etter annet ledd uforholdsmessig tyngende, skal vedkommende ikke låses inn, eller innlåsingstiden skal reduseres tilstrekkelig til at inngrepet ikke er uforholdsmessig. Utlendinger under 18 år kan ikke låses inn etter denne bestemmelsen.</p><p data-uid="0" class="morTag_a avsnitt">Når en utlending har oppholdt seg i internatet i 72 timer og vært innlåst etter annet ledd, skal kriminalomsorgen foreta en grundigere vurdering av om innlåsingen skal videreføres. Det skal også vurderes om innlåsing kan reduseres i tid per døgn. Videreføres innlåsingen, skal tiltaket deretter vurderes på nytt minst én gang per uke så lenge oppholdet varer.</p></div><span class="break">&nbsp;</span></div><div classid="" container="true" class="morTag_endring" data-add-new-part="lov/2008-05-15-35/§107b lov/2008-05-15-35/§107c lov/2008-05-15-35/§107d lov/2008-05-15-35/§107e lov/2008-05-15-35/§107f lov/2008-05-15-35/§107g lov/2008-05-15-35/§107h lov/2008-05-15-35/§107i"><p data-uid="0" class="morTag_am no-text-indent avsnitt">Nye §§ 107 b til 107 i skal lyde:</p><a class="documentPart_scrollMargin" name="§107b"></a><a name="PARAGRAF_107b"></a><div data-id="PARAGRAF_107b" class="morTag_xp display-only paragraf" id="PARAGRAF_107b"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 107 b.</span><span class=" paragrafTittel "><em class=" ">Midlertidig fratakelse av gjenstander</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Med de unntakene som følger av denne bestemmelsen og § 107 i første ledd, har utlendingen rett til å beholde og bruke egne eiendeler under oppholdet i utlendingsinternatet.</p><p data-uid="0" class="morTag_a avsnitt">Når det er nødvendig for å opprettholde sikkerheten ved internatet eller å unngå krenkelse av noens personvern eller ro, kan kriminalomsorgen midlertidig frata utlendingene</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">a.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">elektroniske kommunikasjonsmidler med kamerafunksjon</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">b.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">gjenstander som representerer en særskilt sikkerhetsmessig risiko</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">c.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">gjenstander som er brukt slik at de forstyrrer andres ro i betydelig grad.</td></tr></table><p data-uid="0" class="morTag_a avsnitt">Dersom det er forhold ved den enkelte som gjør fratakelse etter annet ledd uforholdsmessig tyngende, skal fratakelse ikke skje. Elektroniske kommunikasjonsmidler kan heller ikke fratas med mindre utlendingen på andre måter er sikret en rimelig adgang til å kommunisere muntlig og skriftlig med personer utenfor internatet.</p><p data-uid="0" class="morTag_a avsnitt">Når en utlending har oppholdt seg i internatet i 72 timer og er fratatt elektronisk kommunikasjonsmiddel etter annet ledd, skal kriminalomsorgen foreta en grundigere vurdering av om fratakelsen skal videreføres. Det skal også vurderes om utlendingen kan disponere kommunikasjonsmiddelet til tider av døgnet hvor utlendingen eventuelt er innlåst. Videreføres fratakelsen, skal tiltaket deretter vurderes på nytt minst én gang per uke så lenge oppholdet varer.</p></div><a class="documentPart_scrollMargin" name="§107c"></a><a name="PARAGRAF_107c"></a><div data-id="PARAGRAF_107c" class="morTag_xp display-only paragraf" id="PARAGRAF_107c"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 107 c.</span><span class=" paragrafTittel "><em class=" ">Andre kontrolltiltak fra kriminalomsorgen</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Utlendingen har rett til å motta besøk, telefonere og sende og motta post, herunder å motta pakker fra besøkende under oppholdet i utlendingsinternatet. Kriminalomsorgen gir nærmere regler om praktiske sider ved gjennomføringen av besøk, telefonering og postforsendelser.</p><p data-uid="0" class="morTag_a avsnitt">Når det etter en individuell vurdering finnes nødvendig for å opprettholde sikkerheten ved internatet, og det ikke vil innebære et uforholdsmessig inngrep overfor den som kontrollen retter seg mot, kan kriminalomsorgen</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">a.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">undersøke utlendingens person, rom eller gjenstander på internatets område</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">b.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">kontrollere og begrense utlendingens tilgang til besøk, telefonsamtaler og postsendinger, herunder begrense hvilke gjenstander besøkende kan ta med inn i internatet</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">c.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">visitere besøkende og andre som oppholder seg på internatets område.</td></tr></table><p data-uid="0" class="morTag_a avsnitt">Kriminalomsorgen kan ikke avlytte telefonsamtaler eller andre samtaler uten at samtalepartene på forhånd er varslet om dette.</p><p data-uid="0" class="morTag_a avsnitt">Kontrolltiltak skal gjennomføres på en mest mulig skånsom måte og ikke være mer omfattende enn hensynet til sikkerhet krever. Beslutning om undersøkelse av en utlending ved avkledning treffes av enhetsleder eller den som enhetsleder gir slik myndighet.</p><p data-uid="0" class="morTag_a avsnitt">Det kan ikke gjennomføres kontrolltiltak etter bestemmelsen her overfor utlendingens advokat eller annen prosessfullmektig eller representanter for tilsynsorganer eller offentlig myndighet.</p></div><a class="documentPart_scrollMargin" name="§107d"></a><a name="PARAGRAF_107d"></a><div data-id="PARAGRAF_107d" class="morTag_xp display-only paragraf" id="PARAGRAF_107d"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 107 d.</span><span class=" paragrafTittel "><em class=" ">Fellesskap og utelukkelse fra fellesskap</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Utlendingen har rett til fellesskap med andre under oppholdet i utlendingsinternatet. Utlendingen kan bare utelukkes fra fellesskap når mindre inngripende tiltak forgjeves har vært forsøkt eller åpenbart vil være utilstrekkelige. Det kan heller ikke besluttes utelukkelse dersom tiltaket sammen med andre tiltak etter <a data-id="lov/2008-05-15-35/§107" class=" reference" href="/lov/2008-05-15-35/%C2%A7107">§ 107</a> til § 107 g vil innebære et uforholdsmessig inngrep overfor utlendingen.</p><p data-uid="0" class="morTag_a avsnitt">Kriminalomsorgen kan utelukke en utlending fra fellesskap helt eller delvis når dette er strengt nødvendig for å</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">a.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">hindre utlendingen i å skade seg selv eller andre</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">b.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">hindre betydelig materiell skade</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">c.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">hindre utlendingen i å påvirke miljøet på internatet på en særlig negativ måte</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">d.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">hindre rømning fra internatet</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">e.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">hindre utbredelse av en allmennfarlig smittsom sykdom som smitter ved indirekte kontakt, dråpesmitte eller luftbåren smitte, eller</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">f.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">sikre forsvarlig drift av internatet når det har oppstått akutte bygningsmessige, bemanningsmessige eller sikkerhetsmessige forhold som truer sikkerheten.</td></tr></table><p data-uid="0" class="morTag_a avsnitt">Dersom hensyn til sikkerhet krever det, kan utelukkelse etter annet ledd skje ved overføring til særlig sikret avdeling.</p><p data-uid="0" class="morTag_a avsnitt">En utlending under 18 år kan bare utelukkes fra fellesskap dersom dette er tvingende nødvendig. Før beslutning om utelukkelse av en utlending under 18 år skal kriminalomsorgen så vidt mulig innhente råd fra en ansatt med barnefaglig kompetanse og innhente informasjon fra den kommunale helse- og omsorgstjenesten. Det skal fremgå av beslutningen at hensynet til barnets beste har vært et grunnleggende hensyn, og hvordan dette hensynet er avveid mot øvrige hensyn.</p><p data-uid="0" class="morTag_a avsnitt">Utelukkelse skal ikke være mer omfattende eller vare lenger enn det som er strengt nødvendig for å oppnå formålet. Kriminalomsorgen skal fortløpende vurdere om det fortsatt er grunnlag for utelukkelsen. Kriminalomsorgen skal søke å avhjelpe negative virkninger av utelukkelsen.</p><p data-uid="0" class="morTag_a avsnitt">En utlending som er utelukket fra fellesskapet, skal ha tilsyn fra kriminalomsorgen så ofte som utlendingens situasjon tilsier, og daglig tilbys minst to timers meningsfull kontakt med andre personer. En utlending under 18 år som er utelukket fra fellesskapet, skal til enhver tid kunne kontakte kriminalomsorgens ansatte og ha tilgang til meningsfull kontakt med andre mennesker.</p><p data-uid="0" class="morTag_a avsnitt">Kriminalomsorgen skal uten ugrunnet opphold varsle den kommunale helse- og omsorgstjenesten om en utlending som er utelukket fra fellesskapet, og anmode om tilsyn og oppfølging av utlendingen.</p><p data-uid="0" class="morTag_a avsnitt">Beslutning om utelukkelse skal treffes av enhetsleder eller den som enhetsleder gir slik myndighet. En utlending som er utelukket, skal gis anledning til å kontakte advokat eller annen prosessfullmektig.</p><p data-uid="0" class="morTag_a avsnitt">Dersom behovet for å utelukke en utlending etter andre ledd bokstav a til e vedvarer, må ny beslutning treffes senest innen syv dager og videre senest hver syvende dag. Hvis utelukkelsen overstiger 14 dager, overtar regionalt nivå beslutningskompetansen. Gjelder utelukkelsen en utlending under 18 år, skal regionalt nivå umiddelbart gis melding om utelukkelsen, og regionalt nivå overtar beslutningskompetansen etter tre døgn. Kriminalomsorgsdirektoratet skal gis melding om utelukkelse som har vart i mer enn 30 dager, og deretter en ny melding hver fjortende dag.</p><p data-uid="0" class="morTag_a avsnitt">Utelukkelse etter annet ledd bokstav f kan ikke overstige syv dager. Regionalt nivå skal gis melding om utelukkelsen dersom utelukkelse etter annet ledd bokstav f overstiger ett døgn.</p></div><a class="documentPart_scrollMargin" name="§107e"></a><a name="PARAGRAF_107e"></a><div data-id="PARAGRAF_107e" class="morTag_xp display-only paragraf" id="PARAGRAF_107e"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 107 e.</span><span class=" paragrafTittel "><em class=" ">Generelle vilkår for kriminalomsorgens bruk av makt og maktmidler</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Kriminalomsorgen kan bare benytte makt overfor en utlending under opphold i utlendingsinternatet når dette er strengt nødvendig for å gjennomføre tiltak etter <a data-id="lov/2008-05-15-35/§107a" class=" reference" href="/lov/2008-05-15-35/%C2%A7107a">§ 107 a</a> til § 107 d, og kan bare benytte maktmiddel når dette har hjemmel i § 107 f eller § 107 g og Kriminalomsorgsdirektoratet har godkjent maktmiddelet for bruk ved utlendingsinternatet.</p><p data-uid="0" class="morTag_a avsnitt">Det kan bare benyttes makt eller maktmidler når mindre inngripende tiltak forgjeves har vært forsøkt eller åpenbart vil være utilstrekkelige og inngrepet ikke vil innebære et uforholdsmessig inngrep.</p><p data-uid="0" class="morTag_a avsnitt">Makt og maktmidler skal ikke brukes i større omfang eller lenger enn det som er strengt nødvendig for å oppnå formålet. Kriminalomsorgen skal fortløpende vurdere om det fortsatt er grunnlag for maktbruken. Makt og maktmidler skal brukes med varsomhet, slik at ingen blir påført unødig skade eller lidelse.</p><p data-uid="0" class="morTag_a avsnitt">Beslutning om bruk av maktmiddel skal treffes av enhetsleder eller den som enhetsleder gir slik myndighet. Beslutningen skal nedtegnes skriftlig og begrunnes. Gjelder beslutningen en utlending under 18 år, skal det fremgå av beslutningen at hensynet til barnets beste har vært et grunnleggende hensyn, og hvordan dette hensynet er avveid mot øvrige hensyn.</p></div><a class="documentPart_scrollMargin" name="§107f"></a><a name="PARAGRAF_107f"></a><div data-id="PARAGRAF_107f" class="morTag_xp display-only paragraf" id="PARAGRAF_107f"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 107 f.</span><span class=" paragrafTittel "><em class=" ">Kriminalomsorgens adgang til å bruke maktmidler</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Kriminalomsorgen kan benytte håndjern, strips eller spyttbeskytter, eller en kombinasjon av disse, når vilkårene etter § 107 e er oppfylt og bruken er strengt nødvendig for å</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">a.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">hindre alvorlig angrep eller skade på person</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">b.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">hindre andre fysiske angrep på person når angrepet er egnet til å skape frykt, smerte eller annet betydelig ubehag</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">c.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">hindre iverksettelse av alvorlige trusler eller betydelig materiell skade</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">d.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">hindre alvorlige opptøyer eller uroligheter, eller</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">e.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">hindre rømning fra utlendingsinternatet, fra annet oppholdssted eller under transport.</td></tr></table><p data-uid="0" class="morTag_a avsnitt">På samme vilkår som i første ledd kan kriminalomsorgen benytte skjold, kølle eller gass for å</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">a.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">hindre alvorlig angrep eller skade på person</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">b.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">stanse alvorlige opptøyer eller uroligheter</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">c.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">hindre rømning fra utlendingsinternatet, fra annet oppholdssted eller under transport, eller</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">d.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">sikre tilgang til sperret eller forskanset rom.</td></tr></table><p data-uid="0" class="morTag_a avsnitt">Overfor en utlending under 18 år kan kriminalomsorgen bare benytte maktmidler etter denne bestemmelsen når det er tvingende nødvendig for å oppnå formålet. Spyttbeskytter og maktmidler etter annet ledd kan ikke brukes overfor en utlending under 18 år.</p><p data-uid="0" class="morTag_a avsnitt">Maktmidler skal bare brukes under tilsyn av ansatte.</p></div><a class="documentPart_scrollMargin" name="§107g"></a><a name="PARAGRAF_107g"></a><div data-id="PARAGRAF_107g" class="morTag_xp display-only paragraf" id="PARAGRAF_107g"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 107 g.</span><span class=" paragrafTittel "><em class=" ">Overføring til sikkerhetscelle</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Kriminalomsorgen kan overføre en utlending til sikkerhetscelle når vilkårene etter § 107 e er oppfylt og det er strengt nødvendig for å</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">a.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">hindre alvorlig angrep eller skade på person</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">b.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">hindre at utlendingen påfører seg selv alvorlig skade, eller</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">c.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">hindre betydelig materiell skade.</td></tr></table><p data-uid="0" class="morTag_a avsnitt">En utlending under 18 år kan ikke overføres til sikkerhetscelle, bortsett fra helt kortvarig dersom det er tvingende nødvendig for å redde liv.</p><p data-uid="0" class="morTag_a avsnitt">En utlending som er i sikkerhetscelle, skal ha tilsyn fra kriminalomsorgen så ofte som forholdene tilsier, og minst én gang i halvtimen, og på en måte som sikrer at utlendingens grunnleggende behov og trygghet er ivaretatt. Negative virkninger av opphold i sikkerhetscelle skal søkes avhjulpet.</p><p data-uid="0" class="morTag_a avsnitt">Kriminalomsorgen skal straks varsle den kommunale helse- og omsorgstjenesten om overføring til sikkerhetscelle og anmode om tilsyn og oppfølging av utlendingen.</p><p data-uid="0" class="morTag_a avsnitt">En utlending som er overført til sikkerhetscelle, skal gis anledning til å kontakte advokat eller annen prosessfullmektig.</p><p data-uid="0" class="morTag_a avsnitt">Dersom behovet for overføringen vedvarer, må ny beslutning treffes senest innen tolv timer og videre senest hver nye tolvte time. Det skal registreres minst hver sjette time hvordan plikten til fortløpende å vurdere om overføringen skal videreføres, følges opp.</p><p data-uid="0" class="morTag_a avsnitt">Hvis overføringen til sikkerhetscelle overstiger tre døgn, overtar regionalt nivå beslutningskompetansen. Kriminalomsorgsdirektoratet skal gis melding om overføring som overstiger seks døgn.</p></div><a class="documentPart_scrollMargin" name="§107h"></a><a name="PARAGRAF_107h"></a><div data-id="PARAGRAF_107h" class="morTag_xp display-only paragraf" id="PARAGRAF_107h"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 107 h.</span><span class=" paragrafTittel "><em class=" ">Saksbehandlingsregler for kriminalomsorgen. Taushetsplikt</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Kriminalomsorgens beslutninger etter loven her kan treffes av lokalt nivå i kriminalomsorgen med mindre det følger av lov eller instruks fra Kriminalomsorgsdirektoratet at beslutningsmyndigheten ligger til overordnet nivå i kriminalomsorgen.</p><p data-uid="0" class="morTag_a avsnitt"><a data-id="lov/1967-02-10" class=" reference" href="/lov/1967-02-10">Forvaltningsloven</a> gjelder for kriminalomsorgens utførelse av oppgaver etter loven her. Saksbehandlingen, beslutningen og underretning om beslutningen til utlendingen kan være muntlig når tidsmessige grunner gjør det nødvendig. For beslutninger som kan påklages, er klagefristen syv dager. Ved beslutning om utelukkelse fra fellesskap etter § 107 d eller overføring til sikkerhetscelle etter § 107 g løper klagefristen først fra det tidspunktet utelukkelsen eller overføringen opphører.</p><p data-uid="0" class="morTag_a avsnitt">Enhver som er tilsatt i eller utfører tjeneste eller arbeid for kriminalomsorgen, har taushetsplikt om det som vedkommende i forbindelse med tjenesten får vite om forhold av betydning for sikkerheten ved utlendingsinternatet og om opplysninger knyttet til forestående tvangsreturer og andre opplysninger som det av hensyn til politiets operative virksomhet eller arbeid med tvangsreturer er behov for å holde hemmelig.</p></div><a class="documentPart_scrollMargin" name="§107i"></a><a name="PARAGRAF_107i"></a><div data-id="PARAGRAF_107i" class="morTag_xp display-only paragraf" id="PARAGRAF_107i"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 107 i.</span><span class=" paragrafTittel "><em class=" ">Kontrolltiltak fra politiet</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Når det er grunn til å tro at utlendingen skjuler eller tilbakeholder opplysninger om sin eller en annen utlendings identitet eller oppholdssted, eller det er nødvendig for å sikre iverksetting av et vedtak som pålegger en utreiseplikt etter § 90, kan politiet</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">a.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">undersøke utlendingens person, rom eller gjenstander på internatets område</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">b.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">midlertidig frata utlendingen gjenstander, herunder elektroniske kommunikasjonsmidler</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">c.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">kontrollere og begrense utlendingens tilgang til besøk, telefonsamtaler og postsendinger.</td></tr></table><p data-uid="0" class="morTag_a avsnitt">Politiet kan visitere besøkende og andre som oppholder seg på internatets område, for å undersøke om vedkommende skjuler opplysninger om en utlendings identitet, eller når det er nødvendig for å sikre iverksetting av et vedtak som pålegger en utreiseplikt.</p><p data-uid="0" class="morTag_a avsnitt">Tiltak etter første og annet ledd kan ikke besluttes dersom tiltaket vil innebære et uforholdsmessig inngrep overfor den som kontrollen retter seg mot. Politiet skal fortløpende vurdere om det er grunnlag for å opprettholde tiltaket.</p><p data-uid="0" class="morTag_a avsnitt">Politiet kan ikke avlytte telefonsamtaler eller andre samtaler uten at samtalepartene på forhånd er varslet om dette.</p><p data-uid="0" class="morTag_a avsnitt">Politiet kan overlate til kriminalomsorgen å gjennomføre kontroll og begrensninger i tilgangen til besøk, telefonsamtaler og postsendinger etter bestemmelsen her.</p><p data-uid="0" class="morTag_a avsnitt">Det kan ikke gjennomføres kontrolltiltak etter bestemmelsen her overfor utlendingens advokat eller annen prosessfullmektig eller representanter for tilsynsorganer eller offentlig myndighet.</p></div><span class="break">&nbsp;</span></div><div classid="" container="true" class="morTag_endring" data-move-part="lov/2008-05-15-35/§107a;;lov/2008-05-15-35/§107j"><p data-uid="0" class="morTag_am no-text-indent avsnitt">Gjeldende <a data-id="lov/2008-05-15-35/§107a" class=" reference" href="/lov/2008-05-15-35/%C2%A7107a">§ 107 a</a> blir ny § 107 j.</p></div></div></div><a class="namedAnchor" name="kapII"></a><a class="namedAnchor" name="kapii"></a><div data-level="1" data-id="KAPITTEL_2" data-refID="kapII" class="morTag_bz center kapittel" id="KAPITTEL_2"><h2 class="  ">II</h2><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">1.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Loven trer i kraft fra den tid Kongen bestemmer. De ulike bestemmelsene kan settes i kraft til forskjellig tid.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">2.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Kongen kan gi overgangsregler.</td></tr></table></div></div></div></div>
+		</div>
+	</div>
+	<ul class="pager">
+
+		<li class="previous">
+        
+		</li>
+				<li class="complete">
+
+				</li>
+		<li class="next ">
+
+		</li>
+	</ul>
+
+
+	</div> <!-- / Wrapper-->
+
+	<div class="modal fade" id="deleModal" tabindex="-1" role="dialog" aria-labelledby="del" aria-hidden="true">
+		<div class="modal-dialog">
+			<div class="modal-content">
+				<div class="modal-header">
+					<button type="button" class="close" data-dismiss="modal" aria-hidden="true">&times;</button>
+					<p id="del" class="modal-title">Del dokument</p>
+				</div>
+						<div class="modal-body">
+							<input id="urlTextInput" aria-label="Lenken som fører til denne siden" class="form-control dele-url" value="https://lovdata.no/LTI/lov/2026-12-18-90" autoselect/>
+							<a class="btn btn-primary btn-block URL" tabindex="0" role="button">Kopier URL</a>
+							<a class="btn btn-primary btn-block twitter" href="" target="_blank" role="button">Del på X</a>
+							<a class="btn btn-primary btn-block facebook" href="" target="_blank" role="button">Del på Facebook</a>
+							<a class="btn btn-primary btn-block linkedin" href="" target="_blank" role="button">Del på LinkedIn</a>
+							<a class="btn btn-primary btn-block email" href="" role="button">Del på e-post</a>
+						</div>
+			</div>
+			<!-- /.modal-content -->
+		</div>
+		<!-- /.modal-dialog -->
+	</div><!-- /.modal -->
+
+</main>
+
+	<script type="text/javascript">
+		$('.btn.btn-primary.btn-block.URL').click(function () {
+			$(".btn.btn-primary.btn-block.URL").select();
+			// Copy text to clipboard
+			document.execCommand('copy');
+		});
+		$(document).ready(function () {
+			var isSafari = /Safari/.test(navigator.userAgent) && /Apple Computer/.test(navigator.vendor);
+			if (navigator.userAgent.match(/(iPhone|iPod|iPad)/i) || isSafari) { // iOS + Safari does not like to have this decoded
+			} else if (location.hash != '' && decodeURIComponent(location.hash) != location.hash) {
+				location.hash = decodeURIComponent(location.hash);
+			} else if (window.location.hash == '') {
+			}
+		});
+	</script>
+
+
+
+<aside role="region" aria-labelledby="faq" class="help closed hidden-xs">
+	<h1 class="sr-only" id="faq">Brukerveiledning</h1>
+	<div class="open-help">
+		<button aria-label="Åpne informasjon om brukerveiledning" aria-expanded="false">
+			<span aria-hidden="true" class="toggle-open ss-icon ss-symbolicons-block">&#x2753;</span>
+			<span aria-hidden="true" class="toggle-close ss-icon ss-symbolicons-block">&#x2421;</span>
+		</button>
+		<noscript>
+			<a aria-label="Gå til hjelpeside" class="open-help-noscript" href="/info/faq"></a>
+		</noscript>
+	</div>
+	<div class="help-container hiddenSidePanel" aria-hidden="true">
+		<h2>Trenger du brukerveiledning?</h2>
+		<p><a class="infolink" href="/info/faq">Få svar på ofte stilte spørsmål her (FAQ)</a></p>
+		<p>Lovdata kan dessverre ikke svare på spørsmål angående juridiske problemer. Lovdata kan heller ikke bidra med å tolke regelverket eller finne frem til rettsregler som passer i et bestemt tilfelle. Kontakt den offentlige etaten spørsmålet gjelder, eventuelt advokat eller rettshjelper hvis du har behov for slik bistand.</p>
+
+		<h2>Fant du ikke det du lette etter?</h2>
+		<p>Send en e-post til <a class="infolink" href="mailto:support@lovdata.no">support@lovdata.no</a></p>
+	</div>
+</aside>
+<footer class="footer">
+	<a href="/info/personvern#cookies" class="cookieInfo" aria-hidden="true"><i class="ss-icon ss-symbolicons-line">&#x1F36A;</i><span class="cookie-label">Om informasjonskapsler</span></a>
+	<ul class="footer-nav">
+		<li><a lang="en" href="/info/information_in_english">Information in English</a></li>
+		<li class="ld-hidden-xs"><p tabindex="0" class="popover-parent" data-placement="top" data-toggle="popover" data-trigger="focus hover" title="" data-content="Hold inne Ctrl-tasten (Cmd-tasten på Mac). Trykk samtidig på + for å forstørre eller - for å forminske.">Juster tekststørrelse<span class="sr-only">Hold inne Ctrl-tasten (Cmd-tasten på Mac). Trykk samtidig på + for å forstørre eller - for å forminske.</span></p></li>
+		<li class="visible-xs"><a href="/info/faq">Hjelp</a></li>
+		<li><a href="/info/kontakt">Kontakt</a></li>
+		<li><a href="/info/brukeravtale">Brukeravtale</a></li>
+	</ul>
+</footer>
+
+	</body>
+</html>
+
