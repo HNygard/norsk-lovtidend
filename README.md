@@ -27,13 +27,15 @@ To måter: i container (anbefalt — ingen installasjon på verten) eller direkt
 ### I container (Podman eller Docker)
 
 ```sh
-./run.sh                                # full oppdatering, alle år
+./run.sh                                # full oppdatering, alle år (kjører
+                                        # `php -d memory_limit=512M get.php`)
 ./run.sh php get.php 2025               # bare ett år
 ./run.sh php get.php 2025 2024-06-03    # bare kunngjøringer med teksten i URL-en
 ./run.sh php -v                         # vilkårlig kommando i containeren
 ```
 
 - Krever `podman` eller `docker` på verten, ikke PHP eller composer. `run.sh` velger podman om den finnes, ellers docker; `CONTAINER_ENGINE=docker ./run.sh` overstyrer. På SELinux-verter (Fedora/RHEL) legges `:z` på monteringen automatisk.
+- Full oppdatering uten argumenter kjører `php -d memory_limit=512M get.php`: PHPs standard minnegrense (128M) er for liten for en full kjøring (den dør rundt år 1994), 512M holder. Egne kommandoer (`./run.sh php ...`) sendes gjennom uendret — legg til `-d memory_limit=...` selv ved behov.
 - Første kjøring bygger imaget fra `Dockerfile` (basis-image er pinnet på tagg og digest) og kopierer composer-avhengighetene inn i `vendor/` (gitignoret).
 - Repoet monteres til `/app` i containeren, så `cache/` og de genererte filene (`norsk-lovtidend.json`, CSV-ene, HTML-ene) havner i arbeidstreet, eid av din egen bruker — ingen root-eide filer. Kjøringen lager også `norway-law-java/src/main/resources/laws/<år>/` med JSON per lov (til norway-law-java); den mappa er verken commitet eller gitignoret i dag.
 - Imaget bruker PHP 8.3, ikke 8.4+: den låste symfony/dom-crawler v5.4.21 bruker implisitt nullable-parametere, som PHP 8.4 deprecater, og `get.php`s feilhåndterer gjør deprecations om til fatale feil.
@@ -49,7 +51,9 @@ Først må avhengigheter hentes ned:
 
 Følgende kommando henter ned alle år. Sider for inneværende år caches 4 dager (dokumentene 20 dager), eldre år 2000 dager. HTML, CSV og JSON vil oppdateres.
 
-> php get.php
+> php -d memory_limit=512M get.php
+
+PHPs standard minnegrense (128M) er for liten for en full kjøring — den dør rundt år 1994; 512M holder. (Samme grense bruker `./run.sh` uten argumenter.)
 
 Krever PHP 8 — 8.3 eller eldre med den låste `composer.lock` (se over).
 

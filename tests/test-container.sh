@@ -139,18 +139,19 @@ else
   bad "R7 no build when image exists (code=$code, log=$(cat "$LOG"))"
 fi
 
-# R8: no args -> image default CMD used (no command after image name);
-#     mount is <repo>:/app. With args -> passed through after the image.
+# R8: no args -> full update runs `php -d memory_limit=512M get.php` (the
+#     image default CMD is plain `php get.php`; 128M is too small for a full
+#     run). With args -> passed through after the image, untouched.
 code=$(run_run_sh)
-expected="podman run --rm --userns=keep-id -v $REPO_ROOT:/app norsk-lovtidend:local"
-if [ "$code" = "exit=0" ] && log_has "$expected"; then
-  ok "R8a no args: mounts repo at /app, no command override"
+expected_base="podman run --rm --userns=keep-id -v $REPO_ROOT:/app norsk-lovtidend:local"
+if [ "$code" = "exit=0" ] && log_has "$expected_base php -d memory_limit=512M get.php"; then
+  ok "R8a no args: full update runs php -d memory_limit=512M get.php"
 else
   bad "R8a no args (code=$code, log=$(cat "$LOG"))"
 fi
 code=$(run_run_sh php -v)
-if [ "$code" = "exit=0" ] && log_has "$expected php -v"; then
-  ok "R8b args: passed through after the image name"
+if [ "$code" = "exit=0" ] && log_has "$expected_base php -v" && log_lacks "memory_limit"; then
+  ok "R8b args: passed through after the image name, no memory flag added"
 else
   bad "R8b args passthrough (code=$code, log=$(cat "$LOG"))"
 fi

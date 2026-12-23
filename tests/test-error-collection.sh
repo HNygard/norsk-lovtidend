@@ -14,6 +14,13 @@
 # cache, and the test asserts zero live GETs.
 #
 # Run from anywhere: sh tests/test-error-collection.sh
+#
+# Scenario D (Hallvard, 2026-12-23): a list page that links the same document
+# twice (page-boundary overlap, as seen for six LTII/forskrift docs in 2026)
+# must still produce output lists where each document appears once: the run
+# dedups on the document id (the URL, which keys the cache) when building the
+# output, keeping the first occurrence, and logs how many duplicates it
+# removed.
 
 set -u
 
@@ -27,6 +34,8 @@ DOC_ERR1=2025-03-28-5     # LOV-2025-03-28-5, new law, stripped -> error
 DOC_ERR2=2025-04-10-8     # LOV-2025-04-10-8, new law, stripped -> error
 DOC_FALLBACK=2025-02-07-1 # LOV-2025-02-07-1, amending law, stripped -> law-id fallback
 DOC_CLEAN=2025-04-10-9    # LOV-2025-04-10-9, new law, kept intact, linked last
+DOC_DUP_LTII=2026-06-19-1226 # real LTII/forskrift doc, one of the six 2026
+                             # page-boundary duplicates; linked twice in scenario D
 
 make_scratch() {
     T=$1
@@ -157,6 +166,66 @@ grep -q '"shortName": "LOV-2025-02-07-1"' \
     || bad "fallback shortName is the law id in the flushed per-law JSON"
 [ "$(grep -c 'GET https' "$C/run.log")" -eq 0 ] \
     && ok "fallback run made no live GETs" || bad "fallback run made no live GETs"
+
+# --- Scenario D: the same document linked twice (page-boundary overlap) must
+# appear once in every output list; the run dedups on the document id (URL)
+# when building the output, keeping the first occurrence. Covers both a lov
+# (itemsLaw) and a real LTII/forskrift duplicate (itemsLocalRegulation — the
+# case that motivated the fix: six LTII docs double-linked in 2026). ---
+D="$TMP/d"
+make_scratch "$D"
+mkdir -p "$D/cache/2025/LTII-forskrift"
+cp "$REPO_ROOT/cache/2026/LTII-forskrift/$DOC_DUP_LTII.html" \
+   "$D/cache/2025/LTII-forskrift/$DOC_DUP_LTII.html"
+cat > "$D/cache/2025/paged-list/offset-0.html" <<EOF
+<!DOCTYPE html>
+<html lang="no"><body>
+<main id="main-content">
+<section>
+<div class="documentList">
+<a href="/dokument/LTI/lov/$DOC_ERR1">Lov A</a>
+<a href="/dokument/LTI/lov/$DOC_ERR2">Lov B</a>
+<a href="/dokument/LTI/lov/$DOC_FALLBACK">Lov C</a>
+<a href="/dokument/LTI/lov/$DOC_CLEAN">Lov D</a>
+<a href="/dokument/LTI/lov/$DOC_CLEAN">Lov D again</a>
+<a href="/dokument/LTII/forskrift/$DOC_DUP_LTII">Forskrift E</a>
+<a href="/dokument/LTII/forskrift/$DOC_DUP_LTII">Forskrift E again</a>
+</div>
+<p class="center-align">Viser 1 - 7 av 7 treff</p>
+</section>
+</main>
+</body></html>
+EOF
+rc=$(run_get "$D")
+[ "$rc" -eq 0 ] && ok "scenario D: run with duplicate links exits 0" \
+    || bad "scenario D: run with duplicate links exits 0 (got $rc)"
+grep -q '"itemCountLaws": 4' "$D/norsk-lovtidend.json" 2>/dev/null \
+    && ok "scenario D: global law count is 4 (duplicate not counted twice)" \
+    || bad "scenario D: global law count is 4 (duplicate not counted twice)"
+grep -q '"itemCountLocalRegulations": 1' "$D/norsk-lovtidend.json" 2>/dev/null \
+    && ok "scenario D: global local-regulation count is 1 (LTII duplicate not counted twice)" \
+    || bad "scenario D: global local-regulation count is 1 (LTII duplicate not counted twice)"
+grep -q '"itemCount": 5' "$D/norsk-lovtidend.json" 2>/dev/null \
+    && ok "scenario D: per-year itemCount is 5 (4 lov + 1 lokal forskrift)" \
+    || bad "scenario D: per-year itemCount is 5 (4 lov + 1 lokal forskrift)"
+for f in norsk-lovtidend.json norsk-lovtidend---lov.csv lov.html; do
+    n=$(grep -o "dokument/LTI/lov/$DOC_CLEAN" "$D/$f" 2>/dev/null | wc -l)
+    [ "$n" -eq 1 ] && ok "scenario D: duplicated lov appears once in $f" \
+        || bad "scenario D: duplicated lov appears once in $f (got $n)"
+done
+for f in norsk-lovtidend.json norsk-lovtidend---lokalForskrift.csv lokalForskrift.html; do
+    n=$(grep -o "dokument/LTII/forskrift/$DOC_DUP_LTII" "$D/$f" 2>/dev/null | wc -l)
+    [ "$n" -eq 1 ] && ok "scenario D: duplicated LTII forskrift appears once in $f" \
+        || bad "scenario D: duplicated LTII forskrift appears once in $f (got $n)"
+done
+[ "$(grep -c 'dedup: removed duplicate occurrence' "$D/run.log")" -eq 2 ] \
+    && ok "scenario D: run logs both removed duplicates" \
+    || bad "scenario D: run logs both removed duplicates"
+[ "$(find "$D/norway-law-java/src/main/resources/laws" -name '*.json' 2>/dev/null | wc -l)" -eq 4 ] \
+    && ok "scenario D: four per-law JSONs (cache keyed by document id)" \
+    || bad "scenario D: four per-law JSONs (cache keyed by document id)"
+[ "$(grep -c 'GET https' "$D/run.log")" -eq 0 ] \
+    && ok "scenario D: no live GETs" || bad "scenario D: no live GETs"
 
 echo "passed: $PASS, failed: $FAIL"
 [ "$FAIL" -eq 0 ]

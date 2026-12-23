@@ -5,11 +5,18 @@
 #
 # Usage:
 #   ./run.sh                                full update (all years; fresh cache
-#                                           pages are reused, see README)
+#                                           pages are reused, see README).
+#                                           Runs `php -d memory_limit=512M
+#                                           get.php`: PHP's default 128M is too
+#                                           small for a full run (it dies around
+#                                           year 1994); 512M is enough.
 #   ./run.sh php get.php 2025               update one year only
 #   ./run.sh php get.php 2025 2024-06-03    only announcements whose URL
 #                                           contains the given text
 #   ./run.sh php -v                         any other command in the container
+#                                           (passed through as-is; add your own
+#                                           -d memory_limit=... if it needs more
+#                                           than PHP's default 128M)
 #
 # The repo is mounted at /app, so the cache and the generated files land in
 # this working tree, owned by your user (no root-owned files). The composer
@@ -80,5 +87,7 @@ if [ $# -gt 0 ]; then
   fi
   exec "$ENGINE" run --rm $USER_ARGS -v "$PWD:/app$MOUNT_SUFFIX" "$IMAGE" "$@"
 else
-  exec "$ENGINE" run --rm $USER_ARGS -v "$PWD:/app$MOUNT_SUFFIX" "$IMAGE"
+  # Full update: pass the command explicitly instead of relying on the image
+  # CMD, so the PHP memory limit can be raised (see the usage note above).
+  exec "$ENGINE" run --rm $USER_ARGS -v "$PWD:/app$MOUNT_SUFFIX" "$IMAGE" php -d memory_limit=512M get.php
 fi
