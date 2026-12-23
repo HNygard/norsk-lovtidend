@@ -1,17 +1,17 @@
 #!/bin/sh
 # Tests for get.php's collect-errors behavior (Hallvard, 2026-12-23): the run
 # processes every entry, collects per-entry errors instead of stopping at the
-# first one, reports them all at the end, exits 3 and writes no output files
-# when any error occurred; a clean run exits 0 and writes the outputs.
+# first one, reports them all at the end, exits 3 and writes no dataset output
+# files (main JSON/CSV/HTML and the per-law norway-law-java JSONs, which are
+# staged and only flushed when the dataset is complete) when any error
+# occurred; a clean run exits 0 and writes the outputs.
 #
 # Fixtures: four real law documents from the committed cache/2025, copied into
 # a scratch working tree, plus a crafted list page linking exactly those four.
 # A strip step (run inside the container) removes the Korttittel meta row from
-# three of them: two new laws (must be collected as errors) and one amending
-# law (must get the law-id fallback, not an error). The fourth doc is left
-# intact and linked last, proving the run continued past the errors.
-# No network: everything is served from the scratch cache, and the test
-# asserts zero live GETs.
+# chosen docs: new laws must be collected as errors, an amending law must get
+# the law-id fallback. No network: everything is served from the scratch
+# cache, and the test asserts zero live GETs.
 #
 # Run from anywhere: sh tests/test-error-collection.sh
 
@@ -76,43 +76,57 @@ run_get() {
     echo $?
 }
 
+strip_docs() {
+    T=$1
+    shift
+    (cd "$T" && ./run.sh php strip.php "$@") > "$T/strip.log" 2>&1
+}
+
 TMP=$(mktemp -d)
 trap 'rm -rf "$TMP"' EXIT
 
 # --- Scenario A: two new laws without Korttittel must be collected, not fatal ---
 A="$TMP/a"
 make_scratch "$A"
-(cd "$A" && ./run.sh php strip.php \
+strip_docs "$A" \
     "cache/2025/LTI-lov/$DOC_ERR1.html" \
     "cache/2025/LTI-lov/$DOC_ERR2.html" \
-    "cache/2025/LTI-lov/$DOC_FALLBACK.html") > "$A/strip.log" 2>&1 \
+    "cache/2025/LTI-lov/$DOC_FALLBACK.html" \
     && ok "fixture strip ran" || bad "fixture strip ran"
 
 rc=$(run_get "$A")
 [ "$rc" -eq 3 ] && ok "error run exits 3" || bad "error run exits 3 (got $rc)"
-grep -q 'ERROR REPORT' "$A/run.log" \
-    && ok "error report printed at end" || bad "error report printed at end"
+grep -q 'ERROR REPORT: 2 entries failed' "$A/run.log" \
+    && ok "error report at end counts exactly the two failed entries" \
+    || bad "error report at end counts exactly the two failed entries"
 grep -q 'LOV-2025-03-28-5' "$A/run.log" \
     && ok "first error law in report" || bad "first error law in report"
 grep -q 'LOV-2025-04-10-8' "$A/run.log" \
     && ok "second error law in report (run continued past the first error)" \
     || bad "second error law in report (run continued past the first error)"
-[ -f "$A/norway-law-java/src/main/resources/laws/2025/$DOC_FALLBACK.json" ] \
-    && ok "amending law without Korttittel processed via fallback, not an error" \
-    || bad "amending law without Korttittel processed via fallback, not an error"
-grep -q '"shortName": "LOV-2025-02-07-1"' \
-    "$A/norway-law-java/src/main/resources/laws/2025/$DOC_FALLBACK.json" 2>/dev/null \
-    && ok "fallback shortName is the law id" || bad "fallback shortName is the law id"
-[ -f "$A/norway-law-java/src/main/resources/laws/2025/$DOC_CLEAN.json" ] \
-    && ok "clean doc linked last was processed after the errors" \
-    || bad "clean doc linked last was processed after the errors"
+grep -q 'LOV-2025-02-07-1' "$A/run.log" \
+    && bad "amending fallback law is NOT in the error report" \
+    || ok "amending fallback law is NOT in the error report"
+grep -q 'LOV-2025-04-10-9' "$A/run.log" \
+    && bad "clean law is NOT in the error report" \
+    || ok "clean law is NOT in the error report"
+for d in $DOC_ERR1 $DOC_ERR2 $DOC_FALLBACK $DOC_CLEAN; do
+    [ -f "$A/cache/2025/LTI-lov/$d.html.extracted_text.json" ] \
+        && ok "entry $d was processed (extracted_text sidecar written)" \
+        || bad "entry $d was processed (extracted_text sidecar written)"
+done
 [ ! -f "$A/norsk-lovtidend.json" ] \
-    && ok "no output files written when errors occurred" \
-    || bad "no output files written when errors occurred"
+    && ok "no main output files written when errors occurred" \
+    || bad "no main output files written when errors occurred"
+[ "$(find "$A/norway-law-java" -name '*.json' 2>/dev/null | wc -l)" -eq 0 ] \
+    && ok "no per-law norway-law-java JSONs written when errors occurred" \
+    || bad "no per-law norway-law-java JSONs written when errors occurred"
+[ ! -d "$A/norway-law-java/.staging" ] \
+    && ok "staging dir cleaned up on error" || bad "staging dir cleaned up on error"
 [ "$(grep -c 'GET https' "$A/run.log")" -eq 0 ] \
     && ok "error run made no live GETs" || bad "error run made no live GETs"
 
-# --- Scenario B: clean run exits 0 and writes the outputs ---
+# --- Scenario B: clean run exits 0 and writes all outputs ---
 B="$TMP/b"
 make_scratch "$B"
 rc=$(run_get "$B")
@@ -122,8 +136,27 @@ rc=$(run_get "$B")
 grep -q '"itemCountLaws": 4' "$B/norsk-lovtidend.json" 2>/dev/null \
     && ok "clean run output contains all four entries" \
     || bad "clean run output contains all four entries"
+[ "$(find "$B/norway-law-java/src/main/resources/laws" -name '*.json' 2>/dev/null | wc -l)" -eq 4 ] \
+    && ok "clean run flushes all four per-law JSONs" \
+    || bad "clean run flushes all four per-law JSONs"
+[ ! -d "$B/norway-law-java/.staging" ] \
+    && ok "staging dir cleaned up after flush" || bad "staging dir cleaned up after flush"
 [ "$(grep -c 'GET https' "$B/run.log")" -eq 0 ] \
     && ok "clean run made no live GETs" || bad "clean run made no live GETs"
+
+# --- Scenario C: amending law without Korttittel gets the law id through the gate ---
+C="$TMP/c"
+make_scratch "$C"
+strip_docs "$C" "cache/2025/LTI-lov/$DOC_FALLBACK.html" \
+    && ok "scenario C strip ran" || bad "scenario C strip ran"
+rc=$(run_get "$C")
+[ "$rc" -eq 0 ] && ok "fallback-only run exits 0" || bad "fallback-only run exits 0 (got $rc)"
+grep -q '"shortName": "LOV-2025-02-07-1"' \
+    "$C/norway-law-java/src/main/resources/laws/2025/$DOC_FALLBACK.json" 2>/dev/null \
+    && ok "fallback shortName is the law id in the flushed per-law JSON" \
+    || bad "fallback shortName is the law id in the flushed per-law JSON"
+[ "$(grep -c 'GET https' "$C/run.log")" -eq 0 ] \
+    && ok "fallback run made no live GETs" || bad "fallback run made no live GETs"
 
 echo "passed: $PASS, failed: $FAIL"
 [ "$FAIL" -eq 0 ]

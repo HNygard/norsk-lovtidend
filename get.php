@@ -26,6 +26,8 @@ $updateDate = date('d.m.Y H:i:s');
 
 $lawsNotPresent = array();
 $errors = array();
+$lawJsonStaging = __DIR__ . '/norway-law-java/.staging';
+clearLawJsonStaging($lawJsonStaging);
 
 $obj = new stdClass();
 $obj->lastUpdated = $updateDate;
@@ -57,7 +59,6 @@ for($year = date('Y'); $year >= 1980; $year--) {
 	mkdirIfNotExists($cache_location . '/' . $year . '/LTI-lov-full');
 	mkdirIfNotExists($cache_location . '/' . $year . '/LTI-forskrift-full');
 	mkdirIfNotExists($cache_location . '/' . $year . '/LTII-forskrift-full');
-    mkdirIfNotExists(__DIR__  . '/norway-law-java/src/main/resources/laws/' . $year . '/');
 	$offset = 0;
 	$maxOffset = 10;
     $lastPageDescription = null;
@@ -457,8 +458,9 @@ for($year = date('Y'); $year >= 1980; $year--) {
                     $lawText->chapters[] = $current_chapter;
                 }
                 if (!$reading_error && $cacheFolder == 'LTI-lov') {
+                    mkdirIfNotExists($lawJsonStaging . '/' . $year);
                     file_put_contents(
-                        __DIR__ . '/norway-law-java/src/main/resources/laws/' . $year . '/' . $cacheHtmlName . '.json',
+                        $lawJsonStaging . '/' . $year . '/' . $cacheHtmlName . '.json',
                         json_encode($lawText, JSON_PRETTY_PRINT ^ JSON_UNESCAPED_UNICODE ^ JSON_UNESCAPED_SLASHES)
                     );
                 }
@@ -520,12 +522,15 @@ for($year = date('Y'); $year >= 1980; $year--) {
 }
 
 if (count($errors) > 0) {
-    echo '=== ERROR REPORT: ' . count($errors) . ' entries failed, no output files written ===' . chr(10);
+    echo '=== ERROR REPORT: ' . count($errors) . ' entries failed; dataset outputs NOT written'
+        . ' (norsk-lovtidend.json, CSV, HTML, norway-law-java per-law JSON) ===' . chr(10);
     foreach ($errors as $err) {
         echo $err['year'] . ' ' . $err['url'] . ' :: ' . $err['error'] . chr(10);
     }
+    clearLawJsonStaging($lawJsonStaging);
     exit(3);
 }
+flushLawJsonStaging($lawJsonStaging, __DIR__ . '/norway-law-java/src/main/resources/laws');
 
 file_put_contents(__DIR__ . '/norsk-lovtidend.json', json_encode($obj, JSON_PRETTY_PRINT ^ JSON_UNESCAPED_SLASHES ^ JSON_UNESCAPED_UNICODE));
 
@@ -690,6 +695,31 @@ function mkdirIfNotExists($dir) {
     if(!file_exists($dir)) {
         mkdir($dir, 0777, true);
     }
+}
+
+function clearLawJsonStaging($dir) {
+    if (!is_dir($dir)) {
+        return;
+    }
+    foreach (glob($dir . '/*/*.json') ?: array() as $f) {
+        unlink($f);
+    }
+    foreach (glob($dir . '/*', GLOB_ONLYDIR) ?: array() as $d) {
+        rmdir($d);
+    }
+    rmdir($dir);
+}
+
+function flushLawJsonStaging($staging, $lawsDir) {
+    if (!is_dir($staging)) {
+        return;
+    }
+    foreach (glob($staging . '/*/*.json') ?: array() as $src) {
+        $destDir = $lawsDir . '/' . basename(dirname($src));
+        mkdirIfNotExists($destDir);
+        rename($src, $destDir . '/' . basename($src));
+    }
+    clearLawJsonStaging($staging);
 }
 
 
