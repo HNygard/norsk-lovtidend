@@ -13,6 +13,7 @@ set_error_handler(function ($errno, $errstr, $errfile, $errline) {
 });
 
 require __DIR__ . '/vendor/autoload.php';
+require __DIR__ . '/shortname.php';
 use Symfony\Component\DomCrawler\Crawler;
 
 $cacheTimeSecondsThisYear_paging = 60 * 60 * 24 * 4;
@@ -320,7 +321,7 @@ for($year = date('Y'); $year >= 1980; $year--) {
                 $lawText = new stdClass();
                 $lawText->lawId = $objAnn->dato;
                 $lawText->lawName = str_strip_if_ends_with($objAnn->title, '.');
-                $lawText->shortName = $objAnn->korttittel;
+                $lawText->shortName = resolveShortName($objAnn);
                 $lawText->authorityDescription = null;
                 $lawText->chapters = array();
 
