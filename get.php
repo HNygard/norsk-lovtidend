@@ -530,6 +530,45 @@ if (count($errors) > 0) {
     clearLawJsonStaging($lawJsonStaging);
     exit(3);
 }
+
+// De-duplicate when building the output: the same document can be linked from
+// two list pages (page-boundary overlap), and was then added to the output
+// lists twice. The URL path is the document id and keys the cache, so dedup on
+// the URL; keep the first occurrence so each document appears once in the
+// JSON, the CSVs and the HTML lists. Counts are recomputed from the deduped
+// arrays so they stay consistent with the lists.
+$seenDocumentUrls = array();
+foreach ($obj->announcementsPerYear as $objYear) {
+    $removedUrls = array();
+    foreach (array('itemsLaw', 'itemsNationalRegulation', 'itemsLocalRegulation') as $prop) {
+        $deduped = array();
+        foreach ($objYear->$prop as $objAnn) {
+            if (isset($seenDocumentUrls[$objAnn->url])) {
+                $removedUrls[] = $objAnn->url;
+                continue;
+            }
+            $seenDocumentUrls[$objAnn->url] = true;
+            $deduped[] = $objAnn;
+        }
+        $objYear->$prop = $deduped;
+    }
+    foreach ($removedUrls as $url) {
+        logInfo('dedup: removed duplicate occurrence of ' . $url
+            . ' (same document linked more than once; kept first occurrence)');
+    }
+    $objYear->itemCount = count($objYear->itemsLaw)
+        + count($objYear->itemsNationalRegulation)
+        + count($objYear->itemsLocalRegulation);
+}
+$obj->itemCountLaws = 0;
+$obj->itemCountNationalRegulations = 0;
+$obj->itemCountLocalRegulations = 0;
+foreach ($obj->announcementsPerYear as $objYear) {
+    $obj->itemCountLaws += count($objYear->itemsLaw);
+    $obj->itemCountNationalRegulations += count($objYear->itemsNationalRegulation);
+    $obj->itemCountLocalRegulations += count($objYear->itemsLocalRegulation);
+}
+
 flushLawJsonStaging($lawJsonStaging, __DIR__ . '/norway-law-java/src/main/resources/laws');
 
 file_put_contents(__DIR__ . '/norsk-lovtidend.json', json_encode($obj, JSON_PRETTY_PRINT ^ JSON_UNESCAPED_SLASHES ^ JSON_UNESCAPED_UNICODE));
