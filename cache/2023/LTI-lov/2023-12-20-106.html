@@ -1,0 +1,472 @@
+
+<!DOCTYPE html
+>
+<html lang="no" class="no-js">
+
+<head>
+	
+	<!-- Le styles --><link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Caveat">
+	<!-- Modaal -->
+	<link rel="stylesheet" href="/resources/css/modaal.min.css"><!--[if lt IE 9]><![endif]--><!-- Le scripts --><script>
+			var dev = false;
+		</script>
+		<!-- Plausible -->
+		<script defer data-domain="lovdata.no" src="https://plausible.io/js/plausible.js"></script>
+		<!-- End Plausible --><!-- Modaal --><link rel="icon" href="/resources/img/logo/new/lovdata-logosymbol-stortingsrod.svg" type="image/svg+xml" sizes="16x16 32x32 48x48 64x64">
+	<link rel="apple-touch-icon-precomposed" href="/resources/img/logo/new/lovdata-logosymbol-stortingsrod.svg" type="image/svg+xml" sizes="152x152">
+	<link rel="apple-touch-icon" href="/resources/img/logo/new/lovdata-logosymbol-stortingsrod.svg" type="image/svg+xml" sizes="152x152">
+
+	<meta charset="utf-8">
+	<title>Lov om endringar i helselovgivinga (organisatoriske endringar i sentral helseforvaltning) - Lovdata</title>
+	<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5">
+	<meta name="google-site-verification" content="ENJVlOsNC5zBiaC_PChgiRbBrUBjN6P-Owo6nwS9--Q"/>
+	<meta name="application-name" content="Lovdata"/>
+	<meta property="fb:admins" content="711945576, 714678011"/>
+		<meta name="robots" content="noodp">
+		<meta name="description" content="Endringslov til smittevernlova mv.">
+		<meta name="twitter:card" content="summary"/>
+		<meta name="twitter:description" content="Endringslov til smittevernlova mv.">
+		<meta name="twitter:site" content="@lovdata"/>
+		<meta name="twitter:title" content="Lov om endringar i helselovgivinga (organisatoriske endringar i sentral helseforvaltning)"/>
+</head>
+
+	<body class="template-document">
+
+	<div aria-hidden="true" class="print-logo">
+		<img src="/resources/img/logo/new/lovdata-logo-primaer.svg" alt="Lovdata-logo"/>
+	</div>
+
+	<div id="skiplinks">
+		<a href="#main-content">Til hovedinnhold</a>
+	</div>
+
+<header>
+	<div class="ld-navbar" id="ld-navbar">
+
+		<a class="logo" href="/" aria-label="Til forsiden"></a>
+
+				<button class="open-search" aria-label="Åpne søk">
+			<i class="ss-icon ss-symbolicons-block" aria-hidden="true">&#x1F50D;</i>
+		</button>
+
+		<div class="middleContainer">
+			<a tabindex="0" role="button" aria-label="Åpne/lukk meny" class="menu_toggler" aria-expanded="false">
+				<span></span>
+			</a>
+
+			<form class="mainSearch" role="search" id="sok" action="/sok" METHOD="get">
+
+
+				<script>
+					document.addEventListener("DOMContentLoaded", function () {
+						const searchInput = document.getElementById("globSearch");
+						const form = document.querySelector("form");
+
+						form.addEventListener("submit", function () {
+							searchInput.classList.add("loading");
+						});
+
+						searchInput.addEventListener('keydown', event => { //Turn textarea into input.
+							if (event.code === 'Enter') {
+								event.preventDefault();
+								form.submit();
+								searchInput.classList.add("loading");
+							}
+						});
+					});
+
+					var searchInDocumentPlaceholder = '';
+					var searchInDocument = '';
+
+					// JavaScript function to monitor input and apply changes
+					document.addEventListener("DOMContentLoaded", function () {
+						const searchInput = document.getElementById("globSearch");
+						const form = document.getElementById("sok");
+						const wordCounter = document.getElementById("word-counter");
+						const freeSearchHelpText = document.getElementById("freesearch-help-text");
+						const bottomInfo = document.getElementById("search-bottom-info");
+
+						searchInput.placeholder = 'Søk med opp til fem søkeord eller skriv lengre for å gjøre et frisøk'
+
+						// Handle changes to the form class and action
+						searchInput.addEventListener("input", function () {
+							var startsWithQuote = (searchInput.value.startsWith("\"") || searchInput.value.startsWith("\'") || searchInput.value.startsWith("«"));
+							var blankSpaceCount = (searchInput.value.match(/ ./g) || []).length;
+							if (blankSpaceCount !== 0) {
+								blankSpaceCount += 1;
+							}
+
+							if (blankSpaceCount > 5 && !startsWithQuote) {
+								wordCounter.style.visibility = "visible"
+								searchInput.classList.add("expanded");
+
+								// Change the form action to "/frisok"
+								form.setAttribute("action", "/frisok");
+								form.setAttribute("method", "POST");
+								wordCounter.innerHTML = searchInput.value.length + "/500";
+								freeSearchHelpText.innerHTML = 'Nå gjør du et frisøk. Du kan stille et spørsmål, forklare en situasjon eller beskrive hva du leter etter.'
+								searchInput.classList.add("frisok-icon")
+							} else {
+								if (blankSpaceCount === 0) {
+									bottomInfo.style.display = "none"
+								} else {
+									bottomInfo.style.display = "flex"
+									wordCounter.innerHTML = blankSpaceCount + "/5";
+									freeSearchHelpText.innerHTML = 'Bruk mer enn fem søkeord for å gjøre et frisøk.'
+								}
+
+								searchInput.classList.remove("expanded");
+								searchInput.classList.remove("frisok-icon")
+
+								form.setAttribute("action", "/sok"); // Set the form action back to "/sok"
+								form.setAttribute("method", "GET");
+							}
+						});
+
+						const updateHeightOfSearchBox = () => {
+							var expandedSearchField = 0
+							searchInput.style.height = 'auto';
+							const newHeightOfInput = expandedSearchField + searchInput.scrollHeight;
+							searchInput.style.height = newHeightOfInput + 'px';
+						};
+						searchInput.addEventListener('input', updateHeightOfSearchBox);
+					});
+				</script>
+
+				<div class="search">
+					<label class="sr-only" for="globSearch">Søketekst</label>
+					<span class="search-box-container">
+						<div class="search-box-container-absolute">
+							<textarea class="search-input" type="text" id="globSearch" name="q"
+							
+							placeholder="Søk med opp til fem søkeord eller skriv lengre for å gjøre et frisøk"></textarea>
+							<div class="search-bottom-info" id="search-bottom-info">
+								<div class="freesearch-help-text" id="freesearch-help-text"></div>
+								<div class="word-counter" id="word-counter" title="Dersom du bruker mer enn fem søkeord vil du utføre et frisøk"></div>
+							</div>
+						</div>
+					</span>
+					<input type="submit" class="submit" value="Søk">
+					<div class="close-mobile-search">Avbryt</div>
+				</div>
+			</form>
+		</div>
+		<a class="pro-login" href="/pro&#x2f;LTI&#x2f;lov&#x2f;2023-12-20-106" title="Logg inn"><span>Logg inn</span><i class="ss-icon ss-symbolicons-block">&#x1F512;</i></a>
+	</div>
+</header>
+	<nav aria-labelledby="menuHeader">
+		<h1 class="sr-only" id="menuHeader">Hovedmeny</h1>
+		<!-- Menu content -->
+		<div class="leftPanel">
+		<div class="left-menu" aria-hidden="true">
+			<div class="menu-item-container hidden">
+				<ul class="top-level-menu">
+					<li class="resIcon top-level">
+						<div class="gmi-container leftIcon">
+							<button class="gliding-menu-item menuTgl" aria-expanded="false">Rettskilder</button>
+						</div>
+						<ul class="second-level-menu hiddenSubMenu" aria-hidden="true">
+							<li class="lovIcon second-level-icon resources">
+								<div class="gmi-container leftIcon">
+									<a class="gliding-menu-item" href="/register/lover">Lover</a>
+								</div>
+							</li>
+							<li class="sntForIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/forskrifter">Sentrale forskrifter mv.</a></div>
+							</li>
+							<li class="lokForIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/lokaleForskrifter">Lokale forskrifter</a></div>
+							</li>
+							<li class="ltIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/lovtidend">Norsk Lovtidend</a></div>
+							</li>
+							<li class="storVedIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/stortingsvedtak">Stortingsvedtak</a></div>
+							</li>
+							<li class="eosIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/eosAvtalen">EØS-avtalen</a></div>
+							</li>
+							<li class="traIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/traktater">Norges traktater</a></div>
+							</li>
+							<li class="decIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/avgjørelser">Rettsavgjørelser</a></div>
+							</li>
+							<li class="trrIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/trygderetten">Trygderettssaker</a></div>
+							</li>
+							<li class="tarIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/tariffavtaler">Tariffavtaler</a></div>
+							</li>
+							<li class="forarbeidIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/husleietvistutvalget">Husleietvistutvalget</a></div>
+							</li>
+							<li class="forarbeidIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/personvernnemnda">Personvernnemnda</a></div>
+							</li>
+							<li class="sphIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/sph">Statens Personalhåndbok</a></div>
+							</li>
+							<li class="lovIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/loverEngelsk">Translated acts</a></div>
+							</li>
+							<li class="sntForIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/forskrifterEngelsk">Translated regulations</a></div>
+							</li>
+							<li class="decIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/avgjørelserEngelsk">Translated decisions</a></div>
+							</li>
+						</ul>
+					</li>
+					<li class="servIcon top-level">
+						<div class="gmi-container leftIcon">
+							<button class="gliding-menu-item menuTgl">Tjenester</button>
+						</div>
+						<ul class="second-level-menu hiddenSubMenu" aria-hidden="true">
+							<li class="proIcon second-level-icon">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="https://pro.lovdata.no">Lovdata Pro</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="https://www.europalov.no">Europalov.no</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/api">API</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/rss">RSS-feed</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/eli">ELI (beta)</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/publikasjoner">E-publikasjoner</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/tjenester/tidsskrift">Tidsskrifter</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="https://hjelp.lovdata.no/article/170-sokeoppdrag-og-utskrifter">Søkeoppdrag</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="http://hjelp.lovdata.no/article/97-kursinformasjon">Kurs</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/eksamen">Eksamen</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/landslov">Landsloven</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/22juli">22. juli-saken</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/advokater">Advokatoversikt</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/lenker">Lenker</a>
+								</div>
+							</li>
+						</ul>
+					</li>
+					<li class="infIcon top-level">
+						<div class="gmi-container leftIcon">
+							<button class="gliding-menu-item menuTgl">Om Lovdata</button>
+						</div>
+						<ul class="second-level-menu hiddenSubMenu" aria-hidden="true">
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/om_lovdata">Generell informasjon</a></div>
+							</li>
+							<li>
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/brukeravtale">Brukeravtale</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/redaktoransvar">Redaktøransvar</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/kontakt">Kontakt oss</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/milopolicy">Miljøpolicy</a></div>
+							</li>
+						</ul>
+					</li>
+				</ul>
+
+				<ul class="top-level-menu">
+					<li class="menuItm grlIcon top-level btmIcon">
+						<div class="gmi-container leftIcon"><a class="gliding-menu-item grl" href="https://grunnloven.lovdata.no">Grunnloven</a></div>
+					</li>
+					<li class="menuItm cookIcon top-level btmIcon">
+						<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/info/personvern">Personvern</a></div>
+					</li>
+					<li class="menuItm linkedinIcon top-level btmIcon">
+						<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="https://www.linkedin.com/company/lovdata/">Linkedin</a></div>
+					</li>
+				</ul>
+			</div>
+		</div>
+		</div>
+	</nav>
+
+<main id="main-content" class="docMain">
+
+
+	<script type="text/javascript">
+		var documentURL = "/dokument/LTI/lov/2023-12-20-106";
+	</script>
+
+	<section aria-labelledby="toolHeader">
+		<h1 class="sr-only" id="toolHeader">Verktøylinje</h1>
+		<div class="fixed-header">
+			<div class="dropdown-wrap">
+				<div class="bgcDoc">
+					<p aria-hidden="true">Lov om endringar i helselovgivinga (organisatoriske endringar i sentral helseforvaltning)</p>
+				</div>
+			</div>
+			<a class="open-meta-list open-meta-list-dropdown"><i class="ss-icon  ss-symbolicons-block">&#xEE00;</i></a>
+			<ul class="meta-list">
+				<li>
+					<a role="button" aria-label="Skriv ut" href="javascript:print()" class="tooltip-parent" data-toggle="tooltip" data-placement="bottom" title="Skriv ut"><i aria-hidden="true" class="ss-icon ss-symbolicons-block">&#x2399;</i></a>
+				</li>
+						<li>
+							<a role="button" tabindex="0" aria-label="Del dokument" class="tooltip-parent share-dokument" data-toggle="tooltip" data-placement="bottom" title="Del dokument" data-id="https://lovdata.no/LTI/lov/2023-12-20-106"><i aria-hidden="true" class="ss-icon  ss-symbolicons-block">&#xF601;</i></a>
+						</li>
+			</ul>
+			<ul class="meta-list-dropdown">
+				<li class="mobile-only"><a><i class="ss-icon ss-symbolicons-block">&#x2399;</i>Skriv ut</a></li>
+						<li><a tabindex="0" role="button" class="share-dokument" data-id="https://lovdata.no/LTI/lov/2023-12-20-106"><i aria-hidden="true" class="ss-icon  ss-symbolicons-block">&#xF601;</i>Del dokument</a></li>
+			</ul>
+		</div>
+
+	</section>
+
+
+	<div class="outer-main-content specialDoc gazetteBorder ">
+				<div class="docStatusBanner gazette"><p>Opprinnelig kunngjort versjon</p></div>
+				<div class="printDocStatusBanner gazette"><p>Opprinnelig kunngjort versjon</p></div>
+		<div class="lt-inner-main-content main-content" > 
+			<div class="header inner-max-width">
+				<p class="hjemmel small gray"></p>
+			</div>
+
+			<div id="map" class="map"></div>
+
+<div id="maincolOneColumn"><div id="lovdataDocument" class=" commentWidget desktop"><div class="lt-ajour-varsel"><a href="/static/lovtidend/ltavd1/2023/nl-20231220-106.pdf" target="blank" role="button" class="btn btn-default docView"><img src="/resources/images/blue-document-pdf.png" alt="PDF-ikon" class="freeBtnIcon"/>PDF-versjon</a><a href="/static/lovtidend/ltavd1/2023/nl-20231220-106.pdf.asc" target="blank" role="button" class="btn btn-default docView"><img src="/resources/images/lock.png" alt="Hengelås-ikon" class="freeBtnIcon"/>Signatur</a><a href="/xml/LTI/nl-20231220-106.xml" target="blank" role="button" class="btn btn-default docView"><img src="/resources/images/blue-document-node.png" alt="Dokument-ikon" class="freeBtnIcon"/>XML-versjon</a></div><div class=" metaWrapper" id="documentMeta"><table style="width:100%" class="metaTitle"><tr><td class="metaTitleEmblem mediumIcons lightgray"><img width="40" style="background-size: 100%" src="/resources/images/document/lovtidend-skjold.png" alt="Norsk Lovtidend logo"/></td><td class="metaTitleText"><h1 aria-labelledby="docStatus">Lov om endringar i helselovgivinga (organisatoriske endringar i sentral helseforvaltning)</h1></td></tr></table><table class=" meta" style="width:100%"><tbody><tr class="odd"><th class=" metafieldLabel">Dato</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_dato">LOV-2023-12-20-106</td></tr><tr class="even"><th class=" metafieldLabel">Departement</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_departement">Helse- og omsorgsdepartementet</td></tr><tr class="odd"><th class=" metafieldLabel">Ikrafttredelse</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_ikraft">Kongen fastset</td></tr><tr class="even"><th class=" metafieldLabel">Endrer</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_endrer"><a data-id="lov/1973-03-09-14" class=" reference" href="/lov/1973-03-09-14">LOV-1973-03-09-14</a>, <a data-id="lov/1992-12-04-132" class=" reference" href="/lov/1992-12-04-132">LOV-1992-12-04-132</a>, <a data-id="lov/1994-08-05-55" class=" reference" href="/lov/1994-08-05-55">LOV-1994-08-05-55</a>, <a data-id="lov/1999-07-02-61" class=" reference" href="/lov/1999-07-02-61">LOV-1999-07-02-61</a>, <a data-id="lov/1999-07-02-63" class=" reference" href="/lov/1999-07-02-63">LOV-1999-07-02-63</a>, <a data-id="lov/2011-06-24-29" class=" reference" href="/lov/2011-06-24-29">LOV-2011-06-24-29</a>, <a data-id="lov/2011-06-24-30" class=" reference" href="/lov/2011-06-24-30">LOV-2011-06-24-30</a>, <a data-id="lov/2017-02-10-5" class=" reference" href="/lov/2017-02-10-5">LOV-2017-02-10-5</a></td></tr><tr class="odd"><th class=" metafieldLabel">Kunngjort</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_kunngjort">20.12.2023   kl. 11.40</td></tr><tr class="even"><th class=" metafieldLabel">Journalnr</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_journalfoert">2023-1427</td></tr><tr class="odd"><th class=" metafieldLabel">Korttittel</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_korttittel">Endringslov til smittevernlova mv.</td></tr></tbody></table></div><div class="metaBottom"></div><hr class="red"/><div id="documentBody"><p data-uid="0" class="morTag_mf small no-text-indent marg"><a data-id="forarbeid/prop-11-l-202324" class=" reference" href="/forarbeid/prop-11-l-202324">Prop.11 L (2023–2024)</a>, <a data-id="forarbeid/inns-113-l-202324" class=" reference" href="/forarbeid/inns-113-l-202324">Innst.113 L (2023–2024)</a>, <a data-id="forarbeid/lovvedtak-20-202324" class=" reference" href="/forarbeid/lovvedtak-20-202324">Lovvedtak 20 (2023–2024)</a>. Stortingets første og andre gongs behandling hv. 12. og 15. desember 2023. Fremja av Helse- og omsorgsdepartementet.</p><p data-uid="0" class="morTag_amf small no-text-indent avsnitt">Endringar i følgjande lover:</p><table data-level="1" class="morTag_nf small leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_nf small leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">1</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><a data-id="lov/2017-02-10-5" class=" reference" href="/lov/2017-02-10-5">Lov 10. februar 2017 nr. 5 om endringer i tobakksskadeloven (gjennomføring av direktiv 2014/40/EU og standardiserte tobakkspakninger)</a>.</td></tr></table><table data-level="1" class="morTag_nf small leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_nf small leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">2</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><a data-id="lov/1992-12-04-132" class=" reference" href="/lov/1992-12-04-132">Lov 4. desember 1992 nr. 132 om legemidler m.v. (legemiddelloven)</a>.</td></tr></table><table data-level="1" class="morTag_nf small leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_nf small leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">3</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><a data-id="lov/1973-03-09-14" class=" reference" href="/lov/1973-03-09-14">Lov 9. mars 1973 nr. 14 om vern mot tobakksskader (tobakksskadeloven)</a>.</td></tr></table><table data-level="1" class="morTag_nf small leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_nf small leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">4</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><a data-id="lov/1994-08-05-55" class=" reference" href="/lov/1994-08-05-55">Lov 5. august 1994 nr. 55 om vern mot smittsomme sykdommer</a>.</td></tr></table><table data-level="1" class="morTag_nf small leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_nf small leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">5</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><a data-id="lov/1999-07-02-61" class=" reference" href="/lov/1999-07-02-61">Lov 2. juli 1999 nr. 61 om spesialisthelsetjenesten m.m. (spesialisthelsetjenesteloven)</a>.</td></tr></table><table data-level="1" class="morTag_nf small leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_nf small leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">6</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><a data-id="lov/1999-07-02-63" class=" reference" href="/lov/1999-07-02-63">Lov 2. juli 1999 nr. 63 om pasient- og brukerrettigheter (pasient- og brukerrettighetsloven)</a>.</td></tr></table><table data-level="1" class="morTag_nf small leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_nf small leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">7</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><a data-id="lov/2011-06-24-29" class=" reference" href="/lov/2011-06-24-29">Lov 24. juni 2011 nr. 29 om folkehelsearbeid (folkehelseloven)</a>.</td></tr></table><table data-level="1" class="morTag_nf small leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_nf small leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">8</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><a data-id="lov/2011-06-24-30" class=" reference" href="/lov/2011-06-24-30">Lov 24. juni 2011 nr. 30 om kommunale helse- og omsorgstjenester m.m. (helse- og omsorgstjenesteloven)</a>.</td></tr></table><a class="namedAnchor" name="kapI"></a><a class="namedAnchor" name="kapi"></a><div data-level="1" data-id="KAPITTEL_1" data-refID="kapI" class="morTag_bz center kapittel" id="KAPITTEL_1"><h2 class="  ">I</h2><div classid="" container="true" class="morTag_dokumentendring" data-document="lov/2017-02-10-5 lov/1992-12-04-132 lov/1973-03-09-14"><div classid="" container="true" class="morTag_endring" data-change-part="lov/2017-02-10-5 lov/1992-12-04-132/§21a lov/1973-03-09-14/§34a/ledd/1 lov/1973-03-09-14/§35/ledd/2"><p data-uid="0" class="morTag_am no-text-indent avsnitt">I følgjande føresegner blir «Statens legemiddelverk» endra til «Direktoratet for medisinske produkter»:</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">1.</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><a data-id="lov/2017-02-10-5" class=" reference" href="/lov/2017-02-10-5">lov 10. februar 2017 nr. 5 om endringer i tobakksskadeloven</a> §§ 34 a første ledd og 35 andre ledd</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">2.</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><a data-id="lov/1992-12-04-132/§21a" class=" reference" href="/lov/1992-12-04-132/%C2%A721a">lov 4. desember 1992 nr. 132 om legemidler m.v. § 21 a</a></td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">3.</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><a data-id="lov/1973-03-09-14/§35" class=" reference" href="/lov/1973-03-09-14/%C2%A735">lov 9. mars 1973 nr. 14 om vern mot tobakksskader § 35 andre ledd</a>.</td></tr></table></div></div></div><a class="namedAnchor" name="kapII"></a><a class="namedAnchor" name="kapii"></a><div data-level="1" data-id="KAPITTEL_2" data-refID="kapII" class="morTag_bz center kapittel" id="KAPITTEL_2"><h2 class="  ">II</h2><div classid="" container="true" class="morTag_dokumentendring" data-document="lov/1994-08-05-55"><p data-uid="0" class="morTag_am no-text-indent avsnitt">I <a data-id="lov/1994-08-05-55" class=" reference" href="/lov/1994-08-05-55">lov 5. august 1994 nr. 55 om vern mot smittsomme sykdommer</a> blir det gjort følgjande endringar:<span class="break">&nbsp;</span></p><div classid="" container="true" class="morTag_endring" data-add-new-part="lov/1994-08-05-55/§3-8/ledd/2"><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/1994-08-05-55/§3-8" class=" reference" href="/lov/1994-08-05-55/%C2%A73-8">§ 3-8</a> nytt andre ledd skal lyde:</p><p data-uid="0" class="morTag_a avsnitt">Departementet har ansvar for å sikre nødvendig vaksineforsyning og vaksineberedskap.</p></div><span class="break">&nbsp;</span><div classid="" container="true" class="morTag_endring" data-change-part="lov/1994-08-05-55/§3-8/ledd/2 lov/1994-08-05-55/§3-8/ledd/3"><p data-uid="0" class="morTag_am no-text-indent avsnitt">Noverande andre og tredje ledd blir tredje og fjerde ledd.</p></div><span class="break">&nbsp;</span><div classid="" container="true" class="morTag_endring" data-change-part="lov/1994-08-05-55/§3-8/ledd/4"><p data-uid="0" class="morTag_am no-text-indent avsnitt">Noverande fjerde ledd blir femte ledd og skal lyde:</p><p data-uid="0" class="morTag_a avsnitt">Når det ved et alvorlig utbrudd av en allmennfarlig smittsom sykdom er nødvendig å vaksinere befolkningen eller deler av den med en gang for at folkehelsen ikke skal bli vesentlig skadelidende, kan Helsedirektoratet påby vaksinering etter tredje ledd og tiltak etter fjerde ledd.</p></div><span class="break">&nbsp;</span><div classid="" container="true" class="morTag_endring" data-change-part="lov/1994-08-05-55/§3-8/ledd/5"><p data-uid="0" class="morTag_am no-text-indent avsnitt">Noverande femte ledd blir nytt sjette ledd.</p></div><span class="break">&nbsp;</span><div classid="" container="true" class="morTag_endring" data-change-part="lov/1994-08-05-55/§7-9"><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/1994-08-05-55/§7-9" class=" reference" href="/lov/1994-08-05-55/%C2%A77-9">§ 7-9</a> skal lyde:</p><a class="documentPart_scrollMargin" name="§7-9"></a><a name="PARAGRAF_7-9"></a><div data-id="PARAGRAF_7-9" class="morTag_xp display-only paragraf" id="PARAGRAF_7-9"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 7-9.</span><span class=" paragrafTittel "><em class=" ">Folkehelseinstituttet</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Folkehelseinstituttet er statens smitteverninstitutt. Folkehelseinstituttet skal overvåke den nasjonale epidemiologiske situasjonen og delta i overvåkingen av den internasjonale epidemiologiske situasjonen, utføre helseanalyser og drive forskning på smittevernområdet. Folkehelseinstituttet kan behandle helseopplysninger og andre personopplysninger som er nødvendig for å gjennomføre disse oppgavene.</p><p data-uid="0" class="morTag_a avsnitt">Folkehelseinstituttet skal gi smittevernfaglige råd og bistand til helsepersonell, kommuner, fylkeskommuner og statlige virksomheter i forbindelse med oppklaring og kontroll av utbrudd av smittsomme sykdommer.<span class="break">&nbsp;</span></p></div></div><div classid="" container="true" class="morTag_endring" data-change-part="lov/1994-08-05-55/§7-10/ledd/1"><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/1994-08-05-55/§7-10" class=" reference" href="/lov/1994-08-05-55/%C2%A77-10">§ 7-10 første ledd</a> skal lyde:</p><p data-uid="0" class="morTag_a avsnitt">Helsedirektoratet skal, ved å utføre myndighetsoppgaver, medvirke til at befolkningens behov for tjenester og tiltak blir dekket i forbindelse med smittsomme sykdommer.</p></div></div></div><a class="namedAnchor" name="kapIII"></a><a class="namedAnchor" name="kapiii"></a><div data-level="1" data-id="KAPITTEL_3" data-refID="kapIII" class="morTag_bz center kapittel" id="KAPITTEL_3"><h2 class="  ">III</h2><div classid="" container="true" class="morTag_dokumentendring" data-document="lov/1999-07-02-61"><div classid="" container="true" class="morTag_endring" data-change-part="lov/1999-07-02-61/§7-3/ledd/1"><p data-uid="0" class="morTag_am no-text-indent avsnitt">I <a data-id="lov/1999-07-02-61" class=" reference" href="/lov/1999-07-02-61">lov 2. juli 1999 nr. 61 om spesialisthelsetjenesten m.m.</a> skal <a data-id="lov/1999-07-02-61/§7-3" class=" reference" href="/lov/1999-07-02-61/%C2%A77-3">§ 7-3 første ledd</a> lyde:</p><p data-uid="0" class="morTag_a avsnitt">Helsedirektoratet skal utvikle, formidle og vedlikeholde nasjonale faglige retningslinjer og veiledere som understøtter de mål som er satt for helse- og omsorgstjenesten. Departementet kan bestemme på hvilke områder direktoratet skal utarbeide slike retningslinjer og veiledere. Retningslinjer og veiledere skal baseres på kunnskap om god praksis og skal bidra til kontinuerlig forbedring av virksomhet og tjenester.</p></div></div></div><a class="namedAnchor" name="kapIV"></a><a class="namedAnchor" name="kapiv"></a><div data-level="1" data-id="KAPITTEL_4" data-refID="kapIV" class="morTag_bz center kapittel" id="KAPITTEL_4"><h2 class="  ">IV</h2><div classid="" container="true" class="morTag_dokumentendring" data-document="lov/1999-07-02-63"><p data-uid="0" class="morTag_am no-text-indent avsnitt">I <a data-id="lov/1999-07-02-63" class=" reference" href="/lov/1999-07-02-63">lov 2. juli 1999 nr. 63 om pasient- og brukerrettigheter</a> blir det gjort følgjande endringar i <a data-id="lov/1999-07-02-63/§7-2" class=" reference" href="/lov/1999-07-02-63/%C2%A77-2">§ 7-2</a>:<span class="break">&nbsp;</span></p><div classid="" container="true" class="morTag_endring" data-change-part="lov/1999-07-02-63/§7-2/ledd/1"><p data-uid="0" class="morTag_am no-text-indent avsnitt">Første ledd skal lyde:</p><p data-uid="0" class="morTag_a avsnitt">Pasient eller bruker eller dennes representant som mener at bestemmelsene i <a data-id="lov/1999-07-02-63/kap2" class=" reference" href="/lov/1999-07-02-63/kap2">kapittel 2</a> med unntak av <a data-id="lov/1999-07-02-63/§2-4a" class=" reference" href="/lov/1999-07-02-63/%C2%A72-4a">§ 2-4 a</a>, <a data-id="lov/1999-07-02-63/kap3" class=" reference" href="/lov/1999-07-02-63/kap3">kapitlene 3</a> og <a data-id="lov/1999-07-02-63/kap4" class=" reference" href="/lov/1999-07-02-63/kap4">4</a>, samt <a data-id="lov/1999-07-02-63/§5-1" class=" reference" href="/lov/1999-07-02-63/%C2%A75-1">§ 5-1</a>, <a data-id="lov/1999-07-02-63/§6-2" class=" reference" href="/lov/1999-07-02-63/%C2%A76-2">§ 6-2</a> og <a data-id="lov/1999-07-02-63/§6-3" class=" reference" href="/lov/1999-07-02-63/%C2%A76-3">§ 6-3</a> er brutt, kan klage til statsforvalteren. Nasjonalt klageorgan for helsetjenesten er klageinstans for enkeltvedtak etter <a data-id="lov/1999-07-02-63/§2-4a" class=" reference" href="/lov/1999-07-02-63/%C2%A72-4a">§ 2-4 a</a>. Klagen sendes til den som har truffet enkeltvedtaket eller avgjørelsen.</p></div><span class="break">&nbsp;</span><div classid="" container="true" class="morTag_endring" data-repeal-part="lov/1999-07-02-63/§7-2/ledd/2 lov/1999-07-02-63/§7-2/ledd/3 lov/1999-07-02-63/§7-2/ledd/4"><p data-uid="0" class="morTag_am no-text-indent avsnitt">Andre til fjerde ledd blir oppheva. Noverande femte ledd blir andre ledd. Noverande sjette ledd blir tredje ledd og skal lyde:</p><p data-uid="0" class="morTag_a avsnitt">Pasientens eller brukerens representant etter første ledd er den som har fullmakt til å klage på pasientens eller brukerens vegne, eller som har samtykkekompetanse etter <a data-id="lov/1999-07-02-63/kap4" class=" reference" href="/lov/1999-07-02-63/kap4">kapittel 4</a>. Fullmektig som ikke er advokat, skal legge frem skriftlig fullmakt.</p></div></div></div><a class="namedAnchor" name="kapV"></a><a class="namedAnchor" name="kapv"></a><div data-level="1" data-id="KAPITTEL_5" data-refID="kapV" class="morTag_bz center kapittel" id="KAPITTEL_5"><h2 class="  ">V</h2><div classid="" container="true" class="morTag_dokumentendring" data-document="lov/2011-06-24-29"><p data-uid="0" class="morTag_am no-text-indent avsnitt">I <a data-id="lov/2011-06-24-29" class=" reference" href="/lov/2011-06-24-29">lov 24. juni 2011 nr. 29 om folkehelsearbeid</a> blir det gjort følgjande endringar:<span class="break">&nbsp;</span></p><div classid="" container="true" class="morTag_endring" data-change-part="lov/2011-06-24-29/§24"><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/2011-06-24-29/§24" class=" reference" href="/lov/2011-06-24-29/%C2%A724">§ 24</a> skal lyde:</p><a class="documentPart_scrollMargin" name="§24"></a><a name="PARAGRAF_24"></a><div data-id="PARAGRAF_24" class="morTag_xp display-only paragraf" id="PARAGRAF_24"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 24.</span><span class=" paragrafTittel "><em class=" ">Helsedirektoratets ansvar</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Helsedirektoratet skal ha oversikt over folkehelsen og forhold som påvirker folkehelsen, følge med på at folkehelsearbeidet er i samsvar med utfordringer på folkehelseområdet, bidra til å iverksette nasjonal politikk på folkehelseområdet og være en pådriver for kunnskapsbasert folkehelsearbeid, blant annet gjennom utvikling av nasjonale normer og standarder for godt folkehelsearbeid.</p><p data-uid="0" class="morTag_a avsnitt">Helsedirektoratet skal gi kommuner, fylkeskommuner, statsforvaltere og andre statlige institusjoner, helsepersonell og befolkningen informasjon, råd og veiledning om strategier og tiltak i folkehelsearbeidet. Direktoratet skal videre gjøre tilgjengelig opplysninger som grunnlag for kommunenes og fylkeskommunenes oversikter etter §§ 5 og 21. Opplysningene skal være basert på statistikk Folkehelseinstituttet har utarbeidet på grunnlag av de sentrale helseregistrene etter <a data-id="lov/2014-06-20-43/§19" class=" reference" href="/lov/2014-06-20-43/%C2%A719">helseregisterloven §§ 19</a> flg., samt annen relevant statistikk. Direktoratet skal gi bistand, råd, veiledning og informasjon i den forbindelse.</p><p data-uid="0" class="morTag_a avsnitt">Departementet kan i forskrift gi utfyllende bestemmelser om opplysninger som skal gjøres tilgjengelig for kommunen og fylkeskommunen.<span class="break">&nbsp;</span></p></div></div><div classid="" container="true" class="morTag_endring" data-change-part="lov/2011-06-24-29/§25"><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/2011-06-24-29/§25" class=" reference" href="/lov/2011-06-24-29/%C2%A725">§ 25</a> skal lyde:</p><a class="documentPart_scrollMargin" name="§25"></a><a name="PARAGRAF_25"></a><div data-id="PARAGRAF_25" class="morTag_xp display-only paragraf" id="PARAGRAF_25"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 25.</span><span class=" paragrafTittel "><em class=" ">Folkehelseinstituttets ansvar</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Folkehelseinstituttet skal drive forskning og oppsummere kunnskap på folkehelseområdet.</p><p data-uid="0" class="morTag_a avsnitt">Folkehelseinstituttet skal i forbindelse med eksponering for helseskadelige miljøfaktorer bistå kommuner, fylkeskommuner, statsforvaltere og andre statlige institusjoner, helsepersonell og befolkningen for å sikre beskyttelse av befolkningens helse.<span class="break">&nbsp;</span></p></div></div><div classid="" container="true" class="morTag_endring" data-change-part="lov/2011-06-24-29/§28/ledd/3/setning/1"><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/2011-06-24-29/§28" class=" reference" href="/lov/2011-06-24-29/%C2%A728">§ 28 tredje ledd første punktum</a> skal lyde:</p><p data-uid="0" class="morTag_a avsnitt">Departementet kan i forskrift gi nærmere bestemmelser om kommunens beredskap innen miljørettet helsevern, og om meldeplikt for kommuner, helseforetak og helsepersonell til statlige helsemyndigheter om miljøhendelser eller mistanke om utbrudd av sykdom relatert til eksponering for helseskadelige miljøfaktorer.</p></div></div></div><a class="namedAnchor" name="kapVI"></a><a class="namedAnchor" name="kapvi"></a><div data-level="1" data-id="KAPITTEL_6" data-refID="kapVI" class="morTag_bz center kapittel" id="KAPITTEL_6"><h2 class="  ">VI</h2><div classid="" container="true" class="morTag_dokumentendring" data-document="lov/2011-06-24-30"><div classid="" container="true" class="morTag_endring" data-change-part="lov/2011-06-24-30/§12-5/ledd/1"><p data-uid="0" class="morTag_am no-text-indent avsnitt">I <a data-id="lov/2011-06-24-30" class=" reference" href="/lov/2011-06-24-30">lov 24. juni 2011 nr. 30 om kommunale helse- og omsorgstjenester m.m.</a> skal <a data-id="lov/2011-06-24-30/§12-5" class=" reference" href="/lov/2011-06-24-30/%C2%A712-5">§ 12-5 første ledd</a> lyde:</p><p data-uid="0" class="morTag_a avsnitt">Helsedirektoratet skal utvikle, formidle og vedlikeholde nasjonale faglige retningslinjer og veiledere som understøtter de mål som er satt for helse- og omsorgstjenesten. Departementet kan bestemme på hvilke områder direktoratet skal utarbeide slike retningslinjer og veiledere. Retningslinjer og veiledere skal baseres på kunnskap om god praksis og skal bidra til kontinuerlig forbedring av virksomhet og tjenester.</p></div></div></div><a class="namedAnchor" name="kapVII"></a><a class="namedAnchor" name="kapvii"></a><div data-level="1" data-id="KAPITTEL_7" data-refID="kapVII" class="morTag_bz center kapittel" id="KAPITTEL_7"><h2 class="  ">VII</h2><p data-uid="0" class="morTag_a avsnitt">Loven gjeld frå den tida Kongen fastset. Kongen kan setje i verk dei einskilde føresegnene til ulike tider</p></div></div></div></div>
+		</div>
+	</div>
+	<ul class="pager">
+
+		<li class="previous">
+        
+		</li>
+				<li class="complete">
+
+				</li>
+		<li class="next ">
+
+		</li>
+	</ul>
+
+
+	</div> <!-- / Wrapper-->
+
+	<div class="modal fade" id="deleModal" tabindex="-1" role="dialog" aria-labelledby="del" aria-hidden="true">
+		<div class="modal-dialog">
+			<div class="modal-content">
+				<div class="modal-header">
+					<button type="button" class="close" data-dismiss="modal" aria-hidden="true">&times;</button>
+					<p id="del" class="modal-title">Del dokument</p>
+				</div>
+						<div class="modal-body">
+							<input id="urlTextInput" aria-label="Lenken som fører til denne siden" class="form-control dele-url" value="https://lovdata.no/LTI/lov/2023-12-20-106" autoselect/>
+							<a class="btn btn-primary btn-block URL" tabindex="0" role="button">Kopier URL</a>
+							<a class="btn btn-primary btn-block twitter" href="" target="_blank" role="button">Del på X</a>
+							<a class="btn btn-primary btn-block facebook" href="" target="_blank" role="button">Del på Facebook</a>
+							<a class="btn btn-primary btn-block linkedin" href="" target="_blank" role="button">Del på LinkedIn</a>
+							<a class="btn btn-primary btn-block email" href="" role="button">Del på e-post</a>
+						</div>
+			</div>
+			<!-- /.modal-content -->
+		</div>
+		<!-- /.modal-dialog -->
+	</div><!-- /.modal -->
+
+</main>
+
+	<script type="text/javascript">
+		$('.btn.btn-primary.btn-block.URL').click(function () {
+			$(".btn.btn-primary.btn-block.URL").select();
+			// Copy text to clipboard
+			document.execCommand('copy');
+		});
+		$(document).ready(function () {
+			var isSafari = /Safari/.test(navigator.userAgent) && /Apple Computer/.test(navigator.vendor);
+			if (navigator.userAgent.match(/(iPhone|iPod|iPad)/i) || isSafari) { // iOS + Safari does not like to have this decoded
+			} else if (location.hash != '' && decodeURIComponent(location.hash) != location.hash) {
+				location.hash = decodeURIComponent(location.hash);
+			} else if (window.location.hash == '') {
+			}
+		});
+	</script>
+
+
+
+<aside role="region" aria-labelledby="faq" class="help closed hidden-xs">
+	<h1 class="sr-only" id="faq">Brukerveiledning</h1>
+	<div class="open-help">
+		<button aria-label="Åpne informasjon om brukerveiledning" aria-expanded="false">
+			<span aria-hidden="true" class="toggle-open ss-icon ss-symbolicons-block">&#x2753;</span>
+			<span aria-hidden="true" class="toggle-close ss-icon ss-symbolicons-block">&#x2421;</span>
+		</button>
+		<noscript>
+			<a aria-label="Gå til hjelpeside" class="open-help-noscript" href="/info/faq"></a>
+		</noscript>
+	</div>
+	<div class="help-container hiddenSidePanel" aria-hidden="true">
+		<h2>Trenger du brukerveiledning?</h2>
+		<p><a class="infolink" href="/info/faq">Få svar på ofte stilte spørsmål her (FAQ)</a></p>
+		<p>Lovdata kan dessverre ikke svare på spørsmål angående juridiske problemer. Lovdata kan heller ikke bidra med å tolke regelverket eller finne frem til rettsregler som passer i et bestemt tilfelle. Kontakt den offentlige etaten spørsmålet gjelder, eventuelt advokat eller rettshjelper hvis du har behov for slik bistand.</p>
+
+		<h2>Fant du ikke det du lette etter?</h2>
+		<p>Send en e-post til <a class="infolink" href="mailto:support@lovdata.no">support@lovdata.no</a></p>
+	</div>
+</aside>
+<footer class="footer">
+	<a href="/info/personvern#cookies" class="cookieInfo" aria-hidden="true"><i class="ss-icon ss-symbolicons-line">&#x1F36A;</i><span class="cookie-label">Om informasjonskapsler</span></a>
+	<ul class="footer-nav">
+		<li><a lang="en" href="/info/information_in_english">Information in English</a></li>
+		<li class="ld-hidden-xs"><p tabindex="0" class="popover-parent" data-placement="top" data-toggle="popover" data-trigger="focus hover" title="" data-content="Hold inne Ctrl-tasten (Cmd-tasten på Mac). Trykk samtidig på + for å forstørre eller - for å forminske.">Juster tekststørrelse<span class="sr-only">Hold inne Ctrl-tasten (Cmd-tasten på Mac). Trykk samtidig på + for å forstørre eller - for å forminske.</span></p></li>
+		<li class="visible-xs"><a href="/info/faq">Hjelp</a></li>
+		<li><a href="/info/kontakt">Kontakt</a></li>
+		<li><a href="/info/brukeravtale">Brukeravtale</a></li>
+	</ul>
+</footer>
+
+	</body>
+</html>
+

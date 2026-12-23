@@ -1,0 +1,472 @@
+
+<!DOCTYPE html
+>
+<html lang="no" class="no-js">
+
+<head>
+	
+	<!-- Le styles --><link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Caveat">
+	<!-- Modaal -->
+	<link rel="stylesheet" href="/resources/css/modaal.min.css"><!--[if lt IE 9]><![endif]--><!-- Le scripts --><script>
+			var dev = false;
+		</script>
+		<!-- Plausible -->
+		<script defer data-domain="lovdata.no" src="https://plausible.io/js/plausible.js"></script>
+		<!-- End Plausible --><!-- Modaal --><link rel="icon" href="/resources/img/logo/new/lovdata-logosymbol-stortingsrod.svg" type="image/svg+xml" sizes="16x16 32x32 48x48 64x64">
+	<link rel="apple-touch-icon-precomposed" href="/resources/img/logo/new/lovdata-logosymbol-stortingsrod.svg" type="image/svg+xml" sizes="152x152">
+	<link rel="apple-touch-icon" href="/resources/img/logo/new/lovdata-logosymbol-stortingsrod.svg" type="image/svg+xml" sizes="152x152">
+
+	<meta charset="utf-8">
+	<title>Forskrift om endring i forskrift om sikkerhet og beredskap i kraftforsyningen (kraftberedskapsforskriften) - Lovdata</title>
+	<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5">
+	<meta name="google-site-verification" content="ENJVlOsNC5zBiaC_PChgiRbBrUBjN6P-Owo6nwS9--Q"/>
+	<meta name="application-name" content="Lovdata"/>
+	<meta property="fb:admins" content="711945576, 714678011"/>
+		<meta name="robots" content="noodp">
+		<meta name="description" content="Endr. i kraftberedskapsforskriften">
+		<meta name="twitter:card" content="summary"/>
+		<meta name="twitter:description" content="Endr. i kraftberedskapsforskriften">
+		<meta name="twitter:site" content="@lovdata"/>
+		<meta name="twitter:title" content="Forskrift om endring i forskrift om sikkerhet og beredskap i kraftforsyningen (kraftberedskapsforskriften)"/>
+</head>
+
+	<body class="template-document">
+
+	<div aria-hidden="true" class="print-logo">
+		<img src="/resources/img/logo/new/lovdata-logo-primaer.svg" alt="Lovdata-logo"/>
+	</div>
+
+	<div id="skiplinks">
+		<a href="#main-content">Til hovedinnhold</a>
+	</div>
+
+<header>
+	<div class="ld-navbar" id="ld-navbar">
+
+		<a class="logo" href="/" aria-label="Til forsiden"></a>
+
+				<button class="open-search" aria-label="Åpne søk">
+			<i class="ss-icon ss-symbolicons-block" aria-hidden="true">&#x1F50D;</i>
+		</button>
+
+		<div class="middleContainer">
+			<a tabindex="0" role="button" aria-label="Åpne/lukk meny" class="menu_toggler" aria-expanded="false">
+				<span></span>
+			</a>
+
+			<form class="mainSearch" role="search" id="sok" action="/sok" METHOD="get">
+
+
+				<script>
+					document.addEventListener("DOMContentLoaded", function () {
+						const searchInput = document.getElementById("globSearch");
+						const form = document.querySelector("form");
+
+						form.addEventListener("submit", function () {
+							searchInput.classList.add("loading");
+						});
+
+						searchInput.addEventListener('keydown', event => { //Turn textarea into input.
+							if (event.code === 'Enter') {
+								event.preventDefault();
+								form.submit();
+								searchInput.classList.add("loading");
+							}
+						});
+					});
+
+					var searchInDocumentPlaceholder = '';
+					var searchInDocument = '';
+
+					// JavaScript function to monitor input and apply changes
+					document.addEventListener("DOMContentLoaded", function () {
+						const searchInput = document.getElementById("globSearch");
+						const form = document.getElementById("sok");
+						const wordCounter = document.getElementById("word-counter");
+						const freeSearchHelpText = document.getElementById("freesearch-help-text");
+						const bottomInfo = document.getElementById("search-bottom-info");
+
+						searchInput.placeholder = 'Søk med opp til fem søkeord eller skriv lengre for å gjøre et frisøk'
+
+						// Handle changes to the form class and action
+						searchInput.addEventListener("input", function () {
+							var startsWithQuote = (searchInput.value.startsWith("\"") || searchInput.value.startsWith("\'") || searchInput.value.startsWith("«"));
+							var blankSpaceCount = (searchInput.value.match(/ ./g) || []).length;
+							if (blankSpaceCount !== 0) {
+								blankSpaceCount += 1;
+							}
+
+							if (blankSpaceCount > 5 && !startsWithQuote) {
+								wordCounter.style.visibility = "visible"
+								searchInput.classList.add("expanded");
+
+								// Change the form action to "/frisok"
+								form.setAttribute("action", "/frisok");
+								form.setAttribute("method", "POST");
+								wordCounter.innerHTML = searchInput.value.length + "/500";
+								freeSearchHelpText.innerHTML = 'Nå gjør du et frisøk. Du kan stille et spørsmål, forklare en situasjon eller beskrive hva du leter etter.'
+								searchInput.classList.add("frisok-icon")
+							} else {
+								if (blankSpaceCount === 0) {
+									bottomInfo.style.display = "none"
+								} else {
+									bottomInfo.style.display = "flex"
+									wordCounter.innerHTML = blankSpaceCount + "/5";
+									freeSearchHelpText.innerHTML = 'Bruk mer enn fem søkeord for å gjøre et frisøk.'
+								}
+
+								searchInput.classList.remove("expanded");
+								searchInput.classList.remove("frisok-icon")
+
+								form.setAttribute("action", "/sok"); // Set the form action back to "/sok"
+								form.setAttribute("method", "GET");
+							}
+						});
+
+						const updateHeightOfSearchBox = () => {
+							var expandedSearchField = 0
+							searchInput.style.height = 'auto';
+							const newHeightOfInput = expandedSearchField + searchInput.scrollHeight;
+							searchInput.style.height = newHeightOfInput + 'px';
+						};
+						searchInput.addEventListener('input', updateHeightOfSearchBox);
+					});
+				</script>
+
+				<div class="search">
+					<label class="sr-only" for="globSearch">Søketekst</label>
+					<span class="search-box-container">
+						<div class="search-box-container-absolute">
+							<textarea class="search-input" type="text" id="globSearch" name="q"
+							
+							placeholder="Søk med opp til fem søkeord eller skriv lengre for å gjøre et frisøk"></textarea>
+							<div class="search-bottom-info" id="search-bottom-info">
+								<div class="freesearch-help-text" id="freesearch-help-text"></div>
+								<div class="word-counter" id="word-counter" title="Dersom du bruker mer enn fem søkeord vil du utføre et frisøk"></div>
+							</div>
+						</div>
+					</span>
+					<input type="submit" class="submit" value="Søk">
+					<div class="close-mobile-search">Avbryt</div>
+				</div>
+			</form>
+		</div>
+		<a class="pro-login" href="/pro&#x2f;LTI&#x2f;forskrift&#x2f;2024-12-18-3273" title="Logg inn"><span>Logg inn</span><i class="ss-icon ss-symbolicons-block">&#x1F512;</i></a>
+	</div>
+</header>
+	<nav aria-labelledby="menuHeader">
+		<h1 class="sr-only" id="menuHeader">Hovedmeny</h1>
+		<!-- Menu content -->
+		<div class="leftPanel">
+		<div class="left-menu" aria-hidden="true">
+			<div class="menu-item-container hidden">
+				<ul class="top-level-menu">
+					<li class="resIcon top-level">
+						<div class="gmi-container leftIcon">
+							<button class="gliding-menu-item menuTgl" aria-expanded="false">Rettskilder</button>
+						</div>
+						<ul class="second-level-menu hiddenSubMenu" aria-hidden="true">
+							<li class="lovIcon second-level-icon resources">
+								<div class="gmi-container leftIcon">
+									<a class="gliding-menu-item" href="/register/lover">Lover</a>
+								</div>
+							</li>
+							<li class="sntForIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/forskrifter">Sentrale forskrifter mv.</a></div>
+							</li>
+							<li class="lokForIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/lokaleForskrifter">Lokale forskrifter</a></div>
+							</li>
+							<li class="ltIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/lovtidend">Norsk Lovtidend</a></div>
+							</li>
+							<li class="storVedIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/stortingsvedtak">Stortingsvedtak</a></div>
+							</li>
+							<li class="eosIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/eosAvtalen">EØS-avtalen</a></div>
+							</li>
+							<li class="traIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/traktater">Norges traktater</a></div>
+							</li>
+							<li class="decIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/avgjørelser">Rettsavgjørelser</a></div>
+							</li>
+							<li class="trrIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/trygderetten">Trygderettssaker</a></div>
+							</li>
+							<li class="tarIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/tariffavtaler">Tariffavtaler</a></div>
+							</li>
+							<li class="forarbeidIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/husleietvistutvalget">Husleietvistutvalget</a></div>
+							</li>
+							<li class="forarbeidIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/personvernnemnda">Personvernnemnda</a></div>
+							</li>
+							<li class="sphIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/sph">Statens Personalhåndbok</a></div>
+							</li>
+							<li class="lovIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/loverEngelsk">Translated acts</a></div>
+							</li>
+							<li class="sntForIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/forskrifterEngelsk">Translated regulations</a></div>
+							</li>
+							<li class="decIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/avgjørelserEngelsk">Translated decisions</a></div>
+							</li>
+						</ul>
+					</li>
+					<li class="servIcon top-level">
+						<div class="gmi-container leftIcon">
+							<button class="gliding-menu-item menuTgl">Tjenester</button>
+						</div>
+						<ul class="second-level-menu hiddenSubMenu" aria-hidden="true">
+							<li class="proIcon second-level-icon">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="https://pro.lovdata.no">Lovdata Pro</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="https://www.europalov.no">Europalov.no</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/api">API</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/rss">RSS-feed</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/eli">ELI (beta)</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/publikasjoner">E-publikasjoner</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/tjenester/tidsskrift">Tidsskrifter</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="https://hjelp.lovdata.no/article/170-sokeoppdrag-og-utskrifter">Søkeoppdrag</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="http://hjelp.lovdata.no/article/97-kursinformasjon">Kurs</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/eksamen">Eksamen</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/landslov">Landsloven</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/22juli">22. juli-saken</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/advokater">Advokatoversikt</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/lenker">Lenker</a>
+								</div>
+							</li>
+						</ul>
+					</li>
+					<li class="infIcon top-level">
+						<div class="gmi-container leftIcon">
+							<button class="gliding-menu-item menuTgl">Om Lovdata</button>
+						</div>
+						<ul class="second-level-menu hiddenSubMenu" aria-hidden="true">
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/om_lovdata">Generell informasjon</a></div>
+							</li>
+							<li>
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/brukeravtale">Brukeravtale</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/redaktoransvar">Redaktøransvar</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/kontakt">Kontakt oss</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/milopolicy">Miljøpolicy</a></div>
+							</li>
+						</ul>
+					</li>
+				</ul>
+
+				<ul class="top-level-menu">
+					<li class="menuItm grlIcon top-level btmIcon">
+						<div class="gmi-container leftIcon"><a class="gliding-menu-item grl" href="https://grunnloven.lovdata.no">Grunnloven</a></div>
+					</li>
+					<li class="menuItm cookIcon top-level btmIcon">
+						<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/info/personvern">Personvern</a></div>
+					</li>
+					<li class="menuItm linkedinIcon top-level btmIcon">
+						<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="https://www.linkedin.com/company/lovdata/">Linkedin</a></div>
+					</li>
+				</ul>
+			</div>
+		</div>
+		</div>
+	</nav>
+
+<main id="main-content" class="docMain">
+
+
+	<script type="text/javascript">
+		var documentURL = "/dokument/LTI/forskrift/2024-12-18-3273";
+	</script>
+
+	<section aria-labelledby="toolHeader">
+		<h1 class="sr-only" id="toolHeader">Verktøylinje</h1>
+		<div class="fixed-header">
+			<div class="dropdown-wrap">
+				<div class="bgcDoc">
+					<p aria-hidden="true">Forskrift om endring i forskrift om sikkerhet og beredskap i kraftforsyningen (kraftberedskapsforskriften)</p>
+				</div>
+			</div>
+			<a class="open-meta-list open-meta-list-dropdown"><i class="ss-icon  ss-symbolicons-block">&#xEE00;</i></a>
+			<ul class="meta-list">
+				<li>
+					<a role="button" aria-label="Skriv ut" href="javascript:print()" class="tooltip-parent" data-toggle="tooltip" data-placement="bottom" title="Skriv ut"><i aria-hidden="true" class="ss-icon ss-symbolicons-block">&#x2399;</i></a>
+				</li>
+						<li>
+							<a role="button" tabindex="0" aria-label="Del dokument" class="tooltip-parent share-dokument" data-toggle="tooltip" data-placement="bottom" title="Del dokument" data-id="https://lovdata.no/LTI/forskrift/2024-12-18-3273"><i aria-hidden="true" class="ss-icon  ss-symbolicons-block">&#xF601;</i></a>
+						</li>
+			</ul>
+			<ul class="meta-list-dropdown">
+				<li class="mobile-only"><a><i class="ss-icon ss-symbolicons-block">&#x2399;</i>Skriv ut</a></li>
+						<li><a tabindex="0" role="button" class="share-dokument" data-id="https://lovdata.no/LTI/forskrift/2024-12-18-3273"><i aria-hidden="true" class="ss-icon  ss-symbolicons-block">&#xF601;</i>Del dokument</a></li>
+			</ul>
+		</div>
+
+	</section>
+
+
+	<div class="outer-main-content specialDoc gazetteBorder ">
+				<div class="docStatusBanner gazette"><p>Opprinnelig kunngjort versjon</p></div>
+				<div class="printDocStatusBanner gazette"><p>Opprinnelig kunngjort versjon</p></div>
+		<div class="lt-inner-main-content main-content" > 
+			<div class="header inner-max-width">
+				<p class="hjemmel small gray"></p>
+			</div>
+
+			<div id="map" class="map"></div>
+
+<div id="maincolOneColumn"><div id="lovdataDocument" class=" commentWidget desktop"><div class="lt-ajour-varsel"><a href="/static/lovtidend/ltavd1/2024/sf-20241218-3273.pdf" target="blank" role="button" class="btn btn-default docView"><img src="/resources/images/blue-document-pdf.png" alt="PDF-ikon" class="freeBtnIcon"/>PDF-versjon</a><a href="/static/lovtidend/ltavd1/2024/sf-20241218-3273.pdf.asc" target="blank" role="button" class="btn btn-default docView"><img src="/resources/images/lock.png" alt="Hengelås-ikon" class="freeBtnIcon"/>Signatur</a><a href="/xml/LTI/sf-20241218-3273.xml" target="blank" role="button" class="btn btn-default docView"><img src="/resources/images/blue-document-node.png" alt="Dokument-ikon" class="freeBtnIcon"/>XML-versjon</a></div><div class=" metaWrapper" id="documentMeta"><table style="width:100%" class="metaTitle"><tr><td class="metaTitleEmblem mediumIcons lightgray"><img width="40" style="background-size: 100%" src="/resources/images/document/lovtidend-skjold.png" alt="Norsk Lovtidend logo"/></td><td class="metaTitleText"><h1 aria-labelledby="docStatus">Forskrift om endring i forskrift om sikkerhet og beredskap i kraftforsyningen (kraftberedskapsforskriften)</h1></td></tr></table><table class=" meta" style="width:100%"><tbody><tr class="odd"><th class=" metafieldLabel">Dato</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_dato">FOR-2024-12-18-3273</td></tr><tr class="even"><th class=" metafieldLabel">Departement</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_departement">Energidepartementet</td></tr><tr class="odd"><th class=" metafieldLabel">Ikrafttredelse</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_ikraft">01.01.2025</td></tr><tr class="even"><th class=" metafieldLabel">Endrer</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_endrer"><a data-id="forskrift/2012-12-07-1157" class=" reference" href="/forskrift/2012-12-07-1157">FOR-2012-12-07-1157</a></td></tr><tr class="odd"><th class=" metafieldLabel">Hjemmel</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_hjemmel"><a data-id="lov/1990-06-29-50/§9-1" class=" reference" href="/lov/1990-06-29-50/%C2%A79-1">LOV-1990-06-29-50-§9-1</a>, <a data-id="lov/1990-06-29-50/§9-2" class=" reference" href="/lov/1990-06-29-50/%C2%A79-2">LOV-1990-06-29-50-§9-2</a>, <a data-id="lov/1990-06-29-50/§9-3" class=" reference" href="/lov/1990-06-29-50/%C2%A79-3">LOV-1990-06-29-50-§9-3</a>, <a data-id="lov/1990-06-29-50/§10-6" class=" reference" href="/lov/1990-06-29-50/%C2%A710-6">LOV-1990-06-29-50-§10-6</a>, <a data-id="forskrift/1990-12-07-959/§9-1" class=" reference" href="/forskrift/1990-12-07-959/%C2%A79-1">FOR-1990-12-07-959-§9-1</a></td></tr><tr class="even"><th class=" metafieldLabel">Kunngjort</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_kunngjort">19.12.2024   kl. 18.30</td></tr><tr class="odd"><th class=" metafieldLabel">Journalnr</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_journalfoert">2024-1565</td></tr><tr class="even"><th class=" metafieldLabel">Korttittel</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_korttittel">Endr. i kraftberedskapsforskriften</td></tr></tbody></table></div><div class="metaBottom"></div><hr class="red"/><div id="documentBody"><p data-uid="0" class="morTag_mf small no-text-indent marg"><strong class=" ">Hjemmel:</strong> Fastsatt av Norges vassdrags- og energidirektorat 18. desember 2024 med hjemmel i <a data-id="lov/1990-06-29-50/§9-1" class=" reference" href="/lov/1990-06-29-50/%C2%A79-1">lov 29. juni 1990 nr. 50 om produksjon, omforming, overføring, omsetning, fordeling og bruk av energi m.m. (energiloven) § 9-1</a>, <a data-id="lov/1990-06-29-50/§9-2" class=" reference" href="/lov/1990-06-29-50/%C2%A79-2">§ 9-2</a>, <a data-id="lov/1990-06-29-50/§9-3" class=" reference" href="/lov/1990-06-29-50/%C2%A79-3">§ 9-3</a> og <a data-id="lov/1990-06-29-50/§10-6" class=" reference" href="/lov/1990-06-29-50/%C2%A710-6">§ 10-6</a> og <a data-id="forskrift/1990-12-07-959/§9-1" class=" reference" href="/forskrift/1990-12-07-959/%C2%A79-1">forskrift 7. desember 1990 nr. 959 om produksjon, omforming, overføring, omsetning, fordeling og bruk av energi m.m. (energilovforskriften) § 9-1</a></p><a class="namedAnchor" name="kapI"></a><a class="namedAnchor" name="kapi"></a><div data-level="1" data-id="KAPITTEL_1" data-refID="kapI" class="morTag_bz center kapittel" id="KAPITTEL_1"><h2 class="  ">I</h2><p data-uid="0" class="morTag_am no-text-indent avsnitt">I <a data-id="forskrift/2012-12-07-1157" class=" reference" href="/forskrift/2012-12-07-1157">forskrift 7. desember 2012 nr. 1157 om sikkerhet og beredskap i kraftforsyningen (kraftberedskapsforskriften)</a> gjøres følgende endringer:<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2012-12-07-1157/§2-3" class=" reference" href="/forskrift/2012-12-07-1157/%C2%A72-3">§ 2-3</a> skal lyde:</p><a class="documentPart_scrollMargin" name="§2-3"></a><a name="PARAGRAF_2-3"></a><div data-id="PARAGRAF_2-3" class="morTag_xp display-only paragraf" id="PARAGRAF_2-3"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 2-3.</span><span class=" paragrafTittel "><em class=" ">Risikovurdering</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">KBO-enheter skal gjennomføre risikovurderinger knyttet til ekstraordinære forhold. Vurderingene skal ha et slikt omfang at KBO-enheten kan identifisere risiko og sårbarhet ved alle funksjoner, anlegg og tiltak av betydning for å oppfylle kravene i forskriften. Vurderingene skal minimum gjennomgås årlig og oppdateres ved behov.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2012-12-07-1157/§2-7" class=" reference" href="/forskrift/2012-12-07-1157/%C2%A72-7">§ 2-7</a> skal lyde:</p></div><a class="documentPart_scrollMargin" name="§2-7"></a><a name="PARAGRAF_2-7"></a><div data-id="PARAGRAF_2-7" class="morTag_xp display-only paragraf" id="PARAGRAF_2-7"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 2-7.</span><span class=" paragrafTittel "><em class=" ">Øvelser:</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">KBO-enheter skal gjennomføre øvelser med slikt innhold og omfang at KBO-enheten vedlikeholder og utvikler sin kompetanse til å håndtere alle aktuelle ekstraordinære situasjoner. KBO-enheter skal ha en flerårig øvelsesplan og gjennomføre minimum én årlig øvelse.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2012-12-07-1157/§2-8" class=" reference" href="/forskrift/2012-12-07-1157/%C2%A72-8">§ 2-8</a> skal lyde:</p></div><a class="documentPart_scrollMargin" name="§2-8"></a><a name="PARAGRAF_2-8"></a><div data-id="PARAGRAF_2-8" class="morTag_xp display-only paragraf" id="PARAGRAF_2-8"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 2-8.</span><span class=" paragrafTittel "><em class=" ">Informasjonsberedskap</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">KBO-enheter skal ha en informasjonsplan og en effektiv informasjonsberedskap i ekstraordinære situasjoner. Dette skal blant annet omfatte informasjon internt i KBO-enheten, til berørte myndigheter, samfunnskritiske virksomheter, andre relevante KBO-enheter, publikum og media, samt råd til kunder. Informasjonsplanen skal inngå som del av beredskapsplanverket, øves jevnlig og evalueres.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2012-12-07-1157/§2-9" class=" reference" href="/forskrift/2012-12-07-1157/%C2%A72-9">§ 2-9</a> skal lyde:</p></div><a class="documentPart_scrollMargin" name="§2-9"></a><a name="PARAGRAF_2-9"></a><div data-id="PARAGRAF_2-9" class="morTag_xp display-only paragraf" id="PARAGRAF_2-9"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 2-9.</span><span class=" paragrafTittel "><em class=" ">Evaluering</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">KBO-enheter skal etter ekstraordinære situasjoner og øvelser gjennomføre en evaluering. Evalueringen skal brukes som grunnlag for at KBO-enhetens beredskapskompetanse utvikles, at risikovurderinger og beredskapsplaner oppdateres, og at det gjennomføres konkrete beredskapstiltak for anlegg, drift, gjenoppretting og øvrige tiltak som oppfyller kravene i denne forskriften.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2012-12-07-1157/§3-5" class=" reference" href="/forskrift/2012-12-07-1157/%C2%A73-5">§ 3-5</a> skal lyde:</p></div><a class="documentPart_scrollMargin" name="§3-5"></a><a name="PARAGRAF_3-5"></a><div data-id="PARAGRAF_3-5" class="morTag_xp display-only paragraf" id="PARAGRAF_3-5"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 3-5.</span><span class=" paragrafTittel "><em class=" ">Fritaksordninger</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Etter søknad fra en KBO-enhet kan personell som er viktig for å opprettholde driften av kraftforsyningen i krig, få utsettelse eller fritak for fremmøte i Forsvaret ved mobilisering. Etter søknad fra en KBO-enhet kan slikt personell også få fritak for tjeneste i sivilforsvaret. Personell i KBO som er gitt utsettelse eller fritak for annen beredskapstjeneste får tjenesteplikt i KBO.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2012-12-07-1157/§4-3" class=" reference" href="/forskrift/2012-12-07-1157/%C2%A74-3">§ 4-3</a> skal lyde:</p></div><a class="documentPart_scrollMargin" name="§4-3"></a><a name="PARAGRAF_4-3"></a><div data-id="PARAGRAF_4-3" class="morTag_xp display-only paragraf" id="PARAGRAF_4-3"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 4-3.</span><span class=" paragrafTittel "><em class=" ">Drift i ekstraordinære situasjoner</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">KBO-enheter skal ha en informasjonsplan og en effektiv informasjonsberedskap i ekstraordinære situasjoner. Dette skal blant annet omfatte informasjon internt i KBO-enheten, til berørte myndigheter, samfunnskritiske virksomheter, andre relevante KBO-enheter, publikum og media, samt råd til kunder. Informasjonsplanen skal inngå som del av beredskapsplanverket, øves jevnlig og evalueres.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2012-12-07-1157/§4-4" class=" reference" href="/forskrift/2012-12-07-1157/%C2%A74-4">§ 4-4 fjerde ledd</a> skal lyde:</p><p data-uid="0" class="morTag_a avsnitt">Materiell- og utstyrsbehovet kan dekkes ved at KBO-enheten enten har dette selv, eller sikrer tilgang fra andre. Materiell og utstyr skal holdes i forsvarlig stand og være tilgjengelig for KBO-enheten i ekstraordinære situasjoner.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2012-12-07-1157/§5-8" class=" reference" href="/forskrift/2012-12-07-1157/%C2%A75-8">§ 5-8</a> skal lyde:</p></div><a class="documentPart_scrollMargin" name="§5-8"></a><a name="PARAGRAF_5-8"></a><div data-id="PARAGRAF_5-8" class="morTag_xp display-only paragraf" id="PARAGRAF_5-8"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 5-8.</span><span class=" paragrafTittel "><em class=" ">Vurdering</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Virksomheter som eier eller driver kraftforsyningsanlegg hvor politi eller forsvar planlegger bruk av sikringsstyrker, skal samarbeide med disse om planlegging, tilrettelegging og gjennomføring av sikring.<del class=" "> </del><span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2012-12-07-1157/§6-2" class=" reference" href="/forskrift/2012-12-07-1157/%C2%A76-2">§ 6-2 annet ledd</a> skal lyde:</p><p data-uid="0" class="morTag_a avsnitt">Med kraftsensitiv informasjon menes konkrete og detaljerte opplysninger om kraftforsyningen, herunder klassifiserte anlegg og system, som kan utnyttes til å skade kraftforsyningen eller svekke kraftforsyningens evne til å håndtere ekstraordinære situasjoner, som for eksempel:</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">a.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">informasjon om systemer som ivaretar driftskontrollfunksjoner for klassifiserte anlegg.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">b.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">fremstilling av hele eller deler av kraftsystemet, herunder fremstillinger som viser eller beskriver enkeltkomponenter eller sammenkoblinger i klassifiserte anlegg.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">c.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">detaljert informasjon om klassifiserte transformator-, koblings-, og omformerstasjoner som anleggets klasse, informasjon om komponentene i stasjonen, beskrivelse av tiltak mot bevisst skadeverk og innvendige bygningstegninger. Dette inkluderer driftsmerking, antall, ytelse og omsetningsforhold på transformatorer, funksjon på bygg.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">d.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">oversikt over forsyning av kraft og fjernvarme til eiendommer, bygg og anlegg som understøtter viktige samfunnsfunksjoner.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">e.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">nøyaktig kartfesting av flere jordkabeltraseer samlet innenfor et større område. Nøyaktig kartfesting av fjernvarmerør, unntatt hovedrørnettet, tilknyttet varmesentraler i klasse 2.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">f.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">forebyggende sikkerhetstiltak mot bevisst skadeverk.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">g.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">lokalisering av reservedriftssentraler og andre beredskapsanlegg.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">h.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">informasjon som beskriver eller avdekker sårbarheter i kraftforsyningen eller klassifiserte anlegg.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">i.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">beredskapsplaner for å håndtere hendelser i kraftforsyningen.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">j.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">oversikt over reservemateriell, reserveløsninger eller reparasjonsberedskap.<span class="break">&nbsp;</span></td></tr></table><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2012-12-07-1157/§7-9" class=" reference" href="/forskrift/2012-12-07-1157/%C2%A77-9">§ 7-9 annet ledd</a> skal lyde:</p><p data-uid="0" class="morTag_a avsnitt">Virksomhetens risikovurdering skal ligge til grunn for valg av bemanningens størrelse samt omfang av ordninger for påkalling av ekstra personell ved behov, jf. <a data-id="forskrift/2012-12-07-1157/§2-3" class=" reference" href="/forskrift/2012-12-07-1157/%C2%A72-3">§ 2-3</a> og <a data-id="forskrift/2012-12-07-1157/§5-8" class=" reference" href="/forskrift/2012-12-07-1157/%C2%A75-8">§ 5-8</a>.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2012-12-07-1157/§7-14" class=" reference" href="/forskrift/2012-12-07-1157/%C2%A77-14">§ 7-14 første ledd bokstav k</a> skal lyde:</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">k.</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><em class=" ">krav til leverandør</em></td></tr></table><p data-level="1" data-uid="0" class="morTag_na leftMargin_1 avsnitt">For leveranser til driftskontrollsystemer tillates kun leverandører fra land som er medlem i EFTA, EU eller NATO. En leveranse omfatter levering av utstyr, komponenter, programvare, data, programmeringstjenester, oppdateringer, feilretting, service og vedlikehold.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2012-12-07-1157/§7-15" class=" reference" href="/forskrift/2012-12-07-1157/%C2%A77-15">§ 7-15 bokstav a</a> første og annet ledd skal lyde</p><table data-level="2" class="morTag_xn display-only leftMargin_2 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="2" class="morTag_xn display-only leftMargin_2 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent10"></td><td class=" morTableVerticalAlignTop morTableAlignLeft"></td></tr></table><p data-level="1" data-uid="0" class="morTag_na leftMargin_1 avsnitt">Virksomheter skal ha reservedriftssentral som skal plasseres i sikker avstand til ordinær driftssentral, slik at ikke samme hendelse kan ramme begge.</p><p data-level="1" data-uid="0" class="morTag_na leftMargin_1 avsnitt">Reservedriftssentral skal til enhver tid være klar til bruk og være utstyrt slik at den kan fungere helt uavhengig av ordinær driftssentral og kunne ivareta alle driftskontrollfunksjoner,<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt">Ny § 8-10 skal lyde:</p></div><a class="documentPart_scrollMargin" name="§8-10"></a><a name="PARAGRAF_8-10"></a><div data-id="PARAGRAF_8-10" class="morTag_xp display-only paragraf" id="PARAGRAF_8-10"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 8-10.</span><span class=" paragrafTittel "><em class=" ">Overgangsregler for kraftsensitiv informasjon</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">For informasjon som er omfattet av <a data-id="forskrift/2012-12-07-1157/§6-2" class=" reference" href="/forskrift/2012-12-07-1157/%C2%A76-2">§ 6-2 annet ledd</a> og som er gjort allment tilgjengelig før 1. januar 2025, gjelder endringsbestemmelsen <a data-id="forskrift/2012-12-07-1157/§6-2" class=" reference" href="/forskrift/2012-12-07-1157/%C2%A76-2">§ 6-2</a> fra 1. januar 2026.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2012-12-07-1157/vedlegg1" class=" reference" href="/forskrift/2012-12-07-1157/vedlegg1">Vedlegg 1</a> punkt 1.1.5 oppheves.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2012-12-07-1157/vedlegg1" class=" reference" href="/forskrift/2012-12-07-1157/vedlegg1">Vedlegg 1</a> punkt 1.3.1 skal lyde:</p><p data-uid="0" class="morTag_a avsnitt">På grunnlag av risikovurderinger skal selskapet sørge for å iverksette nødvendige sikrings- og beredskapstiltak ut fra stedlige forhold og samfunnsmessige betydning.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2012-12-07-1157/vedlegg2" class=" reference" href="/forskrift/2012-12-07-1157/vedlegg2">Vedlegg 2</a> punkt 2.5.1 skal lyde:</p><p data-uid="0" class="morTag_a avsnitt">På grunnlag av risikovurderinger skal selskapet sørge for å iverksette nødvendige sikrings- og beredskapstiltak ut fra stedlige forhold og samfunnsmessige betydning.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2012-12-07-1157/vedlegg3" class=" reference" href="/forskrift/2012-12-07-1157/vedlegg3">Vedlegg 3</a> punkt 3.2.9 skal lyde:</p><p data-uid="0" class="morTag_a avsnitt">Anlegget skal ha et elektrisk og fysisk dublert system for egen stasjonsstrøm med nødstrøm som har tilstrekkelig kapasitet, kvalitet og utholdenhet. Herunder skal alle systemer som er nødvendige for driften av stasjonen forsynes fra to helt uavhengige og separerte strømkurser-/systemer. Nødstrømsystemet skal bestå av minst to uavhengige og separate nødstrømdelsystemer. Hvert delsystem skal ha batteribank og avbruddsfri strømforsyning som minimum har en samlet driftstid på minst seks timer. Det skal være installert et stasjonært nødstrømsaggregat med tilstrekkelig kapasitet og kvalitet, automatisk oppstart ved strømbrudd og minst tre døgns selvstendig driftstid. Et mobilt nødstrømsaggregat må raskt kunne kobles til dersom det stasjonære aggregatet skulle svikte. Nødstrømsystemet skal tåle de maksimalbelastninger det kan bli utsatt for, herunder hjelpesystemer som nødvendig belysning, kjøling av nødvendig utstyr og liknende.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2012-12-07-1157/vedlegg3" class=" reference" href="/forskrift/2012-12-07-1157/vedlegg3">Vedlegg 3</a> punkt 3.3.6 skal lyde:</p><p data-uid="0" class="morTag_a avsnitt">Anlegget skal ha et elektrisk og fysisk dublert system for egen stasjonsstrøm med nødstrøm som har tilstrekkelig kapasitet, kvalitet og utholdenhet. Herunder skal alle systemer som er nødvendige for driften av stasjonen, forsynes fra to uavhengige og separerte strømkurser-/systemer. Nødstrømsystemet skal bestå av minst to uavhengige og separate nødstrømsdelsystemer. Hvert delsystem skal ha batteribank og avbruddsfri strømforsyning, som minimum har en samlet driftstid på minst seks timer. Stasjonen skal være utstyrt med en stasjonær selvdrevet anordning for stasjonsstrøm (nødstrømsaggregat, hjelpegenerator eller lignende) med tilstrekkelig kapasitet og kvalitet, automatisk oppstart ved strømbrudd og minst tre døgns selvstendig driftstid. Et mobilt nødstrømsaggregat må raskt kunne kobles til dersom den stasjonære anordning skulle svikte. Nødstrømsystemet skal tåle de maksimalbelastninger det kan bli utsatt for, herunder hjelpesystemer som nødvendig belysning, kjøling og lignende.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2012-12-07-1157/vedlegg3" class=" reference" href="/forskrift/2012-12-07-1157/vedlegg3">Vedlegg 3</a> punkt 3.3.7 skal lyde:</p><p data-uid="0" class="morTag_a avsnitt">Dublering etter punkt 3.3.5 og 3.3.6 skal så langt mulig utføres ved elektronisk, elektrisk og fysisk.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2012-12-07-1157/vedlegg3" class=" reference" href="/forskrift/2012-12-07-1157/vedlegg3">Vedlegg 3</a> punkt 3.4.1.6 skal lyde:</p><p data-uid="0" class="morTag_a avsnitt">Anlegget skal ha et elektrisk og fysisk dublert system for egen stasjonsstrøm med nødstrøm som har tilstrekkelig kapasitet, kvalitet og utholdenhet. Herunder skal alle systemer som er nødvendige for driften av stasjonen forsynes fra to helt uavhengige og separerte strømkurser-/ systemer. Nødstrømsystemet skal bestå av minst to uavhengige og separate nødstrømdelsystemer. Hvert delsystem skal ha batteribank og avbruddsfri strømforsyning som minimum har en samlet driftstid på minst seks timer. Det skal være installert et stasjonært nødstrømsaggregat med tilstrekkelig kapasitet og kvalitet, automatisk oppstart ved strømbrudd og minst tre døgns selvstendig driftstid. Et mobilt nødstrømsaggregat må raskt kunne kobles til dersom det stasjonære aggregatet skulle svikte. Nødstrømsystemet skal tåle de maksimalbelastninger det kan bli utsatt for, herunder hjelpesystemer som nødvendig belysning, kjøling av nødvendig utstyr og liknende.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2012-12-07-1157/vedlegg3" class=" reference" href="/forskrift/2012-12-07-1157/vedlegg3">Vedlegg 3</a> punkt 3.4.1.7 skal lyde:</p><p data-uid="0" class="morTag_a avsnitt">Dublering etter punkt 3.3.5 og 3.3.6 skal så langt mulig utføres ved elektronisk, elektrisk og fysisk.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2012-12-07-1157/vedlegg3" class=" reference" href="/forskrift/2012-12-07-1157/vedlegg3">Vedlegg 3</a> punkt 3.4.2.1 skal lyde:</p><p data-uid="0" class="morTag_a avsnitt">Sambandsanlegg regnes normalt som en del av det driftskontrollsystem de inngår i.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt">Eksisterende punkt 3.4.2.1 blir punkt 3.4.2.2, punkt 3.4.2.2 blir punkt 3.4.2.3, punkt 3.4.2.3 blir punkt 3.4.2.4 og punkt 3.4.2.4 blir nytt punkt 3.4.2.5.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2012-12-07-1157/vedlegg3" class=" reference" href="/forskrift/2012-12-07-1157/vedlegg3">Vedlegg 3</a> punkt 3.5.1 skal lyde:</p><p data-uid="0" class="morTag_a avsnitt">På grunnlag av risikovurderinger skal selskapet sørge for å iverksette nødvendige sikrings- og beredskapstiltak ut fra stedlige forhold og samfunnsmessige betydning.</p></div></div><a class="namedAnchor" name="kapII"></a><a class="namedAnchor" name="kapii"></a><div data-level="1" data-id="KAPITTEL_2" data-refID="kapII" class="morTag_bz center kapittel" id="KAPITTEL_2"><h2 class="  ">II</h2><p data-uid="0" class="morTag_a avsnitt">Forskriften trer i kraft fra 1. januar 2025.</p></div></div></div></div>
+		</div>
+	</div>
+	<ul class="pager">
+
+		<li class="previous">
+        
+		</li>
+				<li class="complete">
+
+				</li>
+		<li class="next ">
+
+		</li>
+	</ul>
+
+
+	</div> <!-- / Wrapper-->
+
+	<div class="modal fade" id="deleModal" tabindex="-1" role="dialog" aria-labelledby="del" aria-hidden="true">
+		<div class="modal-dialog">
+			<div class="modal-content">
+				<div class="modal-header">
+					<button type="button" class="close" data-dismiss="modal" aria-hidden="true">&times;</button>
+					<p id="del" class="modal-title">Del dokument</p>
+				</div>
+						<div class="modal-body">
+							<input id="urlTextInput" aria-label="Lenken som fører til denne siden" class="form-control dele-url" value="https://lovdata.no/LTI/forskrift/2024-12-18-3273" autoselect/>
+							<a class="btn btn-primary btn-block URL" tabindex="0" role="button">Kopier URL</a>
+							<a class="btn btn-primary btn-block twitter" href="" target="_blank" role="button">Del på X</a>
+							<a class="btn btn-primary btn-block facebook" href="" target="_blank" role="button">Del på Facebook</a>
+							<a class="btn btn-primary btn-block linkedin" href="" target="_blank" role="button">Del på LinkedIn</a>
+							<a class="btn btn-primary btn-block email" href="" role="button">Del på e-post</a>
+						</div>
+			</div>
+			<!-- /.modal-content -->
+		</div>
+		<!-- /.modal-dialog -->
+	</div><!-- /.modal -->
+
+</main>
+
+	<script type="text/javascript">
+		$('.btn.btn-primary.btn-block.URL').click(function () {
+			$(".btn.btn-primary.btn-block.URL").select();
+			// Copy text to clipboard
+			document.execCommand('copy');
+		});
+		$(document).ready(function () {
+			var isSafari = /Safari/.test(navigator.userAgent) && /Apple Computer/.test(navigator.vendor);
+			if (navigator.userAgent.match(/(iPhone|iPod|iPad)/i) || isSafari) { // iOS + Safari does not like to have this decoded
+			} else if (location.hash != '' && decodeURIComponent(location.hash) != location.hash) {
+				location.hash = decodeURIComponent(location.hash);
+			} else if (window.location.hash == '') {
+			}
+		});
+	</script>
+
+
+
+<aside role="region" aria-labelledby="faq" class="help closed hidden-xs">
+	<h1 class="sr-only" id="faq">Brukerveiledning</h1>
+	<div class="open-help">
+		<button aria-label="Åpne informasjon om brukerveiledning" aria-expanded="false">
+			<span aria-hidden="true" class="toggle-open ss-icon ss-symbolicons-block">&#x2753;</span>
+			<span aria-hidden="true" class="toggle-close ss-icon ss-symbolicons-block">&#x2421;</span>
+		</button>
+		<noscript>
+			<a aria-label="Gå til hjelpeside" class="open-help-noscript" href="/info/faq"></a>
+		</noscript>
+	</div>
+	<div class="help-container hiddenSidePanel" aria-hidden="true">
+		<h2>Trenger du brukerveiledning?</h2>
+		<p><a class="infolink" href="/info/faq">Få svar på ofte stilte spørsmål her (FAQ)</a></p>
+		<p>Lovdata kan dessverre ikke svare på spørsmål angående juridiske problemer. Lovdata kan heller ikke bidra med å tolke regelverket eller finne frem til rettsregler som passer i et bestemt tilfelle. Kontakt den offentlige etaten spørsmålet gjelder, eventuelt advokat eller rettshjelper hvis du har behov for slik bistand.</p>
+
+		<h2>Fant du ikke det du lette etter?</h2>
+		<p>Send en e-post til <a class="infolink" href="mailto:support@lovdata.no">support@lovdata.no</a></p>
+	</div>
+</aside>
+<footer class="footer">
+	<a href="/info/personvern#cookies" class="cookieInfo" aria-hidden="true"><i class="ss-icon ss-symbolicons-line">&#x1F36A;</i><span class="cookie-label">Om informasjonskapsler</span></a>
+	<ul class="footer-nav">
+		<li><a lang="en" href="/info/information_in_english">Information in English</a></li>
+		<li class="ld-hidden-xs"><p tabindex="0" class="popover-parent" data-placement="top" data-toggle="popover" data-trigger="focus hover" title="" data-content="Hold inne Ctrl-tasten (Cmd-tasten på Mac). Trykk samtidig på + for å forstørre eller - for å forminske.">Juster tekststørrelse<span class="sr-only">Hold inne Ctrl-tasten (Cmd-tasten på Mac). Trykk samtidig på + for å forstørre eller - for å forminske.</span></p></li>
+		<li class="visible-xs"><a href="/info/faq">Hjelp</a></li>
+		<li><a href="/info/kontakt">Kontakt</a></li>
+		<li><a href="/info/brukeravtale">Brukeravtale</a></li>
+	</ul>
+</footer>
+
+	</body>
+</html>
+

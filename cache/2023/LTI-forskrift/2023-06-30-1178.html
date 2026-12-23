@@ -1,0 +1,472 @@
+
+<!DOCTYPE html
+>
+<html lang="no" class="no-js">
+
+<head>
+	
+	<!-- Le styles --><link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Caveat">
+	<!-- Modaal -->
+	<link rel="stylesheet" href="/resources/css/modaal.min.css"><!--[if lt IE 9]><![endif]--><!-- Le scripts --><script>
+			var dev = false;
+		</script>
+		<!-- Plausible -->
+		<script defer data-domain="lovdata.no" src="https://plausible.io/js/plausible.js"></script>
+		<!-- End Plausible --><!-- Modaal --><link rel="icon" href="/resources/img/logo/new/lovdata-logosymbol-stortingsrod.svg" type="image/svg+xml" sizes="16x16 32x32 48x48 64x64">
+	<link rel="apple-touch-icon-precomposed" href="/resources/img/logo/new/lovdata-logosymbol-stortingsrod.svg" type="image/svg+xml" sizes="152x152">
+	<link rel="apple-touch-icon" href="/resources/img/logo/new/lovdata-logosymbol-stortingsrod.svg" type="image/svg+xml" sizes="152x152">
+
+	<meta charset="utf-8">
+	<title>Forskrift om endring i forskrift om utsendte arbeidstakere - Lovdata</title>
+	<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5">
+	<meta name="google-site-verification" content="ENJVlOsNC5zBiaC_PChgiRbBrUBjN6P-Owo6nwS9--Q"/>
+	<meta name="application-name" content="Lovdata"/>
+	<meta property="fb:admins" content="711945576, 714678011"/>
+		<meta name="robots" content="noodp">
+		<meta name="description" content="Forskrift om endring i forskrift om utsendte arbeidstakere">
+		<meta name="twitter:card" content="summary"/>
+		<meta name="twitter:description" content="Forskrift om endring i forskrift om utsendte arbeidstakere">
+		<meta name="twitter:site" content="@lovdata"/>
+		<meta name="twitter:title" content="Forskrift om endring i forskrift om utsendte arbeidstakere"/>
+</head>
+
+	<body class="template-document">
+
+	<div aria-hidden="true" class="print-logo">
+		<img src="/resources/img/logo/new/lovdata-logo-primaer.svg" alt="Lovdata-logo"/>
+	</div>
+
+	<div id="skiplinks">
+		<a href="#main-content">Til hovedinnhold</a>
+	</div>
+
+<header>
+	<div class="ld-navbar" id="ld-navbar">
+
+		<a class="logo" href="/" aria-label="Til forsiden"></a>
+
+				<button class="open-search" aria-label="Åpne søk">
+			<i class="ss-icon ss-symbolicons-block" aria-hidden="true">&#x1F50D;</i>
+		</button>
+
+		<div class="middleContainer">
+			<a tabindex="0" role="button" aria-label="Åpne/lukk meny" class="menu_toggler" aria-expanded="false">
+				<span></span>
+			</a>
+
+			<form class="mainSearch" role="search" id="sok" action="/sok" METHOD="get">
+
+
+				<script>
+					document.addEventListener("DOMContentLoaded", function () {
+						const searchInput = document.getElementById("globSearch");
+						const form = document.querySelector("form");
+
+						form.addEventListener("submit", function () {
+							searchInput.classList.add("loading");
+						});
+
+						searchInput.addEventListener('keydown', event => { //Turn textarea into input.
+							if (event.code === 'Enter') {
+								event.preventDefault();
+								form.submit();
+								searchInput.classList.add("loading");
+							}
+						});
+					});
+
+					var searchInDocumentPlaceholder = '';
+					var searchInDocument = '';
+
+					// JavaScript function to monitor input and apply changes
+					document.addEventListener("DOMContentLoaded", function () {
+						const searchInput = document.getElementById("globSearch");
+						const form = document.getElementById("sok");
+						const wordCounter = document.getElementById("word-counter");
+						const freeSearchHelpText = document.getElementById("freesearch-help-text");
+						const bottomInfo = document.getElementById("search-bottom-info");
+
+						searchInput.placeholder = 'Søk med opp til fem søkeord eller skriv lengre for å gjøre et frisøk'
+
+						// Handle changes to the form class and action
+						searchInput.addEventListener("input", function () {
+							var startsWithQuote = (searchInput.value.startsWith("\"") || searchInput.value.startsWith("\'") || searchInput.value.startsWith("«"));
+							var blankSpaceCount = (searchInput.value.match(/ ./g) || []).length;
+							if (blankSpaceCount !== 0) {
+								blankSpaceCount += 1;
+							}
+
+							if (blankSpaceCount > 5 && !startsWithQuote) {
+								wordCounter.style.visibility = "visible"
+								searchInput.classList.add("expanded");
+
+								// Change the form action to "/frisok"
+								form.setAttribute("action", "/frisok");
+								form.setAttribute("method", "POST");
+								wordCounter.innerHTML = searchInput.value.length + "/500";
+								freeSearchHelpText.innerHTML = 'Nå gjør du et frisøk. Du kan stille et spørsmål, forklare en situasjon eller beskrive hva du leter etter.'
+								searchInput.classList.add("frisok-icon")
+							} else {
+								if (blankSpaceCount === 0) {
+									bottomInfo.style.display = "none"
+								} else {
+									bottomInfo.style.display = "flex"
+									wordCounter.innerHTML = blankSpaceCount + "/5";
+									freeSearchHelpText.innerHTML = 'Bruk mer enn fem søkeord for å gjøre et frisøk.'
+								}
+
+								searchInput.classList.remove("expanded");
+								searchInput.classList.remove("frisok-icon")
+
+								form.setAttribute("action", "/sok"); // Set the form action back to "/sok"
+								form.setAttribute("method", "GET");
+							}
+						});
+
+						const updateHeightOfSearchBox = () => {
+							var expandedSearchField = 0
+							searchInput.style.height = 'auto';
+							const newHeightOfInput = expandedSearchField + searchInput.scrollHeight;
+							searchInput.style.height = newHeightOfInput + 'px';
+						};
+						searchInput.addEventListener('input', updateHeightOfSearchBox);
+					});
+				</script>
+
+				<div class="search">
+					<label class="sr-only" for="globSearch">Søketekst</label>
+					<span class="search-box-container">
+						<div class="search-box-container-absolute">
+							<textarea class="search-input" type="text" id="globSearch" name="q"
+							
+							placeholder="Søk med opp til fem søkeord eller skriv lengre for å gjøre et frisøk"></textarea>
+							<div class="search-bottom-info" id="search-bottom-info">
+								<div class="freesearch-help-text" id="freesearch-help-text"></div>
+								<div class="word-counter" id="word-counter" title="Dersom du bruker mer enn fem søkeord vil du utføre et frisøk"></div>
+							</div>
+						</div>
+					</span>
+					<input type="submit" class="submit" value="Søk">
+					<div class="close-mobile-search">Avbryt</div>
+				</div>
+			</form>
+		</div>
+		<a class="pro-login" href="/pro&#x2f;LTI&#x2f;forskrift&#x2f;2023-06-30-1178" title="Logg inn"><span>Logg inn</span><i class="ss-icon ss-symbolicons-block">&#x1F512;</i></a>
+	</div>
+</header>
+	<nav aria-labelledby="menuHeader">
+		<h1 class="sr-only" id="menuHeader">Hovedmeny</h1>
+		<!-- Menu content -->
+		<div class="leftPanel">
+		<div class="left-menu" aria-hidden="true">
+			<div class="menu-item-container hidden">
+				<ul class="top-level-menu">
+					<li class="resIcon top-level">
+						<div class="gmi-container leftIcon">
+							<button class="gliding-menu-item menuTgl" aria-expanded="false">Rettskilder</button>
+						</div>
+						<ul class="second-level-menu hiddenSubMenu" aria-hidden="true">
+							<li class="lovIcon second-level-icon resources">
+								<div class="gmi-container leftIcon">
+									<a class="gliding-menu-item" href="/register/lover">Lover</a>
+								</div>
+							</li>
+							<li class="sntForIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/forskrifter">Sentrale forskrifter mv.</a></div>
+							</li>
+							<li class="lokForIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/lokaleForskrifter">Lokale forskrifter</a></div>
+							</li>
+							<li class="ltIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/lovtidend">Norsk Lovtidend</a></div>
+							</li>
+							<li class="storVedIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/stortingsvedtak">Stortingsvedtak</a></div>
+							</li>
+							<li class="eosIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/eosAvtalen">EØS-avtalen</a></div>
+							</li>
+							<li class="traIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/traktater">Norges traktater</a></div>
+							</li>
+							<li class="decIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/avgjørelser">Rettsavgjørelser</a></div>
+							</li>
+							<li class="trrIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/trygderetten">Trygderettssaker</a></div>
+							</li>
+							<li class="tarIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/tariffavtaler">Tariffavtaler</a></div>
+							</li>
+							<li class="forarbeidIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/husleietvistutvalget">Husleietvistutvalget</a></div>
+							</li>
+							<li class="forarbeidIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/personvernnemnda">Personvernnemnda</a></div>
+							</li>
+							<li class="sphIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/sph">Statens Personalhåndbok</a></div>
+							</li>
+							<li class="lovIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/loverEngelsk">Translated acts</a></div>
+							</li>
+							<li class="sntForIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/forskrifterEngelsk">Translated regulations</a></div>
+							</li>
+							<li class="decIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/avgjørelserEngelsk">Translated decisions</a></div>
+							</li>
+						</ul>
+					</li>
+					<li class="servIcon top-level">
+						<div class="gmi-container leftIcon">
+							<button class="gliding-menu-item menuTgl">Tjenester</button>
+						</div>
+						<ul class="second-level-menu hiddenSubMenu" aria-hidden="true">
+							<li class="proIcon second-level-icon">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="https://pro.lovdata.no">Lovdata Pro</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="https://www.europalov.no">Europalov.no</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/api">API</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/rss">RSS-feed</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/eli">ELI (beta)</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/publikasjoner">E-publikasjoner</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/tjenester/tidsskrift">Tidsskrifter</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="https://hjelp.lovdata.no/article/170-sokeoppdrag-og-utskrifter">Søkeoppdrag</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="http://hjelp.lovdata.no/article/97-kursinformasjon">Kurs</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/eksamen">Eksamen</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/landslov">Landsloven</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/22juli">22. juli-saken</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/advokater">Advokatoversikt</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/lenker">Lenker</a>
+								</div>
+							</li>
+						</ul>
+					</li>
+					<li class="infIcon top-level">
+						<div class="gmi-container leftIcon">
+							<button class="gliding-menu-item menuTgl">Om Lovdata</button>
+						</div>
+						<ul class="second-level-menu hiddenSubMenu" aria-hidden="true">
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/om_lovdata">Generell informasjon</a></div>
+							</li>
+							<li>
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/brukeravtale">Brukeravtale</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/redaktoransvar">Redaktøransvar</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/kontakt">Kontakt oss</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/milopolicy">Miljøpolicy</a></div>
+							</li>
+						</ul>
+					</li>
+				</ul>
+
+				<ul class="top-level-menu">
+					<li class="menuItm grlIcon top-level btmIcon">
+						<div class="gmi-container leftIcon"><a class="gliding-menu-item grl" href="https://grunnloven.lovdata.no">Grunnloven</a></div>
+					</li>
+					<li class="menuItm cookIcon top-level btmIcon">
+						<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/info/personvern">Personvern</a></div>
+					</li>
+					<li class="menuItm linkedinIcon top-level btmIcon">
+						<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="https://www.linkedin.com/company/lovdata/">Linkedin</a></div>
+					</li>
+				</ul>
+			</div>
+		</div>
+		</div>
+	</nav>
+
+<main id="main-content" class="docMain">
+
+
+	<script type="text/javascript">
+		var documentURL = "/dokument/LTI/forskrift/2023-06-30-1178";
+	</script>
+
+	<section aria-labelledby="toolHeader">
+		<h1 class="sr-only" id="toolHeader">Verktøylinje</h1>
+		<div class="fixed-header">
+			<div class="dropdown-wrap">
+				<div class="bgcDoc">
+					<p aria-hidden="true">Forskrift om endring i forskrift om utsendte arbeidstakere</p>
+				</div>
+			</div>
+			<a class="open-meta-list open-meta-list-dropdown"><i class="ss-icon  ss-symbolicons-block">&#xEE00;</i></a>
+			<ul class="meta-list">
+				<li>
+					<a role="button" aria-label="Skriv ut" href="javascript:print()" class="tooltip-parent" data-toggle="tooltip" data-placement="bottom" title="Skriv ut"><i aria-hidden="true" class="ss-icon ss-symbolicons-block">&#x2399;</i></a>
+				</li>
+						<li>
+							<a role="button" tabindex="0" aria-label="Del dokument" class="tooltip-parent share-dokument" data-toggle="tooltip" data-placement="bottom" title="Del dokument" data-id="https://lovdata.no/LTI/forskrift/2023-06-30-1178"><i aria-hidden="true" class="ss-icon  ss-symbolicons-block">&#xF601;</i></a>
+						</li>
+			</ul>
+			<ul class="meta-list-dropdown">
+				<li class="mobile-only"><a><i class="ss-icon ss-symbolicons-block">&#x2399;</i>Skriv ut</a></li>
+						<li><a tabindex="0" role="button" class="share-dokument" data-id="https://lovdata.no/LTI/forskrift/2023-06-30-1178"><i aria-hidden="true" class="ss-icon  ss-symbolicons-block">&#xF601;</i>Del dokument</a></li>
+			</ul>
+		</div>
+
+	</section>
+
+
+	<div class="outer-main-content specialDoc gazetteBorder ">
+				<div class="docStatusBanner gazette"><p>Opprinnelig kunngjort versjon</p></div>
+				<div class="printDocStatusBanner gazette"><p>Opprinnelig kunngjort versjon</p></div>
+		<div class="lt-inner-main-content main-content" > 
+			<div class="header inner-max-width">
+				<p class="hjemmel small gray"></p>
+			</div>
+
+			<div id="map" class="map"></div>
+
+<div id="maincolOneColumn"><div id="lovdataDocument" class=" commentWidget desktop"><div class="lt-ajour-varsel"><a href="/static/lovtidend/ltavd1/2023/sf-20230630-1178.pdf" target="blank" role="button" class="btn btn-default docView"><img src="/resources/images/blue-document-pdf.png" alt="PDF-ikon" class="freeBtnIcon"/>PDF-versjon</a><a href="/static/lovtidend/ltavd1/2023/sf-20230630-1178.pdf.asc" target="blank" role="button" class="btn btn-default docView"><img src="/resources/images/lock.png" alt="Hengelås-ikon" class="freeBtnIcon"/>Signatur</a><a href="/xml/LTI/sf-20230630-1178.xml" target="blank" role="button" class="btn btn-default docView"><img src="/resources/images/blue-document-node.png" alt="Dokument-ikon" class="freeBtnIcon"/>XML-versjon</a></div><div class=" metaWrapper" id="documentMeta"><table style="width:100%" class="metaTitle"><tr><td class="metaTitleEmblem mediumIcons lightgray"><img width="40" style="background-size: 100%" src="/resources/images/document/lovtidend-skjold.png" alt="Norsk Lovtidend logo"/></td><td class="metaTitleText"><h1 aria-labelledby="docStatus">Forskrift om endring i forskrift om utsendte arbeidstakere</h1></td></tr></table><table class=" meta" style="width:100%"><tbody><tr class="odd"><th class=" metafieldLabel">Dato</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_dato">FOR-2023-06-30-1178</td></tr><tr class="even"><th class=" metafieldLabel">Departement</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_departement">Arbeids- og inkluderingsdepartementet</td></tr><tr class="odd"><th class=" metafieldLabel">Ikrafttredelse</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_ikraft">Departementet bestemmer</td></tr><tr class="even"><th class=" metafieldLabel">Endrer</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_endrer"><a data-id="forskrift/2005-12-16-1566" class=" reference" href="/forskrift/2005-12-16-1566">FOR-2005-12-16-1566</a></td></tr><tr class="odd"><th class=" metafieldLabel">Hjemmel</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_hjemmel"><a data-id="lov/2005-06-17-62/§1-7" class=" reference" href="/lov/2005-06-17-62/%C2%A71-7">LOV-2005-06-17-62-§1-7</a>, <a data-id="lov/2005-06-17-62/§18-11" class=" reference" href="/lov/2005-06-17-62/%C2%A718-11">LOV-2005-06-17-62-§18-11</a></td></tr><tr class="even"><th class=" metafieldLabel">Kunngjort</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_kunngjort">30.06.2023   kl. 15.20</td></tr><tr class="odd"><th class=" metafieldLabel">Journalnr</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_journalfoert">2023-0822</td></tr></tbody></table></div><div class="metaBottom"></div><hr class="red"/><div id="documentBody"><p data-uid="0" class="morTag_mf small no-text-indent marg"><strong class=" ">Hjemmel:</strong> Fastsatt av Arbeids- og inkluderingsdepartementet 30. juni 2023 med hjemmel i <a data-id="lov/2005-06-17-62/§1-7" class=" reference" href="/lov/2005-06-17-62/%C2%A71-7">lov 17. juni 2005 nr. 62 om arbeidsmiljø, arbeidstid og stillingsvern mv. (arbeidsmiljøloven) § 1-7</a> fjerde ledd og <a data-id="lov/2005-06-17-62/§18-11" class=" reference" href="/lov/2005-06-17-62/%C2%A718-11">§ 18-11</a> femte ledd.<br/><strong class=" ">EØS-henvisninger:</strong> <a data-id="avtale/avt-1992-05-02-1-v13" class=" reference" href="/avtale/avt-1992-05-02-1-v13">EØS-avtalen vedlegg XIII</a> nr. 24g (direktiv <a data-id="eu/32020l1057" class=" reference" href="/eu/32020l1057">(EU) 2020/1057</a>).</p><a class="namedAnchor" name="kapI"></a><a class="namedAnchor" name="kapi"></a><div data-level="1" data-id="KAPITTEL_1" data-refID="kapI" class="morTag_bz center kapittel" id="KAPITTEL_1"><h2 class="  ">I</h2><p data-uid="0" class="morTag_am no-text-indent avsnitt">I <a data-id="forskrift/2005-12-16-1566" class=" reference" href="/forskrift/2005-12-16-1566">forskrift 16. desember 2005 nr. 1566 om utsendte arbeidstakere</a> gjøres følgende endringer:<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2005-12-16-1566/§1" class=" reference" href="/forskrift/2005-12-16-1566/%C2%A71">§ 1</a> nytt andre ledd skal lyde:</p><p data-uid="0" class="morTag_a avsnitt">§ 14a til § 14e gjelder når utenlandsk virksomhet etter avtale med en mottaker av transporttjeneste i Norge sender en sjåfør til Norge for egen regning og risiko og under egen ledelse for å utføre</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">a.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">godstransport på vei i Norge med kjøretøy med totalvekt over 3&nbsp;500 kg medregnet tilhenger eller semitrailer</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">b.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">persontransport på vei i Norge i eller utenfor rute med kjøretøy som er beregnet for transport av mer enn 9 personer inkludert sjåføren.<span class="break">&nbsp;</span></td></tr></table><p data-uid="0" class="morTag_am no-text-indent avsnitt">Nåværende <a data-id="forskrift/2005-12-16-1566/§1" class=" reference" href="/forskrift/2005-12-16-1566/%C2%A71">§ 1</a> andre ledd blir tredje ledd.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2005-12-16-1566/§3A" class=" reference" href="/forskrift/2005-12-16-1566/%C2%A73A">§ 3A</a> overskriften skal lyde:</p><a class="documentPart_scrollMargin" name="§3a"></a><a name="PARAGRAF_3a"></a><div data-id="PARAGRAF_3a" class="morTag_xp display-only paragraf" id="PARAGRAF_3a"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 3a.</span><span class=" paragrafTittel "><em class=" ">Beregning av ytelser som gjelder spesielt for utsendingen</em><span class="break">&nbsp;</span></span></span></h3><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2005-12-16-1566/§3B" class=" reference" href="/forskrift/2005-12-16-1566/%C2%A73B">§ 3B</a> overskriften skal lyde:</p></div><a class="documentPart_scrollMargin" name="§3b"></a><a name="PARAGRAF_3b"></a><div data-id="PARAGRAF_3b" class="morTag_xp display-only paragraf" id="PARAGRAF_3b"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 3b.</span><span class=" paragrafTittel "><em class=" ">Arbeids- og ansettelsesvilkår ved langvarig utsending</em><span class="break">&nbsp;</span></span></span></h3><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2005-12-16-1566/§6" class=" reference" href="/forskrift/2005-12-16-1566/%C2%A76">§ 6</a> fjerde ledd skal lyde:</p><p data-uid="0" class="morTag_a avsnitt">Arbeidstilsynet kan anmode ansvarlig myndighet i andre EØS-land om å underrette om vedtak etter <a data-id="lov/2005-06-17-62/§18-7" class=" reference" href="/lov/2005-06-17-62/%C2%A718-7">arbeidsmiljøloven § 18-7</a> (tvangsmulkt) og <a data-id="lov/2005-06-17-62/§18-10" class=" reference" href="/lov/2005-06-17-62/%C2%A718-10">§ 18-10</a> (overtredelsesgebyr) for brudd på arbeids- og ansettelsesvilkår etter denne forskrift <a data-id="forskrift/2005-12-16-1566/§3" class=" reference" href="/forskrift/2005-12-16-1566/%C2%A73">§ 3</a> og <a data-id="forskrift/2005-12-16-1566/§3b" class=" reference" href="/forskrift/2005-12-16-1566/%C2%A73b">§ 3b</a>, og brudd på krav om dokumentasjon etter <a data-id="forskrift/2005-12-16-1566/§4" class=" reference" href="/forskrift/2005-12-16-1566/%C2%A74">§ 4</a>.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2005-12-16-1566/§9" class=" reference" href="/forskrift/2005-12-16-1566/%C2%A79">§ 9</a> skal lyde:</p><p data-uid="0" class="morTag_a avsnitt">For å gjøre gjeldende retten til arbeids- og ansettelsesvilkår etter <a data-id="forskrift/2005-12-16-1566/§3" class=" reference" href="/forskrift/2005-12-16-1566/%C2%A73">§ 3</a> og <a data-id="forskrift/2005-12-16-1566/§3b" class=" reference" href="/forskrift/2005-12-16-1566/%C2%A73b">§ 3b</a> kan utsendt arbeidstaker reise søksmål i Norge. Søksmålet kan reises i den rettskrets som arbeidstakeren har vært utsendt til.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2005-12-16-1566/§10" class=" reference" href="/forskrift/2005-12-16-1566/%C2%A710">§ 10</a> første ledd skal lyde:</p><p data-uid="0" class="morTag_a avsnitt">Gjengjeldelse mot utsendt arbeidstaker som går til rettslige eller administrative skritt mot arbeidsgiver for å ivareta retten til arbeids- og ansettelsesvilkår etter denne forskrift <a data-id="forskrift/2005-12-16-1566/§3" class=" reference" href="/forskrift/2005-12-16-1566/%C2%A73">§ 3</a> og <a data-id="forskrift/2005-12-16-1566/§3b" class=" reference" href="/forskrift/2005-12-16-1566/%C2%A73b">§ 3b</a> er forbudt. Dersom arbeidstaker fremlegger opplysninger som gir grunn til å tro at det har funnet sted gjengjeldelse i strid med første punktum, skal det legges til grunn at slik gjengjeldelse har funnet sted hvis ikke arbeidsgiveren sannsynliggjør noe annet.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2005-12-16-1566/§12A" class=" reference" href="/forskrift/2005-12-16-1566/%C2%A712A">§ 12A</a> overskriften skal lyde:</p></div><a class="documentPart_scrollMargin" name="§12a"></a><a name="PARAGRAF_12a"></a><div data-id="PARAGRAF_12a" class="morTag_xp display-only paragraf" id="PARAGRAF_12a"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 12a.</span><span class=" paragrafTittel "><em class=" ">Utsending fra Norge av arbeidstaker som er innleid fra bemanningsforetak</em><span class="break">&nbsp;</span></span></span></h3><p data-uid="0" class="morTag_am no-text-indent avsnitt">Ny § 14a til § 14e skal lyde:</p></div><a class="documentPart_scrollMargin" name="§14a"></a><a name="PARAGRAF_14a"></a><div data-id="PARAGRAF_14a" class="morTag_xp display-only paragraf" id="PARAGRAF_14a"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 14a.</span><span class=" paragrafTittel "><em class=" ">Utsending i veitransportsektoren</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Utsending foreligger når utenlandsk virksomhet etter avtale med en mottaker av transporttjeneste i Norge sender ut en sjåfør for egen regning og risiko og under egen ledelse for å utføre</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">a.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">kabotasjetransport, det vil si godstransport der lasting og lossing av gods skjer i Norge eller persontransport hvor både på- og avstigning av passasjerer skjer i Norge</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">b.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">tredjelandstransport, det vil si transport mellom Norge og et annet land dersom:</td></tr></table><table data-level="2" class="morTag_nn leftMargin_2 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="2" class="morTag_nn leftMargin_2 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent10">i.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">ingen av landene er etableringslandet til virksomheten og</td></tr></table><table data-level="2" class="morTag_nn leftMargin_2 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="2" class="morTag_nn leftMargin_2 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent10">ii.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">transporten er ikke en tilleggsaktivitet etter fjerde ledd.</td></tr></table><p data-uid="0" class="morTag_a avsnitt">Utsending foreligger ikke når sjåføren</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">a.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">utfører en bilateral transport etter tredje ledd eller utfører tilleggsaktivitet etter fjerde og femte ledd</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">b.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">passerer gjennom Norge uten at gods lastes eller losses og uten at passasjerer tas ombord eller slippes av</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">c.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">utfører den innledende eller avsluttende veitransportstrekningen som en del av en kombinert transport, jf. <a data-id="forskrift/1995-08-11-716/§1" class=" reference" href="/forskrift/1995-08-11-716/%C2%A71">forskrift 11. august 1995 nr. 716 om gjennomføring av fellesregler om innenlands transport i EØS-avtalen § 1</a> første ledd nr. 10, dersom veitransportstrekningen er en bilateral transport som fastsatt i tredje ledd bokstav a.</td></tr></table><p data-uid="0" class="morTag_a avsnitt">Med bilateral transport menes</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">a.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">forflytning av gods på vei mellom det land der virksomheten er etablert og et annet land på grunnlag av en transportavtale</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">b.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">en persontransport der</td></tr></table><table data-level="2" class="morTag_nn leftMargin_2 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="2" class="morTag_nn leftMargin_2 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent10">i.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">passasjerer blir tatt ombord i det land der virksomheten er etablert og satt av i et annet land</td></tr></table><table data-level="2" class="morTag_nn leftMargin_2 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="2" class="morTag_nn leftMargin_2 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent10">ii.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">passasjerer blir tatt ombord i et land og satt av i det landet der virksomheten er etablert</td></tr></table><table data-level="2" class="morTag_nn leftMargin_2 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="2" class="morTag_nn leftMargin_2 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent10">iii.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">passasjerer blir tatt ombord og satt av i det landet der virksomheten er etablert, dersom transporten utføres med det formål å gjennomføre lokale utflukter i et annet land, i samsvar med forordning <a data-id="eu/32009r1073" class=" reference" href="/eu/32009r1073">(EF) nr. 1073/2009</a>, jf. <a data-id="forskrift/2003-03-26-401/§55" class=" reference" href="/forskrift/2003-03-26-401/%C2%A755">forskrift 26. mars 2003 nr. 401 om yrkestransport med motorvogn og fartøy § 55</a>.</td></tr></table><p data-uid="0" class="morTag_a avsnitt">Med tilleggsaktivitet menes at sjåføren i forbindelse med bilateral gods- eller persontransport</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">a.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">utfører én lasting- og/eller lossing av gods i de landene som sjåføren krysser. Det er en forutsetning at sjåføren ikke laster og losser gods i samme land</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">b.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">utfører to laste og/eller losseaktiviteter under en bilateral godstransport tilbake til etableringslandet, dersom det ikke ble utført noen laste- eller losseaktiviteter under den forutgående bilaterale transporten fra etableringslandet. Det er en forutsetning at sjåføren ikke laster og losser gods i samme land</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">c.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">tar om bord og/eller setter av passasjerer i land som sjåføren krysser, forutsatt at sjåføren ikke tilbyr persontransport mellom to steder i samme land. Det samme gjelder for hjemreisen.</td></tr></table><p data-uid="0" class="morTag_a avsnitt">For at sjåfør som utfører tilleggsaktivitet som nevnt i fjerde ledd ikke skal regnes som utsendt, må kjøretøyet som brukes til transporten være utstyrt med en smart fartskriver som oppfyller kravene til registrering av grensepasseringer og supplerende aktiviteter i samsvar med forordning <a data-id="eu/32014r0165" class=" reference" href="/eu/32014r0165">(EU) nr. 165/2014</a> artikkel 8, 9 og 10, jf. <a data-id="forskrift/2007-07-02-877/§1" class=" reference" href="/forskrift/2007-07-02-877/%C2%A71">forskrift 2. juli 2007 nr. 877 om kjøre- og hviletid og fartsskriver for vegtransport i EØS § 1</a>.</p></div><a class="documentPart_scrollMargin" name="§14b"></a><a name="PARAGRAF_14b"></a><div data-id="PARAGRAF_14b" class="morTag_xp display-only paragraf" id="PARAGRAF_14b"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 14b.</span><span class=" paragrafTittel "><em class=" ">Avgrensning av utsendingsperioden</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Ved utsending av sjåfør som nevnt i § 14a første ledd skal utsendingsperioder som avsluttes ved at sjåføren forlater Norge i forbindelse med en internasjonal transport ikke legges sammen med utsendingsperioder for samme eller annen sjåfør ved vurderingen av om sjåføren har rett til utvidet vern etter <a data-id="forskrift/2005-12-16-1566/§3b" class=" reference" href="/forskrift/2005-12-16-1566/%C2%A73b">§ 3b</a>.</p></div><a class="documentPart_scrollMargin" name="§14c"></a><a name="PARAGRAF_14c"></a><div data-id="PARAGRAF_14c" class="morTag_xp display-only paragraf" id="PARAGRAF_14c"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 14c.</span><span class=" paragrafTittel "><em class=" ">Plikt til å inngi utsendingserklæring</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Utenlandsk virksomhet som sender ut sjåfør i tilfeller som nevnt i § 14a første ledd må senest ved begynnelsen av utsendingsperioden inngi en utsendingserklæring til Arbeidstilsynet.</p><p data-uid="0" class="morTag_a avsnitt">Utsendingserklæringen skal inneholde følgende opplysninger:</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">a.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">virksomhetens identitet, i form av nummeret på foretakets fellesskapstillatelse hvis dette er tilgjengelig</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">b.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">kontaktinformasjon til transportleder eller andre kontaktpersoner i etableringslandet</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">c.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">navn, adresse og førerkortnummeret til sjåføren</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">d.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">startdato for sjåførens arbeidsavtale og hvilket lands rett som regulerer arbeidsforholdet</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">e.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">planlagt start og slutt for utsendingen</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">f.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">kjennemerket på kjøretøy(ene)</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">g.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">angivelse av om det er gods-, person-, internasjonal transport eller kabotasjetransport.</td></tr></table><p data-uid="0" class="morTag_a avsnitt">Virksomheten skal underrette Arbeidstilsynet om eventuelle endringer i opplysninger som nevnt i andre ledd.</p><p data-uid="0" class="morTag_a avsnitt">Virksomhet etablert i et EU-land eller andre land som har adgang til å bruke Informasjonssystemet for det indre marked (IMI) til dette, skal inngi utsendingserklæring etter andre ledd og eventuelle oppdaterte opplysninger etter tredje ledd via IMI. Utenlandsk virksomhet som ikke har adgang til å bruke IMI skal inngi utsendingserklæring og eventuelle oppdaterte opplysninger på den måten Arbeidstilsynet fastsetter.</p></div><a class="documentPart_scrollMargin" name="§14d"></a><a name="PARAGRAF_14d"></a><div data-id="PARAGRAF_14d" class="morTag_xp display-only paragraf" id="PARAGRAF_14d"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 14d.</span><span class=" paragrafTittel "><em class=" ">Dokumentasjonsplikt i utsendingsperioden</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Utenlandsk virksomhet som utfører en transport med utsendt sjåfør i tilfeller som nevnt i § 14a første ledd, skal sørge for at dokumenter som nevnt i andre ledd i utsendingsperioden er tilgjengelig i kjøretøyet og at sjåføren fremlegger dem på forespørsel ved kontroll langs vei.</p><p data-uid="0" class="morTag_a avsnitt">Dokumentasjonsplikten etter første ledd omfatter</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">a.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">kopi av utsendingsserklæring inngitt etter § 14c</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">b.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">dokumentasjon vedrørende de transportoppdrag som finner sted i Norge, for eksempel et elektronisk fraktbrev eller dokumentasjon vedrørende den inngående internasjonale transporten og alle etterfølgende kabotasjeoppdrag som nevnt i forordning <a data-id="eu/32009r1072" class=" reference" href="/eu/32009r1072">(EF) nr. 1072/2009</a> artikkel 8 (3) eller kjøreskjema som nevnt i forordning <a data-id="eu/32009r1073" class=" reference" href="/eu/32009r1073">(EF) nr. 1073/2009</a> artikkel 12, jf. <a data-id="forskrift/2003-03-26-401/§53" class=" reference" href="/forskrift/2003-03-26-401/%C2%A753">forskrift 26. mars 2003 nr. 401 om yrkestransport med motorvogn og fartøy § 53</a> og <a data-id="forskrift/2003-03-26-401/§55" class=" reference" href="/forskrift/2003-03-26-401/%C2%A755">§ 55</a>.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">c.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">utskrift fra fartsskriver, herunder opplysninger vedrørende grensepasseringer i samsvar med forordning <a data-id="eu/32006r0561" class=" reference" href="/eu/32006r0561">(EF) nr. 561/2006</a> og forordning <a data-id="eu/32014r0165" class=" reference" href="/eu/32014r0165">(EU) nr. 165/2014</a>, jf. <a data-id="forskrift/2007-07-02-877/§1" class=" reference" href="/forskrift/2007-07-02-877/%C2%A71">forskrift 2. juli 2007 nr. 877 om kjøre- og hviletid og fartsskriver for vegtransport i EØS § 1</a>.</td></tr></table></div><a class="documentPart_scrollMargin" name="§14e"></a><a name="PARAGRAF_14e"></a><div data-id="PARAGRAF_14e" class="morTag_xp display-only paragraf" id="PARAGRAF_14e"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 14e.</span><span class=" paragrafTittel "><em class=" ">Dokumentasjonsplikt etter utsendingsperioden</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Utenlandsk virksomhet som har sendt ut en sjåfør som har utført gods- eller persontransport som nevnt i § 14a første ledd skal etter utsendingsperioden, når Arbeidstilsynet ber om det, sende</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">a.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">dokumentasjon som nevnt i § 14d andre ledd bokstavene b og c</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">b.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">dokumentasjon vedrørende sjåførens lønn, for eksempel lønnsslipper</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">c.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">arbeidsavtale eller likeverdig dokument som aksepteres i landet der virksomheten er etablert og er i samsvar med krav i direktiv 91/533/EØF artikkel 3</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">d.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">timelister for sjåførens arbeid</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">e.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">bevis for betaling av lønn.</td></tr></table><p data-uid="0" class="morTag_a avsnitt">Virksomhet etablert i et EU-land eller andre land som har adgang til å bruke Informasjonssystemet for det indre marked (IMI) til dette, skal sende dokumentasjonen til Arbeidstilsynet gjennom IMI. Virksomhet som ikke har adgang til å bruke IMI skal sende dokumentasjonen på den måten Arbeidstilsynet fastsetter.</p><p data-uid="0" class="morTag_a avsnitt">Plikten etter første ledd skal oppfylles innen åtte uker fra Arbeidstilsynets begjæring er fremsatt.</p></div></div><a class="namedAnchor" name="kapII"></a><a class="namedAnchor" name="kapii"></a><div data-level="1" data-id="KAPITTEL_2" data-refID="kapII" class="morTag_bz center kapittel" id="KAPITTEL_2"><h2 class="  ">II</h2><p data-uid="0" class="morTag_a avsnitt">Forskriften trer i kraft fra den tiden departementet bestemmer. Departementet kan sette i kraft de enkelte bestemmelsene til forskjellig tid.</p></div></div></div></div>
+		</div>
+	</div>
+	<ul class="pager">
+
+		<li class="previous">
+        
+		</li>
+				<li class="complete">
+
+				</li>
+		<li class="next ">
+
+		</li>
+	</ul>
+
+
+	</div> <!-- / Wrapper-->
+
+	<div class="modal fade" id="deleModal" tabindex="-1" role="dialog" aria-labelledby="del" aria-hidden="true">
+		<div class="modal-dialog">
+			<div class="modal-content">
+				<div class="modal-header">
+					<button type="button" class="close" data-dismiss="modal" aria-hidden="true">&times;</button>
+					<p id="del" class="modal-title">Del dokument</p>
+				</div>
+						<div class="modal-body">
+							<input id="urlTextInput" aria-label="Lenken som fører til denne siden" class="form-control dele-url" value="https://lovdata.no/LTI/forskrift/2023-06-30-1178" autoselect/>
+							<a class="btn btn-primary btn-block URL" tabindex="0" role="button">Kopier URL</a>
+							<a class="btn btn-primary btn-block twitter" href="" target="_blank" role="button">Del på X</a>
+							<a class="btn btn-primary btn-block facebook" href="" target="_blank" role="button">Del på Facebook</a>
+							<a class="btn btn-primary btn-block linkedin" href="" target="_blank" role="button">Del på LinkedIn</a>
+							<a class="btn btn-primary btn-block email" href="" role="button">Del på e-post</a>
+						</div>
+			</div>
+			<!-- /.modal-content -->
+		</div>
+		<!-- /.modal-dialog -->
+	</div><!-- /.modal -->
+
+</main>
+
+	<script type="text/javascript">
+		$('.btn.btn-primary.btn-block.URL').click(function () {
+			$(".btn.btn-primary.btn-block.URL").select();
+			// Copy text to clipboard
+			document.execCommand('copy');
+		});
+		$(document).ready(function () {
+			var isSafari = /Safari/.test(navigator.userAgent) && /Apple Computer/.test(navigator.vendor);
+			if (navigator.userAgent.match(/(iPhone|iPod|iPad)/i) || isSafari) { // iOS + Safari does not like to have this decoded
+			} else if (location.hash != '' && decodeURIComponent(location.hash) != location.hash) {
+				location.hash = decodeURIComponent(location.hash);
+			} else if (window.location.hash == '') {
+			}
+		});
+	</script>
+
+
+
+<aside role="region" aria-labelledby="faq" class="help closed hidden-xs">
+	<h1 class="sr-only" id="faq">Brukerveiledning</h1>
+	<div class="open-help">
+		<button aria-label="Åpne informasjon om brukerveiledning" aria-expanded="false">
+			<span aria-hidden="true" class="toggle-open ss-icon ss-symbolicons-block">&#x2753;</span>
+			<span aria-hidden="true" class="toggle-close ss-icon ss-symbolicons-block">&#x2421;</span>
+		</button>
+		<noscript>
+			<a aria-label="Gå til hjelpeside" class="open-help-noscript" href="/info/faq"></a>
+		</noscript>
+	</div>
+	<div class="help-container hiddenSidePanel" aria-hidden="true">
+		<h2>Trenger du brukerveiledning?</h2>
+		<p><a class="infolink" href="/info/faq">Få svar på ofte stilte spørsmål her (FAQ)</a></p>
+		<p>Lovdata kan dessverre ikke svare på spørsmål angående juridiske problemer. Lovdata kan heller ikke bidra med å tolke regelverket eller finne frem til rettsregler som passer i et bestemt tilfelle. Kontakt den offentlige etaten spørsmålet gjelder, eventuelt advokat eller rettshjelper hvis du har behov for slik bistand.</p>
+
+		<h2>Fant du ikke det du lette etter?</h2>
+		<p>Send en e-post til <a class="infolink" href="mailto:support@lovdata.no">support@lovdata.no</a></p>
+	</div>
+</aside>
+<footer class="footer">
+	<a href="/info/personvern#cookies" class="cookieInfo" aria-hidden="true"><i class="ss-icon ss-symbolicons-line">&#x1F36A;</i><span class="cookie-label">Om informasjonskapsler</span></a>
+	<ul class="footer-nav">
+		<li><a lang="en" href="/info/information_in_english">Information in English</a></li>
+		<li class="ld-hidden-xs"><p tabindex="0" class="popover-parent" data-placement="top" data-toggle="popover" data-trigger="focus hover" title="" data-content="Hold inne Ctrl-tasten (Cmd-tasten på Mac). Trykk samtidig på + for å forstørre eller - for å forminske.">Juster tekststørrelse<span class="sr-only">Hold inne Ctrl-tasten (Cmd-tasten på Mac). Trykk samtidig på + for å forstørre eller - for å forminske.</span></p></li>
+		<li class="visible-xs"><a href="/info/faq">Hjelp</a></li>
+		<li><a href="/info/kontakt">Kontakt</a></li>
+		<li><a href="/info/brukeravtale">Brukeravtale</a></li>
+	</ul>
+</footer>
+
+	</body>
+</html>
+

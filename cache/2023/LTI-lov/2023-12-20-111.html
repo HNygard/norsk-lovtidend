@@ -1,0 +1,472 @@
+
+<!DOCTYPE html
+>
+<html lang="no" class="no-js">
+
+<head>
+	
+	<!-- Le styles --><link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Caveat">
+	<!-- Modaal -->
+	<link rel="stylesheet" href="/resources/css/modaal.min.css"><!--[if lt IE 9]><![endif]--><!-- Le scripts --><script>
+			var dev = false;
+		</script>
+		<!-- Plausible -->
+		<script defer data-domain="lovdata.no" src="https://plausible.io/js/plausible.js"></script>
+		<!-- End Plausible --><!-- Modaal --><link rel="icon" href="/resources/img/logo/new/lovdata-logosymbol-stortingsrod.svg" type="image/svg+xml" sizes="16x16 32x32 48x48 64x64">
+	<link rel="apple-touch-icon-precomposed" href="/resources/img/logo/new/lovdata-logosymbol-stortingsrod.svg" type="image/svg+xml" sizes="152x152">
+	<link rel="apple-touch-icon" href="/resources/img/logo/new/lovdata-logosymbol-stortingsrod.svg" type="image/svg+xml" sizes="152x152">
+
+	<meta charset="utf-8">
+	<title>Lov om endringer i straffeprosessloven mv. (elektronisk kontroll av besøksforbud) - Lovdata</title>
+	<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5">
+	<meta name="google-site-verification" content="ENJVlOsNC5zBiaC_PChgiRbBrUBjN6P-Owo6nwS9--Q"/>
+	<meta name="application-name" content="Lovdata"/>
+	<meta property="fb:admins" content="711945576, 714678011"/>
+		<meta name="robots" content="noodp">
+		<meta name="description" content="Endringslov til straffeprosessloven mv.">
+		<meta name="twitter:card" content="summary"/>
+		<meta name="twitter:description" content="Endringslov til straffeprosessloven mv.">
+		<meta name="twitter:site" content="@lovdata"/>
+		<meta name="twitter:title" content="Lov om endringer i straffeprosessloven mv. (elektronisk kontroll av besøksforbud)"/>
+</head>
+
+	<body class="template-document">
+
+	<div aria-hidden="true" class="print-logo">
+		<img src="/resources/img/logo/new/lovdata-logo-primaer.svg" alt="Lovdata-logo"/>
+	</div>
+
+	<div id="skiplinks">
+		<a href="#main-content">Til hovedinnhold</a>
+	</div>
+
+<header>
+	<div class="ld-navbar" id="ld-navbar">
+
+		<a class="logo" href="/" aria-label="Til forsiden"></a>
+
+				<button class="open-search" aria-label="Åpne søk">
+			<i class="ss-icon ss-symbolicons-block" aria-hidden="true">&#x1F50D;</i>
+		</button>
+
+		<div class="middleContainer">
+			<a tabindex="0" role="button" aria-label="Åpne/lukk meny" class="menu_toggler" aria-expanded="false">
+				<span></span>
+			</a>
+
+			<form class="mainSearch" role="search" id="sok" action="/sok" METHOD="get">
+
+
+				<script>
+					document.addEventListener("DOMContentLoaded", function () {
+						const searchInput = document.getElementById("globSearch");
+						const form = document.querySelector("form");
+
+						form.addEventListener("submit", function () {
+							searchInput.classList.add("loading");
+						});
+
+						searchInput.addEventListener('keydown', event => { //Turn textarea into input.
+							if (event.code === 'Enter') {
+								event.preventDefault();
+								form.submit();
+								searchInput.classList.add("loading");
+							}
+						});
+					});
+
+					var searchInDocumentPlaceholder = '';
+					var searchInDocument = '';
+
+					// JavaScript function to monitor input and apply changes
+					document.addEventListener("DOMContentLoaded", function () {
+						const searchInput = document.getElementById("globSearch");
+						const form = document.getElementById("sok");
+						const wordCounter = document.getElementById("word-counter");
+						const freeSearchHelpText = document.getElementById("freesearch-help-text");
+						const bottomInfo = document.getElementById("search-bottom-info");
+
+						searchInput.placeholder = 'Søk med opp til fem søkeord eller skriv lengre for å gjøre et frisøk'
+
+						// Handle changes to the form class and action
+						searchInput.addEventListener("input", function () {
+							var startsWithQuote = (searchInput.value.startsWith("\"") || searchInput.value.startsWith("\'") || searchInput.value.startsWith("«"));
+							var blankSpaceCount = (searchInput.value.match(/ ./g) || []).length;
+							if (blankSpaceCount !== 0) {
+								blankSpaceCount += 1;
+							}
+
+							if (blankSpaceCount > 5 && !startsWithQuote) {
+								wordCounter.style.visibility = "visible"
+								searchInput.classList.add("expanded");
+
+								// Change the form action to "/frisok"
+								form.setAttribute("action", "/frisok");
+								form.setAttribute("method", "POST");
+								wordCounter.innerHTML = searchInput.value.length + "/500";
+								freeSearchHelpText.innerHTML = 'Nå gjør du et frisøk. Du kan stille et spørsmål, forklare en situasjon eller beskrive hva du leter etter.'
+								searchInput.classList.add("frisok-icon")
+							} else {
+								if (blankSpaceCount === 0) {
+									bottomInfo.style.display = "none"
+								} else {
+									bottomInfo.style.display = "flex"
+									wordCounter.innerHTML = blankSpaceCount + "/5";
+									freeSearchHelpText.innerHTML = 'Bruk mer enn fem søkeord for å gjøre et frisøk.'
+								}
+
+								searchInput.classList.remove("expanded");
+								searchInput.classList.remove("frisok-icon")
+
+								form.setAttribute("action", "/sok"); // Set the form action back to "/sok"
+								form.setAttribute("method", "GET");
+							}
+						});
+
+						const updateHeightOfSearchBox = () => {
+							var expandedSearchField = 0
+							searchInput.style.height = 'auto';
+							const newHeightOfInput = expandedSearchField + searchInput.scrollHeight;
+							searchInput.style.height = newHeightOfInput + 'px';
+						};
+						searchInput.addEventListener('input', updateHeightOfSearchBox);
+					});
+				</script>
+
+				<div class="search">
+					<label class="sr-only" for="globSearch">Søketekst</label>
+					<span class="search-box-container">
+						<div class="search-box-container-absolute">
+							<textarea class="search-input" type="text" id="globSearch" name="q"
+							
+							placeholder="Søk med opp til fem søkeord eller skriv lengre for å gjøre et frisøk"></textarea>
+							<div class="search-bottom-info" id="search-bottom-info">
+								<div class="freesearch-help-text" id="freesearch-help-text"></div>
+								<div class="word-counter" id="word-counter" title="Dersom du bruker mer enn fem søkeord vil du utføre et frisøk"></div>
+							</div>
+						</div>
+					</span>
+					<input type="submit" class="submit" value="Søk">
+					<div class="close-mobile-search">Avbryt</div>
+				</div>
+			</form>
+		</div>
+		<a class="pro-login" href="/pro&#x2f;LTI&#x2f;lov&#x2f;2023-12-20-111" title="Logg inn"><span>Logg inn</span><i class="ss-icon ss-symbolicons-block">&#x1F512;</i></a>
+	</div>
+</header>
+	<nav aria-labelledby="menuHeader">
+		<h1 class="sr-only" id="menuHeader">Hovedmeny</h1>
+		<!-- Menu content -->
+		<div class="leftPanel">
+		<div class="left-menu" aria-hidden="true">
+			<div class="menu-item-container hidden">
+				<ul class="top-level-menu">
+					<li class="resIcon top-level">
+						<div class="gmi-container leftIcon">
+							<button class="gliding-menu-item menuTgl" aria-expanded="false">Rettskilder</button>
+						</div>
+						<ul class="second-level-menu hiddenSubMenu" aria-hidden="true">
+							<li class="lovIcon second-level-icon resources">
+								<div class="gmi-container leftIcon">
+									<a class="gliding-menu-item" href="/register/lover">Lover</a>
+								</div>
+							</li>
+							<li class="sntForIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/forskrifter">Sentrale forskrifter mv.</a></div>
+							</li>
+							<li class="lokForIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/lokaleForskrifter">Lokale forskrifter</a></div>
+							</li>
+							<li class="ltIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/lovtidend">Norsk Lovtidend</a></div>
+							</li>
+							<li class="storVedIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/stortingsvedtak">Stortingsvedtak</a></div>
+							</li>
+							<li class="eosIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/eosAvtalen">EØS-avtalen</a></div>
+							</li>
+							<li class="traIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/traktater">Norges traktater</a></div>
+							</li>
+							<li class="decIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/avgjørelser">Rettsavgjørelser</a></div>
+							</li>
+							<li class="trrIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/trygderetten">Trygderettssaker</a></div>
+							</li>
+							<li class="tarIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/tariffavtaler">Tariffavtaler</a></div>
+							</li>
+							<li class="forarbeidIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/husleietvistutvalget">Husleietvistutvalget</a></div>
+							</li>
+							<li class="forarbeidIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/personvernnemnda">Personvernnemnda</a></div>
+							</li>
+							<li class="sphIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/sph">Statens Personalhåndbok</a></div>
+							</li>
+							<li class="lovIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/loverEngelsk">Translated acts</a></div>
+							</li>
+							<li class="sntForIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/forskrifterEngelsk">Translated regulations</a></div>
+							</li>
+							<li class="decIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/avgjørelserEngelsk">Translated decisions</a></div>
+							</li>
+						</ul>
+					</li>
+					<li class="servIcon top-level">
+						<div class="gmi-container leftIcon">
+							<button class="gliding-menu-item menuTgl">Tjenester</button>
+						</div>
+						<ul class="second-level-menu hiddenSubMenu" aria-hidden="true">
+							<li class="proIcon second-level-icon">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="https://pro.lovdata.no">Lovdata Pro</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="https://www.europalov.no">Europalov.no</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/api">API</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/rss">RSS-feed</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/eli">ELI (beta)</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/publikasjoner">E-publikasjoner</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/tjenester/tidsskrift">Tidsskrifter</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="https://hjelp.lovdata.no/article/170-sokeoppdrag-og-utskrifter">Søkeoppdrag</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="http://hjelp.lovdata.no/article/97-kursinformasjon">Kurs</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/eksamen">Eksamen</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/landslov">Landsloven</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/22juli">22. juli-saken</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/advokater">Advokatoversikt</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/lenker">Lenker</a>
+								</div>
+							</li>
+						</ul>
+					</li>
+					<li class="infIcon top-level">
+						<div class="gmi-container leftIcon">
+							<button class="gliding-menu-item menuTgl">Om Lovdata</button>
+						</div>
+						<ul class="second-level-menu hiddenSubMenu" aria-hidden="true">
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/om_lovdata">Generell informasjon</a></div>
+							</li>
+							<li>
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/brukeravtale">Brukeravtale</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/redaktoransvar">Redaktøransvar</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/kontakt">Kontakt oss</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/milopolicy">Miljøpolicy</a></div>
+							</li>
+						</ul>
+					</li>
+				</ul>
+
+				<ul class="top-level-menu">
+					<li class="menuItm grlIcon top-level btmIcon">
+						<div class="gmi-container leftIcon"><a class="gliding-menu-item grl" href="https://grunnloven.lovdata.no">Grunnloven</a></div>
+					</li>
+					<li class="menuItm cookIcon top-level btmIcon">
+						<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/info/personvern">Personvern</a></div>
+					</li>
+					<li class="menuItm linkedinIcon top-level btmIcon">
+						<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="https://www.linkedin.com/company/lovdata/">Linkedin</a></div>
+					</li>
+				</ul>
+			</div>
+		</div>
+		</div>
+	</nav>
+
+<main id="main-content" class="docMain">
+
+
+	<script type="text/javascript">
+		var documentURL = "/dokument/LTI/lov/2023-12-20-111";
+	</script>
+
+	<section aria-labelledby="toolHeader">
+		<h1 class="sr-only" id="toolHeader">Verktøylinje</h1>
+		<div class="fixed-header">
+			<div class="dropdown-wrap">
+				<div class="bgcDoc">
+					<p aria-hidden="true">Lov om endringer i straffeprosessloven mv. (elektronisk kontroll av besøksforbud)</p>
+				</div>
+			</div>
+			<a class="open-meta-list open-meta-list-dropdown"><i class="ss-icon  ss-symbolicons-block">&#xEE00;</i></a>
+			<ul class="meta-list">
+				<li>
+					<a role="button" aria-label="Skriv ut" href="javascript:print()" class="tooltip-parent" data-toggle="tooltip" data-placement="bottom" title="Skriv ut"><i aria-hidden="true" class="ss-icon ss-symbolicons-block">&#x2399;</i></a>
+				</li>
+						<li>
+							<a role="button" tabindex="0" aria-label="Del dokument" class="tooltip-parent share-dokument" data-toggle="tooltip" data-placement="bottom" title="Del dokument" data-id="https://lovdata.no/LTI/lov/2023-12-20-111"><i aria-hidden="true" class="ss-icon  ss-symbolicons-block">&#xF601;</i></a>
+						</li>
+			</ul>
+			<ul class="meta-list-dropdown">
+				<li class="mobile-only"><a><i class="ss-icon ss-symbolicons-block">&#x2399;</i>Skriv ut</a></li>
+						<li><a tabindex="0" role="button" class="share-dokument" data-id="https://lovdata.no/LTI/lov/2023-12-20-111"><i aria-hidden="true" class="ss-icon  ss-symbolicons-block">&#xF601;</i>Del dokument</a></li>
+			</ul>
+		</div>
+
+	</section>
+
+
+	<div class="outer-main-content specialDoc gazetteBorder ">
+				<div class="docStatusBanner gazette"><p>Opprinnelig kunngjort versjon</p></div>
+				<div class="printDocStatusBanner gazette"><p>Opprinnelig kunngjort versjon</p></div>
+		<div class="lt-inner-main-content main-content" > 
+			<div class="header inner-max-width">
+				<p class="hjemmel small gray"></p>
+			</div>
+
+			<div id="map" class="map"></div>
+
+<div id="maincolOneColumn"><div id="lovdataDocument" class=" commentWidget desktop"><div class="lt-ajour-varsel"><a href="/static/lovtidend/ltavd1/2023/nl-20231220-111.pdf" target="blank" role="button" class="btn btn-default docView"><img src="/resources/images/blue-document-pdf.png" alt="PDF-ikon" class="freeBtnIcon"/>PDF-versjon</a><a href="/static/lovtidend/ltavd1/2023/nl-20231220-111.pdf.asc" target="blank" role="button" class="btn btn-default docView"><img src="/resources/images/lock.png" alt="Hengelås-ikon" class="freeBtnIcon"/>Signatur</a><a href="/xml/LTI/nl-20231220-111.xml" target="blank" role="button" class="btn btn-default docView"><img src="/resources/images/blue-document-node.png" alt="Dokument-ikon" class="freeBtnIcon"/>XML-versjon</a></div><div class=" metaWrapper" id="documentMeta"><table style="width:100%" class="metaTitle"><tr><td class="metaTitleEmblem mediumIcons lightgray"><img width="40" style="background-size: 100%" src="/resources/images/document/lovtidend-skjold.png" alt="Norsk Lovtidend logo"/></td><td class="metaTitleText"><h1 aria-labelledby="docStatus">Lov om endringer i straffeprosessloven mv. (elektronisk kontroll av besøksforbud)</h1></td></tr></table><table class=" meta" style="width:100%"><tbody><tr class="odd"><th class=" metafieldLabel">Dato</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_dato">LOV-2023-12-20-111</td></tr><tr class="even"><th class=" metafieldLabel">Departement</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_departement">Justis- og beredskapsdepartementet</td></tr><tr class="odd"><th class=" metafieldLabel">Ikrafttredelse</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_ikraft">Kongen bestemmer</td></tr><tr class="even"><th class=" metafieldLabel">Endrer</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_endrer"><a data-id="lov/1981-05-22-25" class=" reference" href="/lov/1981-05-22-25">LOV-1981-05-22-25</a>, <a data-id="lov/1984-06-08-59" class=" reference" href="/lov/1984-06-08-59">LOV-1984-06-08-59</a>, <a data-id="lov/2001-05-18-21" class=" reference" href="/lov/2001-05-18-21">LOV-2001-05-18-21</a>, <a data-id="lov/2005-05-20-28" class=" reference" href="/lov/2005-05-20-28">LOV-2005-05-20-28</a></td></tr><tr class="odd"><th class=" metafieldLabel">Kunngjort</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_kunngjort">20.12.2023   kl. 11.40</td></tr><tr class="even"><th class=" metafieldLabel">Journalnr</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_journalfoert">2023-1425</td></tr><tr class="odd"><th class=" metafieldLabel">Korttittel</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_korttittel">Endringslov til straffeprosessloven mv.</td></tr></tbody></table></div><div class="metaBottom"></div><hr class="red"/><div id="documentBody"><p data-uid="0" class="morTag_mf small no-text-indent marg"><a data-id="forarbeid/prop-128-l-202223" class=" reference" href="/forarbeid/prop-128-l-202223">Prop.128 L (2022–2023)</a>, <a data-id="forarbeid/inns-89-l-202324" class=" reference" href="/forarbeid/inns-89-l-202324">Innst.89 L (2023–2024)</a>, <a data-id="forarbeid/lovvedtak-18-202324" class=" reference" href="/forarbeid/lovvedtak-18-202324">Lovvedtak 18 (2023–2024)</a>. Stortingets første og andre gangs behandling hhv. 12. og 15. desember 2023. Fremmet av Justis- og beredskapsdepartementet.</p><p data-uid="0" class="morTag_amf small no-text-indent avsnitt">Endringer i følgende lover:</p><table data-level="1" class="morTag_nf small leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_nf small leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">1</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><a data-id="lov/1981-05-22-25" class=" reference" href="/lov/1981-05-22-25">Lov 22. mai 1981 nr. 25 om rettergangsmåten i straffesaker (Straffeprosessloven).</a></td></tr></table><table data-level="1" class="morTag_nf small leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_nf small leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">2</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><a data-id="lov/2005-05-20-28" class=" reference" href="/lov/2005-05-20-28">Lov 20. mai 2005 nr. 28 om straff (straffeloven)</a>.</td></tr></table><table data-level="1" class="morTag_nf small leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_nf small leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">3</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><a data-id="lov/2001-05-18-21" class=" reference" href="/lov/2001-05-18-21">Lov 18. mai 2001 nr. 21 om gjennomføring av straff mv. (straffegjennomføringsloven)</a>.</td></tr></table><table data-level="1" class="morTag_nf small leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_nf small leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">4</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><a data-id="lov/1984-06-08-59" class=" reference" href="/lov/1984-06-08-59">Lov 8. juni 1984 nr. 59 om fordringshavernes dekningsrett (dekningsloven)</a>.</td></tr></table><a class="namedAnchor" name="kapI"></a><a class="namedAnchor" name="kapi"></a><div data-level="1" data-id="KAPITTEL_1" data-refID="kapI" class="morTag_bz center kapittel" id="KAPITTEL_1"><h2 class="  ">I</h2><div classid="" container="true" class="morTag_dokumentendring" data-document="lov/1981-05-22-25"><p data-uid="0" class="morTag_am no-text-indent avsnitt">I <a data-id="lov/1981-05-22-25" class=" reference" href="/lov/1981-05-22-25">lov 22. mai 1981 nr. 25 om rettergangsmåten i straffesaker</a> gjøres følgende endringer:<span class="break">&nbsp;</span></p><div classid="" container="true" class="morTag_endring" data-change-part="lov/1981-05-22-25/§67/ledd/2/bokstav/b"><p data-uid="0" class="morTag_am no-text-indent avsnitt">I <a data-id="lov/1981-05-22-25/§67" class=" reference" href="/lov/1981-05-22-25/%C2%A767">§ 67 andre ledd bokstav b</a> erstattes passusen «<a data-id="lov/2005-05-20-28/§372" class=" reference" href="/lov/2005-05-20-28/%C2%A7372">372</a>, <a data-id="lov/2005-05-20-28/§374" class=" reference" href="/lov/2005-05-20-28/%C2%A7374">374 annet punktum</a>, <a data-id="lov/2005-05-20-28/§378" class=" reference" href="/lov/2005-05-20-28/%C2%A7378">378</a>,» av passusen «<a data-id="lov/2005-05-20-28/§372" class=" reference" href="/lov/2005-05-20-28/%C2%A7372">372</a>, <a data-id="lov/2005-05-20-28/§374" class=" reference" href="/lov/2005-05-20-28/%C2%A7374">374</a>, <a data-id="lov/2005-05-20-28/§378" class=" reference" href="/lov/2005-05-20-28/%C2%A7378">378</a>,».</p></div><span class="break">&nbsp;</span><div classid="" container="true" class="morTag_endring" data-change-part="lov/1981-05-22-25/§100b"><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/1981-05-22-25/§100b" class=" reference" href="/lov/1981-05-22-25/%C2%A7100b">§ 100 b</a> skal lyde:</p><p data-uid="0" class="morTag_a avsnitt">Når en sak om besøksforbud i eget hjem, jf. <a data-id="lov/1981-05-22-25/§222a" class=" reference" href="/lov/1981-05-22-25/%C2%A7222a">§ 222 a</a> annet ledd annet punktum, eller elektronisk kontroll av besøksforbud, jf. § 222 g, bringes inn for retten, har den som forbudet er rettet mot, rett til forsvarer. Det samme gjelder når grunnlaget for besøksforbudet er mulig overtredelse av <a data-id="lov/2005-05-20-28/§282" class=" reference" href="/lov/2005-05-20-28/%C2%A7282">straffeloven § 282</a>. Reglene i <a data-id="lov/1981-05-22-25/§100" class=" reference" href="/lov/1981-05-22-25/%C2%A7100">§ 100</a> og <a data-id="lov/1981-05-22-25/§101" class=" reference" href="/lov/1981-05-22-25/%C2%A7101">§§ 101</a> til <a data-id="lov/1981-05-22-25/§107" class=" reference" href="/lov/1981-05-22-25/%C2%A7107">107</a> gjelder tilsvarende så langt de passer.</p><p data-uid="0" class="morTag_a avsnitt">Første ledd gjelder tilsvarende når en sak om kontaktforbud i eget hjem, jf. <a data-id="lov/2005-05-20-28/§57" class=" reference" href="/lov/2005-05-20-28/%C2%A757">straffeloven § 57 tredje ledd</a>, eller elektronisk kontroll av kontaktforbud, jf. § 222 g, bringes inn for retten.</p></div><span class="break">&nbsp;</span><div classid="" container="true" class="morTag_endring" data-change-part="lov/1981-05-22-25/§107a/ledd/4/setning/1"><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/1981-05-22-25/§107a" class=" reference" href="/lov/1981-05-22-25/%C2%A7107a">§ 107 a fjerde ledd første punktum</a> skal lyde:</p><p data-uid="0" class="morTag_a avsnitt">Når en sak om besøksforbud i eget hjem, jf. <a data-id="lov/1981-05-22-25/§222a" class=" reference" href="/lov/1981-05-22-25/%C2%A7222a">§ 222 a</a> annet ledd annet punktum, elektronisk kontroll av besøksforbud eller kontaktforbud, jf. § 222 g, eller kontaktforbud i eget hjem, jf. <a data-id="lov/2005-05-20-28/§57" class=" reference" href="/lov/2005-05-20-28/%C2%A757">straffeloven § 57 tredje ledd</a>, bringes inn for retten, har den som forbudet skal beskytte, rett til advokat.</p></div><span class="break">&nbsp;</span><div classid="" container="true" class="morTag_endring" data-change-part="lov/1981-05-22-25/§183/ledd/1/setning/3"><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/1981-05-22-25/§183" class=" reference" href="/lov/1981-05-22-25/%C2%A7183">§ 183 første ledd tredje punktum</a> skal lyde:</p><p data-uid="0" class="morTag_a avsnitt"><a data-id="lov/1915-08-13-5/§149" class=" reference" href="/lov/1915-08-13-5/%C2%A7149">Domstolloven § 149</a> gjelder ikke ved beregning av fristen.</p></div><span class="break">&nbsp;</span><div classid="" container="true" class="morTag_endring" data-change-part="lov/1981-05-22-25/§216n"><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/1981-05-22-25/§216n" class=" reference" href="/lov/1981-05-22-25/%C2%A7216n">§ 216 n</a> skal lyde:</p><p data-uid="0" class="morTag_a avsnitt">Påtalemyndigheten skal sørge for at opptak, opplysninger eller notater som er foretatt, registrert eller nedtegnet i forbindelse med elektronisk kontroll etter § 222 g, jf. § 222 i, eller <a data-id="lov/2005-05-20-28/§57" class=" reference" href="/lov/2005-05-20-28/%C2%A757">straffeloven § 57 femte ledd</a>, snarest mulig blir tilintetgjort i den utstrekning de er uten betydning for forebyggelsen eller etterforskningen av straffbare forhold.</p></div><span class="break">&nbsp;</span><div classid="" container="true" class="morTag_endring" data-change-part="lov/1981-05-22-25/§222a"><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/1981-05-22-25/§222a" class=" reference" href="/lov/1981-05-22-25/%C2%A7222a">§ 222 a</a> skal lyde:</p><p data-uid="0" class="morTag_a avsnitt">Påtalemyndigheten kan nedlegge besøksforbud dersom det er grunn til å tro at en person ellers vil</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">a.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">begå en straffbar handling overfor en annen person,</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">b.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">forfølge en annen person,</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">c.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">på annet vis krenke en annens fred, eller</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">d.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">begå ordensforstyrrelser som er særlig belastende for en annen person.</td></tr></table><p data-uid="0" class="morTag_m no-text-indent marg">Slikt forbud kan også nedlegges til beskyttelse for en nærmere avgrenset krets av personer. Forbudet kan nedlegges dersom den som forbudet skal beskytte, har begjært det, eller allmenne hensyn krever det. <a data-id="lov/1981-05-22-25/§170a" class=" reference" href="/lov/1981-05-22-25/%C2%A7170a">§ 170 a</a> gjelder tilsvarende.</p><p data-uid="0" class="morTag_a avsnitt">Besøksforbudet kan gå ut på at den forbudet retter seg mot, forbys</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">a.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">å oppholde seg på et bestemt sted,</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">b.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">å forfølge, besøke eller på annet vis kontakte en annen person.</td></tr></table><p data-uid="0" class="morTag_m no-text-indent marg">Er det nærliggende fare for en handling som nevnt i første ledd bokstav a, kan personen forbys å oppholde seg i sitt eget hjem.</p><p data-uid="0" class="morTag_a avsnitt">Besøksforbudet kan begrenses på nærmere angitte vilkår.</p><p data-uid="0" class="morTag_a avsnitt">Besøksforbudet skal gjelde for en bestemt tid, høyst ett år av gangen. Besøksforbud i eget hjem kan vare i høyst tre måneder av gangen. Besøksforbud kan bare opprettholdes så lenge vilkårene er oppfylt.</p><p data-uid="0" class="morTag_a avsnitt">Påtalemyndighetens beslutning om å ilegge et besøksforbud skal være skriftlig og angi den forbudet er rettet mot, den det skal beskytte og grunnlaget for forbudet. Tilsvarende gjelder en beslutning om ikke å ilegge et besøksforbud. Den forbudet er rettet mot, og den det skal beskytte, skal underrettes om påtalemyndighetens beslutning ved en kopi av beslutningen. En beslutning om å ilegge et besøksforbud skal også forkynnes for den som forbudet er rettet mot. Den et forbud er rettet mot, skal også gjøres kjent med følgene av å bryte forbudet, jf. § 222 g og <a data-id="lov/2005-05-20-28/§168" class=" reference" href="/lov/2005-05-20-28/%C2%A7168">straffeloven § 168</a>. Avslår påtalemyndigheten en begjæring om besøksforbud, skal det opplyses om retten til å bringe avslaget inn for retten etter åttende ledd første punktum. Er det fare ved opphold, kan beslutningen etter første og annet punktum gis muntlig, men den skal da snarest mulig nedtegnes.</p><p data-uid="0" class="morTag_a avsnitt">Den som forbudet er rettet mot, kan straks eller senere kreve beslutningen brakt inn for retten. Påtalemyndigheten sørger for at han blir gjort kjent med denne rett. Dersom beslutningen kreves brakt inn for retten, skal påtalemyndigheten snarest råd og så vidt mulig innen 5 dager etter at kravet ble fremsatt, oversende saken til retten. Oversittes fristen, skal grunnen opplyses i rettsboken. Dersom den som forbudet er rettet mot, ikke er avhørt av politiet, skal det opplyses om grunnen i påtegningen til retten.</p><p data-uid="0" class="morTag_a avsnitt">Påtalemyndigheten skal snarest råd og så vidt mulig innen 5 dager etter at en beslutning om å ilegge en person besøksforbud i eget hjem er forkynt, bringe beslutningen inn for retten. Sjette ledd fjerde og femte punktum gjelder tilsvarende.</p><p data-uid="0" class="morTag_a avsnitt">En beslutning om ikke å ilegge besøksforbud kan bringes inn for retten av den et forbud skal beskytte. Den et besøksforbud er rettet mot, og den det skal beskytte, skal varsles om rettsmøter. Begge parter har rett til å være til stede og til å uttale seg. Bistandsadvokat oppnevnt etter <a data-id="lov/1981-05-22-25/§107a" class=" reference" href="/lov/1981-05-22-25/%C2%A7107a">§ 107 a første</a> og <a data-id="lov/1981-05-22-25/§107a" class=" reference" href="/lov/1981-05-22-25/%C2%A7107a">fjerde ledd</a> kan også uttale seg selv om den forbudet skal beskytte, ikke møter. Rettens avgjørelser treffes ved kjennelse. Reglene i <a data-id="lov/1981-05-22-25/§184" class=" reference" href="/lov/1981-05-22-25/%C2%A7184">§§ 184</a> og <a data-id="lov/1981-05-22-25/§243" class=" reference" href="/lov/1981-05-22-25/%C2%A7243">243</a> gjelder tilsvarende så langt de passer.</p></div><span class="break">&nbsp;</span><div classid="" container="true" class="morTag_endring" data-add-new-part="lov/1981-05-22-25/kap17d lov/1981-05-22-25/§222g lov/1981-05-22-25/§222h lov/1981-05-22-25/§222i lov/1981-05-22-25/§222j"><p data-uid="0" class="morTag_am no-text-indent avsnitt">I <a data-id="lov/1981-05-22-25/del4" class=" reference" href="/lov/1981-05-22-25/del4">fjerde del</a> skal nytt kapittel 17 d lyde:</p><div data-level="2" data-id="KAPITTEL_1-1" class="morTag_xo display-only kapittel" id="KAPITTEL_1-1"><h3 class="  ">Kap. 17 d. Elektronisk kontroll av besøksforbud og kontaktforbud</h3><a class="documentPart_scrollMargin" name="§222g"></a><a name="PARAGRAF_222g"></a><div data-id="PARAGRAF_222g" class="morTag_xp display-only paragraf" id="PARAGRAF_222g"><h4 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 222 g.</span></span></h4><p data-uid="0" class="morTag_a avsnitt">Påtalemyndigheten kan ilegge elektronisk kontroll av et besøksforbud eller kontaktforbud dersom den forbudet retter seg mot, med skjellig grunn mistenkes for brudd på forbudet, og elektronisk kontroll anses nødvendig for at forbudet skal bli overholdt. Gjelder mistanken en krenkelse begått de siste 12 månedene, kan elektronisk kontroll ilegges sammen med et nytt besøksforbud. Selv om det ikke er skjellig grunn til mistanke om brudd på et besøksforbud, kan det i særlige tilfeller ilegges elektronisk kontroll av besøksforbud når det antas påkrevd for å hindre at noen begår en straffbar handling mot en annen person. <a data-id="lov/1981-05-22-25/§170a" class=" reference" href="/lov/1981-05-22-25/%C2%A7170a">§ 170 a</a> gjelder tilsvarende.</p><p data-uid="0" class="morTag_a avsnitt">Elektronisk kontroll kan ilegges for hele eller deler av perioden besøksforbudet eller kontaktforbudet gjelder for, men likevel ikke utover tidsrammene i <a data-id="lov/1981-05-22-25/§222a" class=" reference" href="/lov/1981-05-22-25/%C2%A7222a">§ 222 a</a> fjerde ledd.</p><p data-uid="0" class="morTag_a avsnitt">Påtalemyndighetens beslutning om å ilegge elektronisk kontroll skal være skriftlig. Den forbudet er rettet mot, og den forbudet skal beskytte, skal underrettes om beslutningen og sine rettigheter etter fjerde ledd. Beslutningen skal også forkynnes for den forbudet er rettet mot. Den forbudet er rettet mot, skal også gjøres kjent med følgene av ikke å medvirke til kontrollen, jf. <a data-id="lov/2005-05-20-28/§168" class=" reference" href="/lov/2005-05-20-28/%C2%A7168">straffeloven § 168 bokstav c</a>.</p><p data-uid="0" class="morTag_a avsnitt">Påtalemyndigheten skal snarest råd og så vidt mulig innen 5 dager etter at en beslutning om å ilegge en person elektronisk kontroll er forkynt, bringe beslutningen inn for retten. Den som blir ilagt elektronisk kontroll, kan gi avkall på retten til prøving. <a data-id="lov/1981-05-22-25/§222a" class=" reference" href="/lov/1981-05-22-25/%C2%A7222a">§ 222 a sjette ledd fjerde</a> og <a data-id="lov/1981-05-22-25/§222a" class=" reference" href="/lov/1981-05-22-25/%C2%A7222a">femte punktum</a> gjelder tilsvarende. Påbud om elektronisk kontroll kan etter 6 måneder prøves på nytt av tingretten. <a data-id="lov/1981-05-22-25/§222a" class=" reference" href="/lov/1981-05-22-25/%C2%A7222a">§ 222 a åttende ledd</a> annet til sjette punktum gjelder tilsvarende.</p></div><a class="documentPart_scrollMargin" name="§222h"></a><a name="PARAGRAF_222h"></a><div data-id="PARAGRAF_222h" class="morTag_xp display-only paragraf" id="PARAGRAF_222h"><h4 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 222 h.</span></span></h4><p data-uid="0" class="morTag_a avsnitt">Den som ilegges elektronisk kontroll, plikter å yte den bistand og å følge de instruksjoner som gis av politiet, som er nødvendig for å gjennomføre kontrollen, herunder å vedlikeholde og sørge for signaler fra kontrollutstyret. Utenfor områder omfattet av forbudet kan handlinger som ellers ville utløst alarmen, bare foretas med bistand fra politiet. Opphold innenfor forbudssonen kan bare skje etter tillatelse fra politiet.</p></div><a class="documentPart_scrollMargin" name="§222i"></a><a name="PARAGRAF_222i"></a><div data-id="PARAGRAF_222i" class="morTag_xp display-only paragraf" id="PARAGRAF_222i"><h4 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 222 i.</span></span></h4><p data-uid="0" class="morTag_a avsnitt">Elektronisk kontroll kan bare omfatte registrering av opplysninger om at den som kontrolleres, beveger seg innenfor områder omfattet av forbudet eller i nærheten av den kontrollen skal beskytte, og opplysninger om uteblitte signaler fra kontrollutstyret.</p></div><a class="documentPart_scrollMargin" name="§222j"></a><a name="PARAGRAF_222j"></a><div data-id="PARAGRAF_222j" class="morTag_xp display-only paragraf" id="PARAGRAF_222j"><h4 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 222 j.</span></span></h4><p data-uid="0" class="morTag_a avsnitt">Kongen kan i forskrift gi nærmere regler om gjennomføringen av elektronisk kontroll, herunder om saksbehandlingen og behandling av personopplysninger i forbindelse med slik kontroll.</p></div></div></div></div></div><a class="namedAnchor" name="kapII"></a><a class="namedAnchor" name="kapii"></a><div data-level="1" data-id="KAPITTEL_2" data-refID="kapII" class="morTag_bz center kapittel" id="KAPITTEL_2"><h2 class="  ">II</h2><div classid="" container="true" class="morTag_dokumentendring" data-document="lov/2005-05-20-28"><p data-uid="0" class="morTag_am no-text-indent avsnitt">I <a data-id="lov/2005-05-20-28" class=" reference" href="/lov/2005-05-20-28">lov 20. mai 2005 nr. 28 om straff</a> gjøres følgende endringer:<span class="break">&nbsp;</span></p><div classid="" container="true" class="morTag_endring" data-change-part="lov/2005-05-20-28/§57/ledd/2/bokstav/a"><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/2005-05-20-28/§57" class=" reference" href="/lov/2005-05-20-28/%C2%A757">§ 57 andre ledd bokstav a</a> skal lyde:</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">a.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">å oppholde seg i bestemte områder,</td></tr></table></div><span class="break">&nbsp;</span><div classid="" container="true" class="morTag_endring" data-change-part="lov/2005-05-20-28/§57/ledd/5/setning/3 lov/2005-05-20-28/§57/ledd/5/setning/4 lov/2005-05-20-28/§57/ledd/5/setning/5 lov/2005-05-20-28/§57/ledd/5/setning/6"><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/2005-05-20-28/§57" class=" reference" href="/lov/2005-05-20-28/%C2%A757">§ 57 femte ledd</a> tredje til sjette punktum skal lyde:</p><p data-uid="0" class="morTag_a avsnitt">Domfelte plikter å yte den bistand og å følge de instruksjoner som gis av politiet, som er nødvendig for å gjennomføre kontrollen, herunder å vedlikeholde og sørge for signaler fra kontrollutstyret. Utenfor områder omfattet av forbudet kan handlinger som ellers ville utløst alarmen, bare foretas med bistand fra politiet. Opphold innenfor forbudssonen kan bare skje etter tillatelse fra politiet. Kongen kan i forskrift gi nærmere regler om gjennomføringen av elektronisk kontroll, herunder om saksbehandlingen og behandling av personopplysninger i forbindelse med slik kontroll.</p></div><span class="break">&nbsp;</span><div classid="" container="true" class="morTag_endring" data-change-part="lov/2005-05-20-28/§168/bokstav/c"><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/2005-05-20-28/§168" class=" reference" href="/lov/2005-05-20-28/%C2%A7168">§ 168 bokstav c</a> skal lyde:</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">c.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">forsettlig eller grovt uaktsomt hindrer at elektronisk kontroll i medhold av <a data-id="lov/2005-05-20-28/§57" class=" reference" href="/lov/2005-05-20-28/%C2%A757">straffeloven § 57</a> eller straffeprosessloven § 222 g kan iverksettes eller hindrer pågående kontroll, eller</td></tr></table></div><span class="break">&nbsp;</span><div classid="" container="true" class="morTag_endring" data-change-part="lov/2005-05-20-28/§169/ledd/2/bokstav/a"><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/2005-05-20-28/§169" class=" reference" href="/lov/2005-05-20-28/%C2%A7169">§ 169 andre ledd bokstav a</a> skal lyde:</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">a.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">å foreta trekk for krav som nevnt i <a data-id="lov/1984-06-08-59/§2-8" class=" reference" href="/lov/1984-06-08-59/%C2%A72-8">dekningsloven § 2-8 første ledd bokstav a</a> til <a data-id="lov/1984-06-08-59/§2-8" class=" reference" href="/lov/1984-06-08-59/%C2%A72-8">e</a>, eller</td></tr></table></div></div></div><a class="namedAnchor" name="kapIII"></a><a class="namedAnchor" name="kapiii"></a><div data-level="1" data-id="KAPITTEL_3" data-refID="kapIII" class="morTag_bz center kapittel" id="KAPITTEL_3"><h2 class="  ">III</h2><div classid="" container="true" class="morTag_dokumentendring" data-document="lov/2001-05-18-21"><p data-uid="0" class="morTag_am no-text-indent avsnitt">I <a data-id="lov/2001-05-18-21" class=" reference" href="/lov/2001-05-18-21">lov 18. mai 2001 nr. 21 om gjennomføring av straff mv.</a> gjøres følgende endringer:<span class="break">&nbsp;</span></p><div classid="" container="true" class="morTag_endring" data-change-part="lov/2001-05-18-21/§1"><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/2001-05-18-21/§1" class=" reference" href="/lov/2001-05-18-21/%C2%A71">§ 1</a> skal lyde:</p><a class="documentPart_scrollMargin" name="§1"></a><a name="PARAGRAF_1"></a><div data-id="PARAGRAF_1" class="morTag_xp display-only paragraf" id="PARAGRAF_1"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 1.</span><span class=" paragrafTittel "><em class=" ">Anvendelsesområde</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Denne loven gjelder for gjennomføring av fengselsstraff, forvaring, samfunnsstraff og varetektsfengsling og for gjennomføring av andre reaksjoner når det er særskilt bestemt i lov.</p><p data-uid="0" class="morTag_a avsnitt">Kongen kan i forskrift gi nærmere regler om kriminalomsorgens virksomhet, organisering og gjennomføringen av fengselsstraff, forvaring, varetekt, samfunnsstraff og andre reaksjoner når det er særskilt bestemt i lov.<span class="break">&nbsp;</span></p></div></div><div classid="" container="true" class="morTag_endring" data-change-part="lov/2001-05-18-21/§3/ledd/3/setning/1"><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/2001-05-18-21/§3" class=" reference" href="/lov/2001-05-18-21/%C2%A73">§ 3 tredje ledd første punktum</a> skal lyde:</p><p data-uid="0" class="morTag_a avsnitt">Domfelte har aktivitetsplikt under gjennomføringen av straff.</p></div><span class="break">&nbsp;</span><div classid="" container="true" class="morTag_endring" data-change-part="lov/2001-05-18-21/§3/ledd/4"><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/2001-05-18-21/§3" class=" reference" href="/lov/2001-05-18-21/%C2%A73">§ 3 fjerde ledd</a> skal lyde:</p><p data-uid="0" class="morTag_a avsnitt">Ved gjennomføringen av fengselsstraff og forvaring skal det så vidt mulig skje en gradvis overgang fra fengsel til full frihet og gis tilbud om deltagelse i fritidsaktiviteter.</p></div><span class="break">&nbsp;</span><div classid="" container="true" class="morTag_endring" data-change-part="lov/2001-05-18-21/§6/ledd/2/setning/2"><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/2001-05-18-21/§6" class=" reference" href="/lov/2001-05-18-21/%C2%A76">§ 6 andre ledd andre punktum</a> skal lyde:</p><p data-uid="0" class="morTag_a avsnitt">Når den domfelte er idømt fengselsstraff på mer enn ti år, idømt forvaring eller innsatt i avdeling med særlig høyt sikkerhetsnivå etter <a data-id="lov/2001-05-18-21/§10" class=" reference" href="/lov/2001-05-18-21/%C2%A710">§ 10 annet ledd</a>, treffer regionalt nivå også avgjørelse etter <a data-id="lov/2001-05-18-21/§12" class=" reference" href="/lov/2001-05-18-21/%C2%A712">§§ 12</a> til <a data-id="lov/2001-05-18-21/§16a" class=" reference" href="/lov/2001-05-18-21/%C2%A716a">16 a</a>, <a data-id="lov/2001-05-18-21/§20" class=" reference" href="/lov/2001-05-18-21/%C2%A720">20</a>, <a data-id="lov/2001-05-18-21/§33" class=" reference" href="/lov/2001-05-18-21/%C2%A733">33</a>, <a data-id="lov/2001-05-18-21/§35" class=" reference" href="/lov/2001-05-18-21/%C2%A735">35</a>, <a data-id="lov/2001-05-18-21/§36" class=" reference" href="/lov/2001-05-18-21/%C2%A736">36</a> og <a data-id="lov/2001-05-18-21/§42" class=" reference" href="/lov/2001-05-18-21/%C2%A742">42</a> til <a data-id="lov/2001-05-18-21/§44" class=" reference" href="/lov/2001-05-18-21/%C2%A744">44</a>.</p></div><span class="break">&nbsp;</span><div classid="" container="true" class="morTag_endring" data-change-part="lov/2001-05-18-21/kap3"><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/2001-05-18-21/kap3" class=" reference" href="/lov/2001-05-18-21/kap3">Kapittel 3</a> overskriften skal lyde:</p><div data-level="1" data-id="KAPITTEL_3-1" class="morTag_xb display-only kapittel" id="KAPITTEL_3-1"><h2 class="  ">Kapittel 3. Fengselsstraff og forvaring<span class="break">&nbsp;</span></h2></div></div><div classid="" container="true" class="morTag_endring" data-change-part="lov/2001-05-18-21/§14/ledd/5/setning/1"><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/2001-05-18-21/§14" class=" reference" href="/lov/2001-05-18-21/%C2%A714">§ 14 femte ledd første punktum</a> skal lyde:</p><p data-uid="0" class="morTag_a avsnitt">Domfelte som gjennomfører forvaring i fengsel, kan overføres til avdeling tilrettelagt for innsatte med særlige behov, jf. <a data-id="lov/2001-05-18-21/§10" class=" reference" href="/lov/2001-05-18-21/%C2%A710">§ 10 annet ledd</a>, selv om vilkårene i første ledd bokstavene a til g eller annet ledd ikke er oppfylt.</p></div><span class="break">&nbsp;</span><div classid="" container="true" class="morTag_endring" data-change-part="lov/2001-05-18-21/§27/ledd/2/setning/1"><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/2001-05-18-21/§27" class=" reference" href="/lov/2001-05-18-21/%C2%A727">§ 27 andre ledd første punktum</a> skal lyde:</p><p data-uid="0" class="morTag_a avsnitt">Dersom undersøkelsen etter første ledd gir positivt utslag, eller kriminalomsorgen ellers beslutter det, kan en person visiteres dersom vedkommende samtykker.</p></div><span class="break">&nbsp;</span><div classid="" container="true" class="morTag_endring" data-change-part="lov/2001-05-18-21/§39"><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/2001-05-18-21/§39" class=" reference" href="/lov/2001-05-18-21/%C2%A739">§ 39</a> overskriften skal lyde:</p><a class="documentPart_scrollMargin" name="§39"></a><a name="PARAGRAF_39"></a><div data-id="PARAGRAF_39" class="morTag_xp display-only paragraf" id="PARAGRAF_39"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 39.</span><span class=" paragrafTittel "><em class=" ">Umiddelbar utelukkelse som følge av brudd ved gjennomføring av fengselsstraff og forvaring</em><span class="break">&nbsp;</span></span></span></h3></div></div><div classid="" container="true" class="morTag_endring" data-change-part="lov/2001-05-18-21/§40"><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/2001-05-18-21/§40" class=" reference" href="/lov/2001-05-18-21/%C2%A740">§ 40</a> overskriften skal lyde:</p><a class="documentPart_scrollMargin" name="§40"></a><a name="PARAGRAF_40"></a><div data-id="PARAGRAF_40" class="morTag_xp display-only paragraf" id="PARAGRAF_40"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 40.</span><span class=" paragrafTittel "><em class=" ">Reaksjon på brudd ved gjennomføring av fengselsstraff og forvaring</em><span class="break">&nbsp;</span></span></span></h3></div></div><div classid="" container="true" class="morTag_endring" data-change-part="lov/2001-05-18-21/§40/ledd/8"><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/2001-05-18-21/§40" class=" reference" href="/lov/2001-05-18-21/%C2%A740">§ 40 åttende ledd</a> skal lyde:</p><p data-uid="0" class="morTag_a avsnitt">Dersom det er av betydning for fornærmede i straffesaken eller dennes etterlatte å få kjennskap til at domfelte unndrar seg gjennomføringen av fengselsstraff eller forvaring, skal kriminalomsorgen så snart som mulig varsle fornærmede eller dennes etterlatte om unndragelsen.</p></div></div></div><a class="namedAnchor" name="kapIV"></a><a class="namedAnchor" name="kapiv"></a><div data-level="1" data-id="KAPITTEL_4" data-refID="kapIV" class="morTag_bz center kapittel" id="KAPITTEL_4"><h2 class="  ">IV</h2><div classid="" container="true" class="morTag_dokumentendring" data-document="lov/1984-06-08-59"><p data-uid="0" class="morTag_am no-text-indent avsnitt">I <a data-id="lov/1984-06-08-59" class=" reference" href="/lov/1984-06-08-59">lov 8. juni 1984 nr. 59 om fordringshavernes dekningsrett</a> gjøres følgende endringer:<span class="break">&nbsp;</span></p><div classid="" container="true" class="morTag_endring" data-change-part="lov/1984-06-08-59/§2-7/ledd/4"><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/1984-06-08-59/§2-7" class=" reference" href="/lov/1984-06-08-59/%C2%A72-7">§ 2-7 fjerde ledd</a> skal lyde:</p><p data-uid="0" class="morTag_a avsnitt">Bortsett fra ved innfordring av krav som nevnt i <a data-id="lov/1984-06-08-59/§2-8" class=" reference" href="/lov/1984-06-08-59/%C2%A72-8">§ 2-8 første ledd</a> bokstav a til e, kan utlegg i lønnskrav mv. ikke tas dersom skyldneren gjør hva denne evner for å betale sine fordringshavere og heller ikke utilbørlig begunstiger noen av dem.</p></div></div></div><a class="namedAnchor" name="kapV"></a><a class="namedAnchor" name="kapv"></a><div data-level="1" data-id="KAPITTEL_5" data-refID="kapV" class="morTag_bz center kapittel" id="KAPITTEL_5"><h2 class="  ">V</h2><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">1.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Loven gjelder fra den tid Kongen bestemmer. De enkelte bestemmelsene kan settes i kraft til ulik tid.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">2.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Kongen kan gi nærmere overgangsregler.</td></tr></table></div></div></div></div>
+		</div>
+	</div>
+	<ul class="pager">
+
+		<li class="previous">
+        
+		</li>
+				<li class="complete">
+
+				</li>
+		<li class="next ">
+
+		</li>
+	</ul>
+
+
+	</div> <!-- / Wrapper-->
+
+	<div class="modal fade" id="deleModal" tabindex="-1" role="dialog" aria-labelledby="del" aria-hidden="true">
+		<div class="modal-dialog">
+			<div class="modal-content">
+				<div class="modal-header">
+					<button type="button" class="close" data-dismiss="modal" aria-hidden="true">&times;</button>
+					<p id="del" class="modal-title">Del dokument</p>
+				</div>
+						<div class="modal-body">
+							<input id="urlTextInput" aria-label="Lenken som fører til denne siden" class="form-control dele-url" value="https://lovdata.no/LTI/lov/2023-12-20-111" autoselect/>
+							<a class="btn btn-primary btn-block URL" tabindex="0" role="button">Kopier URL</a>
+							<a class="btn btn-primary btn-block twitter" href="" target="_blank" role="button">Del på X</a>
+							<a class="btn btn-primary btn-block facebook" href="" target="_blank" role="button">Del på Facebook</a>
+							<a class="btn btn-primary btn-block linkedin" href="" target="_blank" role="button">Del på LinkedIn</a>
+							<a class="btn btn-primary btn-block email" href="" role="button">Del på e-post</a>
+						</div>
+			</div>
+			<!-- /.modal-content -->
+		</div>
+		<!-- /.modal-dialog -->
+	</div><!-- /.modal -->
+
+</main>
+
+	<script type="text/javascript">
+		$('.btn.btn-primary.btn-block.URL').click(function () {
+			$(".btn.btn-primary.btn-block.URL").select();
+			// Copy text to clipboard
+			document.execCommand('copy');
+		});
+		$(document).ready(function () {
+			var isSafari = /Safari/.test(navigator.userAgent) && /Apple Computer/.test(navigator.vendor);
+			if (navigator.userAgent.match(/(iPhone|iPod|iPad)/i) || isSafari) { // iOS + Safari does not like to have this decoded
+			} else if (location.hash != '' && decodeURIComponent(location.hash) != location.hash) {
+				location.hash = decodeURIComponent(location.hash);
+			} else if (window.location.hash == '') {
+			}
+		});
+	</script>
+
+
+
+<aside role="region" aria-labelledby="faq" class="help closed hidden-xs">
+	<h1 class="sr-only" id="faq">Brukerveiledning</h1>
+	<div class="open-help">
+		<button aria-label="Åpne informasjon om brukerveiledning" aria-expanded="false">
+			<span aria-hidden="true" class="toggle-open ss-icon ss-symbolicons-block">&#x2753;</span>
+			<span aria-hidden="true" class="toggle-close ss-icon ss-symbolicons-block">&#x2421;</span>
+		</button>
+		<noscript>
+			<a aria-label="Gå til hjelpeside" class="open-help-noscript" href="/info/faq"></a>
+		</noscript>
+	</div>
+	<div class="help-container hiddenSidePanel" aria-hidden="true">
+		<h2>Trenger du brukerveiledning?</h2>
+		<p><a class="infolink" href="/info/faq">Få svar på ofte stilte spørsmål her (FAQ)</a></p>
+		<p>Lovdata kan dessverre ikke svare på spørsmål angående juridiske problemer. Lovdata kan heller ikke bidra med å tolke regelverket eller finne frem til rettsregler som passer i et bestemt tilfelle. Kontakt den offentlige etaten spørsmålet gjelder, eventuelt advokat eller rettshjelper hvis du har behov for slik bistand.</p>
+
+		<h2>Fant du ikke det du lette etter?</h2>
+		<p>Send en e-post til <a class="infolink" href="mailto:support@lovdata.no">support@lovdata.no</a></p>
+	</div>
+</aside>
+<footer class="footer">
+	<a href="/info/personvern#cookies" class="cookieInfo" aria-hidden="true"><i class="ss-icon ss-symbolicons-line">&#x1F36A;</i><span class="cookie-label">Om informasjonskapsler</span></a>
+	<ul class="footer-nav">
+		<li><a lang="en" href="/info/information_in_english">Information in English</a></li>
+		<li class="ld-hidden-xs"><p tabindex="0" class="popover-parent" data-placement="top" data-toggle="popover" data-trigger="focus hover" title="" data-content="Hold inne Ctrl-tasten (Cmd-tasten på Mac). Trykk samtidig på + for å forstørre eller - for å forminske.">Juster tekststørrelse<span class="sr-only">Hold inne Ctrl-tasten (Cmd-tasten på Mac). Trykk samtidig på + for å forstørre eller - for å forminske.</span></p></li>
+		<li class="visible-xs"><a href="/info/faq">Hjelp</a></li>
+		<li><a href="/info/kontakt">Kontakt</a></li>
+		<li><a href="/info/brukeravtale">Brukeravtale</a></li>
+	</ul>
+</footer>
+
+	</body>
+</html>
+

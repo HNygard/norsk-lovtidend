@@ -1,0 +1,472 @@
+
+<!DOCTYPE html
+>
+<html lang="no" class="no-js">
+
+<head>
+	
+	<!-- Le styles --><link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Caveat">
+	<!-- Modaal -->
+	<link rel="stylesheet" href="/resources/css/modaal.min.css"><!--[if lt IE 9]><![endif]--><!-- Le scripts --><script>
+			var dev = false;
+		</script>
+		<!-- Plausible -->
+		<script defer data-domain="lovdata.no" src="https://plausible.io/js/plausible.js"></script>
+		<!-- End Plausible --><!-- Modaal --><link rel="icon" href="/resources/img/logo/new/lovdata-logosymbol-stortingsrod.svg" type="image/svg+xml" sizes="16x16 32x32 48x48 64x64">
+	<link rel="apple-touch-icon-precomposed" href="/resources/img/logo/new/lovdata-logosymbol-stortingsrod.svg" type="image/svg+xml" sizes="152x152">
+	<link rel="apple-touch-icon" href="/resources/img/logo/new/lovdata-logosymbol-stortingsrod.svg" type="image/svg+xml" sizes="152x152">
+
+	<meta charset="utf-8">
+	<title>Renovasjonsforskrift husholdningsavfall og slam for kommunene Moskenes, Flakstad, Vestvågøy og Vågan tilsluttet Lofoten Avfallsselskap IKS - Lovdata</title>
+	<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5">
+	<meta name="google-site-verification" content="ENJVlOsNC5zBiaC_PChgiRbBrUBjN6P-Owo6nwS9--Q"/>
+	<meta name="application-name" content="Lovdata"/>
+	<meta property="fb:admins" content="711945576, 714678011"/>
+		<meta name="robots" content="noodp">
+		<meta name="description" content="Renovasjonsforskrift husholdningsavfall og slam for kommunene Moskenes, Flakstad, Vestvågøy og Vågan tilsluttet Lofoten Avfallsselskap IKS">
+		<meta name="twitter:card" content="summary"/>
+		<meta name="twitter:description" content="Renovasjonsforskrift husholdningsavfall og slam for kommunene Moskenes, Flakstad, Vestvågøy og Vågan tilsluttet Lofoten Avfallsselskap IKS">
+		<meta name="twitter:site" content="@lovdata"/>
+		<meta name="twitter:title" content="Renovasjonsforskrift husholdningsavfall og slam for kommunene Moskenes, Flakstad, Vestvågøy og Vågan tilsluttet Lofoten Avfallsselskap IKS"/>
+</head>
+
+	<body class="template-document">
+
+	<div aria-hidden="true" class="print-logo">
+		<img src="/resources/img/logo/new/lovdata-logo-primaer.svg" alt="Lovdata-logo"/>
+	</div>
+
+	<div id="skiplinks">
+		<a href="#main-content">Til hovedinnhold</a>
+	</div>
+
+<header>
+	<div class="ld-navbar" id="ld-navbar">
+
+		<a class="logo" href="/" aria-label="Til forsiden"></a>
+
+				<button class="open-search" aria-label="Åpne søk">
+			<i class="ss-icon ss-symbolicons-block" aria-hidden="true">&#x1F50D;</i>
+		</button>
+
+		<div class="middleContainer">
+			<a tabindex="0" role="button" aria-label="Åpne/lukk meny" class="menu_toggler" aria-expanded="false">
+				<span></span>
+			</a>
+
+			<form class="mainSearch" role="search" id="sok" action="/sok" METHOD="get">
+
+
+				<script>
+					document.addEventListener("DOMContentLoaded", function () {
+						const searchInput = document.getElementById("globSearch");
+						const form = document.querySelector("form");
+
+						form.addEventListener("submit", function () {
+							searchInput.classList.add("loading");
+						});
+
+						searchInput.addEventListener('keydown', event => { //Turn textarea into input.
+							if (event.code === 'Enter') {
+								event.preventDefault();
+								form.submit();
+								searchInput.classList.add("loading");
+							}
+						});
+					});
+
+					var searchInDocumentPlaceholder = '';
+					var searchInDocument = '';
+
+					// JavaScript function to monitor input and apply changes
+					document.addEventListener("DOMContentLoaded", function () {
+						const searchInput = document.getElementById("globSearch");
+						const form = document.getElementById("sok");
+						const wordCounter = document.getElementById("word-counter");
+						const freeSearchHelpText = document.getElementById("freesearch-help-text");
+						const bottomInfo = document.getElementById("search-bottom-info");
+
+						searchInput.placeholder = 'Søk med opp til fem søkeord eller skriv lengre for å gjøre et frisøk'
+
+						// Handle changes to the form class and action
+						searchInput.addEventListener("input", function () {
+							var startsWithQuote = (searchInput.value.startsWith("\"") || searchInput.value.startsWith("\'") || searchInput.value.startsWith("«"));
+							var blankSpaceCount = (searchInput.value.match(/ ./g) || []).length;
+							if (blankSpaceCount !== 0) {
+								blankSpaceCount += 1;
+							}
+
+							if (blankSpaceCount > 5 && !startsWithQuote) {
+								wordCounter.style.visibility = "visible"
+								searchInput.classList.add("expanded");
+
+								// Change the form action to "/frisok"
+								form.setAttribute("action", "/frisok");
+								form.setAttribute("method", "POST");
+								wordCounter.innerHTML = searchInput.value.length + "/500";
+								freeSearchHelpText.innerHTML = 'Nå gjør du et frisøk. Du kan stille et spørsmål, forklare en situasjon eller beskrive hva du leter etter.'
+								searchInput.classList.add("frisok-icon")
+							} else {
+								if (blankSpaceCount === 0) {
+									bottomInfo.style.display = "none"
+								} else {
+									bottomInfo.style.display = "flex"
+									wordCounter.innerHTML = blankSpaceCount + "/5";
+									freeSearchHelpText.innerHTML = 'Bruk mer enn fem søkeord for å gjøre et frisøk.'
+								}
+
+								searchInput.classList.remove("expanded");
+								searchInput.classList.remove("frisok-icon")
+
+								form.setAttribute("action", "/sok"); // Set the form action back to "/sok"
+								form.setAttribute("method", "GET");
+							}
+						});
+
+						const updateHeightOfSearchBox = () => {
+							var expandedSearchField = 0
+							searchInput.style.height = 'auto';
+							const newHeightOfInput = expandedSearchField + searchInput.scrollHeight;
+							searchInput.style.height = newHeightOfInput + 'px';
+						};
+						searchInput.addEventListener('input', updateHeightOfSearchBox);
+					});
+				</script>
+
+				<div class="search">
+					<label class="sr-only" for="globSearch">Søketekst</label>
+					<span class="search-box-container">
+						<div class="search-box-container-absolute">
+							<textarea class="search-input" type="text" id="globSearch" name="q"
+							
+							placeholder="Søk med opp til fem søkeord eller skriv lengre for å gjøre et frisøk"></textarea>
+							<div class="search-bottom-info" id="search-bottom-info">
+								<div class="freesearch-help-text" id="freesearch-help-text"></div>
+								<div class="word-counter" id="word-counter" title="Dersom du bruker mer enn fem søkeord vil du utføre et frisøk"></div>
+							</div>
+						</div>
+					</span>
+					<input type="submit" class="submit" value="Søk">
+					<div class="close-mobile-search">Avbryt</div>
+				</div>
+			</form>
+		</div>
+		<a class="pro-login" href="/pro&#x2f;LTII&#x2f;forskrift&#x2f;2023-01-30-1377" title="Logg inn"><span>Logg inn</span><i class="ss-icon ss-symbolicons-block">&#x1F512;</i></a>
+	</div>
+</header>
+	<nav aria-labelledby="menuHeader">
+		<h1 class="sr-only" id="menuHeader">Hovedmeny</h1>
+		<!-- Menu content -->
+		<div class="leftPanel">
+		<div class="left-menu" aria-hidden="true">
+			<div class="menu-item-container hidden">
+				<ul class="top-level-menu">
+					<li class="resIcon top-level">
+						<div class="gmi-container leftIcon">
+							<button class="gliding-menu-item menuTgl" aria-expanded="false">Rettskilder</button>
+						</div>
+						<ul class="second-level-menu hiddenSubMenu" aria-hidden="true">
+							<li class="lovIcon second-level-icon resources">
+								<div class="gmi-container leftIcon">
+									<a class="gliding-menu-item" href="/register/lover">Lover</a>
+								</div>
+							</li>
+							<li class="sntForIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/forskrifter">Sentrale forskrifter mv.</a></div>
+							</li>
+							<li class="lokForIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/lokaleForskrifter">Lokale forskrifter</a></div>
+							</li>
+							<li class="ltIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/lovtidend">Norsk Lovtidend</a></div>
+							</li>
+							<li class="storVedIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/stortingsvedtak">Stortingsvedtak</a></div>
+							</li>
+							<li class="eosIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/eosAvtalen">EØS-avtalen</a></div>
+							</li>
+							<li class="traIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/traktater">Norges traktater</a></div>
+							</li>
+							<li class="decIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/avgjørelser">Rettsavgjørelser</a></div>
+							</li>
+							<li class="trrIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/trygderetten">Trygderettssaker</a></div>
+							</li>
+							<li class="tarIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/tariffavtaler">Tariffavtaler</a></div>
+							</li>
+							<li class="forarbeidIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/husleietvistutvalget">Husleietvistutvalget</a></div>
+							</li>
+							<li class="forarbeidIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/personvernnemnda">Personvernnemnda</a></div>
+							</li>
+							<li class="sphIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/sph">Statens Personalhåndbok</a></div>
+							</li>
+							<li class="lovIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/loverEngelsk">Translated acts</a></div>
+							</li>
+							<li class="sntForIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/forskrifterEngelsk">Translated regulations</a></div>
+							</li>
+							<li class="decIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/avgjørelserEngelsk">Translated decisions</a></div>
+							</li>
+						</ul>
+					</li>
+					<li class="servIcon top-level">
+						<div class="gmi-container leftIcon">
+							<button class="gliding-menu-item menuTgl">Tjenester</button>
+						</div>
+						<ul class="second-level-menu hiddenSubMenu" aria-hidden="true">
+							<li class="proIcon second-level-icon">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="https://pro.lovdata.no">Lovdata Pro</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="https://www.europalov.no">Europalov.no</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/api">API</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/rss">RSS-feed</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/eli">ELI (beta)</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/publikasjoner">E-publikasjoner</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/tjenester/tidsskrift">Tidsskrifter</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="https://hjelp.lovdata.no/article/170-sokeoppdrag-og-utskrifter">Søkeoppdrag</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="http://hjelp.lovdata.no/article/97-kursinformasjon">Kurs</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/eksamen">Eksamen</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/landslov">Landsloven</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/22juli">22. juli-saken</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/advokater">Advokatoversikt</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/lenker">Lenker</a>
+								</div>
+							</li>
+						</ul>
+					</li>
+					<li class="infIcon top-level">
+						<div class="gmi-container leftIcon">
+							<button class="gliding-menu-item menuTgl">Om Lovdata</button>
+						</div>
+						<ul class="second-level-menu hiddenSubMenu" aria-hidden="true">
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/om_lovdata">Generell informasjon</a></div>
+							</li>
+							<li>
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/brukeravtale">Brukeravtale</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/redaktoransvar">Redaktøransvar</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/kontakt">Kontakt oss</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/milopolicy">Miljøpolicy</a></div>
+							</li>
+						</ul>
+					</li>
+				</ul>
+
+				<ul class="top-level-menu">
+					<li class="menuItm grlIcon top-level btmIcon">
+						<div class="gmi-container leftIcon"><a class="gliding-menu-item grl" href="https://grunnloven.lovdata.no">Grunnloven</a></div>
+					</li>
+					<li class="menuItm cookIcon top-level btmIcon">
+						<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/info/personvern">Personvern</a></div>
+					</li>
+					<li class="menuItm linkedinIcon top-level btmIcon">
+						<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="https://www.linkedin.com/company/lovdata/">Linkedin</a></div>
+					</li>
+				</ul>
+			</div>
+		</div>
+		</div>
+	</nav>
+
+<main id="main-content" class="docMain">
+
+
+	<script type="text/javascript">
+		var documentURL = "/dokument/LTII/forskrift/2023-01-30-1377";
+	</script>
+
+	<section aria-labelledby="toolHeader">
+		<h1 class="sr-only" id="toolHeader">Verktøylinje</h1>
+		<div class="fixed-header">
+			<div class="dropdown-wrap">
+				<div class="bgcDoc">
+					<p aria-hidden="true">Renovasjonsforskrift husholdningsavfall og slam for kommunene Moskenes, Flakstad, Vestvågøy og Vågan tilsluttet Lofoten Avfallsselskap IKS</p>
+				</div>
+			</div>
+			<a class="open-meta-list open-meta-list-dropdown"><i class="ss-icon  ss-symbolicons-block">&#xEE00;</i></a>
+			<ul class="meta-list">
+				<li>
+					<a role="button" aria-label="Skriv ut" href="javascript:print()" class="tooltip-parent" data-toggle="tooltip" data-placement="bottom" title="Skriv ut"><i aria-hidden="true" class="ss-icon ss-symbolicons-block">&#x2399;</i></a>
+				</li>
+						<li>
+							<a role="button" tabindex="0" aria-label="Del dokument" class="tooltip-parent share-dokument" data-toggle="tooltip" data-placement="bottom" title="Del dokument" data-id="https://lovdata.no/LTII/forskrift/2023-01-30-1377"><i aria-hidden="true" class="ss-icon  ss-symbolicons-block">&#xF601;</i></a>
+						</li>
+			</ul>
+			<ul class="meta-list-dropdown">
+				<li class="mobile-only"><a><i class="ss-icon ss-symbolicons-block">&#x2399;</i>Skriv ut</a></li>
+						<li><a tabindex="0" role="button" class="share-dokument" data-id="https://lovdata.no/LTII/forskrift/2023-01-30-1377"><i aria-hidden="true" class="ss-icon  ss-symbolicons-block">&#xF601;</i>Del dokument</a></li>
+			</ul>
+		</div>
+
+	</section>
+
+
+	<div class="outer-main-content specialDoc gazetteBorder ">
+				<div class="docStatusBanner gazette"><p>Opprinnelig kunngjort versjon</p></div>
+				<div class="printDocStatusBanner gazette"><p>Opprinnelig kunngjort versjon</p></div>
+		<div class="lt-inner-main-content main-content" > 
+			<div class="header inner-max-width">
+				<p class="hjemmel small gray"></p>
+			</div>
+
+			<div id="map" class="map"></div>
+
+<div id="maincolOneColumn"><div id="lovdataDocument" class=" commentWidget desktop"><div class="lt-ajour-varsel"><a href="/static/lovtidend/ltavd2/2023/lf-20230130-1377.pdf" target="blank" role="button" class="btn btn-default docView"><img src="/resources/images/blue-document-pdf.png" alt="PDF-ikon" class="freeBtnIcon"/>PDF-versjon</a><a href="/static/lovtidend/ltavd2/2023/lf-20230130-1377.pdf.asc" target="blank" role="button" class="btn btn-default docView"><img src="/resources/images/lock.png" alt="Hengelås-ikon" class="freeBtnIcon"/>Signatur</a><a href="/xml/LTII/lf-20230130-1377.xml" target="blank" role="button" class="btn btn-default docView"><img src="/resources/images/blue-document-node.png" alt="Dokument-ikon" class="freeBtnIcon"/>XML-versjon</a><a class="reference btn btn-default docView" href="/LF/forskrift/2023-01-30-1377">➦ Gå til ajourført versjon</a></div><div class=" metaWrapper" id="documentMeta"><table style="width:100%" class="metaTitle"><tr><td class="metaTitleEmblem mediumIcons lightgray"><img width="40" style="background-size: 100%" src="/resources/images/document/lovtidend-skjold.png" alt="Norsk Lovtidend logo"/></td><td class="metaTitleText"><h1 aria-labelledby="docStatus">Renovasjonsforskrift husholdningsavfall og slam for kommunene Moskenes, Flakstad, Vestvågøy og Vågan tilsluttet Lofoten Avfallsselskap IKS</h1></td></tr></table><table class=" meta" style="width:100%"><tbody><tr class="odd"><th class=" metafieldLabel">Dato</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_dato">FOR-2023-01-30-1377</td></tr><tr class="even"><th class=" metafieldLabel">Ikrafttredelse</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_ikraft">30.01.2023</td></tr><tr class="odd"><th class=" metafieldLabel">Endrer</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_endrer"><a data-id="forskrift/2008-11-04-1680" class=" reference" href="/forskrift/2008-11-04-1680">FOR-2008-11-04-1680</a></td></tr><tr class="even"><th class=" metafieldLabel">Gjelder for</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_gjelder">Vestvågøy, Vågan, Moskenes og Flakstad kommuner, Nordland</td></tr><tr class="odd"><th class=" metafieldLabel">Hjemmel</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_hjemmel"><a data-id="lov/1981-03-13-6/§26" class=" reference" href="/lov/1981-03-13-6/%C2%A726">LOV-1981-03-13-6-§26</a>, <a data-id="lov/1981-03-13-6/§28" class=" reference" href="/lov/1981-03-13-6/%C2%A728">LOV-1981-03-13-6-§28</a>, <a data-id="lov/1981-03-13-6/§29" class=" reference" href="/lov/1981-03-13-6/%C2%A729">LOV-1981-03-13-6-§29</a>, <a data-id="lov/1981-03-13-6/§30" class=" reference" href="/lov/1981-03-13-6/%C2%A730">LOV-1981-03-13-6-§30</a>, <a data-id="lov/1981-03-13-6/§31" class=" reference" href="/lov/1981-03-13-6/%C2%A731">LOV-1981-03-13-6-§31</a>, <a data-id="lov/1981-03-13-6/§33" class=" reference" href="/lov/1981-03-13-6/%C2%A733">LOV-1981-03-13-6-§33</a>, <a data-id="lov/1981-03-13-6/§34" class=" reference" href="/lov/1981-03-13-6/%C2%A734">LOV-1981-03-13-6-§34</a>, <a data-id="lov/1981-03-13-6/§37" class=" reference" href="/lov/1981-03-13-6/%C2%A737">LOV-1981-03-13-6-§37</a>, <a data-id="lov/1981-03-13-6/§73" class=" reference" href="/lov/1981-03-13-6/%C2%A773">LOV-1981-03-13-6-§73</a>, <a data-id="lov/1981-03-13-6/§76" class=" reference" href="/lov/1981-03-13-6/%C2%A776">LOV-1981-03-13-6-§76</a>, <a data-id="lov/1981-03-13-6/§79" class=" reference" href="/lov/1981-03-13-6/%C2%A779">LOV-1981-03-13-6-§79</a>, <a data-id="lov/1981-03-13-6/§80" class=" reference" href="/lov/1981-03-13-6/%C2%A780">LOV-1981-03-13-6-§80</a>, <a data-id="lov/1981-03-13-6/§83" class=" reference" href="/lov/1981-03-13-6/%C2%A783">LOV-1981-03-13-6-§83</a>, <a data-id="lov/1981-03-13-6/§85." class=" reference" href="/lov/1981-03-13-6/%C2%A785.">LOV-1981-03-13-6-§85.</a></td></tr><tr class="even"><th class=" metafieldLabel">Kunngjort</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_kunngjort">31.08.2023   kl. 15.10</td></tr><tr class="odd"><th class=" metafieldLabel">Journalnr</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_journalfoert">2023-0681</td></tr></tbody></table></div><div class="metaBottom"></div><hr class="red"/><div id="documentBody"><p data-uid="0" class="morTag_mf small no-text-indent marg"><strong class=" ">Hjemmel:</strong> Fastsatt av Flakstad kommunestyre 26. oktober 2021, Vestvågøy kommunestyre 16. juni 2021, Moskenes kommunestyre 7. desember 2021 og Vågan kommunestyre 30. januar 2023 med hjemmel i <a data-id="lov/1981-03-13-6/§26" class=" reference" href="/lov/1981-03-13-6/%C2%A726">lov 13. mars 1981 nr. 6 om vern mot forurensinger og om avfall ( forurensingsloven ) § 26</a>, <a data-id="lov/1981-03-13-6/§28" class=" reference" href="/lov/1981-03-13-6/%C2%A728">§ 28</a>, <a data-id="lov/1981-03-13-6/§29" class=" reference" href="/lov/1981-03-13-6/%C2%A729">§ 29</a>, <a data-id="lov/1981-03-13-6/§30" class=" reference" href="/lov/1981-03-13-6/%C2%A730">§ 30</a>, <a data-id="lov/1981-03-13-6/§31" class=" reference" href="/lov/1981-03-13-6/%C2%A731">§ 31</a> <a data-id="lov/1981-03-13-6/§33" class=" reference" href="/lov/1981-03-13-6/%C2%A733">§ 33</a>, <a data-id="lov/1981-03-13-6/§34" class=" reference" href="/lov/1981-03-13-6/%C2%A734">§ 34</a>, <a data-id="lov/1981-03-13-6/§37" class=" reference" href="/lov/1981-03-13-6/%C2%A737">§ 37</a>, <a data-id="lov/1981-03-13-6/§73" class=" reference" href="/lov/1981-03-13-6/%C2%A773">§ 73</a>, <a data-id="lov/1981-03-13-6/§76" class=" reference" href="/lov/1981-03-13-6/%C2%A776">§ 76</a>, <a data-id="lov/1981-03-13-6/§79" class=" reference" href="/lov/1981-03-13-6/%C2%A779">§ 79</a>, <a data-id="lov/1981-03-13-6/§80" class=" reference" href="/lov/1981-03-13-6/%C2%A780">§ 80</a>, <a data-id="lov/1981-03-13-6/§83" class=" reference" href="/lov/1981-03-13-6/%C2%A783">§ 83</a> og <a data-id="lov/1981-03-13-6/§85" class=" reference" href="/lov/1981-03-13-6/%C2%A785">§ 85</a>.</p><p data-uid="0" class="morTag_am no-text-indent avsnitt">Forvaltning av forskriften er delegert til Lofoten Avfallsselskap IKS (LAS) for kommunene Flakstad, Moskenes, Vestvågøy og Vågan, i henhold til separat delegeringsvedtak i hver kommune.</p><a class="namedAnchor" name="del1"></a><div data-level="1" data-id="KAPITTEL_1" data-refID="del1" class="morTag_b kapittel" id="KAPITTEL_1"><h2 class="  ">Del 1. Generelle bestemmelser</h2><a class="documentPart_scrollMargin" name="§1"></a><a name="PARAGRAF_1"></a><div data-id="PARAGRAF_1" class="morTag_p paragraf" id="PARAGRAF_1"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 1.</span><span class=" paragrafTittel "><em class=" ">Formål</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Forskriften har som formål å sikre en hensiktsmessig, miljømessig og hygienisk forsvarlig oppsamling, innsamling, transport og bærekraftig behandling av husholdningsavfall og slam i Flakstad, Moskenes, Vestvågøy og Vågan kommuner.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTII/forskrift/2023-01-30-1377/§1" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§2"></a><a name="PARAGRAF_2"></a><div data-id="PARAGRAF_2" class="morTag_p paragraf" id="PARAGRAF_2"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 2.</span><span class=" paragrafTittel "><em class=" ">Virkeområde</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Denne forskriften omfatter alle registrerte grunneiendommer hvor det oppstår husholdningsavfall i Flakstad, Moskenes, Vestvågøy og Vågan kommune, samt alle eiendommer med privat slamanlegg.</p><p data-uid="0" class="morTag_a avsnitt">Forskriften regulerer ansvar og oppgaver knyttet til forskriftens formål samt gebyr for det.</p><p data-uid="0" class="morTag_a avsnitt">Næringsavfall omfattes ikke av forskriften.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTII/forskrift/2023-01-30-1377/§2" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§3"></a><a name="PARAGRAF_3"></a><div data-id="PARAGRAF_3" class="morTag_p paragraf" id="PARAGRAF_3"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 3.</span><span class=" paragrafTittel "><em class=" ">Kommunalt samtykke til innsamling av husholdningsavfall og slam</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Private som ønsker å samle inn husholdningsavfall eller slam i Flakstad, Moskenes, Vestvågøy og Vågan kommuner må søke om samtykke. LAS kan gi samtykke til innsamling av husholdningsavfall eller slam etter søknad og på nærmere bestemte vilkår.</p><p data-uid="0" class="morTag_a avsnitt">Selv om vilkår for samtykke ellers er oppfylt kan LAS nekte å gi samtykke dersom LAS sin mulighet for økonomisk og rasjonell drift reduseres.</p><p data-uid="0" class="morTag_a avsnitt">LAS kan trekke samtykke dersom:</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">-</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Innsamling og behandling ikke skjer i henhold til vedtak og gjeldende regelverk</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">-</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Forutsetningene for samtykket endres slik at innsamling i regi av samtykkemottaker reduserer LAS sin mulighet for økonomisk og rasjonell drift</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">-</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Endringer i offentlige regler og krav, som har betydning for tildeling av samtykke</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">-</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Det foreligger forhold hos samtykkemottaker som ville gitt grunnlag for avvisning etter forskrift om offentlig anskaffelse § 11-10.</td></tr></table><p data-uid="0" class="morTag_a avsnitt">Opplistingen er ikke uttømmende.</p><p data-uid="0" class="morTag_a avsnitt">LAS kan kreve gebyr for behandling av tillatelser i medhold av denne forskriften. Gebyret skal ikke overstige LAS sine kostnader ved saksbehandling og kontroll.</p><p data-uid="0" class="morTag_a avsnitt">LAS skal føre tilsyn og kontroll med virksomheter som har fått samtykke til innsamling av husholdningsavfall og slam. Tilsyn og kontroll skjer innenfor rammene av <a data-id="lov/1981-03-13-6/kap7" class=" reference" href="/lov/1981-03-13-6/kap7">forurensningslovens kapittel 7</a>.</p><p data-uid="0" class="morTag_a avsnitt">LAS kan kreve gebyr for gjennomføring av kontrolltiltak som skal sikre at forskriften eller vedtak med hjemmel i forskriften blir fulgt. Gebyret skal ikke overstige LAS sine kostnader ved gjennomføring av kontrollen.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTII/forskrift/2023-01-30-1377/§3" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div></div><a class="namedAnchor" name="del2"></a><div data-level="1" data-id="KAPITTEL_2" data-refID="del2" class="morTag_b kapittel" id="KAPITTEL_2"><h2 class="  ">Del 2. Husholdningsavfall</h2><a class="documentPart_scrollMargin" name="§4"></a><a name="PARAGRAF_4"></a><div data-id="PARAGRAF_4" class="morTag_p paragraf" id="PARAGRAF_4"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 4.</span><span class=" paragrafTittel "><em class=" ">Definisjoner</em></span></span></h3><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5"></td><td class=" morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Abonnent:</em> Eier eller fester av eiendom hvor det oppstår husholdningsavfall.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5"></td><td class=" morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Avfall:</em> Med avfall menes løsøregjenstander eller stoffer som noen har kassert, har til hensikt å kassere eller er forpliktet til å kassere. Som avfall regnes ikke avløpsvann og avgasser.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5"></td><td class=" morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Avfallssug:</em> Et system der avfallet puttes i utvendige eller innvendige nedkastpunkter, og fraktes bort i rør under bakken.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5"></td><td class=" morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Bruker:</em> Den som til daglig bruker oppsamlingsenheter som inngår i den kommunale renovasjonsordningen.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5"></td><td class=" morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Farlig avfall:</em> Avfall som ikke kan behandles sammen med ordinært avfall fordi det kan medføre alvorlige forurensninger eller fare for skade på mennesker og dyr.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5"></td><td class=" morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Hentested:</em> Det sted hvor oppsamlingsenhet skal være plassert når LAS henter avfall. Omfatter også returpunkter.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5"></td><td class=" morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Husholdning:</em> alle typer boliger (boenheter) med privat husholdning (enebolig, rekkehus, flermannsbolig, leilighet, hybel ol.), også boliger (boenheter) som ikke benyttes regelmessig, herunder hytter, fritidshus, sjøbod/rorbu, campingvogn, brakke og spikertelt med oppstilling i 3 måneder eller mer. Campingvogn plassert på lagerplass er unntatt den tiden den står på lager, og det kan dokumenteres at den ikke er i bruk. En bolig (boenhet) defineres som privat husholdning når den i hovedsak er egnet til å bidra til å gi beboerne rom for hvile og anledning til matstell. Dette omfatter også studenthybler, rom i bokollektiv eller tilsvarende bolig (boenhet) som gir adgang til kjøkken eller annen innretning for matstell og med muligheter for hvile. I grensen mot næringsavfall er det det å anses som husholdningsavfall når boligen (boenheten) har vært i bruk i mer enn tre måneder.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5"></td><td class=" morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Husholdningsavfall:</em> Avfall fra private husholdninger, herunder større gjenstander som inventar og lignende.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5"></td><td class=" morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Miljøstasjon (kalles også gjenvinningsstasjon):</em> Betjent stasjon der kunden kan levere sortert avfall.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5"></td><td class=" morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Nedgravde løsninger:</em> Oppsamlingsenheter hvor avfallet samles helt eller delvis under bakkenivå, samt avfallssug.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5"></td><td class=" morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Næringsavfall:</em> Avfall fra offentlige og private virksomheter og institusjoner.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5"></td><td class=" morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Oppsamlingsenhet:</em> Beholder, sekk, container eller nedgravd løsning som LAS til enhver tid godkjenner til bruk i sin innsamlingsvirksomhet.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5"></td><td class=" morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Returpunkt:</em> Lokalt, ubetjent hentested med oppsamlingsenheter for avfall, for flere husholdninger, og der abonnenter kan levere en eller flere avfallstyper; for eksempel glass, plast, papir og papp, matavfall, restavfall etc.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5"></td><td class=" morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Renovatør:</em> Den som fysisk samler inn avfall fra abonnentene. Dette kan være LAS som utfører i egenregi, eller selskap som utfører dette på vegne av LAS.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5"></td><td class=" morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Smittefarlig avfall:</em> Avfall som inneholder levedyktige mikroorganismer eller deres toksiner som kan forårsake sykdom hos mennesker eller andre levende organismer.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5"></td><td class=" morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Sortering:</em> Når husholdningsavfall av lik kvalitet/egenskaper, som for eksempel farlig avfall, glassemballasje, elektrisk og elektronisk avfall, plastemballasje, papp og papir etc. legges i ulike beholdere der avfallet oppstår. Som regel vil dette si hjemme hos forbrukeren, eventuelt på miljøstasjonen.</td></tr></table><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTII/forskrift/2023-01-30-1377/§4" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§5"></a><a name="PARAGRAF_5"></a><div data-id="PARAGRAF_5" class="morTag_p paragraf" id="PARAGRAF_5"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 5.</span><span class=" paragrafTittel "><em class=" ">LAS sitt ansvar</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">LAS skal sørge for innsamling av husholdningsavfall fra hentested. LAS overtar eierskapet til avfallet idet avfallet er tømt over i renovasjonsbil.</p><p data-uid="0" class="morTag_a avsnitt">LAS skal sørge for at husholdningsavfall som ikke hentes på abonnentens hentested, skal kunne bringes til miljøstasjon eller annet egnet oppsamlingssted som LAS bestemmer.</p><p data-uid="0" class="morTag_a avsnitt">LAS er ikke ansvarlig for konfidensielt materiale som legges i oppsamlingsenhetene.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTII/forskrift/2023-01-30-1377/§5" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§6"></a><a name="PARAGRAF_6"></a><div data-id="PARAGRAF_6" class="morTag_p paragraf" id="PARAGRAF_6"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 6.</span><span class=" paragrafTittel "><em class=" ">LAS sine plikter</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">LAS skal besørge anskaffelse og utlevering av oppsamlingsenhetene, med unntak av avfallssug. LAS har eiendomsrett til alle utleverte oppsamlingsenheter, også nedgravde løsninger, og sørger for vedlikehold og fornyelse av oppsamlingsenhetene. LAS setter ut og henter inn og oppsamlingsenhetene ved opprettelse, endring eller avslutning av abonnementsforhold.</p><p data-uid="0" class="morTag_a avsnitt">Størrelse, type og antall oppsamlingsenheter bestemmes av LAS og tilpasses abonnentens behov innenfor LAS sine tilgjengelige standardløsninger.</p><p data-uid="0" class="morTag_a avsnitt">Husholdningsavfallet hentes normalt med fastsatt intervall. Intervallet fastsettes av LAS og angis i tømmekalender. LAS kan avgjøre at avfallet i stedet hentes etter behov. Dette kan fravikes i forbindelse med helligdager eller ved uforutsette hendelser.</p><p data-uid="0" class="morTag_a avsnitt">LAS er pliktig til å ta med avfall som er plassert i oppsamlingsenhet såfremt avfallet tilfredsstiller de til enhver tid gjeldende krav til sortering og øvrige bestemmelser i denne forskriften.</p><p data-uid="0" class="morTag_a avsnitt">Tømming av oppsamlingsenhetene skal skje på en måte som medfører minst mulig ulempe med støy, lukt o.l. Etter tømming skal oppsamlingsenheten settes tilbake på plass.</p><p data-uid="0" class="morTag_a avsnitt">LAS kan gi pålegg om felles oppsamlingsenheter. LAS kan legge til rette for felles oppsamlingsenheter der hvor abonnentene ønsker det.</p><p data-uid="0" class="morTag_a avsnitt">LAS skal holde abonnentene løpende orientert om endringer i renovasjonsordningen.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTII/forskrift/2023-01-30-1377/§6" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§7"></a><a name="PARAGRAF_7"></a><div data-id="PARAGRAF_7" class="morTag_p paragraf" id="PARAGRAF_7"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 7.</span><span class=" paragrafTittel "><em class=" ">Abonnentens plikter</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Abonnenten er ansvarlig for at plassering, bruk og rengjøring av oppsamlingsenheter skjer i samsvar med denne forskriften.</p><p data-uid="0" class="morTag_a avsnitt">Abonnenten er økonomisk ansvarlig part i forhold til LAS, og eventuelle endringer i abonnentforholdene skal umiddelbart meldes til LAS.</p><p data-uid="0" class="morTag_a avsnitt">Abonnenten plikter å følge de til enhver tid gjeldende regler for renovasjonsordningen og plikter straks å melde fra dersom de ikke er med i ordningen.</p><p data-uid="0" class="morTag_a avsnitt">Abonnenten plikter å sortere avfall slik LAS angir. Slikt avfall skal enten plasseres i angitt oppsamlingsenhet på hentested eller fraktes til miljøstasjon.</p><p data-uid="0" class="morTag_a avsnitt">Abonnenten kan holdes økonomisk ansvarlig for skade på renovasjonsbil, hentested eller skade på/ovenfor tredjemann som følge av uaktsom bruk av oppsamlingsenhet. Bortkomne eller ødelagte oppsamlingsenheter utover normal slitasje skal erstattes av abonnent.</p><p data-uid="0" class="morTag_a avsnitt">Dersom abonnent og bruker ikke er samme juridiske person, er brukerens plikter de samme som abonnentens, med unntak av det økonomiske forhold til kommunen.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTII/forskrift/2023-01-30-1377/§7" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§8"></a><a name="PARAGRAF_8"></a><div data-id="PARAGRAF_8" class="morTag_p paragraf" id="PARAGRAF_8"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 8.</span><span class=" paragrafTittel "><em class=" ">Plassering av oppsamlingsenhet</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">LAS kan fastsette hentested.</p><p data-uid="0" class="morTag_a avsnitt">Ved ønske om hentested på annen manns grunn er dette å anse som et privatrettslig forhold, hvor LAS ikke er part.</p><p data-uid="0" class="morTag_a avsnitt">For at oppsamlingsenhet skal være til minst mulig ulempe for naboer med hensyn til søl og lukt, skal den plasseres slik at den er vernet mot vær, vind og skadedyr. Plasseringen må skje slik at ev. branntilløp i oppsamlingsenheten ikke kan spre seg til bygninger. Bruken av oppsamlingsenheten skal ikke medføre forurensning eller fare for skade på mennesker eller dyr.</p><p data-uid="0" class="morTag_a avsnitt">Oppsamlingsenhetene må settes ut senest kl. 0600 på tømmedagen, og plasseres inntil veien der renovasjonsbilen kjører. Annen plassering kan gjøres i henhold til avtale med renovatøren. Som kjørbar vei regnes vei med tilfredsstillende snuplass eller gjennomkjøring som har kurvatur, stigningsforhold, bredde, fri høyde og styrke til å tåle et renovasjonskjøretøy. Renovatøren bestemmer om veien er kjørbar for renovasjonsbilen.</p><p data-uid="0" class="morTag_a avsnitt">Bruk av privat vei eller privat fellesvei som kjørevei for renovasjonsbil anses som et privatrettslig forhold mellom partene hvor LAS ikke er part. LAS kan kreve at abonnenten skal fremskaffe en erklæring fra rettighetshaver til veien om at den kan benyttes av renovasjonsbilen.</p><p data-uid="0" class="morTag_a avsnitt">Oppsamlingsenhet skal plasseres lett tilgjengelig på et plant og fast underlag på bakkenivå. Det skal avsettes tilstrekkelig areal til oppsamlingsenhetene og manøvreringsareal for disse. Adkomsten fra kjørbar vei skal gi problemfri transport av oppsamlingsenhetene og være fri for hindringer, slik som trapper, terskler, nivåforskjell mellom platting og bakkenivå og andre hindringer som parkerte biler, sykler, barnevogner, klessnorer, brøytekanter osv. Dersom renovatøren må passere dører eller porter, må disse utstyres med stoppere som låser døren eller porten i åpen stilling. Alle eksisterende dørterskler må utstyres med faste kjøreramper med maksimal helning 1:4.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTII/forskrift/2023-01-30-1377/§8" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§9"></a><a name="PARAGRAF_9"></a><div data-id="PARAGRAF_9" class="morTag_p paragraf" id="PARAGRAF_9"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 9.</span><span class=" paragrafTittel "><em class=" ">Bruk av oppsamlingsenhet</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Det skal bare brukes oppsamlingsenheter som er utplassert eller godkjent av LAS. Det tillates ikke bruk av andre oppsamlingsenheter. Oppsamlingsenhetene tilhører LAS. Oppsamlingsenhetene er registrert på den enkelte eiendom og skal ikke flyttes ved skifte av abonnent/bruker.</p><p data-uid="0" class="morTag_a avsnitt">Abonnenten er ansvarlig for renhold av oppsamlingsenheten. Abonnenten skal behandle oppsamlingsenhetene på en måte som gjør at de ikke påføres skade. Abonnent har plikt til å melde fra til LAS ved feil/skader på oppsamlingsenheten.</p><p data-uid="0" class="morTag_a avsnitt">Dersom oppsamlingsenheten til daglig er plassert annet sted enn hentested, skal den bringes frem til hentested innen kl. 06:00 på hentedagen og bringes tilbake fra hentested etter tømming.</p><p data-uid="0" class="morTag_a avsnitt">Oppsamlingsenhet skal ikke fylles mer enn at lokk lukkes tett inntil og kan tømmes uten søl, slik at hygieniske ulemper kan unngås.</p><p data-uid="0" class="morTag_a avsnitt">Avfallet må ikke pakkes tettere enn at oppsamlingsenheten lett kan tømmes. Avfall som sitter fast i oppsamlingsenheten må løsnes av bruker før tømming.</p><p data-uid="0" class="morTag_a avsnitt">Abonnenten skal sørge for nødvendig renhold på hentested. På vinterstid skal abonnenten sørge for snørydding og strøing slik at oppsamlingsenheten er lett tilgjengelig og at denne ikke fryser fast.</p><p data-uid="0" class="morTag_a avsnitt">Oppsamlingsenhet må bare inneholde avfall som den er beregnet for og som omfattes av denne forskriften.</p><p data-uid="0" class="morTag_a avsnitt">Fuktig avfall, skarpe gjenstander og gjenstander som lett kan knuses skal være forsvarlig innpakket før plassering i oppsamlingsenhet. Varm aske må avkjøles helt før den blir emballert og plassert i beholder.</p><p data-uid="0" class="morTag_a avsnitt">Det må ikke legges flytende avfall, latrine-/toalettavfall, større metallgjenstander, jord, sand, grus eller stein i oppsamlingsenheten. Det samme gjelder etsende, eksplosivt eller selvantennelig avfall, smittefarlig avfall, elektrisk og elektronisk avfall eller annet farlig avfall.</p><p data-uid="0" class="morTag_a avsnitt">LAS har til enhver til rett til å utføre kontroll på avfallet i oppsamlingsenheten.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTII/forskrift/2023-01-30-1377/§9" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div></div><a class="namedAnchor" name="del3"></a><div data-level="1" data-id="KAPITTEL_3" data-refID="del3" class="morTag_b kapittel" id="KAPITTEL_3"><h2 class="  ">Del 3. Tømming av slam</h2><a class="documentPart_scrollMargin" name="§10"></a><a name="PARAGRAF_10"></a><div data-id="PARAGRAF_10" class="morTag_p paragraf" id="PARAGRAF_10"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 10.</span><span class=" paragrafTittel "><em class=" ">Virkeområde</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Forskriften gjelder også lovpålagt tømming og/eller avvanning av slam fra mindre renseinnretninger som slamavskillere og andre samlekummer for avslamming av sanitært avløpsvann fra boliger/fritidsboliger o.l. i hele LAS, både i og utenfor tettbebygd strøk. Det samme gjelder for oppsamlingstanker med ubehandlet sanitært avløpsvann, jf. <a data-id="lov/1981-03-13-6/§26" class=" reference" href="/lov/1981-03-13-6/%C2%A726">forurensningsloven § 26</a>. Alle eiendommer mv. der det er slike slamanlegg skal være med i den kommunale slamtømmingsordningen og betale gebyr for tømmingen.</p><p data-uid="0" class="morTag_a avsnitt">Renseanlegg for hoteller og annen virksomhet må ikke være med i tømmeordningen. Dersom de likevel ønsker å være med, kan LAS forespørres om det. Bestemmelsene i denne forskriften gjelder også for slamanlegg som frivillig er med i tømmeordningen.</p><p data-uid="0" class="morTag_a avsnitt">Oljeutskillere, fettutskillere og oppsamlingstanker for industrielt avløpsvann eller lignende er ikke sanitært avløpsvann og omfattes ikke av forskriften.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTII/forskrift/2023-01-30-1377/§10" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§11"></a><a name="PARAGRAF_11"></a><div data-id="PARAGRAF_11" class="morTag_p paragraf" id="PARAGRAF_11"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 11.</span><span class=" paragrafTittel "><em class=" ">Definisjoner</em></span></span></h3><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5"></td><td class=" morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Abonnent:</em> Eier eller fester av eiendom med slamanlegg som omfattes av slamtømmingsordningen.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5"></td><td class=" morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Rejektvann:</em> Se slam.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5"></td><td class=" morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Slam:</em> Ved tømming av slamanlegg blir innholdet sugd opp og separert. Det faste stoffet kalles slam, mens den flytende delen kalles rejektvann.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5"></td><td class=" morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Slamanlegg:</em> Mindre oppsamlings- eller behandlingsanlegg for sanitært avløpsvann som produserer slam, for eksempel slamavskiller, tett tank, minirenseanlegg etc. eller en kombinasjon av dette.</td></tr></table><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTII/forskrift/2023-01-30-1377/§11" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§12"></a><a name="PARAGRAF_12"></a><div data-id="PARAGRAF_12" class="morTag_p paragraf" id="PARAGRAF_12"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 12.</span><span class=" paragrafTittel "><em class=" ">Tømming/avvanning av slam</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">LAS skal sørge for tømming av slamanlegg som omfattes av denne forskriften. Slamanlegget skal tømmes fullstendig.</p><p data-uid="0" class="morTag_a avsnitt">Ordningen skal utføres ved hjelp av en mobil slamavvanningsenhet, eventuelt slamsugebil eller slamsugeutstyr for traktor. Tømming med mobil avvanningsenhet forutsetter at rejektvann tilbakeføres slamanlegget.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTII/forskrift/2023-01-30-1377/§12" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§13"></a><a name="PARAGRAF_13"></a><div data-id="PARAGRAF_13" class="morTag_p paragraf" id="PARAGRAF_13"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 13.</span><span class=" paragrafTittel "><em class=" ">Anleggets utforming, adkomst og vegstandard</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Abonnenten skal sørge for fri adkomst til slamanlegget ved tømming. Eventuelle låseanordninger og avstengninger etc. av slamanlegget skal avtales med og godkjennes av LAS.</p><p data-uid="0" class="morTag_a avsnitt">Slamanlegget skal plasseres så nær veg som mulig, og avstand fra oppstillingsplass for bilen til slamanlegget (kumlokk) bør ikke overstige 15 meter. Oppstillingsplassen skal være slik at bilen står tilnærmet horisontalt under tømming.</p><p data-uid="0" class="morTag_a avsnitt">Høydeforskjell mellom bunn slamanlegg og oppstillingsplass bør ikke overstige 5 meter.</p><p data-uid="0" class="morTag_a avsnitt">Veg til slamanlegget må være slik at den gir tilfredsstillende fremkommelighet for slambilen.</p><p data-uid="0" class="morTag_a avsnitt">Privat atkomstveg skal:</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">-</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Ha tilstrekkelig snuplass.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">-</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Tåle akseltrykk tilsvarende nærmeste offentlige veg eller samleveg med blandet adkomst- og transportfunksjon.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">-</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Ha fast underlag med minst 10 cm grusdekke og tilnærmet horisontalt tverrprofil.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">-</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Ha standard minimum tilsvarende adkomstveg (A1) i henhold til Vegvesenets vegnormaler (kjørebane på minimum 3 meter pluss 0,5 meter skulder på hver side, dvs. samlet vegbredde 4 meter).</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">-</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Være fri for vegetasjon og andre hindringer i vegbredden opp til 4,0 meters høyde.</td></tr></table><p data-uid="0" class="morTag_a avsnitt">Av hensyn til sikkerhet kan rygging over 50 meter ikke aksepteres.</p><p data-uid="0" class="morTag_a avsnitt">Dersom tømming skal foregå i perioder med is og snø må privat atkomstveg være tilstrekkelig måket for snø, sandstrødd, stikket og uten fare for takras o.l.</p><p data-uid="0" class="morTag_a avsnitt">Det skal søkes tatt mest mulig hensyn til hvilken årstid det er best fremkommelighet til den enkelte abonnent. Utover dette har ikke den som tømmer eller LAS ansvar for skade på privat veg og plass inkl. plener/hellegang mv. med mindre det kan påvises uaktsomhet.</p><p data-uid="0" class="morTag_a avsnitt">Slamanlegg vil bli tømt selv om krav til vegstandard ikke overholdes; dette medfører i så fall en ekstra kostnad som kan være betydelig og som må dekkes av abonnenten.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTII/forskrift/2023-01-30-1377/§13" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§14"></a><a name="PARAGRAF_14"></a><div data-id="PARAGRAF_14" class="morTag_p paragraf" id="PARAGRAF_14"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 14.</span><span class=" paragrafTittel "><em class=" ">Tømmefrekvens</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Varsel om når tømming vil finne sted, vil bli gitt skriftlig og i rimelig tid.</p><p data-uid="0" class="morTag_a avsnitt">Tømmefrekvensen for slamanlegg skal være i henhold til gjeldende forskrifter og tillatelser.</p><p data-uid="0" class="morTag_a avsnitt">Slamavskillere skal tømmes minst:</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">-</td><td class=" morTableVerticalAlignTop morTableAlignLeft">hvert 2. år (kalenderår) hvis den er tilknyttet helårsbolig.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">-</td><td class=" morTableVerticalAlignTop morTableAlignLeft">hvert 4. år (kalenderår) hvis den er tilknyttet fritidsbolig.</td></tr></table><p data-uid="0" class="morTag_a avsnitt">Tette tanker tømmes etter behov, likevel minimum hvert 2. år. Abonnenten kan selv avtale fast hyppigere tømming, ev. bestille tømming etter behov.</p><p data-uid="0" class="morTag_a avsnitt">LAS kan bestemme annen tømmefrekvens.</p><p data-uid="0" class="morTag_a avsnitt">Øvrige slamanlegg som minirenseanlegg, prefabrikkerte renseanlegg etc. tømmes etter behov.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTII/forskrift/2023-01-30-1377/§14" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§15"></a><a name="PARAGRAF_15"></a><div data-id="PARAGRAF_15" class="morTag_p paragraf" id="PARAGRAF_15"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 15.</span><span class=" paragrafTittel "><em class=" ">Rettigheter og plikter til LAS og den som utfører tømmingen</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">LAS kan gi pålegg om type og plassering av slamanlegg.</p><p data-uid="0" class="morTag_a avsnitt">LAS kan pålegge eiere av eldre slamanlegg å gjennomføre tiltak for å oppfylle krav i denne forskriften.</p><p data-uid="0" class="morTag_a avsnitt">Den som utfører tømmingen har rett til å plassere nødvendig utstyr på eiendommen for å få utført tømmingen. Arbeidet skal imidlertid utføres slik at ikke unødig skade på veg eller eiendom oppstår.</p><p data-uid="0" class="morTag_a avsnitt">Slamanlegget, grinder og porter skal etter tømming forlates forsvarlig og lukket.</p><p data-uid="0" class="morTag_a avsnitt">Ordinær tømming og transport skal foretas innenfor tidsrommet kl. 06.00–23.00 mandag til fredag, høytidsdager unntatt. Unntaksvis kan tømming skje på lørdager innenfor tidsrommet kl. 06.00–18.00.</p><p data-uid="0" class="morTag_a avsnitt">Når tømming er utført skal abonnenten få overlevert en erklæring om at anlegget er tømt.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTII/forskrift/2023-01-30-1377/§15" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§16"></a><a name="PARAGRAF_16"></a><div data-id="PARAGRAF_16" class="morTag_p paragraf" id="PARAGRAF_16"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 16.</span><span class=" paragrafTittel "><em class=" ">Abonnentens plikter</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Abonnenten skal sørge for at anlegg som skal tømmes er lett tilgjengelig for tømming.</p><p data-uid="0" class="morTag_a avsnitt">Lokk skal være kjøresikre når de kan bli utsatt for overkjøring.</p><p data-uid="0" class="morTag_a avsnitt">Snø, is, jord osv. over kumlokk o.l. må fjernes av abonnenten før tømming skal utføres. Hvis ikke dette er gjort må anlegget tømmes utenom tømmeplan, og abonnenten blir ilagt et tilleggsgebyr.</p><p data-uid="0" class="morTag_a avsnitt">Kumlokk må merkes med en pinne/stikk for at det skal være lett å finne.</p><p data-uid="0" class="morTag_a avsnitt">Nekting av tømming/fullstendig tømming av slamanlegget og nekting av tilbakeføring av rejektvann vil medføre tilleggsgebyr.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTII/forskrift/2023-01-30-1377/§16" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div></div><a class="namedAnchor" name="del4"></a><div data-level="1" data-id="KAPITTEL_4" data-refID="del4" class="morTag_b kapittel" id="KAPITTEL_4"><h2 class="  ">Del 4. Bestemmelser om gebyr</h2><a class="documentPart_scrollMargin" name="§17"></a><a name="PARAGRAF_17"></a><div data-id="PARAGRAF_17" class="morTag_p paragraf" id="PARAGRAF_17"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 17.</span><span class=" paragrafTittel "><em class=" ">Gebyrplikt</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Abonnenter som omfattes av denne forskriften skal betale gebyr i samsvar med gjeldende gebyrregulativ i den kommune hvor eiendommen er registrert. Sameier kan inngå avtale om felles betaling av gebyr. Gebyrplikten løper til LAS har mottatt melding om endring i abonnementsforhold og godkjent endringen.</p><p data-uid="0" class="morTag_a avsnitt">Gebyrets oppbygging og størrelse fastsettes i gebyrregulativet. Alle kostnader forbundet med håndtering av husholdningsavfall og slamordningen skal dekkes av gebyrene.</p><p data-uid="0" class="morTag_a avsnitt">Tilleggstjenester skal betales etter fastsatt gebyrregulativ, for eksempel plassering av oppsamlingsenhet utover fastsatt avstand fra kjørbar vei og ekstratømming av slamavskillere.</p><p data-uid="0" class="morTag_a avsnitt">Gebyret med påløpte renter og kostnader er sikret med lovbestemt pant etter <a data-id="lov/1980-02-08-2/§6-1" class=" reference" href="/lov/1980-02-08-2/%C2%A76-1">pantelovens § 6-1</a>. Om renteplikt ved for sen betaling og inndrivelse av avfallsgebyr gjelder reglene i <a data-id="lov/1975-06-06-29/§26" class=" reference" href="/lov/1975-06-06-29/%C2%A726">lov 6. juni 1975 nr. 29, § 26</a> og <a data-id="lov/1975-06-06-29/§27" class=" reference" href="/lov/1975-06-06-29/%C2%A727">§ 27</a> om eiendomsskatt til kommunen, tilsvarende.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTII/forskrift/2023-01-30-1377/§17" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§18"></a><a name="PARAGRAF_18"></a><div data-id="PARAGRAF_18" class="morTag_p paragraf" id="PARAGRAF_18"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 18.</span><span class=" paragrafTittel "><em class=" ">Gebyrdifferensiering</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">LAS kan i gebyrregulativet fastsette differensierte gebyrsatser. Satsene fastsettes slik at de fremmer avfallsreduksjon, sortering og gjenvinning.</p><p data-uid="0" class="morTag_a avsnitt">Gebyrdifferensieringen kan skje på grunnlag av type bolig registrert i matrikkelen, leverte avfallsmengder, størrelse på oppsamlingsenhet, antall tømminger og omfang av tjeneste.</p><p data-uid="0" class="morTag_a avsnitt">Miljøstasjon eller behandlingsanlegg kan kreve eget gebyr for mottak av avfall.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTII/forskrift/2023-01-30-1377/§18" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div></div><a class="namedAnchor" name="del5"></a><div data-level="1" data-id="KAPITTEL_5" data-refID="del5" class="morTag_b kapittel" id="KAPITTEL_5"><h2 class="  ">Del 5. Avsluttende bestemmelser</h2><a class="documentPart_scrollMargin" name="§19"></a><a name="PARAGRAF_19"></a><div data-id="PARAGRAF_19" class="morTag_p paragraf" id="PARAGRAF_19"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 19.</span><span class=" paragrafTittel "><em class=" ">Delegasjon</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Myndighet i denne forskriften er delegert fra Flakstad, Moskenes, Vestvågøy og Vågan kommuner til LAS med unntak for § 17-2.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTII/forskrift/2023-01-30-1377/§19" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§20"></a><a name="PARAGRAF_20"></a><div data-id="PARAGRAF_20" class="morTag_p paragraf" id="PARAGRAF_20"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 20.</span><span class=" paragrafTittel "><em class=" ">Klage</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Vedtak fattet etter denne forskriften er et enkeltvedtak etter <a data-id="lov/1967-02-10/§2" class=" reference" href="/lov/1967-02-10/%C2%A72">forvaltningslovens § 2</a> b, jf. <a data-id="lov/1981-03-13-6/§85" class=" reference" href="/lov/1981-03-13-6/%C2%A785">forurensningsloven § 85</a>. Reglene for saksbehandling ved enkeltvedtak og eventuell klage følger <a data-id="lov/1967-02-10" class=" reference" href="/lov/1967-02-10">forvaltningslovens</a> regler.</p><p data-uid="0" class="morTag_a avsnitt">Eventuelt klage på enkeltvedtak sendes til det forvaltningsorganet som har truffet enkeltvedtaket. Det er opprettet et eget klageorgan.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTII/forskrift/2023-01-30-1377/§20" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§21"></a><a name="PARAGRAF_21"></a><div data-id="PARAGRAF_21" class="morTag_p paragraf" id="PARAGRAF_21"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 21.</span><span class=" paragrafTittel "><em class=" ">Sanksjoner</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Overtredelse av forskriften kan straffes med bøter, jf. <a data-id="lov/1981-03-13-6/§79" class=" reference" href="/lov/1981-03-13-6/%C2%A779">forurensningslovens § 79</a> annet ledd.</p><p data-uid="0" class="morTag_a avsnitt">Ved mangelfull sortering kan LAS velge å iverksette ekstratømming av oppsamlingsenheten eller unnlate å tømme avfallet. Dersom det iverksettes ekstratømming vil dette skje for abonnentens regning. Abonnenten skal varsles om forholdet uten ubegrunnet opphold. Dersom avfallet ikke tømmes vil LAS varsle brukeren slik at forholdet rettes til neste henting.</p><p data-uid="0" class="morTag_a avsnitt">Pålegg om opprydding og betaling blir håndtert i samsvar med <a data-id="lov/1981-03-13-6/§37" class=" reference" href="/lov/1981-03-13-6/%C2%A737">§ 37</a> i <a data-id="lov/1981-03-13-6" class=" reference" href="/lov/1981-03-13-6">forurensningsloven</a>.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTII/forskrift/2023-01-30-1377/§21" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§22"></a><a name="PARAGRAF_22"></a><div data-id="PARAGRAF_22" class="morTag_p paragraf" id="PARAGRAF_22"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 22.</span><span class=" paragrafTittel "><em class=" ">Dispensasjon</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">LAS kan etter skriftlig søknad, gi dispensasjon fra bestemmelsene i denne forskriften.</p><p data-uid="0" class="morTag_a avsnitt">Fritak fra plikten til å delta i renovasjonsordningen kan bare gis til bestemte eiendommer. Det kan gis fritak for følgende:</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">-</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Bolig som er definert som ubeboelig av offentlig instans</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">-</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Ubebygd grunn</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">-</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Boenhet som ikke er i bruk i 1 år eller mer.</td></tr></table><p data-uid="0" class="morTag_a avsnitt">For det siste, må det skriftlig dokumenteres at boenheten ikke er i bruk. Fritaket gjelder kun for et år av gangen.</p><p data-uid="0" class="morTag_a avsnitt">LAS vil foreta jevnlige kontroller over bygninger som er gitt fritak. Dersom det oppdages at bygningen er tatt i bruk på en slik måte at den kommer inn under denne forskriften, vil fritaket opphøre med tilbakevirkende kraft fra dato fritaket er gitt.</p><p data-uid="0" class="morTag_a avsnitt">Abonnenten plikter å informere LAS dersom grunnlaget for dispensasjonen endres.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTII/forskrift/2023-01-30-1377/§22" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§23"></a><a name="PARAGRAF_23"></a><div data-id="PARAGRAF_23" class="morTag_p paragraf" id="PARAGRAF_23"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 23.</span><span class=" paragrafTittel "><em class=" ">Forholdet til helseforskrifter</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">All håndtering av avfall i samsvar med denne forskriften skal til enhver tid skje i samsvar med vilkår gitt av sentrale og lokale helsemyndigheter.</p><p data-uid="0" class="morTag_a avsnitt">De lokale helsemyndighetene har ansvar for å se til at håndteringen av avfall og slam er i samsvar med helseforskrifter, og kan på selvstendig grunnlag fastsette vilkår som sikrer en hygienisk oppbevaring, tømming og disponering av avfallet og slammet.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTII/forskrift/2023-01-30-1377/§23" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§24"></a><a name="PARAGRAF_24"></a><div data-id="PARAGRAF_24" class="morTag_p paragraf" id="PARAGRAF_24"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 24.</span><span class=" paragrafTittel "><em class=" ">Renovasjonsteknisk avfallsnorm</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">LAS kan gi nærmere retningslinjer for gjennomføring og tolkning av forskriftens bestemmelser i en renovasjonsteknisk avfallsnorm.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTII/forskrift/2023-01-30-1377/§24" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§25"></a><a name="PARAGRAF_25"></a><div data-id="PARAGRAF_25" class="morTag_p paragraf" id="PARAGRAF_25"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 25.</span><span class=" paragrafTittel "><em class=" ">Ikrafttredelse</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Forskriften trer i kraft 30. januar 2023.</p><p data-uid="0" class="morTag_a avsnitt">Denne forskrift erstatter gjeldende forskrifter vedtatt av:</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">-</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Vågan kommune 18. september 2008</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">-</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Vestvågøy kommune 23. september 2008</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">-</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Flakstad kommune 4. november 2008</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">-</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Moskenes kommune 9. september 2008.</td></tr></table><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTII/forskrift/2023-01-30-1377/§25" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div></div></div></div></div>
+		</div>
+	</div>
+	<ul class="pager">
+
+		<li class="previous">
+        
+		</li>
+				<li class="complete">
+
+				</li>
+		<li class="next ">
+
+		</li>
+	</ul>
+
+
+	</div> <!-- / Wrapper-->
+
+	<div class="modal fade" id="deleModal" tabindex="-1" role="dialog" aria-labelledby="del" aria-hidden="true">
+		<div class="modal-dialog">
+			<div class="modal-content">
+				<div class="modal-header">
+					<button type="button" class="close" data-dismiss="modal" aria-hidden="true">&times;</button>
+					<p id="del" class="modal-title">Del dokument</p>
+				</div>
+						<div class="modal-body">
+							<input id="urlTextInput" aria-label="Lenken som fører til denne siden" class="form-control dele-url" value="https://lovdata.no/LTII/forskrift/2023-01-30-1377" autoselect/>
+							<a class="btn btn-primary btn-block URL" tabindex="0" role="button">Kopier URL</a>
+							<a class="btn btn-primary btn-block twitter" href="" target="_blank" role="button">Del på X</a>
+							<a class="btn btn-primary btn-block facebook" href="" target="_blank" role="button">Del på Facebook</a>
+							<a class="btn btn-primary btn-block linkedin" href="" target="_blank" role="button">Del på LinkedIn</a>
+							<a class="btn btn-primary btn-block email" href="" role="button">Del på e-post</a>
+						</div>
+			</div>
+			<!-- /.modal-content -->
+		</div>
+		<!-- /.modal-dialog -->
+	</div><!-- /.modal -->
+
+</main>
+
+	<script type="text/javascript">
+		$('.btn.btn-primary.btn-block.URL').click(function () {
+			$(".btn.btn-primary.btn-block.URL").select();
+			// Copy text to clipboard
+			document.execCommand('copy');
+		});
+		$(document).ready(function () {
+			var isSafari = /Safari/.test(navigator.userAgent) && /Apple Computer/.test(navigator.vendor);
+			if (navigator.userAgent.match(/(iPhone|iPod|iPad)/i) || isSafari) { // iOS + Safari does not like to have this decoded
+			} else if (location.hash != '' && decodeURIComponent(location.hash) != location.hash) {
+				location.hash = decodeURIComponent(location.hash);
+			} else if (window.location.hash == '') {
+			}
+		});
+	</script>
+
+
+
+<aside role="region" aria-labelledby="faq" class="help closed hidden-xs">
+	<h1 class="sr-only" id="faq">Brukerveiledning</h1>
+	<div class="open-help">
+		<button aria-label="Åpne informasjon om brukerveiledning" aria-expanded="false">
+			<span aria-hidden="true" class="toggle-open ss-icon ss-symbolicons-block">&#x2753;</span>
+			<span aria-hidden="true" class="toggle-close ss-icon ss-symbolicons-block">&#x2421;</span>
+		</button>
+		<noscript>
+			<a aria-label="Gå til hjelpeside" class="open-help-noscript" href="/info/faq"></a>
+		</noscript>
+	</div>
+	<div class="help-container hiddenSidePanel" aria-hidden="true">
+		<h2>Trenger du brukerveiledning?</h2>
+		<p><a class="infolink" href="/info/faq">Få svar på ofte stilte spørsmål her (FAQ)</a></p>
+		<p>Lovdata kan dessverre ikke svare på spørsmål angående juridiske problemer. Lovdata kan heller ikke bidra med å tolke regelverket eller finne frem til rettsregler som passer i et bestemt tilfelle. Kontakt den offentlige etaten spørsmålet gjelder, eventuelt advokat eller rettshjelper hvis du har behov for slik bistand.</p>
+
+		<h2>Fant du ikke det du lette etter?</h2>
+		<p>Send en e-post til <a class="infolink" href="mailto:support@lovdata.no">support@lovdata.no</a></p>
+	</div>
+</aside>
+<footer class="footer">
+	<a href="/info/personvern#cookies" class="cookieInfo" aria-hidden="true"><i class="ss-icon ss-symbolicons-line">&#x1F36A;</i><span class="cookie-label">Om informasjonskapsler</span></a>
+	<ul class="footer-nav">
+		<li><a lang="en" href="/info/information_in_english">Information in English</a></li>
+		<li class="ld-hidden-xs"><p tabindex="0" class="popover-parent" data-placement="top" data-toggle="popover" data-trigger="focus hover" title="" data-content="Hold inne Ctrl-tasten (Cmd-tasten på Mac). Trykk samtidig på + for å forstørre eller - for å forminske.">Juster tekststørrelse<span class="sr-only">Hold inne Ctrl-tasten (Cmd-tasten på Mac). Trykk samtidig på + for å forstørre eller - for å forminske.</span></p></li>
+		<li class="visible-xs"><a href="/info/faq">Hjelp</a></li>
+		<li><a href="/info/kontakt">Kontakt</a></li>
+		<li><a href="/info/brukeravtale">Brukeravtale</a></li>
+	</ul>
+</footer>
+
+	</body>
+</html>
+

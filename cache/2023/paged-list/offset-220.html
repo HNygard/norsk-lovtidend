@@ -4,7 +4,7 @@
 <html lang="no" class="no-js">
 
 <head>
-  
+	
 	<!-- Le styles --><link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Caveat">
 	<!-- Modaal -->
 	<link rel="stylesheet" href="/resources/css/modaal.min.css"><!--[if lt IE 9]><![endif]-->
@@ -16,6 +16,7 @@
 		<script defer data-domain="lovdata.no" src="https://plausible.io/js/plausible.js"></script>
 		<!-- End Plausible --><!-- Modaal --><link rel="icon" href="/resources/img/logo/new/lovdata-logosymbol-stortingsrod.svg" type="image/svg+xml" sizes="16x16 32x32 48x48 64x64">
 	<link rel="apple-touch-icon-precomposed" href="/resources/img/logo/new/lovdata-logosymbol-stortingsrod.svg" type="image/svg+xml" sizes="152x152">
+	<link rel="apple-touch-icon" href="/resources/img/logo/new/lovdata-logosymbol-stortingsrod.svg" type="image/svg+xml" sizes="152x152">
 
 	<meta charset="utf-8">
 	<title>Lovtidend fra 2023 - side 12 - Lovdata</title>
@@ -38,41 +39,115 @@
 <header>
 	<div class="ld-navbar" id="ld-navbar">
 
-
-			<a class="logo" href="/" aria-label="Til forsiden"></a>
-
-
-
+		<a class="logo" href="/" aria-label="Til forsiden"></a>
 
 				<button class="open-search" aria-label="Åpne søk">
 			<i class="ss-icon ss-symbolicons-block" aria-hidden="true">&#x1F50D;</i>
 		</button>
 
 		<div class="middleContainer">
-		<a tabindex="0" role="button" aria-label="Åpne/lukk meny" class="menu_toggler" aria-expanded="false">
-			<span></span>
-		</a>
+			<a tabindex="0" role="button" aria-label="Åpne/lukk meny" class="menu_toggler" aria-expanded="false">
+				<span></span>
+			</a>
 
-		<form class="mainSearch" role="search" id="sok" action="/sok" METHOD="get">
+			<form class="mainSearch" role="search" id="sok" action="/sok" METHOD="get">
 
 
-			<script>
-				var searchInDocumentPlaceholder = '';
-				var searchInDocument = '';
-				var searchGlobalPlaceholder = 'Søk etter lover, forskrifter, dommer, stortingsvedtak, tariffavtaler m.m.';
-			</script>
+				<script>
+					document.addEventListener("DOMContentLoaded", function () {
+						const searchInput = document.getElementById("globSearch");
+						const form = document.querySelector("form");
 
-			<div class="search">
-				<label class="sr-only" for="globSearch">Søketekst</label>
-				<input class="search-input" type="text" id="globSearch" name="q"  placeholder="Søk etter lover, forskrifter, dommer, stortingsvedtak, tariffavtaler m.m."/>
+						form.addEventListener("submit", function () {
+							searchInput.classList.add("loading");
+						});
 
-				<input type="submit" class="submit" value="Søk">
-				<div class="close-mobile-search">Avbryt</div>
-			</div>
-		</form>
+						searchInput.addEventListener('keydown', event => { //Turn textarea into input.
+							if (event.code === 'Enter') {
+								event.preventDefault();
+								form.submit();
+								searchInput.classList.add("loading");
+							}
+						});
+					});
+
+					var searchInDocumentPlaceholder = '';
+					var searchInDocument = '';
+
+					// JavaScript function to monitor input and apply changes
+					document.addEventListener("DOMContentLoaded", function () {
+						const searchInput = document.getElementById("globSearch");
+						const form = document.getElementById("sok");
+						const wordCounter = document.getElementById("word-counter");
+						const freeSearchHelpText = document.getElementById("freesearch-help-text");
+						const bottomInfo = document.getElementById("search-bottom-info");
+
+						searchInput.placeholder = 'Søk med opp til fem søkeord eller skriv lengre for å gjøre et frisøk'
+
+						// Handle changes to the form class and action
+						searchInput.addEventListener("input", function () {
+							var startsWithQuote = (searchInput.value.startsWith("\"") || searchInput.value.startsWith("\'") || searchInput.value.startsWith("«"));
+							var blankSpaceCount = (searchInput.value.match(/ ./g) || []).length;
+							if (blankSpaceCount !== 0) {
+								blankSpaceCount += 1;
+							}
+
+							if (blankSpaceCount > 5 && !startsWithQuote) {
+								wordCounter.style.visibility = "visible"
+								searchInput.classList.add("expanded");
+
+								// Change the form action to "/frisok"
+								form.setAttribute("action", "/frisok");
+								form.setAttribute("method", "POST");
+								wordCounter.innerHTML = searchInput.value.length + "/500";
+								freeSearchHelpText.innerHTML = 'Nå gjør du et frisøk. Du kan stille et spørsmål, forklare en situasjon eller beskrive hva du leter etter.'
+								searchInput.classList.add("frisok-icon")
+							} else {
+								if (blankSpaceCount === 0) {
+									bottomInfo.style.display = "none"
+								} else {
+									bottomInfo.style.display = "flex"
+									wordCounter.innerHTML = blankSpaceCount + "/5";
+									freeSearchHelpText.innerHTML = 'Bruk mer enn fem søkeord for å gjøre et frisøk.'
+								}
+
+								searchInput.classList.remove("expanded");
+								searchInput.classList.remove("frisok-icon")
+
+								form.setAttribute("action", "/sok"); // Set the form action back to "/sok"
+								form.setAttribute("method", "GET");
+							}
+						});
+
+						const updateHeightOfSearchBox = () => {
+							var expandedSearchField = 0
+							searchInput.style.height = 'auto';
+							const newHeightOfInput = expandedSearchField + searchInput.scrollHeight;
+							searchInput.style.height = newHeightOfInput + 'px';
+						};
+						searchInput.addEventListener('input', updateHeightOfSearchBox);
+					});
+				</script>
+
+				<div class="search">
+					<label class="sr-only" for="globSearch">Søketekst</label>
+					<span class="search-box-container">
+						<div class="search-box-container-absolute">
+							<textarea class="search-input" type="text" id="globSearch" name="q"
+							
+							placeholder="Søk med opp til fem søkeord eller skriv lengre for å gjøre et frisøk"></textarea>
+							<div class="search-bottom-info" id="search-bottom-info">
+								<div class="freesearch-help-text" id="freesearch-help-text"></div>
+								<div class="word-counter" id="word-counter" title="Dersom du bruker mer enn fem søkeord vil du utføre et frisøk"></div>
+							</div>
+						</div>
+					</span>
+					<input type="submit" class="submit" value="Søk">
+					<div class="close-mobile-search">Avbryt</div>
+				</div>
+			</form>
 		</div>
 		<a class="pro-login" href="/pro" title="Logg inn"><span>Logg inn</span><i class="ss-icon ss-symbolicons-block">&#x1F512;</i></a>
-
 	</div>
 </header>
 	<nav aria-labelledby="menuHeader">
@@ -119,8 +194,11 @@
 							<li class="tarIcon second-level-icon resources">
 								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/tariffavtaler">Tariffavtaler</a></div>
 							</li>
-							<li class="htuIcon second-level-icon resources">
+							<li class="forarbeidIcon second-level-icon resources">
 								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/husleietvistutvalget">Husleietvistutvalget</a></div>
+							</li>
+							<li class="forarbeidIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/personvernnemnda">Personvernnemnda</a></div>
 							</li>
 							<li class="sphIcon second-level-icon resources">
 								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/sph">Statens Personalhåndbok</a></div>
@@ -176,17 +254,22 @@
 							</li>
 							<li class="extLink">
 								<div class="gmi-container">
-									<a class="gliding-menu-item" href="https://lovdata.helpscoutdocs.com/article/170-sokeoppdrag-og-utskrifter">Søkeoppdrag</a>
+									<a class="gliding-menu-item" href="https://hjelp.lovdata.no/article/170-sokeoppdrag-og-utskrifter">Søkeoppdrag</a>
 								</div>
 							</li>
 							<li class="extLink">
 								<div class="gmi-container">
-									<a class="gliding-menu-item" href="http://lovdata.helpscoutdocs.com/article/97-kursinformasjon">Kurs</a>
+									<a class="gliding-menu-item" href="http://hjelp.lovdata.no/article/97-kursinformasjon">Kurs</a>
 								</div>
 							</li>
 							<li class="extLink">
 								<div class="gmi-container">
 									<a class="gliding-menu-item" href="/info/eksamen">Eksamen</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/landslov">Landsloven</a>
 								</div>
 							</li>
 							<li class="extLink">
@@ -223,25 +306,22 @@
 							<li class="extLink">
 								<div class="gmi-container"><a class="gliding-menu-item" href="/info/kontakt">Kontakt oss</a></div>
 							</li>
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/milopolicy">Miljøpolicy</a></div>
+							</li>
 						</ul>
 					</li>
 				</ul>
 
 				<ul class="top-level-menu">
 					<li class="menuItm grlIcon top-level btmIcon">
-						<div class="gmi-container leftIcon"><a class="gliding-menu-item grl" href="http://grunnloven.lovdata.no">Grunnloven</a></div>
+						<div class="gmi-container leftIcon"><a class="gliding-menu-item grl" href="https://grunnloven.lovdata.no">Grunnloven</a></div>
 					</li>
 					<li class="menuItm cookIcon top-level btmIcon">
 						<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/info/personvern">Personvern</a></div>
 					</li>
 					<li class="menuItm linkedinIcon top-level btmIcon">
 						<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="https://www.linkedin.com/company/lovdata/">Linkedin</a></div>
-					</li>
-					<li class="menuItm twitIcon top-level btmIcon">
-						<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="https://www.twitter.com/lovdata">Twitter</a></div>
-					</li>
-					<li class="menuItm faceIcon top-level btmIcon">
-						<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="https://www.facebook.com/lovdata">Facebook</a></div>
 					</li>
 				</ul>
 			</div>
@@ -255,18 +335,18 @@
 		<div class="row">
 
 <div class="col-sm-8">
-  <div class="row headerContainer">
-    <h1 class="header  ">
-        <span class="lovtidend-logo headerIcon" aria-label="Bilde av Norges riksvåpen"></span>Norsk Lovtidend
-    </h1>
-    <p class="header-meta header red">
-      <i class="ss-icon ss-symbolicons-line headerIcon" aria-hidden="true">&#xEC00;</i>
-      544 treff </p>
-  </div>
-  <section aria-labelledby="aboutDocs">
-    <h2 id="aboutDocs" class="sr-only">Om rettskilden</h2>
-    <div class="col-sm-10">
-      <div class="row">
+	<div class="row headerContainer">
+		<h1 class="header  ">
+				<span class="lovtidend-logo headerIcon" aria-label="Bilde av Norges riksvåpen"></span>Norsk Lovtidend
+		</h1>
+		<p class="header-meta header red">
+			<i class="ss-icon ss-symbolicons-line headerIcon" aria-hidden="true">&#xEC00;</i>
+			2677 treff </p>
+	</div>
+	<section aria-labelledby="aboutDocs">
+		<h2 id="aboutDocs" class="sr-only">Om rettskilden</h2>
+		<div class="col-sm-10">
+			<div class="row">
 <p class="medium gray">
     Norsk Lovtidend er en publikasjon som utgis av Lovdata på vegne av Justis- og beredskapsdepartementet. Lovtidend inneholder offisielle kunngjøringer av grunnlovsbestemmelser, lover, forskrifter, ikrafttredelses- og delegeringsvedtak, skatte-, avgifts- og tollvedtak m.m.
 </p>
@@ -275,9 +355,9 @@
 </p>
 <p class="medium gray">
     Tekstene er gjengitt slik de ble opprinnelig vedtatt. Gå til lover, sentrale eller lokale forskrifter dersom du ønsker å lese tekstene slik de lyder i dag.
-</p>      </div>
-    </div>
-  </section>
+</p>			</div>
+		</div>
+	</section>
 </div>
 
 <nav aria-labelledby="registryMenu">
@@ -285,7 +365,7 @@
         <h2 class="sr-only" id="registryMenu">Lenker og snarveier</h2>
                     <div class="row">
                 <div class="col-sm-4 col-lg-4">
-                     <a href="http://lovdata.no/pro/#registry/chronological/LTI/2023" class="btn btn-default btn-pro proRedirect filter registryMenuBtn">
+                     <a href="https://pro2.lovdata.no/sok?q=*&sortField=publicationDate&base%5B%5D=LTI" class="btn btn-default btn-pro proRedirect filter registryMenuBtn">
                         Åpne i Lovdata Pro
                         <i class="ss-icon ss-symbolicons-block icon-left" aria-hidden="true">&nbsp;&nbsp;&nbsp;redirect</i>
                     </a>
@@ -345,6 +425,14 @@
         </div>
     </div>
 
+	<div class="row">
+		<div class="col-sm-4 col-lg-4">
+			<a href="/lovtidend/rettelser" class="btn btn-default btn-pro tiny filter registryMenuBtn">
+				Rettelser m.m.
+			</a>
+		</div>
+	</div>
+
     </div>
 </nav>
 		</div>
@@ -380,22 +468,21 @@
 						<option class="dropdown" >Arbeids- og administrasjonsdepartementet</option>
 						<option class="dropdown" >Arbeids- og inkluderingsdepartementet</option>
 						<option class="dropdown" >Arbeids- og sosialdepartementet</option>
-						<option class="dropdown" >Arbeids- og sosialdepartementet, Klima- og miljødepartementet</option>
 						<option class="dropdown" >Arbeidsdepartementet</option>
 						<option class="dropdown" >Barne- og familiedepartementet</option>
 						<option class="dropdown" >Barne- og likestillingsdepartementet</option>
 						<option class="dropdown" >Barne-, likestillings- og inkluderingsdepartementet</option>
+						<option class="dropdown" >Digitaliserings- og forvaltningsdepartementet</option>
+						<option class="dropdown" >Energidepartementet</option>
+						<option class="dropdown" >Familie- og forbrukerdepartementet</option>
 						<option class="dropdown" >Finans- og tolldepartementet</option>
 						<option class="dropdown" >Finansdepartementet</option>
-						<option class="dropdown" >Fiskeri- og kystdepartementet</option>
 						<option class="dropdown" >Fiskeridepartementet</option>
 						<option class="dropdown" >Forbruker- og administrasjonsdepartementet</option>
 						<option class="dropdown" >Fornyings- og administrasjonsdepartementet</option>
 						<option class="dropdown" >Forsvarsdepartementet</option>
 						<option class="dropdown" >Handels- og skipsfartsdepartementet</option>
 						<option class="dropdown" >Helse- og omsorgsdepartementet</option>
-						<option class="dropdown" >Helse- og omsorgsdepartementet, Landbruks- og matdepartementet</option>
-						<option class="dropdown" >Helse- og omsorgsdepartementet, Nærings- og fiskeridepartementet, Landbruks- og matdepartementet</option>
 						<option class="dropdown" >Helsedepartementet</option>
 						<option class="dropdown" >Industridepartementet</option>
 						<option class="dropdown" >Justis- og beredskapsdepartementet</option>
@@ -405,10 +492,6 @@
 						<option class="dropdown" >Kirke- og undervisningsdepartementet</option>
 						<option class="dropdown" >Kirke-, utdannings- og forskningsdepartementet</option>
 						<option class="dropdown" >Klima- og miljødepartementet</option>
-						<option class="dropdown" >Klima- og miljødepartementet, Arbeids- og sosialdepartementet</option>
-						<option class="dropdown" >Klima- og miljødepartementet, Arbeids- og sosialdepartementet, Justis- og beredskapsdepartementet</option>
-						<option class="dropdown" >Klima- og miljødepartementet, Nærings- og fiskeridepartementet</option>
-						<option class="dropdown" >Klima- og miljødepartementet, Olje- og energidepartementet</option>
 						<option class="dropdown" >Kommunal- og arbeidsdepartementet</option>
 						<option class="dropdown" >Kommunal- og distriktsdepartementet</option>
 						<option class="dropdown" >Kommunal- og moderniseringsdepartementet</option>
@@ -420,22 +503,13 @@
 						<option class="dropdown" >Kulturdepartementet</option>
 						<option class="dropdown" >Kunnskapsdepartementet</option>
 						<option class="dropdown" >Landbruks- og matdepartementet</option>
-						<option class="dropdown" >Landbruks- og matdepartementet og Nærings- og fiskeridepartementet</option>
-						<option class="dropdown" >Landbruks- og matdepartementet, Nærings- og fiskeridepartementet</option>
-						<option class="dropdown" >Landbruks- og matdepartementet, Nærings- og fiskeridepartementet, Helse- og omsorgsdepartementet</option>
 						<option class="dropdown" >Landbruksdepartementet</option>
 						<option class="dropdown" >Miljøvern/vilt</option>
 						<option class="dropdown" >Miljøverndepartementet</option>
 						<option class="dropdown" >Moderniseringsdepartementet</option>
 						<option class="dropdown" >Norges miljø- og biovitenskapelige universitet</option>
-						<option class="dropdown" >Nærigs- og fiskeridepartementet</option>
-						<option class="dropdown" >Nærings</option>
 						<option class="dropdown" >Nærings- og energidepartementet</option>
 						<option class="dropdown" >Nærings- og fiskeridepartementet</option>
-						<option class="dropdown" >Nærings- og fiskeridepartementet, Helse- og omsorgsdepartementet</option>
-						<option class="dropdown" >Nærings- og fiskeridepartementet, Helse- og omsorgsdepartementet og Landbruks- og matdepartementet</option>
-						<option class="dropdown" >Nærings- og fiskeridepartementet, Landbruks- og matdepartementet</option>
-						<option class="dropdown" >Nærings- og fiskeridepartmentet</option>
 						<option class="dropdown" >Nærings- og handelsdepartementet</option>
 						<option class="dropdown" >Næringsdepartementet</option>
 						<option class="dropdown" >Olje- og energidepartementet</option>
@@ -457,6 +531,15 @@
 		<label class="selector-label gray" for="yearSelect">Årstall</label>
 		<select id="yearSelect" name="year" class="dropdown selector-small overflow">
 			<option value="*">Alle år</option>
+				<option >
+					2026
+				</option>
+				<option >
+					2025
+				</option>
+				<option >
+					2024
+				</option>
 				<option selected="selected">
 					2023
 				</option>
@@ -593,6 +676,1335 @@
     <label class="selector-label gray" for="announcementDateSelect">Kunngjøringstidspunkt</label>
     <select id="announcementDateSelect" name="kunngjortDato" class="dropdown selector-medium overflow">
         <option value="*">Alle tidspunkt</option>
+            <option >
+                29.12.2023 kl. 15.05
+            </option>
+            <option >
+                29.12.2023 kl. 14.30
+            </option>
+            <option >
+                29.12.2023 kl. 14.05
+            </option>
+            <option >
+                28.12.2023 kl. 14.45
+            </option>
+            <option >
+                28.12.2023 kl. 14.30
+            </option>
+            <option >
+                28.12.2023 kl. 13.35
+            </option>
+            <option >
+                27.12.2023 kl. 15.40
+            </option>
+            <option >
+                27.12.2023 kl. 15.25
+            </option>
+            <option >
+                27.12.2023 kl. 15.00
+            </option>
+            <option >
+                22.12.2023 kl. 16.20
+            </option>
+            <option >
+                22.12.2023 kl. 16.05
+            </option>
+            <option >
+                22.12.2023 kl. 15.45
+            </option>
+            <option >
+                21.12.2023 kl. 16.35
+            </option>
+            <option >
+                21.12.2023 kl. 15.45
+            </option>
+            <option >
+                21.12.2023 kl. 14.00
+            </option>
+            <option >
+                21.12.2023 kl. 11.40
+            </option>
+            <option >
+                20.12.2023 kl. 16.45
+            </option>
+            <option >
+                20.12.2023 kl. 16.20
+            </option>
+            <option >
+                20.12.2023 kl. 14.15
+            </option>
+            <option >
+                20.12.2023 kl. 11.40
+            </option>
+            <option >
+                19.12.2023 kl. 15.20
+            </option>
+            <option >
+                19.12.2023 kl. 14.55
+            </option>
+            <option >
+                18.12.2023 kl. 16.40
+            </option>
+            <option >
+                18.12.2023 kl. 15.10
+            </option>
+            <option >
+                18.12.2023 kl. 14.50
+            </option>
+            <option >
+                18.12.2023 kl. 11.05
+            </option>
+            <option >
+                18.12.2023 kl. 10.15
+            </option>
+            <option >
+                15.12.2023 kl. 16.00
+            </option>
+            <option >
+                15.12.2023 kl. 15.15
+            </option>
+            <option >
+                15.12.2023 kl. 14.05
+            </option>
+            <option >
+                15.12.2023 kl. 12.50
+            </option>
+            <option >
+                15.12.2023 kl. 11.05
+            </option>
+            <option >
+                15.12.2023 kl. 08.00
+            </option>
+            <option >
+                14.12.2023 kl. 14.50
+            </option>
+            <option >
+                14.12.2023 kl. 14.30
+            </option>
+            <option >
+                13.12.2023 kl. 15.05
+            </option>
+            <option >
+                13.12.2023 kl. 14.40
+            </option>
+            <option >
+                12.12.2023 kl. 14.35
+            </option>
+            <option >
+                12.12.2023 kl. 14.25
+            </option>
+            <option >
+                11.12.2023 kl. 14.55
+            </option>
+            <option >
+                11.12.2023 kl. 14.35
+            </option>
+            <option >
+                11.12.2023 kl. 08.30
+            </option>
+            <option >
+                08.12.2023 kl. 15.15
+            </option>
+            <option >
+                08.12.2023 kl. 14.00
+            </option>
+            <option >
+                08.12.2023 kl. 11.40
+            </option>
+            <option >
+                07.12.2023 kl. 14.50
+            </option>
+            <option >
+                07.12.2023 kl. 14.40
+            </option>
+            <option >
+                06.12.2023 kl. 14.50
+            </option>
+            <option >
+                05.12.2023 kl. 14.25
+            </option>
+            <option >
+                05.12.2023 kl. 14.15
+            </option>
+            <option >
+                04.12.2023 kl. 11.10
+            </option>
+            <option >
+                01.12.2023 kl. 14.00
+            </option>
+            <option >
+                01.12.2023 kl. 13.50
+            </option>
+            <option >
+                01.12.2023 kl. 11.40
+            </option>
+            <option >
+                30.11.2023 kl. 15.15
+            </option>
+            <option >
+                30.11.2023 kl. 15.05
+            </option>
+            <option >
+                29.11.2023 kl. 14.35
+            </option>
+            <option >
+                29.11.2023 kl. 14.25
+            </option>
+            <option >
+                28.11.2023 kl. 15.40
+            </option>
+            <option >
+                28.11.2023 kl. 15.35
+            </option>
+            <option >
+                27.11.2023 kl. 15.10
+            </option>
+            <option >
+                27.11.2023 kl. 15.05
+            </option>
+            <option >
+                27.11.2023 kl. 12.45
+            </option>
+            <option >
+                24.11.2023 kl. 13.45
+            </option>
+            <option >
+                24.11.2023 kl. 13.35
+            </option>
+            <option >
+                24.11.2023 kl. 12.50
+            </option>
+            <option >
+                23.11.2023 kl. 15.40
+            </option>
+            <option >
+                23.11.2023 kl. 15.20
+            </option>
+            <option >
+                22.11.2023 kl. 15.00
+            </option>
+            <option >
+                22.11.2023 kl. 13.40
+            </option>
+            <option >
+                21.11.2023 kl. 14.45
+            </option>
+            <option >
+                21.11.2023 kl. 14.25
+            </option>
+            <option >
+                20.11.2023 kl. 14.30
+            </option>
+            <option >
+                20.11.2023 kl. 14.20
+            </option>
+            <option >
+                17.11.2023 kl. 15.00
+            </option>
+            <option >
+                17.11.2023 kl. 14.40
+            </option>
+            <option >
+                16.11.2023 kl. 14.45
+            </option>
+            <option >
+                16.11.2023 kl. 14.40
+            </option>
+            <option >
+                15.11.2023 kl. 14.55
+            </option>
+            <option >
+                15.11.2023 kl. 14.40
+            </option>
+            <option >
+                14.11.2023 kl. 15.20
+            </option>
+            <option >
+                14.11.2023 kl. 14.15
+            </option>
+            <option >
+                13.11.2023 kl. 14.35
+            </option>
+            <option >
+                13.11.2023 kl. 14.05
+            </option>
+            <option >
+                13.11.2023 kl. 09.15
+            </option>
+            <option >
+                10.11.2023 kl. 14.50
+            </option>
+            <option >
+                10.11.2023 kl. 13.25
+            </option>
+            <option >
+                09.11.2023 kl. 14.50
+            </option>
+            <option >
+                09.11.2023 kl. 13.45
+            </option>
+            <option >
+                08.11.2023 kl. 14.50
+            </option>
+            <option >
+                08.11.2023 kl. 14.45
+            </option>
+            <option >
+                07.11.2023 kl. 14.30
+            </option>
+            <option >
+                07.11.2023 kl. 14.25
+            </option>
+            <option >
+                06.11.2023 kl. 14.40
+            </option>
+            <option >
+                06.11.2023 kl. 14.25
+            </option>
+            <option >
+                03.11.2023 kl. 15.55
+            </option>
+            <option >
+                03.11.2023 kl. 15.00
+            </option>
+            <option >
+                02.11.2023 kl. 15.30
+            </option>
+            <option >
+                02.11.2023 kl. 13.55
+            </option>
+            <option >
+                01.11.2023 kl. 14.35
+            </option>
+            <option >
+                01.11.2023 kl. 14.30
+            </option>
+            <option >
+                31.10.2023 kl. 14.45
+            </option>
+            <option >
+                31.10.2023 kl. 14.30
+            </option>
+            <option >
+                31.10.2023 kl. 10.15
+            </option>
+            <option >
+                30.10.2023 kl. 15.20
+            </option>
+            <option >
+                30.10.2023 kl. 14.55
+            </option>
+            <option >
+                27.10.2023 kl. 15.15
+            </option>
+            <option >
+                27.10.2023 kl. 14.55
+            </option>
+            <option >
+                27.10.2023 kl. 14.05
+            </option>
+            <option >
+                26.10.2023 kl. 15.25
+            </option>
+            <option >
+                26.10.2023 kl. 11.30
+            </option>
+            <option >
+                25.10.2023 kl. 15.05
+            </option>
+            <option >
+                25.10.2023 kl. 14.45
+            </option>
+            <option >
+                24.10.2023 kl. 14.20
+            </option>
+            <option >
+                24.10.2023 kl. 14.05
+            </option>
+            <option >
+                23.10.2023 kl. 14.10
+            </option>
+            <option >
+                23.10.2023 kl. 14.00
+            </option>
+            <option >
+                20.10.2023 kl. 15.00
+            </option>
+            <option >
+                20.10.2023 kl. 14.50
+            </option>
+            <option >
+                20.10.2023 kl. 14.40
+            </option>
+            <option >
+                20.10.2023 kl. 14.00
+            </option>
+            <option >
+                19.10.2023 kl. 13.55
+            </option>
+            <option >
+                18.10.2023 kl. 14.35
+            </option>
+            <option >
+                18.10.2023 kl. 14.15
+            </option>
+            <option >
+                17.10.2023 kl. 14.25
+            </option>
+            <option >
+                17.10.2023 kl. 14.20
+            </option>
+            <option >
+                16.10.2023 kl. 14.45
+            </option>
+            <option >
+                16.10.2023 kl. 14.20
+            </option>
+            <option >
+                16.10.2023 kl. 13.35
+            </option>
+            <option >
+                13.10.2023 kl. 14.45
+            </option>
+            <option >
+                13.10.2023 kl. 13.45
+            </option>
+            <option >
+                12.10.2023 kl. 14.55
+            </option>
+            <option >
+                12.10.2023 kl. 14.45
+            </option>
+            <option >
+                11.10.2023 kl. 15.00
+            </option>
+            <option >
+                11.10.2023 kl. 14.25
+            </option>
+            <option >
+                10.10.2023 kl. 14.50
+            </option>
+            <option >
+                10.10.2023 kl. 14.25
+            </option>
+            <option >
+                09.10.2023 kl. 14.50
+            </option>
+            <option >
+                09.10.2023 kl. 14.45
+            </option>
+            <option >
+                06.10.2023 kl. 15.10
+            </option>
+            <option >
+                06.10.2023 kl. 15.00
+            </option>
+            <option >
+                05.10.2023 kl. 14.35
+            </option>
+            <option >
+                05.10.2023 kl. 14.30
+            </option>
+            <option >
+                04.10.2023 kl. 14.30
+            </option>
+            <option >
+                04.10.2023 kl. 14.20
+            </option>
+            <option >
+                03.10.2023 kl. 14.45
+            </option>
+            <option >
+                03.10.2023 kl. 14.20
+            </option>
+            <option >
+                02.10.2023 kl. 14.45
+            </option>
+            <option >
+                02.10.2023 kl. 14.30
+            </option>
+            <option >
+                29.09.2023 kl. 15.55
+            </option>
+            <option >
+                29.09.2023 kl. 15.20
+            </option>
+            <option >
+                28.09.2023 kl. 15.30
+            </option>
+            <option >
+                28.09.2023 kl. 15.15
+            </option>
+            <option >
+                27.09.2023 kl. 14.50
+            </option>
+            <option >
+                27.09.2023 kl. 14.30
+            </option>
+            <option >
+                26.09.2023 kl. 14.20
+            </option>
+            <option >
+                26.09.2023 kl. 14.10
+            </option>
+            <option >
+                26.09.2023 kl. 09.45
+            </option>
+            <option >
+                25.09.2023 kl. 15.05
+            </option>
+            <option >
+                25.09.2023 kl. 14.15
+            </option>
+            <option >
+                22.09.2023 kl. 14.10
+            </option>
+            <option >
+                22.09.2023 kl. 13.50
+            </option>
+            <option >
+                21.09.2023 kl. 15.20
+            </option>
+            <option >
+                21.09.2023 kl. 13.40
+            </option>
+            <option >
+                21.09.2023 kl. 08.35
+            </option>
+            <option >
+                20.09.2023 kl. 15.05
+            </option>
+            <option >
+                20.09.2023 kl. 14.35
+            </option>
+            <option >
+                20.09.2023 kl. 14.20
+            </option>
+            <option >
+                19.09.2023 kl. 14.30
+            </option>
+            <option >
+                19.09.2023 kl. 14.20
+            </option>
+            <option >
+                18.09.2023 kl. 14.35
+            </option>
+            <option >
+                18.09.2023 kl. 14.30
+            </option>
+            <option >
+                15.09.2023 kl. 15.40
+            </option>
+            <option >
+                15.09.2023 kl. 15.20
+            </option>
+            <option >
+                15.09.2023 kl. 14.40
+            </option>
+            <option >
+                14.09.2023 kl. 15.00
+            </option>
+            <option >
+                13.09.2023 kl. 14.55
+            </option>
+            <option >
+                13.09.2023 kl. 14.35
+            </option>
+            <option >
+                12.09.2023 kl. 14.30
+            </option>
+            <option >
+                12.09.2023 kl. 14.10
+            </option>
+            <option >
+                11.09.2023 kl. 15.10
+            </option>
+            <option >
+                11.09.2023 kl. 14.35
+            </option>
+            <option >
+                11.09.2023 kl. 14.10
+            </option>
+            <option >
+                08.09.2023 kl. 14.20
+            </option>
+            <option >
+                07.09.2023 kl. 15.10
+            </option>
+            <option >
+                07.09.2023 kl. 14.45
+            </option>
+            <option >
+                06.09.2023 kl. 14.15
+            </option>
+            <option >
+                05.09.2023 kl. 14.30
+            </option>
+            <option >
+                05.09.2023 kl. 14.20
+            </option>
+            <option >
+                04.09.2023 kl. 15.25
+            </option>
+            <option >
+                04.09.2023 kl. 13.45
+            </option>
+            <option >
+                04.09.2023 kl. 09.55
+            </option>
+            <option >
+                01.09.2023 kl. 14.30
+            </option>
+            <option >
+                01.09.2023 kl. 14.15
+            </option>
+            <option >
+                01.09.2023 kl. 13.20
+            </option>
+            <option >
+                31.08.2023 kl. 15.10
+            </option>
+            <option >
+                31.08.2023 kl. 13.55
+            </option>
+            <option >
+                30.08.2023 kl. 14.40
+            </option>
+            <option >
+                30.08.2023 kl. 14.30
+            </option>
+            <option >
+                29.08.2023 kl. 14.25
+            </option>
+            <option >
+                29.08.2023 kl. 14.15
+            </option>
+            <option >
+                28.08.2023 kl. 14.20
+            </option>
+            <option >
+                25.08.2023 kl. 15.50
+            </option>
+            <option >
+                25.08.2023 kl. 14.05
+            </option>
+            <option >
+                24.08.2023 kl. 14.35
+            </option>
+            <option >
+                24.08.2023 kl. 14.30
+            </option>
+            <option >
+                23.08.2023 kl. 14.20
+            </option>
+            <option >
+                23.08.2023 kl. 14.15
+            </option>
+            <option >
+                23.08.2023 kl. 10.20
+            </option>
+            <option >
+                22.08.2023 kl. 14.25
+            </option>
+            <option >
+                22.08.2023 kl. 14.05
+            </option>
+            <option >
+                21.08.2023 kl. 14.35
+            </option>
+            <option >
+                21.08.2023 kl. 14.20
+            </option>
+            <option >
+                18.08.2023 kl. 14.50
+            </option>
+            <option >
+                18.08.2023 kl. 14.40
+            </option>
+            <option >
+                17.08.2023 kl. 13.50
+            </option>
+            <option >
+                17.08.2023 kl. 13.25
+            </option>
+            <option >
+                16.08.2023 kl. 15.40
+            </option>
+            <option >
+                16.08.2023 kl. 14.25
+            </option>
+            <option >
+                16.08.2023 kl. 14.10
+            </option>
+            <option >
+                15.08.2023 kl. 14.20
+            </option>
+            <option >
+                14.08.2023 kl. 14.25
+            </option>
+            <option >
+                14.08.2023 kl. 14.10
+            </option>
+            <option >
+                14.08.2023 kl. 13.20
+            </option>
+            <option >
+                11.08.2023 kl. 14.05
+            </option>
+            <option >
+                10.08.2023 kl. 14.55
+            </option>
+            <option >
+                10.08.2023 kl. 13.45
+            </option>
+            <option >
+                09.08.2023 kl. 14.35
+            </option>
+            <option >
+                08.08.2023 kl. 14.35
+            </option>
+            <option >
+                07.08.2023 kl. 14.25
+            </option>
+            <option >
+                07.08.2023 kl. 14.15
+            </option>
+            <option >
+                04.08.2023 kl. 14.40
+            </option>
+            <option >
+                04.08.2023 kl. 14.25
+            </option>
+            <option >
+                03.08.2023 kl. 14.50
+            </option>
+            <option >
+                03.08.2023 kl. 14.15
+            </option>
+            <option >
+                01.08.2023 kl. 14.10
+            </option>
+            <option >
+                01.08.2023 kl. 14.00
+            </option>
+            <option >
+                31.07.2023 kl. 15.05
+            </option>
+            <option >
+                28.07.2023 kl. 15.10
+            </option>
+            <option >
+                28.07.2023 kl. 14.50
+            </option>
+            <option >
+                27.07.2023 kl. 14.05
+            </option>
+            <option >
+                26.07.2023 kl. 14.10
+            </option>
+            <option >
+                26.07.2023 kl. 14.00
+            </option>
+            <option >
+                25.07.2023 kl. 14.15
+            </option>
+            <option >
+                24.07.2023 kl. 14.05
+            </option>
+            <option >
+                21.07.2023 kl. 13.40
+            </option>
+            <option >
+                20.07.2023 kl. 14.30
+            </option>
+            <option >
+                20.07.2023 kl. 14.20
+            </option>
+            <option >
+                17.07.2023 kl. 14.20
+            </option>
+            <option >
+                14.07.2023 kl. 15.20
+            </option>
+            <option >
+                13.07.2023 kl. 14.00
+            </option>
+            <option >
+                13.07.2023 kl. 13.25
+            </option>
+            <option >
+                12.07.2023 kl. 14.05
+            </option>
+            <option >
+                12.07.2023 kl. 13.55
+            </option>
+            <option >
+                11.07.2023 kl. 13.55
+            </option>
+            <option >
+                11.07.2023 kl. 13.40
+            </option>
+            <option >
+                10.07.2023 kl. 14.35
+            </option>
+            <option >
+                10.07.2023 kl. 14.25
+            </option>
+            <option >
+                07.07.2023 kl. 14.50
+            </option>
+            <option >
+                07.07.2023 kl. 14.40
+            </option>
+            <option >
+                06.07.2023 kl. 14.40
+            </option>
+            <option >
+                06.07.2023 kl. 14.25
+            </option>
+            <option >
+                06.07.2023 kl. 14.15
+            </option>
+            <option >
+                05.07.2023 kl. 14.45
+            </option>
+            <option >
+                05.07.2023 kl. 14.35
+            </option>
+            <option >
+                04.07.2023 kl. 14.45
+            </option>
+            <option >
+                04.07.2023 kl. 14.30
+            </option>
+            <option >
+                03.07.2023 kl. 15.35
+            </option>
+            <option >
+                03.07.2023 kl. 15.00
+            </option>
+            <option >
+                03.07.2023 kl. 11.25
+            </option>
+            <option >
+                30.06.2023 kl. 16.00
+            </option>
+            <option >
+                30.06.2023 kl. 15.35
+            </option>
+            <option >
+                30.06.2023 kl. 15.20
+            </option>
+            <option >
+                30.06.2023 kl. 11.25
+            </option>
+            <option >
+                30.06.2023 kl. 09.45
+            </option>
+            <option >
+                29.06.2023 kl. 15.00
+            </option>
+            <option >
+                29.06.2023 kl. 14.40
+            </option>
+            <option >
+                28.06.2023 kl. 15.40
+            </option>
+            <option >
+                28.06.2023 kl. 15.10
+            </option>
+            <option >
+                28.06.2023 kl. 14.45
+            </option>
+            <option >
+                27.06.2023 kl. 15.35
+            </option>
+            <option >
+                27.06.2023 kl. 15.10
+            </option>
+            <option >
+                26.06.2023 kl. 15.10
+            </option>
+            <option >
+                26.06.2023 kl. 15.00
+            </option>
+            <option >
+                23.06.2023 kl. 15.20
+            </option>
+            <option >
+                23.06.2023 kl. 14.50
+            </option>
+            <option >
+                23.06.2023 kl. 12.25
+            </option>
+            <option >
+                23.06.2023 kl. 09.35
+            </option>
+            <option >
+                22.06.2023 kl. 14.55
+            </option>
+            <option >
+                22.06.2023 kl. 14.45
+            </option>
+            <option >
+                22.06.2023 kl. 14.30
+            </option>
+            <option >
+                21.06.2023 kl. 15.35
+            </option>
+            <option >
+                21.06.2023 kl. 15.10
+            </option>
+            <option >
+                21.06.2023 kl. 14.55
+            </option>
+            <option >
+                20.06.2023 kl. 16.15
+            </option>
+            <option >
+                20.06.2023 kl. 16.05
+            </option>
+            <option >
+                20.06.2023 kl. 13.45
+            </option>
+            <option >
+                20.06.2023 kl. 12.25
+            </option>
+            <option >
+                20.06.2023 kl. 11.45
+            </option>
+            <option >
+                19.06.2023 kl. 15.45
+            </option>
+            <option >
+                19.06.2023 kl. 15.35
+            </option>
+            <option >
+                19.06.2023 kl. 14.35
+            </option>
+            <option >
+                19.06.2023 kl. 14.20
+            </option>
+            <option >
+                19.06.2023 kl. 12.45
+            </option>
+            <option >
+                19.06.2023 kl. 09.30
+            </option>
+            <option >
+                16.06.2023 kl. 16.50
+            </option>
+            <option >
+                16.06.2023 kl. 16.25
+            </option>
+            <option >
+                16.06.2023 kl. 16.15
+            </option>
+            <option >
+                16.06.2023 kl. 15.20
+            </option>
+            <option >
+                16.06.2023 kl. 14.00
+            </option>
+            <option >
+                16.06.2023 kl. 11.15
+            </option>
+            <option >
+                16.06.2023 kl. 11.10
+            </option>
+            <option >
+                16.06.2023 kl. 09.45
+            </option>
+            <option >
+                15.06.2023 kl. 14.35
+            </option>
+            <option >
+                15.06.2023 kl. 14.10
+            </option>
+            <option >
+                15.06.2023 kl. 12.55
+            </option>
+            <option >
+                14.06.2023 kl. 14.20
+            </option>
+            <option >
+                14.06.2023 kl. 14.00
+            </option>
+            <option >
+                14.06.2023 kl. 13.20
+            </option>
+            <option >
+                14.06.2023 kl. 09.10
+            </option>
+            <option >
+                13.06.2023 kl. 15.00
+            </option>
+            <option >
+                13.06.2023 kl. 14.35
+            </option>
+            <option >
+                13.06.2023 kl. 07.50
+            </option>
+            <option >
+                12.06.2023 kl. 15.00
+            </option>
+            <option >
+                12.06.2023 kl. 14.10
+            </option>
+            <option >
+                09.06.2023 kl. 15.25
+            </option>
+            <option >
+                09.06.2023 kl. 14.55
+            </option>
+            <option >
+                09.06.2023 kl. 14.45
+            </option>
+            <option >
+                09.06.2023 kl. 14.35
+            </option>
+            <option >
+                09.06.2023 kl. 13.25
+            </option>
+            <option >
+                09.06.2023 kl. 12.00
+            </option>
+            <option >
+                08.06.2023 kl. 15.50
+            </option>
+            <option >
+                08.06.2023 kl. 15.20
+            </option>
+            <option >
+                08.06.2023 kl. 14.35
+            </option>
+            <option >
+                07.06.2023 kl. 15.10
+            </option>
+            <option >
+                07.06.2023 kl. 15.00
+            </option>
+            <option >
+                06.06.2023 kl. 14.30
+            </option>
+            <option >
+                06.06.2023 kl. 14.10
+            </option>
+            <option >
+                05.06.2023 kl. 14.50
+            </option>
+            <option >
+                05.06.2023 kl. 14.40
+            </option>
+            <option >
+                05.06.2023 kl. 10.40
+            </option>
+            <option >
+                02.06.2023 kl. 15.30
+            </option>
+            <option >
+                02.06.2023 kl. 15.10
+            </option>
+            <option >
+                02.06.2023 kl. 14.00
+            </option>
+            <option >
+                02.06.2023 kl. 11.45
+            </option>
+            <option >
+                01.06.2023 kl. 15.20
+            </option>
+            <option >
+                01.06.2023 kl. 14.50
+            </option>
+            <option >
+                01.06.2023 kl. 11.00
+            </option>
+            <option >
+                31.05.2023 kl. 16.20
+            </option>
+            <option >
+                31.05.2023 kl. 14.25
+            </option>
+            <option >
+                31.05.2023 kl. 14.15
+            </option>
+            <option >
+                30.05.2023 kl. 14.30
+            </option>
+            <option >
+                30.05.2023 kl. 14.25
+            </option>
+            <option >
+                26.05.2023 kl. 15.40
+            </option>
+            <option >
+                26.05.2023 kl. 15.10
+            </option>
+            <option >
+                26.05.2023 kl. 14.40
+            </option>
+            <option >
+                26.05.2023 kl. 12.55
+            </option>
+            <option >
+                26.05.2023 kl. 11.45
+            </option>
+            <option >
+                26.05.2023 kl. 08.10
+            </option>
+            <option >
+                25.05.2023 kl. 15.05
+            </option>
+            <option >
+                25.05.2023 kl. 14.55
+            </option>
+            <option >
+                24.05.2023 kl. 14.30
+            </option>
+            <option >
+                23.05.2023 kl. 14.35
+            </option>
+            <option >
+                23.05.2023 kl. 14.25
+            </option>
+            <option >
+                22.05.2023 kl. 14.25
+            </option>
+            <option >
+                22.05.2023 kl. 14.15
+            </option>
+            <option >
+                19.05.2023 kl. 15.00
+            </option>
+            <option >
+                19.05.2023 kl. 14.50
+            </option>
+            <option >
+                16.05.2023 kl. 14.45
+            </option>
+            <option >
+                16.05.2023 kl. 14.30
+            </option>
+            <option >
+                15.05.2023 kl. 14.45
+            </option>
+            <option >
+                15.05.2023 kl. 14.30
+            </option>
+            <option >
+                12.05.2023 kl. 14.50
+            </option>
+            <option >
+                12.05.2023 kl. 14.00
+            </option>
+            <option >
+                11.05.2023 kl. 15.20
+            </option>
+            <option >
+                11.05.2023 kl. 14.55
+            </option>
+            <option >
+                11.05.2023 kl. 13.15
+            </option>
+            <option >
+                11.05.2023 kl. 11.00
+            </option>
+            <option >
+                10.05.2023 kl. 14.25
+            </option>
+            <option >
+                10.05.2023 kl. 14.15
+            </option>
+            <option >
+                09.05.2023 kl. 14.20
+            </option>
+            <option >
+                09.05.2023 kl. 14.10
+            </option>
+            <option >
+                08.05.2023 kl. 15.25
+            </option>
+            <option >
+                08.05.2023 kl. 14.20
+            </option>
+            <option >
+                08.05.2023 kl. 14.05
+            </option>
+            <option >
+                05.05.2023 kl. 15.05
+            </option>
+            <option >
+                05.05.2023 kl. 14.50
+            </option>
+            <option >
+                04.05.2023 kl. 15.40
+            </option>
+            <option >
+                04.05.2023 kl. 15.30
+            </option>
+            <option >
+                03.05.2023 kl. 14.50
+            </option>
+            <option >
+                03.05.2023 kl. 14.20
+            </option>
+            <option >
+                02.05.2023 kl. 14.30
+            </option>
+            <option >
+                02.05.2023 kl. 14.20
+            </option>
+            <option >
+                28.04.2023 kl. 15.45
+            </option>
+            <option >
+                28.04.2023 kl. 15.20
+            </option>
+            <option >
+                28.04.2023 kl. 14.35
+            </option>
+            <option >
+                28.04.2023 kl. 14.05
+            </option>
+            <option >
+                28.04.2023 kl. 13.30
+            </option>
+            <option >
+                28.04.2023 kl. 11.45
+            </option>
+            <option >
+                27.04.2023 kl. 15.15
+            </option>
+            <option >
+                27.04.2023 kl. 09.45
+            </option>
+            <option >
+                26.04.2023 kl. 14.35
+            </option>
+            <option >
+                25.04.2023 kl. 15.30
+            </option>
+            <option >
+                25.04.2023 kl. 15.15
+            </option>
+            <option >
+                25.04.2023 kl. 10.55
+            </option>
+            <option >
+                24.04.2023 kl. 14.35
+            </option>
+            <option >
+                24.04.2023 kl. 14.20
+            </option>
+            <option >
+                24.04.2023 kl. 10.00
+            </option>
+            <option >
+                21.04.2023 kl. 16.30
+            </option>
+            <option >
+                21.04.2023 kl. 15.00
+            </option>
+            <option >
+                21.04.2023 kl. 14.55
+            </option>
+            <option >
+                21.04.2023 kl. 11.45
+            </option>
+            <option >
+                20.04.2023 kl. 14.00
+            </option>
+            <option >
+                20.04.2023 kl. 13.30
+            </option>
+            <option >
+                19.04.2023 kl. 14.30
+            </option>
+            <option >
+                18.04.2023 kl. 14.25
+            </option>
+            <option >
+                18.04.2023 kl. 10.10
+            </option>
+            <option >
+                17.04.2023 kl. 15.10
+            </option>
+            <option >
+                17.04.2023 kl. 14.55
+            </option>
+            <option >
+                14.04.2023 kl. 15.20
+            </option>
+            <option >
+                14.04.2023 kl. 13.45
+            </option>
+            <option >
+                14.04.2023 kl. 12.00
+            </option>
+            <option >
+                13.04.2023 kl. 12.55
+            </option>
+            <option >
+                12.04.2023 kl. 14.45
+            </option>
+            <option >
+                12.04.2023 kl. 14.35
+            </option>
+            <option >
+                11.04.2023 kl. 14.55
+            </option>
+            <option >
+                11.04.2023 kl. 14.30
+            </option>
+            <option >
+                05.04.2023 kl. 14.45
+            </option>
+            <option >
+                05.04.2023 kl. 14.25
+            </option>
+            <option >
+                04.04.2023 kl. 14.30
+            </option>
+            <option >
+                03.04.2023 kl. 15.05
+            </option>
+            <option >
+                03.04.2023 kl. 14.30
+            </option>
+            <option >
+                31.03.2023 kl. 15.30
+            </option>
+            <option >
+                31.03.2023 kl. 15.00
+            </option>
+            <option >
+                31.03.2023 kl. 14.00
+            </option>
+            <option >
+                31.03.2023 kl. 11.45
+            </option>
+            <option >
+                30.03.2023 kl. 15.55
+            </option>
+            <option >
+                30.03.2023 kl. 15.45
+            </option>
+            <option >
+                29.03.2023 kl. 15.10
+            </option>
+            <option >
+                29.03.2023 kl. 14.40
+            </option>
+            <option >
+                28.03.2023 kl. 14.45
+            </option>
+            <option >
+                28.03.2023 kl. 14.30
+            </option>
+            <option >
+                27.03.2023 kl. 14.30
+            </option>
             <option >
                 24.03.2023 kl. 15.30
             </option>
@@ -1054,26 +2466,26 @@
 
 <section aria-labelledby="doclistheader">
 	<h1 class="sr-only" id="doclistheader">Dokumentliste</h1>
-	<p class="sr-only">544 treff</p>
+	<p class="sr-only">2677 treff</p>
 	<div class="list-items">
 
 
 
 				<div class="documentList">
 
-			<section aria-labelledby="16.02.202315.25">
-				<a class="namedAnchor" name="16.02.202315.25"></a>
-				<h2 id="16.02.202315.25" class="devider">
-					<a href="/register/lovtidend?kunngjortDato=16.02.2023 kl. 15.25#16.02.202315.25">
-						Kunngjort 16.02.2023 kl. 15.25
+			<section aria-labelledby="20.12.202311.40">
+				<a class="namedAnchor" name="20.12.202311.40"></a>
+				<h2 id="20.12.202311.40" class="devider">
+					<a href="/register/lovtidend?kunngjortDato=20.12.2023 kl. 11.40#20.12.202311.40">
+						Kunngjort 20.12.2023 kl. 11.40
 					</a>
 				</h2>
 
-				<article aria-labelledby="LTII/forskrift/2023-02-16-203">
-					<h3 id="LTII/forskrift/2023-02-16-203">
-						<a href="/dokument/LTII/forskrift/2023-02-16-203">
+				<article aria-labelledby="LTI/lov/2023-12-20-110">
+					<h3 id="LTI/lov/2023-12-20-110">
+						<a href="/dokument/LTI/lov/2023-12-20-110">
 							<strong>
-                  Forskrift om endring i forskrift om ekstraordinær båndtvang for hund 2023, Tinn kommune,Vestfold og Telemark
+                  Lov om endringer i konfliktrådsloven, straffeloven og straffeprosessloven mv. (strafferettslige reaksjoner for ungdom og varetekt med elektronisk kontroll)
 							</strong>
 						</a>
 					</h3>
@@ -1081,62 +2493,27 @@
 	            
 
 					<p>
-						<span class="red">FOR-2023-02-16-203</span>
+						<span class="red">LOV-2023-12-20-110</span>
 
 						<span class="blueLight">
+                    Justis- og beredskapsdepartementet
 						</span>
 					</p>
 
 								<div style="float:right">
-									<a title="Åpne som PDF" href="/static/lovtidend/ltavd2/2023/lf-20230216-0203.pdf"><img alt="Åpne som PDF" src="/resources/images/blue-document-pdf.png"/></a>
-                    <a title="Last ned elektronisk signatur" href="/static/lovtidend/ltavd2/2023/lf-20230216-0203.pdf.asc"><img alt="Last ned elektronisk signatur"
-										                                                                                                                                       src="/resources/images/lock.png"/></a>
-								</div>
-
-				</article>
-				<hr/>
-			</section>
-
-			<section aria-labelledby="16.02.202315.10">
-				<a class="namedAnchor" name="16.02.202315.10"></a>
-				<h2 id="16.02.202315.10" class="devider">
-					<a href="/register/lovtidend?kunngjortDato=16.02.2023 kl. 15.10#16.02.202315.10">
-						Kunngjort 16.02.2023 kl. 15.10
-					</a>
-				</h2>
-
-				<article aria-labelledby="LTII/forskrift/2023-02-10-202">
-					<h3 id="LTII/forskrift/2023-02-10-202">
-						<a href="/dokument/LTII/forskrift/2023-02-10-202">
-							<strong>
-                  Forskrift om regionale miljøtilskudd i jordbruket, Oslo og Viken
-							</strong>
-						</a>
-					</h3>
-          
-	            
-
-					<p>
-						<span class="red">FOR-2023-02-10-202</span>
-
-						<span class="blueLight">
-						</span>
-					</p>
-
-								<div style="float:right">
-									<a title="Åpne som PDF" href="/static/lovtidend/ltavd2/2023/lf-20230210-0202.pdf"><img alt="Åpne som PDF" src="/resources/images/blue-document-pdf.png"/></a>
-                    <a title="Last ned elektronisk signatur" href="/static/lovtidend/ltavd2/2023/lf-20230210-0202.pdf.asc"><img alt="Last ned elektronisk signatur"
+									<a title="Åpne som PDF" href="/static/lovtidend/ltavd1/2023/nl-20231220-110.pdf"><img alt="Åpne som PDF" src="/resources/images/blue-document-pdf.png"/></a>
+                    <a title="Last ned elektronisk signatur" href="/static/lovtidend/ltavd1/2023/nl-20231220-110.pdf.asc"><img alt="Last ned elektronisk signatur"
 										                                                                                                                                       src="/resources/images/lock.png"/></a>
 								</div>
 
 				</article>
 				<hr/>
 
-				<article aria-labelledby="LTII/forskrift/2023-01-31-201">
-					<h3 id="LTII/forskrift/2023-01-31-201">
-						<a href="/dokument/LTII/forskrift/2023-01-31-201">
+				<article aria-labelledby="LTI/lov/2023-12-20-109">
+					<h3 id="LTI/lov/2023-12-20-109">
+						<a href="/dokument/LTI/lov/2023-12-20-109">
 							<strong>
-                  Forskrift om minsteareal for elg, hjort og rådyr, Rollag kommune, Viken
+                  Lov om endringer i rettshjelploven (ny modell for økonomisk behovsprøving)
 							</strong>
 						</a>
 					</h3>
@@ -1144,63 +2521,27 @@
 	            
 
 					<p>
-						<span class="red">FOR-2023-01-31-201</span>
+						<span class="red">LOV-2023-12-20-109</span>
 
 						<span class="blueLight">
+                    Justis- og beredskapsdepartementet
 						</span>
 					</p>
 
 								<div style="float:right">
-									<a title="Åpne som PDF" href="/static/lovtidend/ltavd2/2023/lf-20230131-0201.pdf"><img alt="Åpne som PDF" src="/resources/images/blue-document-pdf.png"/></a>
-                    <a title="Last ned elektronisk signatur" href="/static/lovtidend/ltavd2/2023/lf-20230131-0201.pdf.asc"><img alt="Last ned elektronisk signatur"
-										                                                                                                                                       src="/resources/images/lock.png"/></a>
-								</div>
-
-				</article>
-				<hr/>
-			</section>
-
-			<section aria-labelledby="16.02.202314.55">
-				<a class="namedAnchor" name="16.02.202314.55"></a>
-				<h2 id="16.02.202314.55" class="devider">
-					<a href="/register/lovtidend?kunngjortDato=16.02.2023 kl. 14.55#16.02.202314.55">
-						Kunngjort 16.02.2023 kl. 14.55
-					</a>
-				</h2>
-
-				<article aria-labelledby="LTI/forskrift/2023-02-15-200">
-					<h3 id="LTI/forskrift/2023-02-15-200">
-						<a href="/dokument/LTI/forskrift/2023-02-15-200">
-							<strong>
-                  Forskrift om endring i forskrift om Omsetningsrådets myndighet vedrørende markedsregulering for jordbruksråvarer
-							</strong>
-						</a>
-					</h3>
-          
-	            
-
-					<p>
-						<span class="red">FOR-2023-02-15-200</span>
-
-						<span class="blueLight">
-                    Landbruks- og matdepartementet
-						</span>
-					</p>
-
-								<div style="float:right">
-									<a title="Åpne som PDF" href="/static/lovtidend/ltavd1/2023/sf-20230215-0200.pdf"><img alt="Åpne som PDF" src="/resources/images/blue-document-pdf.png"/></a>
-                    <a title="Last ned elektronisk signatur" href="/static/lovtidend/ltavd1/2023/sf-20230215-0200.pdf.asc"><img alt="Last ned elektronisk signatur"
+									<a title="Åpne som PDF" href="/static/lovtidend/ltavd1/2023/nl-20231220-109.pdf"><img alt="Åpne som PDF" src="/resources/images/blue-document-pdf.png"/></a>
+                    <a title="Last ned elektronisk signatur" href="/static/lovtidend/ltavd1/2023/nl-20231220-109.pdf.asc"><img alt="Last ned elektronisk signatur"
 										                                                                                                                                       src="/resources/images/lock.png"/></a>
 								</div>
 
 				</article>
 				<hr/>
 
-				<article aria-labelledby="LTI/forskrift/2023-02-15-199">
-					<h3 id="LTI/forskrift/2023-02-15-199">
-						<a href="/dokument/LTI/forskrift/2023-02-15-199">
+				<article aria-labelledby="LTI/lov/2023-12-20-108">
+					<h3 id="LTI/lov/2023-12-20-108">
+						<a href="/dokument/LTI/lov/2023-12-20-108">
 							<strong>
-                  Forskrift om endring i forskrift om helsesertifikater - næringsmidler og dyr - forordning (EU) 2020/2235
+                  Lov om digital sikkerhet (digitalsikkerhetsloven)
 							</strong>
 						</a>
 					</h3>
@@ -1208,27 +2549,27 @@
 	            
 
 					<p>
-						<span class="red">FOR-2023-02-15-199</span>
+						<span class="red">LOV-2023-12-20-108</span>
 
 						<span class="blueLight">
-                    Helse- og omsorgsdepartementet, Landbruks- og matdepartementet, Nærings- og fiskeridepartementet
+                    Justis- og beredskapsdepartementet
 						</span>
 					</p>
 
 								<div style="float:right">
-									<a title="Åpne som PDF" href="/static/lovtidend/ltavd1/2023/sf-20230215-0199.pdf"><img alt="Åpne som PDF" src="/resources/images/blue-document-pdf.png"/></a>
-                    <a title="Last ned elektronisk signatur" href="/static/lovtidend/ltavd1/2023/sf-20230215-0199.pdf.asc"><img alt="Last ned elektronisk signatur"
+									<a title="Åpne som PDF" href="/static/lovtidend/ltavd1/2023/nl-20231220-108.pdf"><img alt="Åpne som PDF" src="/resources/images/blue-document-pdf.png"/></a>
+                    <a title="Last ned elektronisk signatur" href="/static/lovtidend/ltavd1/2023/nl-20231220-108.pdf.asc"><img alt="Last ned elektronisk signatur"
 										                                                                                                                                       src="/resources/images/lock.png"/></a>
 								</div>
 
 				</article>
 				<hr/>
 
-				<article aria-labelledby="LTI/forskrift/2023-02-14-198">
-					<h3 id="LTI/forskrift/2023-02-14-198">
-						<a href="/dokument/LTI/forskrift/2023-02-14-198">
+				<article aria-labelledby="LTI/lov/2023-12-20-107">
+					<h3 id="LTI/lov/2023-12-20-107">
+						<a href="/dokument/LTI/lov/2023-12-20-107">
 							<strong>
-                  Forskrift om opptak, studier og vurdering ved Forsvarets høgskole
+                  Lov om endringer i tobakksskadeloven (strengere regulering av e-sigaretter)
 							</strong>
 						</a>
 					</h3>
@@ -1236,292 +2577,7 @@
 	            
 
 					<p>
-						<span class="red">FOR-2023-02-14-198</span>
-
-						<span class="blueLight">
-                    Forsvarsdepartementet
-						</span>
-					</p>
-
-								<div style="float:right">
-									<a title="Åpne som PDF" href="/static/lovtidend/ltavd1/2023/sf-20230214-0198.pdf"><img alt="Åpne som PDF" src="/resources/images/blue-document-pdf.png"/></a>
-                    <a title="Last ned elektronisk signatur" href="/static/lovtidend/ltavd1/2023/sf-20230214-0198.pdf.asc"><img alt="Last ned elektronisk signatur"
-										                                                                                                                                       src="/resources/images/lock.png"/></a>
-								</div>
-
-				</article>
-				<hr/>
-			</section>
-
-			<section aria-labelledby="15.02.202315.15">
-				<a class="namedAnchor" name="15.02.202315.15"></a>
-				<h2 id="15.02.202315.15" class="devider">
-					<a href="/register/lovtidend?kunngjortDato=15.02.2023 kl. 15.15#15.02.202315.15">
-						Kunngjort 15.02.2023 kl. 15.15
-					</a>
-				</h2>
-
-				<article aria-labelledby="LTII/forskrift/2022-12-16-2637">
-					<h3 id="LTII/forskrift/2022-12-16-2637">
-						<a href="/dokument/LTII/forskrift/2022-12-16-2637">
-							<strong>
-                  Forskrift om vern av Drættvika naturreservat, Indre Fosen kommune, Trøndelag
-							</strong>
-						</a>
-					</h3>
-          
-	            
-
-					<p>
-						<span class="red">FOR-2022-12-16-2637</span>
-
-						<span class="blueLight">
-						</span>
-					</p>
-
-								<div style="float:right">
-									<a title="Åpne som PDF" href="/static/lovtidend/ltavd2/2023/lf-20221216-2637.pdf"><img alt="Åpne som PDF" src="/resources/images/blue-document-pdf.png"/></a>
-                    <a title="Last ned elektronisk signatur" href="/static/lovtidend/ltavd2/2023/lf-20221216-2637.pdf.asc"><img alt="Last ned elektronisk signatur"
-										                                                                                                                                       src="/resources/images/lock.png"/></a>
-								</div>
-
-				</article>
-				<hr/>
-			</section>
-
-			<section aria-labelledby="15.02.202314.45">
-				<a class="namedAnchor" name="15.02.202314.45"></a>
-				<h2 id="15.02.202314.45" class="devider">
-					<a href="/register/lovtidend?kunngjortDato=15.02.2023 kl. 14.45#15.02.202314.45">
-						Kunngjort 15.02.2023 kl. 14.45
-					</a>
-				</h2>
-
-				<article aria-labelledby="LTII/forskrift/2023-02-15-197">
-					<h3 id="LTII/forskrift/2023-02-15-197">
-						<a href="/dokument/LTII/forskrift/2023-02-15-197">
-							<strong>
-                  Forskrift om politivedtekt, Rendalen kommune, Innlandet
-							</strong>
-						</a>
-					</h3>
-          
-	            
-
-					<p>
-						<span class="red">FOR-2023-02-15-197</span>
-
-						<span class="blueLight">
-						</span>
-					</p>
-
-								<div style="float:right">
-									<a title="Åpne som PDF" href="/static/lovtidend/ltavd2/2023/lf-20230215-0197.pdf"><img alt="Åpne som PDF" src="/resources/images/blue-document-pdf.png"/></a>
-                    <a title="Last ned elektronisk signatur" href="/static/lovtidend/ltavd2/2023/lf-20230215-0197.pdf.asc"><img alt="Last ned elektronisk signatur"
-										                                                                                                                                       src="/resources/images/lock.png"/></a>
-								</div>
-
-				</article>
-				<hr/>
-
-				<article aria-labelledby="LTII/forskrift/2023-02-14-196">
-					<h3 id="LTII/forskrift/2023-02-14-196">
-						<a href="/dokument/LTII/forskrift/2023-02-14-196">
-							<strong>
-                  Forskrift om endring i forskrift om ekstraordinær bandtvang, Vang kommune, Innlandet
-							</strong>
-						</a>
-					</h3>
-          
-	            
-
-					<p>
-						<span class="red">FOR-2023-02-14-196</span>
-
-						<span class="blueLight">
-						</span>
-					</p>
-
-								<div style="float:right">
-									<a title="Åpne som PDF" href="/static/lovtidend/ltavd2/2023/lf-20230214-0196.pdf"><img alt="Åpne som PDF" src="/resources/images/blue-document-pdf.png"/></a>
-                    <a title="Last ned elektronisk signatur" href="/static/lovtidend/ltavd2/2023/lf-20230214-0196.pdf.asc"><img alt="Last ned elektronisk signatur"
-										                                                                                                                                       src="/resources/images/lock.png"/></a>
-								</div>
-
-				</article>
-				<hr/>
-			</section>
-
-			<section aria-labelledby="15.02.202314.15">
-				<a class="namedAnchor" name="15.02.202314.15"></a>
-				<h2 id="15.02.202314.15" class="devider">
-					<a href="/register/lovtidend?kunngjortDato=15.02.2023 kl. 14.15#15.02.202314.15">
-						Kunngjort 15.02.2023 kl. 14.15
-					</a>
-				</h2>
-
-				<article aria-labelledby="LTI/forskrift/2023-02-15-195">
-					<h3 id="LTI/forskrift/2023-02-15-195">
-						<a href="/dokument/LTI/forskrift/2023-02-15-195">
-							<strong>
-                  Forskrift om endring i forskrift til skatteforvaltningsloven (skatteforvaltningsforskriften)
-							</strong>
-						</a>
-					</h3>
-          
-	            
-
-					<p>
-						<span class="red">FOR-2023-02-15-195</span>
-
-						<span class="blueLight">
-                    Finansdepartementet
-						</span>
-					</p>
-
-								<div style="float:right">
-									<a title="Åpne som PDF" href="/static/lovtidend/ltavd1/2023/sf-20230215-0195.pdf"><img alt="Åpne som PDF" src="/resources/images/blue-document-pdf.png"/></a>
-                    <a title="Last ned elektronisk signatur" href="/static/lovtidend/ltavd1/2023/sf-20230215-0195.pdf.asc"><img alt="Last ned elektronisk signatur"
-										                                                                                                                                       src="/resources/images/lock.png"/></a>
-								</div>
-
-				</article>
-				<hr/>
-
-				<article aria-labelledby="LTI/forskrift/2023-02-14-194">
-					<h3 id="LTI/forskrift/2023-02-14-194">
-						<a href="/dokument/LTI/forskrift/2023-02-14-194">
-							<strong>
-                  Forskrift om endring i forskrift om avgiftssatser for bruk av lufthavner drevet av Avinor AS
-							</strong>
-						</a>
-					</h3>
-          
-	            
-
-					<p>
-						<span class="red">FOR-2023-02-14-194</span>
-
-						<span class="blueLight">
-                    Samferdselsdepartementet
-						</span>
-					</p>
-
-								<div style="float:right">
-									<a title="Åpne som PDF" href="/static/lovtidend/ltavd1/2023/sf-20230214-0194.pdf"><img alt="Åpne som PDF" src="/resources/images/blue-document-pdf.png"/></a>
-                    <a title="Last ned elektronisk signatur" href="/static/lovtidend/ltavd1/2023/sf-20230214-0194.pdf.asc"><img alt="Last ned elektronisk signatur"
-										                                                                                                                                       src="/resources/images/lock.png"/></a>
-								</div>
-
-				</article>
-				<hr/>
-
-				<article aria-labelledby="LTI/forskrift/2023-02-14-193">
-					<h3 id="LTI/forskrift/2023-02-14-193">
-						<a href="/dokument/LTI/forskrift/2023-02-14-193">
-							<strong>
-                  Forskrift om utmåling av tvangsmulkt og overtredelsesgebyr
-							</strong>
-						</a>
-					</h3>
-          
-	            
-
-					<p>
-						<span class="red">FOR-2023-02-14-193</span>
-
-						<span class="blueLight">
-                    Barne- og familiedepartementet
-						</span>
-					</p>
-
-								<div style="float:right">
-									<a title="Åpne som PDF" href="/static/lovtidend/ltavd1/2023/sf-20230214-0193.pdf"><img alt="Åpne som PDF" src="/resources/images/blue-document-pdf.png"/></a>
-                    <a title="Last ned elektronisk signatur" href="/static/lovtidend/ltavd1/2023/sf-20230214-0193.pdf.asc"><img alt="Last ned elektronisk signatur"
-										                                                                                                                                       src="/resources/images/lock.png"/></a>
-								</div>
-
-				</article>
-				<hr/>
-			</section>
-
-			<section aria-labelledby="14.02.202314.20">
-				<a class="namedAnchor" name="14.02.202314.20"></a>
-				<h2 id="14.02.202314.20" class="devider">
-					<a href="/register/lovtidend?kunngjortDato=14.02.2023 kl. 14.20#14.02.202314.20">
-						Kunngjort 14.02.2023 kl. 14.20
-					</a>
-				</h2>
-
-				<article aria-labelledby="LTI/forskrift/2023-02-13-192">
-					<h3 id="LTI/forskrift/2023-02-13-192">
-						<a href="/dokument/LTI/forskrift/2023-02-13-192">
-							<strong>
-                  Forskrift om endring i midlertidig forskrift om investeringsvirksomhet og investeringstjenester fra foretak i tredjeland til profesjonelle kunder og kvalifiserte motparter i Norge (kontraktskontinuite...
-							</strong>
-						</a>
-					</h3>
-          
-	            
-
-					<p>
-						<span class="red">FOR-2023-02-13-192</span>
-
-						<span class="blueLight">
-                    Finansdepartementet
-						</span>
-					</p>
-
-								<div style="float:right">
-									<a title="Åpne som PDF" href="/static/lovtidend/ltavd1/2023/sf-20230213-0192.pdf"><img alt="Åpne som PDF" src="/resources/images/blue-document-pdf.png"/></a>
-                    <a title="Last ned elektronisk signatur" href="/static/lovtidend/ltavd1/2023/sf-20230213-0192.pdf.asc"><img alt="Last ned elektronisk signatur"
-										                                                                                                                                       src="/resources/images/lock.png"/></a>
-								</div>
-
-				</article>
-				<hr/>
-
-				<article aria-labelledby="LTI/forskrift/2023-02-10-191">
-					<h3 id="LTI/forskrift/2023-02-10-191">
-						<a href="/dokument/LTI/forskrift/2023-02-10-191">
-							<strong>
-                  Forskrift om endring i forskrift om nasjonal retningslinje for operasjonssykepleierutdanning
-							</strong>
-						</a>
-					</h3>
-          
-	            
-
-					<p>
-						<span class="red">FOR-2023-02-10-191</span>
-
-						<span class="blueLight">
-                    Kunnskapsdepartementet
-						</span>
-					</p>
-
-								<div style="float:right">
-									<a title="Åpne som PDF" href="/static/lovtidend/ltavd1/2023/sf-20230210-0191.pdf"><img alt="Åpne som PDF" src="/resources/images/blue-document-pdf.png"/></a>
-                    <a title="Last ned elektronisk signatur" href="/static/lovtidend/ltavd1/2023/sf-20230210-0191.pdf.asc"><img alt="Last ned elektronisk signatur"
-										                                                                                                                                       src="/resources/images/lock.png"/></a>
-								</div>
-
-				</article>
-				<hr/>
-
-				<article aria-labelledby="LTI/forskrift/2023-02-09-190">
-					<h3 id="LTI/forskrift/2023-02-09-190">
-						<a href="/dokument/LTI/forskrift/2023-02-09-190">
-							<strong>
-                  Forskrift om gebyr ved behandling av søknad om autorisasjon, lisens, spesialistgodkjenning og godkjenning av etterutdanning for spesialister
-							</strong>
-						</a>
-					</h3>
-          
-	            
-
-					<p>
-						<span class="red">FOR-2023-02-09-190</span>
+						<span class="red">LOV-2023-12-20-107</span>
 
 						<span class="blueLight">
                     Helse- og omsorgsdepartementet
@@ -1529,8 +2585,372 @@
 					</p>
 
 								<div style="float:right">
-									<a title="Åpne som PDF" href="/static/lovtidend/ltavd1/2023/sf-20230209-0190.pdf"><img alt="Åpne som PDF" src="/resources/images/blue-document-pdf.png"/></a>
-                    <a title="Last ned elektronisk signatur" href="/static/lovtidend/ltavd1/2023/sf-20230209-0190.pdf.asc"><img alt="Last ned elektronisk signatur"
+									<a title="Åpne som PDF" href="/static/lovtidend/ltavd1/2023/nl-20231220-107.pdf"><img alt="Åpne som PDF" src="/resources/images/blue-document-pdf.png"/></a>
+                    <a title="Last ned elektronisk signatur" href="/static/lovtidend/ltavd1/2023/nl-20231220-107.pdf.asc"><img alt="Last ned elektronisk signatur"
+										                                                                                                                                       src="/resources/images/lock.png"/></a>
+								</div>
+
+				</article>
+				<hr/>
+
+				<article aria-labelledby="LTI/lov/2023-12-20-106">
+					<h3 id="LTI/lov/2023-12-20-106">
+						<a href="/dokument/LTI/lov/2023-12-20-106">
+							<strong>
+                  Lov om endringar i helselovgivinga (organisatoriske endringar i sentral helseforvaltning)
+							</strong>
+						</a>
+					</h3>
+          
+	            
+
+					<p>
+						<span class="red">LOV-2023-12-20-106</span>
+
+						<span class="blueLight">
+                    Helse- og omsorgsdepartementet
+						</span>
+					</p>
+
+								<div style="float:right">
+									<a title="Åpne som PDF" href="/static/lovtidend/ltavd1/2023/nl-20231220-106.pdf"><img alt="Åpne som PDF" src="/resources/images/blue-document-pdf.png"/></a>
+                    <a title="Last ned elektronisk signatur" href="/static/lovtidend/ltavd1/2023/nl-20231220-106.pdf.asc"><img alt="Last ned elektronisk signatur"
+										                                                                                                                                       src="/resources/images/lock.png"/></a>
+								</div>
+
+				</article>
+				<hr/>
+
+				<article aria-labelledby="LTI/lov/2023-12-20-105">
+					<h3 id="LTI/lov/2023-12-20-105">
+						<a href="/dokument/LTI/lov/2023-12-20-105">
+							<strong>
+                  Lov om endringer i skatteforvaltningsloven
+							</strong>
+						</a>
+					</h3>
+          
+	            
+
+					<p>
+						<span class="red">LOV-2023-12-20-105</span>
+
+						<span class="blueLight">
+                    Finansdepartementet
+						</span>
+					</p>
+
+								<div style="float:right">
+									<a title="Åpne som PDF" href="/static/lovtidend/ltavd1/2023/nl-20231220-105.pdf"><img alt="Åpne som PDF" src="/resources/images/blue-document-pdf.png"/></a>
+                    <a title="Last ned elektronisk signatur" href="/static/lovtidend/ltavd1/2023/nl-20231220-105.pdf.asc"><img alt="Last ned elektronisk signatur"
+										                                                                                                                                       src="/resources/images/lock.png"/></a>
+								</div>
+
+				</article>
+				<hr/>
+
+				<article aria-labelledby="LTI/lov/2023-12-20-104">
+					<h3 id="LTI/lov/2023-12-20-104">
+						<a href="/dokument/LTI/lov/2023-12-20-104">
+							<strong>
+                  Lov om endringer i lov om Statens pensjonsfond
+							</strong>
+						</a>
+					</h3>
+          
+	            
+
+					<p>
+						<span class="red">LOV-2023-12-20-104</span>
+
+						<span class="blueLight">
+                    Finansdepartementet
+						</span>
+					</p>
+
+								<div style="float:right">
+									<a title="Åpne som PDF" href="/static/lovtidend/ltavd1/2023/nl-20231220-104.pdf"><img alt="Åpne som PDF" src="/resources/images/blue-document-pdf.png"/></a>
+                    <a title="Last ned elektronisk signatur" href="/static/lovtidend/ltavd1/2023/nl-20231220-104.pdf.asc"><img alt="Last ned elektronisk signatur"
+										                                                                                                                                       src="/resources/images/lock.png"/></a>
+								</div>
+
+				</article>
+				<hr/>
+
+				<article aria-labelledby="LTI/lov/2023-12-20-103">
+					<h3 id="LTI/lov/2023-12-20-103">
+						<a href="/dokument/LTI/lov/2023-12-20-103">
+							<strong>
+                  Lov om endringer i skattebetalingsloven
+							</strong>
+						</a>
+					</h3>
+          
+	            
+
+					<p>
+						<span class="red">LOV-2023-12-20-103</span>
+
+						<span class="blueLight">
+                    Finansdepartementet
+						</span>
+					</p>
+
+								<div style="float:right">
+									<a title="Åpne som PDF" href="/static/lovtidend/ltavd1/2023/nl-20231220-103.pdf"><img alt="Åpne som PDF" src="/resources/images/blue-document-pdf.png"/></a>
+                    <a title="Last ned elektronisk signatur" href="/static/lovtidend/ltavd1/2023/nl-20231220-103.pdf.asc"><img alt="Last ned elektronisk signatur"
+										                                                                                                                                       src="/resources/images/lock.png"/></a>
+								</div>
+
+				</article>
+				<hr/>
+
+				<article aria-labelledby="LTI/lov/2023-12-20-102">
+					<h3 id="LTI/lov/2023-12-20-102">
+						<a href="/dokument/LTI/lov/2023-12-20-102">
+							<strong>
+                  Lov om endringer i skatteloven
+							</strong>
+						</a>
+					</h3>
+          
+	            
+
+					<p>
+						<span class="red">LOV-2023-12-20-102</span>
+
+						<span class="blueLight">
+                    Finansdepartementet
+						</span>
+					</p>
+
+								<div style="float:right">
+									<a title="Åpne som PDF" href="/static/lovtidend/ltavd1/2023/nl-20231220-102.pdf"><img alt="Åpne som PDF" src="/resources/images/blue-document-pdf.png"/></a>
+                    <a title="Last ned elektronisk signatur" href="/static/lovtidend/ltavd1/2023/nl-20231220-102.pdf.asc"><img alt="Last ned elektronisk signatur"
+										                                                                                                                                       src="/resources/images/lock.png"/></a>
+								</div>
+
+				</article>
+				<hr/>
+
+				<article aria-labelledby="LTI/lov/2023-12-20-101">
+					<h3 id="LTI/lov/2023-12-20-101">
+						<a href="/dokument/LTI/lov/2023-12-20-101">
+							<strong>
+                  Lov om endringer i skatteforvaltningsloven
+							</strong>
+						</a>
+					</h3>
+          
+	            
+
+					<p>
+						<span class="red">LOV-2023-12-20-101</span>
+
+						<span class="blueLight">
+                    Finansdepartementet
+						</span>
+					</p>
+
+								<div style="float:right">
+									<a title="Åpne som PDF" href="/static/lovtidend/ltavd1/2023/nl-20231220-101.pdf"><img alt="Åpne som PDF" src="/resources/images/blue-document-pdf.png"/></a>
+                    <a title="Last ned elektronisk signatur" href="/static/lovtidend/ltavd1/2023/nl-20231220-101.pdf.asc"><img alt="Last ned elektronisk signatur"
+										                                                                                                                                       src="/resources/images/lock.png"/></a>
+								</div>
+
+				</article>
+				<hr/>
+
+				<article aria-labelledby="LTI/lov/2023-12-20-100">
+					<h3 id="LTI/lov/2023-12-20-100">
+						<a href="/dokument/LTI/lov/2023-12-20-100">
+							<strong>
+                  Lov om endringer i merverdiavgiftsloven
+							</strong>
+						</a>
+					</h3>
+          
+	            
+
+					<p>
+						<span class="red">LOV-2023-12-20-100</span>
+
+						<span class="blueLight">
+                    Finansdepartementet
+						</span>
+					</p>
+
+								<div style="float:right">
+									<a title="Åpne som PDF" href="/static/lovtidend/ltavd1/2023/nl-20231220-100.pdf"><img alt="Åpne som PDF" src="/resources/images/blue-document-pdf.png"/></a>
+                    <a title="Last ned elektronisk signatur" href="/static/lovtidend/ltavd1/2023/nl-20231220-100.pdf.asc"><img alt="Last ned elektronisk signatur"
+										                                                                                                                                       src="/resources/images/lock.png"/></a>
+								</div>
+
+				</article>
+				<hr/>
+
+				<article aria-labelledby="LTI/lov/2023-12-20-99">
+					<h3 id="LTI/lov/2023-12-20-99">
+						<a href="/dokument/LTI/lov/2023-12-20-99">
+							<strong>
+                  Lov om endringer i skattebetalingsloven
+							</strong>
+						</a>
+					</h3>
+          
+	            
+
+					<p>
+						<span class="red">LOV-2023-12-20-99</span>
+
+						<span class="blueLight">
+                    Finansdepartementet
+						</span>
+					</p>
+
+								<div style="float:right">
+									<a title="Åpne som PDF" href="/static/lovtidend/ltavd1/2023/nl-20231220-099.pdf"><img alt="Åpne som PDF" src="/resources/images/blue-document-pdf.png"/></a>
+                    <a title="Last ned elektronisk signatur" href="/static/lovtidend/ltavd1/2023/nl-20231220-099.pdf.asc"><img alt="Last ned elektronisk signatur"
+										                                                                                                                                       src="/resources/images/lock.png"/></a>
+								</div>
+
+				</article>
+				<hr/>
+
+				<article aria-labelledby="LTI/lov/2023-12-20-98">
+					<h3 id="LTI/lov/2023-12-20-98">
+						<a href="/dokument/LTI/lov/2023-12-20-98">
+							<strong>
+                  Lov om endringer i skatteloven
+							</strong>
+						</a>
+					</h3>
+          
+	            
+
+					<p>
+						<span class="red">LOV-2023-12-20-98</span>
+
+						<span class="blueLight">
+                    Finansdepartementet
+						</span>
+					</p>
+
+								<div style="float:right">
+									<a title="Åpne som PDF" href="/static/lovtidend/ltavd1/2023/nl-20231220-098.pdf"><img alt="Åpne som PDF" src="/resources/images/blue-document-pdf.png"/></a>
+                    <a title="Last ned elektronisk signatur" href="/static/lovtidend/ltavd1/2023/nl-20231220-098.pdf.asc"><img alt="Last ned elektronisk signatur"
+										                                                                                                                                       src="/resources/images/lock.png"/></a>
+								</div>
+
+				</article>
+				<hr/>
+
+				<article aria-labelledby="LTI/lov/2023-12-20-97">
+					<h3 id="LTI/lov/2023-12-20-97">
+						<a href="/dokument/LTI/lov/2023-12-20-97">
+							<strong>
+                  Lov om endringer i folketrygdloven
+							</strong>
+						</a>
+					</h3>
+          
+	            
+
+					<p>
+						<span class="red">LOV-2023-12-20-97</span>
+
+						<span class="blueLight">
+                    Finansdepartementet
+						</span>
+					</p>
+
+								<div style="float:right">
+									<a title="Åpne som PDF" href="/static/lovtidend/ltavd1/2023/nl-20231220-097.pdf"><img alt="Åpne som PDF" src="/resources/images/blue-document-pdf.png"/></a>
+                    <a title="Last ned elektronisk signatur" href="/static/lovtidend/ltavd1/2023/nl-20231220-097.pdf.asc"><img alt="Last ned elektronisk signatur"
+										                                                                                                                                       src="/resources/images/lock.png"/></a>
+								</div>
+
+				</article>
+				<hr/>
+
+				<article aria-labelledby="LTI/lov/2023-12-20-96">
+					<h3 id="LTI/lov/2023-12-20-96">
+						<a href="/dokument/LTI/lov/2023-12-20-96">
+							<strong>
+                  Lov om oppheving av lov om avgift på utslipp av CO2i petroleumsvirksomhet på kontinentalsokkelen
+							</strong>
+						</a>
+					</h3>
+          
+	            
+
+					<p>
+						<span class="red">LOV-2023-12-20-96</span>
+
+						<span class="blueLight">
+                    Finansdepartementet
+						</span>
+					</p>
+
+								<div style="float:right">
+									<a title="Åpne som PDF" href="/static/lovtidend/ltavd1/2023/nl-20231220-096.pdf"><img alt="Åpne som PDF" src="/resources/images/blue-document-pdf.png"/></a>
+                    <a title="Last ned elektronisk signatur" href="/static/lovtidend/ltavd1/2023/nl-20231220-096.pdf.asc"><img alt="Last ned elektronisk signatur"
+										                                                                                                                                       src="/resources/images/lock.png"/></a>
+								</div>
+
+				</article>
+				<hr/>
+
+				<article aria-labelledby="LTI/lov/2023-12-20-95">
+					<h3 id="LTI/lov/2023-12-20-95">
+						<a href="/dokument/LTI/lov/2023-12-20-95">
+							<strong>
+                  Lov om endringar i folketrygdlova og enkelte andre lover (oppfølging av forslag i statsbudsjettet 2024)
+							</strong>
+						</a>
+					</h3>
+          
+	            
+
+					<p>
+						<span class="red">LOV-2023-12-20-95</span>
+
+						<span class="blueLight">
+                    Arbeids- og inkluderingsdepartementet
+						</span>
+					</p>
+
+								<div style="float:right">
+									<a title="Åpne som PDF" href="/static/lovtidend/ltavd1/2023/nl-20231220-095.pdf"><img alt="Åpne som PDF" src="/resources/images/blue-document-pdf.png"/></a>
+                    <a title="Last ned elektronisk signatur" href="/static/lovtidend/ltavd1/2023/nl-20231220-095.pdf.asc"><img alt="Last ned elektronisk signatur"
+										                                                                                                                                       src="/resources/images/lock.png"/></a>
+								</div>
+
+				</article>
+				<hr/>
+
+				<article aria-labelledby="LTI/lov/2023-12-20-94">
+					<h3 id="LTI/lov/2023-12-20-94">
+						<a href="/dokument/LTI/lov/2023-12-20-94">
+							<strong>
+                  Lov om endringer i folketrygdloven (gjennomføring av konvensjon av 30. juni 2023 om trygdekoordinering mellom Island, Liechtenstein, Norge og Storbritannia)
+							</strong>
+						</a>
+					</h3>
+          
+	            
+
+					<p>
+						<span class="red">LOV-2023-12-20-94</span>
+
+						<span class="blueLight">
+                    Arbeids- og inkluderingsdepartementet
+						</span>
+					</p>
+
+								<div style="float:right">
+									<a title="Åpne som PDF" href="/static/lovtidend/ltavd1/2023/nl-20231220-094.pdf"><img alt="Åpne som PDF" src="/resources/images/blue-document-pdf.png"/></a>
+                    <a title="Last ned elektronisk signatur" href="/static/lovtidend/ltavd1/2023/nl-20231220-094.pdf.asc"><img alt="Last ned elektronisk signatur"
 										                                                                                                                                       src="/resources/images/lock.png"/></a>
 								</div>
 
@@ -1538,19 +2958,19 @@
 				<hr/>
 			</section>
 
-			<section aria-labelledby="14.02.202314.15">
-				<a class="namedAnchor" name="14.02.202314.15"></a>
-				<h2 id="14.02.202314.15" class="devider">
-					<a href="/register/lovtidend?kunngjortDato=14.02.2023 kl. 14.15#14.02.202314.15">
-						Kunngjort 14.02.2023 kl. 14.15
+			<section aria-labelledby="19.12.202315.20">
+				<a class="namedAnchor" name="19.12.202315.20"></a>
+				<h2 id="19.12.202315.20" class="devider">
+					<a href="/register/lovtidend?kunngjortDato=19.12.2023 kl. 15.20#19.12.202315.20">
+						Kunngjort 19.12.2023 kl. 15.20
 					</a>
 				</h2>
 
-				<article aria-labelledby="LTII/forskrift/2023-02-14-189">
-					<h3 id="LTII/forskrift/2023-02-14-189">
-						<a href="/dokument/LTII/forskrift/2023-02-14-189">
+				<article aria-labelledby="LTI/forskrift/2023-12-19-2126">
+					<h3 id="LTI/forskrift/2023-12-19-2126">
+						<a href="/dokument/LTI/forskrift/2023-12-19-2126">
 							<strong>
-                  Forskrift om ekstraordinær båndtvang for hund, Øyer kommune, Innlandet
+                  Forskrift om endring i forskrift om kvalifiseringsprogram og kvalifiseringsstønad
 							</strong>
 						</a>
 					</h3>
@@ -1558,26 +2978,27 @@
 	            
 
 					<p>
-						<span class="red">FOR-2023-02-14-189</span>
+						<span class="red">FOR-2023-12-19-2126</span>
 
 						<span class="blueLight">
+                    Arbeids- og inkluderingsdepartementet
 						</span>
 					</p>
 
 								<div style="float:right">
-									<a title="Åpne som PDF" href="/static/lovtidend/ltavd2/2023/lf-20230214-0189.pdf"><img alt="Åpne som PDF" src="/resources/images/blue-document-pdf.png"/></a>
-                    <a title="Last ned elektronisk signatur" href="/static/lovtidend/ltavd2/2023/lf-20230214-0189.pdf.asc"><img alt="Last ned elektronisk signatur"
+									<a title="Åpne som PDF" href="/static/lovtidend/ltavd1/2023/sf-20231219-2126.pdf"><img alt="Åpne som PDF" src="/resources/images/blue-document-pdf.png"/></a>
+                    <a title="Last ned elektronisk signatur" href="/static/lovtidend/ltavd1/2023/sf-20231219-2126.pdf.asc"><img alt="Last ned elektronisk signatur"
 										                                                                                                                                       src="/resources/images/lock.png"/></a>
 								</div>
 
 				</article>
 				<hr/>
 
-				<article aria-labelledby="LTII/forskrift/2023-02-02-188">
-					<h3 id="LTII/forskrift/2023-02-02-188">
-						<a href="/dokument/LTII/forskrift/2023-02-02-188">
+				<article aria-labelledby="LTI/forskrift/2023-12-19-2125">
+					<h3 id="LTI/forskrift/2023-12-19-2125">
+						<a href="/dokument/LTI/forskrift/2023-12-19-2125">
 							<strong>
-                  Forskrift om gebyr for gjennomføring av feiing og tilsyn med fyringsanlegg, Jevnaker kommune, Viken
+                  Forskrift om endring i forskrift om arbeidsavklaringspenger
 							</strong>
 						</a>
 					</h3>
@@ -1585,26 +3006,27 @@
 	            
 
 					<p>
-						<span class="red">FOR-2023-02-02-188</span>
+						<span class="red">FOR-2023-12-19-2125</span>
 
 						<span class="blueLight">
+                    Arbeids- og inkluderingsdepartementet
 						</span>
 					</p>
 
 								<div style="float:right">
-									<a title="Åpne som PDF" href="/static/lovtidend/ltavd2/2023/lf-20230202-0188.pdf"><img alt="Åpne som PDF" src="/resources/images/blue-document-pdf.png"/></a>
-                    <a title="Last ned elektronisk signatur" href="/static/lovtidend/ltavd2/2023/lf-20230202-0188.pdf.asc"><img alt="Last ned elektronisk signatur"
+									<a title="Åpne som PDF" href="/static/lovtidend/ltavd1/2023/sf-20231219-2125.pdf"><img alt="Åpne som PDF" src="/resources/images/blue-document-pdf.png"/></a>
+                    <a title="Last ned elektronisk signatur" href="/static/lovtidend/ltavd1/2023/sf-20231219-2125.pdf.asc"><img alt="Last ned elektronisk signatur"
 										                                                                                                                                       src="/resources/images/lock.png"/></a>
 								</div>
 
 				</article>
 				<hr/>
 
-				<article aria-labelledby="LTII/forskrift/2023-02-02-187">
-					<h3 id="LTII/forskrift/2023-02-02-187">
-						<a href="/dokument/LTII/forskrift/2023-02-02-187">
+				<article aria-labelledby="LTI/forskrift/2023-12-19-2124">
+					<h3 id="LTI/forskrift/2023-12-19-2124">
+						<a href="/dokument/LTI/forskrift/2023-12-19-2124">
 							<strong>
-                  Forskrift om renovasjon, Trondheim kommune, Trøndelag
+                  Iverksettelse av Stortingsvedtak 14. desember 2023 nr. 2075 om særavgifter for 2024 (avgift på forbrenning av avfall)
 							</strong>
 						</a>
 					</h3>
@@ -1612,80 +3034,16 @@
 	            
 
 					<p>
-						<span class="red">FOR-2023-02-02-187</span>
+						<span class="red">FOR-2023-12-19-2124</span>
 
 						<span class="blueLight">
+                    Finansdepartementet
 						</span>
 					</p>
 
 								<div style="float:right">
-									<a title="Åpne som PDF" href="/static/lovtidend/ltavd2/2023/lf-20230202-0187.pdf"><img alt="Åpne som PDF" src="/resources/images/blue-document-pdf.png"/></a>
-                    <a title="Last ned elektronisk signatur" href="/static/lovtidend/ltavd2/2023/lf-20230202-0187.pdf.asc"><img alt="Last ned elektronisk signatur"
-										                                                                                                                                       src="/resources/images/lock.png"/></a>
-								</div>
-
-				</article>
-				<hr/>
-			</section>
-
-			<section aria-labelledby="13.02.202314.30">
-				<a class="namedAnchor" name="13.02.202314.30"></a>
-				<h2 id="13.02.202314.30" class="devider">
-					<a href="/register/lovtidend?kunngjortDato=13.02.2023 kl. 14.30#13.02.202314.30">
-						Kunngjort 13.02.2023 kl. 14.30
-					</a>
-				</h2>
-
-				<article aria-labelledby="LTI/forskrift/2023-02-13-186">
-					<h3 id="LTI/forskrift/2023-02-13-186">
-						<a href="/dokument/LTI/forskrift/2023-02-13-186">
-							<strong>
-                  Forskrift om endring i forskrift om terskelverdier for beslutning om å unnlate revisjon etter aksjeloven § 7-6
-							</strong>
-						</a>
-					</h3>
-          
-	            
-
-					<p>
-						<span class="red">FOR-2023-02-13-186</span>
-
-						<span class="blueLight">
-                    Nærings- og fiskeridepartementet
-						</span>
-					</p>
-
-								<div style="float:right">
-									<a title="Åpne som PDF" href="/static/lovtidend/ltavd1/2023/sf-20230213-0186.pdf"><img alt="Åpne som PDF" src="/resources/images/blue-document-pdf.png"/></a>
-                    <a title="Last ned elektronisk signatur" href="/static/lovtidend/ltavd1/2023/sf-20230213-0186.pdf.asc"><img alt="Last ned elektronisk signatur"
-										                                                                                                                                       src="/resources/images/lock.png"/></a>
-								</div>
-
-				</article>
-				<hr/>
-
-				<article aria-labelledby="LTI/forskrift/2023-02-10-185">
-					<h3 id="LTI/forskrift/2023-02-10-185">
-						<a href="/dokument/LTI/forskrift/2023-02-10-185">
-							<strong>
-                  Forskrift om endring i forskrift om restriksjonssone for å bekjempe Newcastlesyke (Newcastlesyke-soneforskrift)
-							</strong>
-						</a>
-					</h3>
-          
-	            
-
-					<p>
-						<span class="red">FOR-2023-02-10-185</span>
-
-						<span class="blueLight">
-                    Landbruks- og matdepartementet
-						</span>
-					</p>
-
-								<div style="float:right">
-									<a title="Åpne som PDF" href="/static/lovtidend/ltavd1/2023/sf-20230210-0185.pdf"><img alt="Åpne som PDF" src="/resources/images/blue-document-pdf.png"/></a>
-                    <a title="Last ned elektronisk signatur" href="/static/lovtidend/ltavd1/2023/sf-20230210-0185.pdf.asc"><img alt="Last ned elektronisk signatur"
+									<a title="Åpne som PDF" href="/static/lovtidend/ltavd1/2023/sf-20231219-2124.pdf"><img alt="Åpne som PDF" src="/resources/images/blue-document-pdf.png"/></a>
+                    <a title="Last ned elektronisk signatur" href="/static/lovtidend/ltavd1/2023/sf-20231219-2124.pdf.asc"><img alt="Last ned elektronisk signatur"
 										                                                                                                                                       src="/resources/images/lock.png"/></a>
 								</div>
 
@@ -1710,7 +3068,7 @@
         </ul>
     </nav>
 
-			<p class="center-align">Viser 221 - 240 av 544 treff</p>
+			<p class="center-align">Viser 221 - 240 av 2677 treff</p>
 
 		</section>
 	</main>
@@ -1742,6 +3100,7 @@
 		<li class="ld-hidden-xs"><p tabindex="0" class="popover-parent" data-placement="top" data-toggle="popover" data-trigger="focus hover" title="" data-content="Hold inne Ctrl-tasten (Cmd-tasten på Mac). Trykk samtidig på + for å forstørre eller - for å forminske.">Juster tekststørrelse<span class="sr-only">Hold inne Ctrl-tasten (Cmd-tasten på Mac). Trykk samtidig på + for å forstørre eller - for å forminske.</span></p></li>
 		<li class="visible-xs"><a href="/info/faq">Hjelp</a></li>
 		<li><a href="/info/kontakt">Kontakt</a></li>
+		<li><a href="/info/brukeravtale">Brukeravtale</a></li>
 	</ul>
 </footer>
 

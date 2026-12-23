@@ -1,0 +1,472 @@
+
+<!DOCTYPE html
+>
+<html lang="no" class="no-js">
+
+<head>
+	
+	<!-- Le styles --><link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Caveat">
+	<!-- Modaal -->
+	<link rel="stylesheet" href="/resources/css/modaal.min.css"><!--[if lt IE 9]><![endif]--><!-- Le scripts --><script>
+			var dev = false;
+		</script>
+		<!-- Plausible -->
+		<script defer data-domain="lovdata.no" src="https://plausible.io/js/plausible.js"></script>
+		<!-- End Plausible --><!-- Modaal --><link rel="icon" href="/resources/img/logo/new/lovdata-logosymbol-stortingsrod.svg" type="image/svg+xml" sizes="16x16 32x32 48x48 64x64">
+	<link rel="apple-touch-icon-precomposed" href="/resources/img/logo/new/lovdata-logosymbol-stortingsrod.svg" type="image/svg+xml" sizes="152x152">
+	<link rel="apple-touch-icon" href="/resources/img/logo/new/lovdata-logosymbol-stortingsrod.svg" type="image/svg+xml" sizes="152x152">
+
+	<meta charset="utf-8">
+	<title>Lov om endringer i forsvarsloven mv. (militær disiplinærmyndighet) - Lovdata</title>
+	<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5">
+	<meta name="google-site-verification" content="ENJVlOsNC5zBiaC_PChgiRbBrUBjN6P-Owo6nwS9--Q"/>
+	<meta name="application-name" content="Lovdata"/>
+	<meta property="fb:admins" content="711945576, 714678011"/>
+		<meta name="robots" content="noodp">
+		<meta name="description" content="Endringslov til forsvarsloven mv. (militær disiplinærmyndighet)">
+		<meta name="twitter:card" content="summary"/>
+		<meta name="twitter:description" content="Endringslov til forsvarsloven mv. (militær disiplinærmyndighet)">
+		<meta name="twitter:site" content="@lovdata"/>
+		<meta name="twitter:title" content="Lov om endringer i forsvarsloven mv. (militær disiplinærmyndighet)"/>
+</head>
+
+	<body class="template-document">
+
+	<div aria-hidden="true" class="print-logo">
+		<img src="/resources/img/logo/new/lovdata-logo-primaer.svg" alt="Lovdata-logo"/>
+	</div>
+
+	<div id="skiplinks">
+		<a href="#main-content">Til hovedinnhold</a>
+	</div>
+
+<header>
+	<div class="ld-navbar" id="ld-navbar">
+
+		<a class="logo" href="/" aria-label="Til forsiden"></a>
+
+				<button class="open-search" aria-label="Åpne søk">
+			<i class="ss-icon ss-symbolicons-block" aria-hidden="true">&#x1F50D;</i>
+		</button>
+
+		<div class="middleContainer">
+			<a tabindex="0" role="button" aria-label="Åpne/lukk meny" class="menu_toggler" aria-expanded="false">
+				<span></span>
+			</a>
+
+			<form class="mainSearch" role="search" id="sok" action="/sok" METHOD="get">
+
+
+				<script>
+					document.addEventListener("DOMContentLoaded", function () {
+						const searchInput = document.getElementById("globSearch");
+						const form = document.querySelector("form");
+
+						form.addEventListener("submit", function () {
+							searchInput.classList.add("loading");
+						});
+
+						searchInput.addEventListener('keydown', event => { //Turn textarea into input.
+							if (event.code === 'Enter') {
+								event.preventDefault();
+								form.submit();
+								searchInput.classList.add("loading");
+							}
+						});
+					});
+
+					var searchInDocumentPlaceholder = '';
+					var searchInDocument = '';
+
+					// JavaScript function to monitor input and apply changes
+					document.addEventListener("DOMContentLoaded", function () {
+						const searchInput = document.getElementById("globSearch");
+						const form = document.getElementById("sok");
+						const wordCounter = document.getElementById("word-counter");
+						const freeSearchHelpText = document.getElementById("freesearch-help-text");
+						const bottomInfo = document.getElementById("search-bottom-info");
+
+						searchInput.placeholder = 'Søk med opp til fem søkeord eller skriv lengre for å gjøre et frisøk'
+
+						// Handle changes to the form class and action
+						searchInput.addEventListener("input", function () {
+							var startsWithQuote = (searchInput.value.startsWith("\"") || searchInput.value.startsWith("\'") || searchInput.value.startsWith("«"));
+							var blankSpaceCount = (searchInput.value.match(/ ./g) || []).length;
+							if (blankSpaceCount !== 0) {
+								blankSpaceCount += 1;
+							}
+
+							if (blankSpaceCount > 5 && !startsWithQuote) {
+								wordCounter.style.visibility = "visible"
+								searchInput.classList.add("expanded");
+
+								// Change the form action to "/frisok"
+								form.setAttribute("action", "/frisok");
+								form.setAttribute("method", "POST");
+								wordCounter.innerHTML = searchInput.value.length + "/500";
+								freeSearchHelpText.innerHTML = 'Nå gjør du et frisøk. Du kan stille et spørsmål, forklare en situasjon eller beskrive hva du leter etter.'
+								searchInput.classList.add("frisok-icon")
+							} else {
+								if (blankSpaceCount === 0) {
+									bottomInfo.style.display = "none"
+								} else {
+									bottomInfo.style.display = "flex"
+									wordCounter.innerHTML = blankSpaceCount + "/5";
+									freeSearchHelpText.innerHTML = 'Bruk mer enn fem søkeord for å gjøre et frisøk.'
+								}
+
+								searchInput.classList.remove("expanded");
+								searchInput.classList.remove("frisok-icon")
+
+								form.setAttribute("action", "/sok"); // Set the form action back to "/sok"
+								form.setAttribute("method", "GET");
+							}
+						});
+
+						const updateHeightOfSearchBox = () => {
+							var expandedSearchField = 0
+							searchInput.style.height = 'auto';
+							const newHeightOfInput = expandedSearchField + searchInput.scrollHeight;
+							searchInput.style.height = newHeightOfInput + 'px';
+						};
+						searchInput.addEventListener('input', updateHeightOfSearchBox);
+					});
+				</script>
+
+				<div class="search">
+					<label class="sr-only" for="globSearch">Søketekst</label>
+					<span class="search-box-container">
+						<div class="search-box-container-absolute">
+							<textarea class="search-input" type="text" id="globSearch" name="q"
+							
+							placeholder="Søk med opp til fem søkeord eller skriv lengre for å gjøre et frisøk"></textarea>
+							<div class="search-bottom-info" id="search-bottom-info">
+								<div class="freesearch-help-text" id="freesearch-help-text"></div>
+								<div class="word-counter" id="word-counter" title="Dersom du bruker mer enn fem søkeord vil du utføre et frisøk"></div>
+							</div>
+						</div>
+					</span>
+					<input type="submit" class="submit" value="Søk">
+					<div class="close-mobile-search">Avbryt</div>
+				</div>
+			</form>
+		</div>
+		<a class="pro-login" href="/pro&#x2f;LTI&#x2f;lov&#x2f;2023-11-24-84" title="Logg inn"><span>Logg inn</span><i class="ss-icon ss-symbolicons-block">&#x1F512;</i></a>
+	</div>
+</header>
+	<nav aria-labelledby="menuHeader">
+		<h1 class="sr-only" id="menuHeader">Hovedmeny</h1>
+		<!-- Menu content -->
+		<div class="leftPanel">
+		<div class="left-menu" aria-hidden="true">
+			<div class="menu-item-container hidden">
+				<ul class="top-level-menu">
+					<li class="resIcon top-level">
+						<div class="gmi-container leftIcon">
+							<button class="gliding-menu-item menuTgl" aria-expanded="false">Rettskilder</button>
+						</div>
+						<ul class="second-level-menu hiddenSubMenu" aria-hidden="true">
+							<li class="lovIcon second-level-icon resources">
+								<div class="gmi-container leftIcon">
+									<a class="gliding-menu-item" href="/register/lover">Lover</a>
+								</div>
+							</li>
+							<li class="sntForIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/forskrifter">Sentrale forskrifter mv.</a></div>
+							</li>
+							<li class="lokForIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/lokaleForskrifter">Lokale forskrifter</a></div>
+							</li>
+							<li class="ltIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/lovtidend">Norsk Lovtidend</a></div>
+							</li>
+							<li class="storVedIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/stortingsvedtak">Stortingsvedtak</a></div>
+							</li>
+							<li class="eosIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/eosAvtalen">EØS-avtalen</a></div>
+							</li>
+							<li class="traIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/traktater">Norges traktater</a></div>
+							</li>
+							<li class="decIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/avgjørelser">Rettsavgjørelser</a></div>
+							</li>
+							<li class="trrIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/trygderetten">Trygderettssaker</a></div>
+							</li>
+							<li class="tarIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/tariffavtaler">Tariffavtaler</a></div>
+							</li>
+							<li class="forarbeidIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/husleietvistutvalget">Husleietvistutvalget</a></div>
+							</li>
+							<li class="forarbeidIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/personvernnemnda">Personvernnemnda</a></div>
+							</li>
+							<li class="sphIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/sph">Statens Personalhåndbok</a></div>
+							</li>
+							<li class="lovIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/loverEngelsk">Translated acts</a></div>
+							</li>
+							<li class="sntForIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/forskrifterEngelsk">Translated regulations</a></div>
+							</li>
+							<li class="decIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/avgjørelserEngelsk">Translated decisions</a></div>
+							</li>
+						</ul>
+					</li>
+					<li class="servIcon top-level">
+						<div class="gmi-container leftIcon">
+							<button class="gliding-menu-item menuTgl">Tjenester</button>
+						</div>
+						<ul class="second-level-menu hiddenSubMenu" aria-hidden="true">
+							<li class="proIcon second-level-icon">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="https://pro.lovdata.no">Lovdata Pro</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="https://www.europalov.no">Europalov.no</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/api">API</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/rss">RSS-feed</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/eli">ELI (beta)</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/publikasjoner">E-publikasjoner</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/tjenester/tidsskrift">Tidsskrifter</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="https://hjelp.lovdata.no/article/170-sokeoppdrag-og-utskrifter">Søkeoppdrag</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="http://hjelp.lovdata.no/article/97-kursinformasjon">Kurs</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/eksamen">Eksamen</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/landslov">Landsloven</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/22juli">22. juli-saken</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/advokater">Advokatoversikt</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/lenker">Lenker</a>
+								</div>
+							</li>
+						</ul>
+					</li>
+					<li class="infIcon top-level">
+						<div class="gmi-container leftIcon">
+							<button class="gliding-menu-item menuTgl">Om Lovdata</button>
+						</div>
+						<ul class="second-level-menu hiddenSubMenu" aria-hidden="true">
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/om_lovdata">Generell informasjon</a></div>
+							</li>
+							<li>
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/brukeravtale">Brukeravtale</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/redaktoransvar">Redaktøransvar</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/kontakt">Kontakt oss</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/milopolicy">Miljøpolicy</a></div>
+							</li>
+						</ul>
+					</li>
+				</ul>
+
+				<ul class="top-level-menu">
+					<li class="menuItm grlIcon top-level btmIcon">
+						<div class="gmi-container leftIcon"><a class="gliding-menu-item grl" href="https://grunnloven.lovdata.no">Grunnloven</a></div>
+					</li>
+					<li class="menuItm cookIcon top-level btmIcon">
+						<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/info/personvern">Personvern</a></div>
+					</li>
+					<li class="menuItm linkedinIcon top-level btmIcon">
+						<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="https://www.linkedin.com/company/lovdata/">Linkedin</a></div>
+					</li>
+				</ul>
+			</div>
+		</div>
+		</div>
+	</nav>
+
+<main id="main-content" class="docMain">
+
+
+	<script type="text/javascript">
+		var documentURL = "/dokument/LTI/lov/2023-11-24-84";
+	</script>
+
+	<section aria-labelledby="toolHeader">
+		<h1 class="sr-only" id="toolHeader">Verktøylinje</h1>
+		<div class="fixed-header">
+			<div class="dropdown-wrap">
+				<div class="bgcDoc">
+					<p aria-hidden="true">Lov om endringer i forsvarsloven mv. (militær disiplinærmyndighet)</p>
+				</div>
+			</div>
+			<a class="open-meta-list open-meta-list-dropdown"><i class="ss-icon  ss-symbolicons-block">&#xEE00;</i></a>
+			<ul class="meta-list">
+				<li>
+					<a role="button" aria-label="Skriv ut" href="javascript:print()" class="tooltip-parent" data-toggle="tooltip" data-placement="bottom" title="Skriv ut"><i aria-hidden="true" class="ss-icon ss-symbolicons-block">&#x2399;</i></a>
+				</li>
+						<li>
+							<a role="button" tabindex="0" aria-label="Del dokument" class="tooltip-parent share-dokument" data-toggle="tooltip" data-placement="bottom" title="Del dokument" data-id="https://lovdata.no/LTI/lov/2023-11-24-84"><i aria-hidden="true" class="ss-icon  ss-symbolicons-block">&#xF601;</i></a>
+						</li>
+			</ul>
+			<ul class="meta-list-dropdown">
+				<li class="mobile-only"><a><i class="ss-icon ss-symbolicons-block">&#x2399;</i>Skriv ut</a></li>
+						<li><a tabindex="0" role="button" class="share-dokument" data-id="https://lovdata.no/LTI/lov/2023-11-24-84"><i aria-hidden="true" class="ss-icon  ss-symbolicons-block">&#xF601;</i>Del dokument</a></li>
+			</ul>
+		</div>
+
+	</section>
+
+
+	<div class="outer-main-content specialDoc gazetteBorder ">
+				<div class="docStatusBanner gazette"><p>Opprinnelig kunngjort versjon</p></div>
+				<div class="printDocStatusBanner gazette"><p>Opprinnelig kunngjort versjon</p></div>
+		<div class="lt-inner-main-content main-content" > 
+			<div class="header inner-max-width">
+				<p class="hjemmel small gray"></p>
+			</div>
+
+			<div id="map" class="map"></div>
+
+<div id="maincolOneColumn"><div id="lovdataDocument" class=" commentWidget desktop"><div class="lt-ajour-varsel"><a href="/static/lovtidend/ltavd1/2023/nl-20231124-084.pdf" target="blank" role="button" class="btn btn-default docView"><img src="/resources/images/blue-document-pdf.png" alt="PDF-ikon" class="freeBtnIcon"/>PDF-versjon</a><a href="/static/lovtidend/ltavd1/2023/nl-20231124-084.pdf.asc" target="blank" role="button" class="btn btn-default docView"><img src="/resources/images/lock.png" alt="Hengelås-ikon" class="freeBtnIcon"/>Signatur</a><a href="/xml/LTI/nl-20231124-084.xml" target="blank" role="button" class="btn btn-default docView"><img src="/resources/images/blue-document-node.png" alt="Dokument-ikon" class="freeBtnIcon"/>XML-versjon</a><a class="reference btn btn-default docView" href="/NL/lov/2023-11-24-84">➦ Gå til ajourført versjon</a></div><div class=" metaWrapper" id="documentMeta"><table style="width:100%" class="metaTitle"><tr><td class="metaTitleEmblem mediumIcons lightgray"><img width="40" style="background-size: 100%" src="/resources/images/document/lovtidend-skjold.png" alt="Norsk Lovtidend logo"/></td><td class="metaTitleText"><h1 aria-labelledby="docStatus">Lov om endringer i forsvarsloven mv. (militær disiplinærmyndighet)</h1></td></tr></table><table class=" meta" style="width:100%"><tbody><tr class="odd"><th class=" metafieldLabel">Dato</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_dato">LOV-2023-11-24-84</td></tr><tr class="even"><th class=" metafieldLabel">Departement</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_departement">Forsvarsdepartementet</td></tr><tr class="odd"><th class=" metafieldLabel">Ikrafttredelse</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_ikraft">Kongen bestemmer</td></tr><tr class="even"><th class=" metafieldLabel">Endrer</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_endrer"><a data-id="lov/1902-05-22-13" class=" reference" href="/lov/1902-05-22-13">LOV-1902-05-22-13</a>, <a data-id="lov/1951-06-29-19" class=" reference" href="/lov/1951-06-29-19">LOV-1951-06-29-19</a>, <a data-id="lov/1952-11-21-3" class=" reference" href="/lov/1952-11-21-3">LOV-1952-11-21-3</a>, <a data-id="lov/1953-06-26-8" class=" reference" href="/lov/1953-06-26-8">LOV-1953-06-26-8</a>, <a data-id="lov/1981-05-22-25" class=" reference" href="/lov/1981-05-22-25">LOV-1981-05-22-25</a>, <a data-id="lov/1988-05-20-32" class=" reference" href="/lov/1988-05-20-32">LOV-1988-05-20-32</a>, <a data-id="lov/1997-06-13-42" class=" reference" href="/lov/1997-06-13-42">LOV-1997-06-13-42</a>, <a data-id="lov/2016-08-12-77" class=" reference" href="/lov/2016-08-12-77">LOV-2016-08-12-77</a></td></tr><tr class="odd"><th class=" metafieldLabel">Kunngjort</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_kunngjort">24.11.2023   kl. 12.50</td></tr><tr class="even"><th class=" metafieldLabel">Journalnr</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_journalfoert">2023-1236</td></tr><tr class="odd"><th class=" metafieldLabel">Korttittel</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_korttittel">Endringslov til forsvarsloven mv. (militær disiplinærmyndighet)</td></tr></tbody></table></div><div class="metaBottom"></div><hr class="red"/><div id="documentBody"><p data-uid="0" class="morTag_mf small no-text-indent marg"><a data-id="forarbeid/prop-133-l-202223" class=" reference" href="/forarbeid/prop-133-l-202223">Prop.133 L (2022–2023)</a>, <a data-id="forarbeid/inns-32-l-202324" class=" reference" href="/forarbeid/inns-32-l-202324">Innst.32 L (2023–2024)</a>, <a data-id="forarbeid/lovvedtak-3-202324" class=" reference" href="/forarbeid/lovvedtak-3-202324">Lovvedtak 3 (2023–2024)</a>. Stortingets første og andre gangs behandling hhv. 9. og 14. november 2023. Fremmet av Forsvarsdepartementet.</p><p data-uid="0" class="morTag_amf small no-text-indent avsnitt">Følgende lov oppheves:</p><table data-level="1" class="morTag_nf small leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_nf small leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5"></td><td class=" morTableVerticalAlignTop morTableAlignLeft"><a data-id="lov/1988-05-20-32" class=" reference" href="/lov/1988-05-20-32">Lov 20. mai 1988 nr. 32 om militær disiplinærmyndighet (disiplinærloven)</a>.</td></tr></table><p data-uid="0" class="morTag_amf small no-text-indent avsnitt">Endringer i følgende lover:</p><table data-level="1" class="morTag_nf small leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_nf small leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">1</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><a data-id="lov/1902-05-22-13" class=" reference" href="/lov/1902-05-22-13">Militær Straffelov 22. mai 1902 nr. 13</a>.</td></tr></table><table data-level="1" class="morTag_nf small leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_nf small leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">2</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><a data-id="lov/1951-06-29-19" class=" reference" href="/lov/1951-06-29-19">Lov 29. juni 1951 nr. 19 om militære rekvisisjoner</a>.</td></tr></table><table data-level="1" class="morTag_nf small leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_nf small leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">3</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><a data-id="lov/1952-11-21-3" class=" reference" href="/lov/1952-11-21-3">Lov 21. november 1952 nr. 3 om tjenesteplikt i politiet</a>.</td></tr></table><table data-level="1" class="morTag_nf small leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_nf small leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">4</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><a data-id="lov/1953-06-26-8" class=" reference" href="/lov/1953-06-26-8">Lov 26. juni 1953 nr. 8 om oppfinnelser av betydning for rikets forsvar</a>.</td></tr></table><table data-level="1" class="morTag_nf small leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_nf small leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">5</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><a data-id="lov/1981-05-22-25" class=" reference" href="/lov/1981-05-22-25">Lov 22. mai 1981 nr. 25 om rettergangsmåten i straffesaker (Straffeprosessloven)</a>.</td></tr></table><table data-level="1" class="morTag_nf small leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_nf small leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">6</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><a data-id="lov/1997-06-13-42" class=" reference" href="/lov/1997-06-13-42">Lov 13. juni 1997 nr. 42 om kystvakten (kystvaktloven)</a>.</td></tr></table><table data-level="1" class="morTag_nf small leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_nf small leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">7</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><a data-id="lov/2016-08-12-77" class=" reference" href="/lov/2016-08-12-77">Lov 12. august 2016 nr. 77 om verneplikt og tjeneste i Forsvaret m.m. (forsvarsloven)</a>.</td></tr></table><a class="namedAnchor" name="kapI"></a><a class="namedAnchor" name="kapi"></a><div data-level="1" data-id="KAPITTEL_1" data-refID="kapI" class="morTag_bz center kapittel" id="KAPITTEL_1"><h2 class="  ">I</h2><div classid="" container="true" class="morTag_dokumentendring" data-document="lov/2016-08-12-77"><p data-uid="0" class="morTag_am no-text-indent avsnitt">I <a data-id="lov/2016-08-12-77" class=" reference" href="/lov/2016-08-12-77">lov 12. august 2016 nr. 77 om verneplikt og tjeneste i Forsvaret m.m.</a> gjøres følgende endringer:<span class="break">&nbsp;</span></p><div classid="" container="true" class="morTag_endring" data-repeal-part="lov/2016-08-12-77/§7 lov/2016-08-12-77/§65"><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/2016-08-12-77/§7" class=" reference" href="/lov/2016-08-12-77/%C2%A77">§§ 7</a> og <a data-id="lov/2016-08-12-77/§65" class=" reference" href="/lov/2016-08-12-77/%C2%A765">65</a> oppheves.</p></div><span class="break">&nbsp;</span><div classid="" container="true" class="morTag_endring" data-add-new-part="lov/2016-08-12-77/§57a"><p data-uid="0" class="morTag_am no-text-indent avsnitt">Ny § 57 a skal lyde:</p><a class="documentPart_scrollMargin" name="§57a"></a><a name="PARAGRAF_57a"></a><div data-id="PARAGRAF_57a" class="morTag_xp display-only paragraf" id="PARAGRAF_57a"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 57 a.</span><span class=" paragrafTittel "><em class=" ">Behandling av personopplysninger</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Forsvaret kan behandle personopplysninger, inkludert personopplysninger som nevnt i <a data-id="lov/2018-06-15-38/gdpr/a9" class=" reference" href="/lov/2018-06-15-38/gdpr/a9">personvernforordningen artikkel 9</a> og <a data-id="lov/2018-06-15-38/gdpr/a10" class=" reference" href="/lov/2018-06-15-38/gdpr/a10">10</a>, når det er nødvendig for å utøve myndighet eller utføre andre oppgaver etter loven her.</p><p data-uid="0" class="morTag_a avsnitt">Klagenemnda for disiplinærsaker i Forsvaret kan behandle personopplysninger som nevnt i første ledd når det er nødvendig ved klagebehandling etter loven her.</p><p data-uid="0" class="morTag_a avsnitt">Departementet kan i forskrift gi nærmere bestemmelser om behandlingen av personopplysninger, blant annet om formålet med behandlingen, behandlingsansvar, hvilke personopplysninger som kan behandles, hvem det kan behandles personopplysninger om, adgangen til viderebehandling, utlevering, registerføring og tilgang til registre.<span class="break">&nbsp;</span></p></div></div><div classid="" container="true" class="morTag_endring" data-change-part="lov/2016-08-12-77/§58"><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/2016-08-12-77/§58" class=" reference" href="/lov/2016-08-12-77/%C2%A758">§ 58</a> skal lyde:</p><a class="documentPart_scrollMargin" name="§58"></a><a name="PARAGRAF_58"></a><div data-id="PARAGRAF_58" class="morTag_xp display-only paragraf" id="PARAGRAF_58"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 58.</span><span class=" paragrafTittel "><em class=" ">Forsvarets rett til å innhente personopplysninger og andre aktørers plikt til å gi opplysninger til Forsvaret</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Forsvaret kan innhente personopplysninger om norske statsborgere og personer som oppholder seg i Norge uten å være norske statsborgere, når det er nødvendig for å</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">a.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">avgjøre hvem som anses skikket til tjeneste</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">b.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">innkalle tjenestepliktige til tjeneste</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">c.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">holde verneplikts- og tjenesteregisteret oppdatert</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">d.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">utbetale godtgjøring til tjenestepliktige.</td></tr></table><p data-uid="0" class="morTag_a avsnitt">Opplysningene i første ledd bokstav a til c kan innhentes fra offentlige og private registre fra det året personer fyller 17 år. Opplysningene registreres i Forsvarets verneplikts- og tjenesteregister.</p><p data-uid="0" class="morTag_a avsnitt">Offentlige myndigheter, arbeidsgivere, utdannings- og helseinstitusjoner, prester og forstandere i tros- og livssynssamfunn skal på forespørsel fra Forsvaret og uten hinder av lovpålagt taushetsplikt gi opplysninger som nevnt i første ledd, om personer som er knyttet til dem eller registrert hos dem. Det kan ikke kreves betaling for slike opplysninger. Opplysningene i første ledd bokstav a til c kan gis fra det året personene fyller 17 år.<span class="break">&nbsp;</span></p></div></div><div classid="" container="true" class="morTag_endring" data-add-new-part="lov/2016-08-12-77/§64/ledd/2"><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/2016-08-12-77/§64" class=" reference" href="/lov/2016-08-12-77/%C2%A764">§ 64 andre ledd</a> skal lyde:</p><p data-uid="0" class="morTag_a avsnitt"><a data-id="lov/1967-02-10/§16" class=" reference" href="/lov/1967-02-10/%C2%A716">Forvaltningsloven §§ 16</a>, <a data-id="lov/1967-02-10/§17" class=" reference" href="/lov/1967-02-10/%C2%A717">17</a> og <a data-id="lov/1967-02-10/§21" class=" reference" href="/lov/1967-02-10/%C2%A721">21</a> og <a data-id="lov/1967-02-10/kapV" class=" reference" href="/lov/1967-02-10/kapV">kapittel V</a> og <a data-id="lov/1967-02-10/kapVI" class=" reference" href="/lov/1967-02-10/kapVI">VI</a> gjelder ikke ved behandlingen av disiplinærsaker etter <a data-id="lov/2016-08-12-77/§65" class=" reference" href="/lov/2016-08-12-77/%C2%A765">§§ 65</a> til 83.</p></div><span class="break">&nbsp;</span><div classid="" container="true" class="morTag_endring" data-change-part="lov/2016-08-12-77/§64/ledd/2"><p data-uid="0" class="morTag_am no-text-indent avsnitt">Nåværende andre ledd blir nytt tredje ledd.</p></div><span class="break">&nbsp;</span><div classid="" container="true" class="morTag_endring" data-change-part="lov/2016-08-12-77/kap8"><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/2016-08-12-77/kap8" class=" reference" href="/lov/2016-08-12-77/kap8">Kapittel 8</a> skal lyde:</p><div data-level="1" data-id="KAPITTEL_1-1" class="morTag_xb display-only kapittel" id="KAPITTEL_1-1"><h2 class="  ">Kapittel 8 Refselse og straff</h2><a class="documentPart_scrollMargin" name="§65"></a><a name="PARAGRAF_65"></a><div data-id="PARAGRAF_65" class="morTag_xp display-only paragraf" id="PARAGRAF_65"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 65.</span><span class=" paragrafTittel "><em class=" ">Hvilke handlinger det kan ilegges refselse for</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Den som overtrer eller forsømmer militære tjenesteplikter som følger av lov, reglement, instruks, direktiv, forskrift eller rettmessig ordre, kan refses disiplinært.</p><p data-uid="0" class="morTag_a avsnitt">Det samme gjelder den som overtrer eller forsømmer seg mot militær skikk og orden.</p><p data-uid="0" class="morTag_a avsnitt">Refselse kan også ilegges den som gjør seg skyldig i andre straffbare forhold</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">a.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">på militært område,</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">b.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">overfor tjenestepliktige, jf. <a data-id="lov/2016-08-12-77/§2" class=" reference" href="/lov/2016-08-12-77/%C2%A72">§ 2</a> første ledd</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">c.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">mot eller ved bruk av militært materiell.</td></tr></table></div><a class="documentPart_scrollMargin" name="§66"></a><a name="PARAGRAF_66"></a><div data-id="PARAGRAF_66" class="morTag_xp display-only paragraf" id="PARAGRAF_66"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 66.</span><span class=" paragrafTittel "><em class=" ">Grunnvilkår for straffansvar i disiplinærsaker</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Grunnvilkårene for straffansvar etter <a data-id="lov/2005-05-20-28/kap3" class=" reference" href="/lov/2005-05-20-28/kap3">straffeloven kapittel 3</a> gjelder tilsvarende i disiplinærsaker med de unntak som følger av paragrafen her.</p><p data-uid="0" class="morTag_a avsnitt">Forsøk kan refses uavhengig av lovbruddets strafferamme.</p><p data-uid="0" class="morTag_a avsnitt">Refselse kan ilegges for forsettlige og uaktsomme forhold.</p></div><a class="documentPart_scrollMargin" name="§67"></a><a name="PARAGRAF_67"></a><div data-id="PARAGRAF_67" class="morTag_xp display-only paragraf" id="PARAGRAF_67"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 67.</span><span class=" paragrafTittel "><em class=" ">Hvem som kan ilegges refselse</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Refselse kan ilegges tjenestepliktige, jf. <a data-id="lov/2016-08-12-77/§2" class=" reference" href="/lov/2016-08-12-77/%C2%A72">§ 2 første ledd</a>.</p><p data-uid="0" class="morTag_a avsnitt">Refselse kan også ilegges krigsfanger med de særregler som følger av <a data-id="traktat/1949-08-12-3" class=" reference" href="/traktat/1949-08-12-3">Genève-konvensjonen 12. august 1949 om behandling av krigsfanger</a>, og overfor den som omfattes av <a data-id="lov/1916-03-17" class=" reference" href="/lov/1916-03-17">lov 17. mars 1916 om straffebestemmelser for utenlandske militærpersoner som er internert her i riket under krig mellem fremmede magter</a>.</p><p data-uid="0" class="morTag_a avsnitt">Med unntak av det som gjelder i krig eller når krig truer, jf. § 82, kan sivilt ansatte i Forsvaret ikke ilegges refselse.</p></div><a class="documentPart_scrollMargin" name="§68"></a><a name="PARAGRAF_68"></a><div data-id="PARAGRAF_68" class="morTag_xp display-only paragraf" id="PARAGRAF_68"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 68.</span><span class=" paragrafTittel "><em class=" ">Disiplinærbestemmelsenes virkeområde i tid</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Refselse kan ilegges for forhold som finner sted i tjenestetiden.</p><p data-uid="0" class="morTag_a avsnitt">Utenfor tjenestetiden kan refselse brukes når det gjelder</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">a.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">forhold som kan straffes etter § 84</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">b.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">overtredelse av <a data-id="lov/1902-05-22-13/§34" class=" reference" href="/lov/1902-05-22-13/%C2%A734">militær straffelov § 34</a></td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">c.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">forhold utvist mens vedkommende på offentlig sted eller militært område lovlig var iført militær uniform</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">d.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">unnlatelse av å besvare tjenstlige henvendelser om forhold oppstått i tjenestetiden</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">e.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">bruk av utlevert militær bekledning, effekter eller utstyr i strid med militære bestemmelser.</td></tr></table><p data-uid="0" class="morTag_a avsnitt">Adgangen til å ilegge refselse faller bort to år etter det refsbare forholdet.</p></div><a class="documentPart_scrollMargin" name="§69"></a><a name="PARAGRAF_69"></a><div data-id="PARAGRAF_69" class="morTag_xp display-only paragraf" id="PARAGRAF_69"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 69.</span><span class=" paragrafTittel "><em class=" ">Refselsesmidlene</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Som refselsesmiddel kan brukes</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">a.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">irettesettelse</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">b.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">overtredelsesgebyr</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">c.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">frihetsinnskrenkning.</td></tr></table><p data-uid="0" class="morTag_a avsnitt">Overtredelsesgebyret fastsettes på grunnlag av tjenestetillegget som gjelder for menig inne til førstegangstjeneste. Overtredelsesgebyret kan kreves inn ved trekk i tjenestetillegg, dimisjonsgodtgjørelse eller lønn.</p><p data-uid="0" class="morTag_a avsnitt">Refselsesvedtak som går ut på overtredelsesgebyr og som ikke blir brakt inn for domstolene ved søksmål, jf. § 77, har samme virkning som en rettskraftig dom og kan fullbyrdes etter reglene for dommer.</p><p data-uid="0" class="morTag_a avsnitt">Frihetsinnskrenkning består i forbud mot til visse tider av døgnet eller hele døgn å</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">a.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">gå utenfor leiren eller annet nærmere avgrenset område eller fartøy for et tidsrom av inntil 30 dager</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">b.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">forlate et fartøy for bestemte landgangsturer innen samme tidsrom.</td></tr></table><p data-uid="0" class="morTag_a avsnitt">Departementet kan i forskrift gi nærmere bestemmelser om refselsesmidlene, blant annet om gjennomføringen av frihetsinnskrenkningen, de maksimale grensene for overtredelsesgebyr, utmålingen og trekk i tjenestetillegg, dimisjonsgodtgjørelse eller lønn ved innkreving av overtredelsesgebyr.</p></div><a class="documentPart_scrollMargin" name="§70"></a><a name="PARAGRAF_70"></a><div data-id="PARAGRAF_70" class="morTag_xp display-only paragraf" id="PARAGRAF_70"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 70.</span><span class=" paragrafTittel "><em class=" ">Plikt til å forelegge forhold for påtalemyndigheten</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Forhold som kan kvalifisere til straff, skal etter nærmere retningslinjer fra riksadvokaten forelegges påtalemyndigheten for avgjørelse av om det skal iverksettes etterforskning.</p><p data-uid="0" class="morTag_a avsnitt">Plikten til å forelegge forhold for påtalemyndigheten ligger til militære sjefer med disiplinærmyndighet og sivilt ansatte ledere i Forsvaret med tilsvarende funksjon.</p><p data-uid="0" class="morTag_a avsnitt">Dersom det er grunn til å anta at både straff og refselse kan være en aktuell reaksjon mot samme forhold, må disiplinærmyndigheten i samråd med påtalemyndigheten avklare om forholdet skal forfølges strafferettslig, disiplinært eller begge deler.</p></div><a class="documentPart_scrollMargin" name="§71"></a><a name="PARAGRAF_71"></a><div data-id="PARAGRAF_71" class="morTag_xp display-only paragraf" id="PARAGRAF_71"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 71.</span><span class=" paragrafTittel "><em class=" ">Hvem som har disiplinærmyndighet</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Enhver offiser som fast eller for tilfellet fører kompanisjefs eller tilsvarende eller høyere kommando, har myndighet til å ilegge undergitt personell refselse.</p><p data-uid="0" class="morTag_a avsnitt">Disiplinærmyndighet kan ikke delegeres.</p><p data-uid="0" class="morTag_a avsnitt">Departementet kan i forskrift gi nærmere bestemmelser om hvem som har begrenset og full disiplinærmyndighet.</p></div><a class="documentPart_scrollMargin" name="§72"></a><a name="PARAGRAF_72"></a><div data-id="PARAGRAF_72" class="morTag_xp display-only paragraf" id="PARAGRAF_72"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 72.</span><span class=" paragrafTittel "><em class=" ">Plikt til å sørge for at saken er tilstrekkelig opplyst</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Den som utøver disiplinærmyndighet, skal sørge for at saken er tilstrekkelig opplyst før det avgjøres om refselse skal ilegges. Det kreves klar sannsynlighetsovervekt for de faktiske omstendigheter som ligger til grunn for et vedtak om å ilegge en refselse.</p><p data-uid="0" class="morTag_a avsnitt">Før refselse ilegges, skal den som disiplinærundersøkelsen er rettet mot, gjøres kjent med de opplysninger som foreligger om det aktuelle forholdet. Vedkommende skal også gis adgang til å forklare seg muntlig eller skriftlig og oppgi bevis.</p><p data-uid="0" class="morTag_a avsnitt">Første og andre ledd gjelder også ved Klagenemnda for disiplinærsaker i Forsvarets klagebehandling etter loven her.</p></div><a class="documentPart_scrollMargin" name="§73"></a><a name="PARAGRAF_73"></a><div data-id="PARAGRAF_73" class="morTag_xp display-only paragraf" id="PARAGRAF_73"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 73.</span><span class=" paragrafTittel "><em class=" ">Rett til bistand</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Ut over det som følger av <a data-id="lov/1967-02-10/§12" class=" reference" href="/lov/1967-02-10/%C2%A712">forvaltningsloven § 12</a>, har den som disiplinærundersøkelsen retter seg mot, rett til å la seg bistå av tillitsvalgt eller en tjenestepliktig i tjeneste. Valget av bistandsperson må ikke vesentlig forsinke saken.</p><p data-uid="0" class="morTag_a avsnitt">Første ledd gjelder også ved Klagenemnda for disiplinærsaker i Forsvarets klagebehandling etter loven her. Nemnda kan beslutte om det på Forsvarets bekostning skal oppnevnes advokat til å bistå klageren.</p></div><a class="documentPart_scrollMargin" name="§74"></a><a name="PARAGRAF_74"></a><div data-id="PARAGRAF_74" class="morTag_xp display-only paragraf" id="PARAGRAF_74"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 74.</span><span class=" paragrafTittel "><em class=" ">Underretning om avgjørelse og klageadgang</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Den disiplinærundersøkelsen har rettet seg mot, skal uten opphold underrettes om avgjørelsen i saken. Dersom det er en personlig fornærmet i saken, skal også vedkommende underrettes om avgjørelsen i saken.</p><p data-uid="0" class="morTag_a avsnitt">Dersom avgjørelsen går ut på refselse, skal den refsede underrettes om klageadgangen og klagefristen.</p><p data-uid="0" class="morTag_a avsnitt">Dersom forholdet vil bli forelagt påtalemyndigheten, skal den som disiplinærundersøkelsen har rettet seg mot, underrettes om dette med mindre det vil kunne være til hinder for oppklaring av saken. Dersom det er en personlig fornærmet i saken, skal også vedkommende på samme vilkår underrettes om dette.</p><p data-uid="0" class="morTag_a avsnitt">Departementet kan i forskrift gi nærmere bestemmelser om avgjørelsen og hvordan underretningen skal gjennomføres, inkludert om bruk av elektronisk kommunikasjon.</p></div><a class="documentPart_scrollMargin" name="§75"></a><a name="PARAGRAF_75"></a><div data-id="PARAGRAF_75" class="morTag_xp display-only paragraf" id="PARAGRAF_75"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 75.</span><span class=" paragrafTittel "><em class=" ">Adgang til å oppheve og omgjøre en avgjørelse i saken</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Offiser som har ilagt en refselse, kan innen tre måneder fra ileggelsen oppheve eller omgjøre refselsen, dersom det viser seg at vedtaket er uriktig, eller det på grunn av etterfølgende omstendigheter er urimelig at det blir stående.</p><p data-uid="0" class="morTag_a avsnitt">Den refsende sjefs foresatte kan oppheve eller omgjøre avgjørelsen i saken innen tre måneder fra den undergitte sjefen tok en avgjørelse i saken.</p><p data-uid="0" class="morTag_a avsnitt">Adgangen til omgjøring etter første og andre ledd faller bort når klage over refselsen er sendt til klagenemnda etter § 76.</p><p data-uid="0" class="morTag_a avsnitt">Departementet kan i forskrift gi nærmere bestemmelser om adgangen til å oppheve og omgjøre en avgjørelse i saken.</p></div><a class="documentPart_scrollMargin" name="§76"></a><a name="PARAGRAF_76"></a><div data-id="PARAGRAF_76" class="morTag_xp display-only paragraf" id="PARAGRAF_76"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 76.</span><span class=" paragrafTittel "><em class=" ">Klage til Klagenemnda for disiplinærsaker i Forsvaret</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Den som er ilagt en refselse, kan klage på refselsen til Klagenemnda for disiplinærsaker i Forsvaret. Vedkommende må fremsette klagen innen to virkedager etter å ha blitt underrettet om vedtaket. Klagen fremsettes for den som har ilagt refselsen (den refsende sjef). Dersom den refsende sjef ikke tar klagen til følge, sender vedkommende saken til klagenemnda.</p><p data-uid="0" class="morTag_a avsnitt">En personlig fornærmet i en disiplinærsak som ikke blir avgjort med refselse, har samme klageadgang til klagenemnda som den undersøkelsen har rettet seg mot og på de samme vilkår, jf. første ledd.</p><p data-uid="0" class="morTag_a avsnitt">Departementet kan i forskrift gi nærmere bestemmelser om klagen, klagebehandlingen og klagenemnda.</p></div><a class="documentPart_scrollMargin" name="§77"></a><a name="PARAGRAF_77"></a><div data-id="PARAGRAF_77" class="morTag_xp display-only paragraf" id="PARAGRAF_77"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 77.</span><span class=" paragrafTittel "><em class=" ">Særskilte begrensninger i adgangen til å bringe en disiplinærsak inn for domstolene</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Søksmål etter <a data-id="lov/2005-06-17-90" class=" reference" href="/lov/2005-06-17-90">tvisteloven</a> kan bare reises når klageadgangen er uttømt. Søksmål må være reist innen to måneder etter at den refsede fikk underretning om avgjørelsen og om fristen for å reise søksmål.</p><p data-uid="0" class="morTag_a avsnitt">Søksmål har ikke oppsettende virkning for iverksetting av refselsen, jf. § 79.</p></div><a class="documentPart_scrollMargin" name="§78"></a><a name="PARAGRAF_78"></a><div data-id="PARAGRAF_78" class="morTag_xp display-only paragraf" id="PARAGRAF_78"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 78.</span><span class=" paragrafTittel "><em class=" ">Begrensninger som følger av folkeretten eller avtale</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Utøvelsen av disiplinærmyndigheten skjer med de begrensninger som er anerkjent i folkeretten eller følger av avtale med fremmed stat eller med en internasjonal organisasjon.</p><p data-uid="0" class="morTag_a avsnitt">Departementet kan i forskrift gi nærmere bestemmelser om utøvelsen av disiplinærmyndighet etter første ledd.</p></div><a class="documentPart_scrollMargin" name="§79"></a><a name="PARAGRAF_79"></a><div data-id="PARAGRAF_79" class="morTag_xp display-only paragraf" id="PARAGRAF_79"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 79.</span><span class=" paragrafTittel "><em class=" ">Iverksetting av refselse</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Et endelig vedtak om refselse skal iverksettes uten opphold. Iverksetting kan skje senest tre måneder etter at vedtaket ble endelig.</p><p data-uid="0" class="morTag_a avsnitt">Departementet kan i forskrift gi nærmere bestemmelser om unntak fra første ledd første punktum.</p></div><a class="documentPart_scrollMargin" name="§80"></a><a name="PARAGRAF_80"></a><div data-id="PARAGRAF_80" class="morTag_xp display-only paragraf" id="PARAGRAF_80"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 80.</span><span class=" paragrafTittel "><em class=" ">Erstatning</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Blir en refselse opphevet, skal den refsede ha erstatning av staten for det økonomiske tapet vedkommende måtte ha lidt.</p><p data-uid="0" class="morTag_a avsnitt">Blir en refselse som medfører frihetsinnskrenkning opphevet etter at den er gjennomført, kan det gis oppreisning.</p><p data-uid="0" class="morTag_a avsnitt">Erstatning tilkjennes ikke når vedkommende ved tilståelse eller på annen måte ved eget forsettlig forhold har fremkalt disiplinærundersøkelsen.</p><p data-uid="0" class="morTag_a avsnitt">Har den refsede medvirket til skaden på en måte som kan legges vedkommende til last, kan erstatningen settes ned eller falle helt bort.</p><p data-uid="0" class="morTag_a avsnitt">Erstatningsspørsmålet avgjøres av departementet.</p></div><a class="documentPart_scrollMargin" name="§81"></a><a name="PARAGRAF_81"></a><div data-id="PARAGRAF_81" class="morTag_xp display-only paragraf" id="PARAGRAF_81"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 81.</span><span class=" paragrafTittel "><em class=" ">Rådgivning, tilsyn og kontroll</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">De militære sjefer skal bistås av Forsvarets jurister ved utøvelsen av disiplinærmyndigheten.</p><p data-uid="0" class="morTag_a avsnitt">Enhver sjef skal føre tilsyn med sine undergittes utøvelse av disiplinærmyndigheten.</p><p data-uid="0" class="morTag_a avsnitt">Forsvaret skal gjennomføre legalitetskontroll av ilagte refselser og føre en sentral oversikt over disse.</p><p data-uid="0" class="morTag_a avsnitt">Departementet kan i forskrift gi nærmere bestemmelser om rådgivning, tilsyn og kontroll.</p></div><a class="documentPart_scrollMargin" name="§82"></a><a name="PARAGRAF_82"></a><div data-id="PARAGRAF_82" class="morTag_xp display-only paragraf" id="PARAGRAF_82"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 82.</span><span class=" paragrafTittel "><em class=" ">Særregler i krig eller når krig truer</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">I krig kan refselse anvendes mot enhver som kan straffes etter <a data-id="lov/1902-05-22-13/§9" class=" reference" href="/lov/1902-05-22-13/%C2%A79">militær straffelov § 9</a>, i tillegg til personer som nevnt i <a data-id="lov/2016-08-12-77/§67" class=" reference" href="/lov/2016-08-12-77/%C2%A767">§ 67</a>. Det samme gjelder når krig truer, for personer i de avdelinger som er under styrkeoppbygging.</p><p data-uid="0" class="morTag_a avsnitt">I tilfeller som nevnt i første ledd kan frihetsinnskrenkning innebære frihetsberøvelse, forutsatt derogasjon fra <a data-id="lov/1999-05-21-30/emkn/a5" class=" reference" href="/lov/1999-05-21-30/emkn/a5">den europeiske menneskerettskonvensjon artikkel 5</a>, jf. <a data-id="lov/1999-05-21-30/emkn/a15" class=" reference" href="/lov/1999-05-21-30/emkn/a15">artikkel 15</a>.</p><p data-uid="0" class="morTag_a avsnitt">I tilfeller som nevnt i første ledd gjelder ikke bestemmelsene i § 76 om klagenemnd. Den refsende sjefs nærmeste foresatte er klageinstans. De øvrige reglene for klagebehandlingen ved klagenemnda gjelder så langt de passer.</p><p data-uid="0" class="morTag_a avsnitt">Bestemmelsen i første, andre og tredje ledd gjelder også i de tilfeller hvor Kongen har truffet bestemmelse i medhold av <a data-id="lov/1981-05-22-25/§463" class=" reference" href="/lov/1981-05-22-25/%C2%A7463">straffeprosessloven § 463 andre ledd</a>.</p><p data-uid="0" class="morTag_a avsnitt">Departementet kan i forskrift gi nærmere bestemmelser som gjelder i krig eller når krig truer om begrenset disiplinærmyndighet, økning av satser for overtredelsesgebyr, økning i antall dager frihetsinnskrenkning kan anvendes, saksbehandling for krigsfanger og internerte og forenkling i saksbehandlingen, inkludert om rådgivning, frist for iverksetting og kontroll.</p></div><a class="documentPart_scrollMargin" name="§83"></a><a name="PARAGRAF_83"></a><div data-id="PARAGRAF_83" class="morTag_xp display-only paragraf" id="PARAGRAF_83"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 83.</span><span class=" paragrafTittel "><em class=" ">Forskrifter i medhold av loven</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Departementet kan i forskrift gi nærmere bestemmelser om forholdet til <a data-id="lov/1967-02-10" class=" reference" href="/lov/1967-02-10">forvaltningsloven</a>, hvilke handlinger det kan ilegges refselse for, skyldkravet, virkeområde i tid, foreleggelsesplikten, opplysningsplikten, rett til bistand og erstatning. Departementet kan i forskrift også gi nærmere bestemmelser om gjennomføring av <a data-id="lov/2016-08-12-77/kap8" class=" reference" href="/lov/2016-08-12-77/kap8">kapittel 8</a> i forbindelse med tjenestegjøring ved internasjonale enheter, i internasjonale operasjoner og lignende.</p><p data-uid="0" class="morTag_a avsnitt">Kongen kan i forskrift gi nærmere bestemmelser om gjennomføring av <a data-id="lov/2016-08-12-77/kap8" class=" reference" href="/lov/2016-08-12-77/kap8">kapittel 8</a> for øvrig.<span class="break">&nbsp;</span></p></div></div></div><div classid="" container="true" class="morTag_endring" data-change-part="lov/2016-08-12-77/§66"><p data-uid="0" class="morTag_am no-text-indent avsnitt">Nåværende <a data-id="lov/2016-08-12-77/§66" class=" reference" href="/lov/2016-08-12-77/%C2%A766">§ 66</a> blir § 84.</p></div><span class="break">&nbsp;</span><div classid="" container="true" class="morTag_endring" data-change-part="lov/2016-08-12-77/§67"><p data-uid="0" class="morTag_am no-text-indent avsnitt">I <a data-id="lov/2016-08-12-77/kap9" class=" reference" href="/lov/2016-08-12-77/kap9">kapittel 9</a> gjøres følgende endringer:</p><p data-uid="0" class="morTag_am no-text-indent avsnitt">Nåværende <a data-id="lov/2016-08-12-77/§67" class=" reference" href="/lov/2016-08-12-77/%C2%A767">§ 67</a> blir § 85.</p></div><span class="break">&nbsp;</span><div classid="" container="true" class="morTag_endring" data-change-part="lov/2016-08-12-77/§68"><p data-uid="0" class="morTag_am no-text-indent avsnitt">Nåværende <a data-id="lov/2016-08-12-77/§68" class=" reference" href="/lov/2016-08-12-77/%C2%A768">§ 68</a> blir § 86.</p></div><span class="break">&nbsp;</span><div classid="" container="true" class="morTag_endring" data-change-part="lov/2016-08-12-77/§69"><p data-uid="0" class="morTag_am no-text-indent avsnitt">Nåværende <a data-id="lov/2016-08-12-77/§69" class=" reference" href="/lov/2016-08-12-77/%C2%A769">§ 69</a> blir § 87.</p></div><span class="break">&nbsp;</span><div classid="" container="true" class="morTag_endring" data-change-part="lov/2016-08-12-77/§70"><p data-uid="0" class="morTag_am no-text-indent avsnitt">Nåværende <a data-id="lov/2016-08-12-77/§70" class=" reference" href="/lov/2016-08-12-77/%C2%A770">§ 70</a> blir § 88.</p></div></div></div><a class="namedAnchor" name="kapII"></a><a class="namedAnchor" name="kapii"></a><div data-level="1" data-id="KAPITTEL_2" data-refID="kapII" class="morTag_bz center kapittel" id="KAPITTEL_2"><h2 class="  ">II</h2><div classid="" container="true" class="morTag_dokumentendring" data-document="lov/1902-05-22-13"><p data-uid="0" class="morTag_am no-text-indent avsnitt">I <a data-id="lov/1902-05-22-13" class=" reference" href="/lov/1902-05-22-13">militær straffelov 22. mai 1902 nr. 13</a> gjøres følgende endringer:<span class="break">&nbsp;</span></p><div classid="" container="true" class="morTag_endring" data-change-part="lov/1902-05-22-13/§4/nummer/4"><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/1902-05-22-13/§4" class=" reference" href="/lov/1902-05-22-13/%C2%A74">§ 4 nr. 4</a> skal lyde:</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">4.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Civilmilitære Personer i tilsvarende Stillinger med Undtagelse af de ved Udskrivningsvæsenet ansatte Tjenestemænd.</td></tr></table></div><span class="break">&nbsp;</span><div classid="" container="true" class="morTag_endring" data-change-part="lov/1902-05-22-13/§9/ledd/1/nummer/1"><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/1902-05-22-13/§9" class=" reference" href="/lov/1902-05-22-13/%C2%A79">§ 9 første ledd nr. 1</a> skal lyde:</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">1.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">alle ved rikets vebnede makt ansatte eller dertil hørende personer;</td></tr></table></div><span class="break">&nbsp;</span><div classid="" container="true" class="morTag_endring" data-change-part="lov/1902-05-22-13/§9/ledd/1/nummer/3"><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/1902-05-22-13/§9" class=" reference" href="/lov/1902-05-22-13/%C2%A79">§ 9 første ledd nr. 3</a> skal lyde:</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">3.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">enhver, som i hvilkensomhelst egenskap gjør tjeneste ved den vebnede makt eller følger avdeling av samme;</td></tr></table></div></div></div><a class="namedAnchor" name="kapIII"></a><a class="namedAnchor" name="kapiii"></a><div data-level="1" data-id="KAPITTEL_3" data-refID="kapIII" class="morTag_bz center kapittel" id="KAPITTEL_3"><h2 class="  ">III</h2><div classid="" container="true" class="morTag_dokumentendring" data-document="lov/1951-06-29-19"><div classid="" container="true" class="morTag_endring" data-change-part="lov/1951-06-29-19/§16/ledd/2"><p data-uid="0" class="morTag_am no-text-indent avsnitt">I <a data-id="lov/1951-06-29-19" class=" reference" href="/lov/1951-06-29-19">lov 29. juni 1951 nr. 19 om militære rekvisisjoner</a> skal <a data-id="lov/1951-06-29-19/§16" class=" reference" href="/lov/1951-06-29-19/%C2%A716">§ 16 andre ledd</a> lyde:</p><p data-uid="0" class="morTag_a avsnitt">Reglene i <a data-id="lov/1951-06-29-19/§15" class=" reference" href="/lov/1951-06-29-19/%C2%A715">§ 15</a> annet til fjerde ledd gjelder tilsvarende, likevel slik at reglene i <a data-id="lov/2005-06-17-90/§19-3" class=" reference" href="/lov/2005-06-17-90/%C2%A719-3">tvisteloven § 19-3</a> fjerde ledd kommer til anvendelse når det ikke er flertall for noe beløp.</p></div></div></div><a class="namedAnchor" name="kapIV"></a><a class="namedAnchor" name="kapiv"></a><div data-level="1" data-id="KAPITTEL_4" data-refID="kapIV" class="morTag_bz center kapittel" id="KAPITTEL_4"><h2 class="  ">IV</h2><div classid="" container="true" class="morTag_dokumentendring" data-document="lov/1952-11-21-3"><div classid="" container="true" class="morTag_endring" data-change-part="lov/1952-11-21-3/§6"><p data-uid="0" class="morTag_am no-text-indent avsnitt">I <a data-id="lov/1952-11-21-3" class=" reference" href="/lov/1952-11-21-3">lov 21. november 1952 nr. 3 om tjenesteplikt i politiet</a> skal <a data-id="lov/1952-11-21-3/§6" class=" reference" href="/lov/1952-11-21-3/%C2%A76">§ 6</a> lyde:</p><p data-uid="0" class="morTag_a avsnitt"><a data-id="lov/2016-08-12-77/kap8" class=" reference" href="/lov/2016-08-12-77/kap8">Forsvarsloven kapittel 8</a> får anvendelse med de avvikelser som etter Kongens bestemmelse anses påkrevd av hensyn til tjenesten i politiet.</p></div></div></div><a class="namedAnchor" name="kapV"></a><a class="namedAnchor" name="kapv"></a><div data-level="1" data-id="KAPITTEL_5" data-refID="kapV" class="morTag_bz center kapittel" id="KAPITTEL_5"><h2 class="  ">V</h2><div classid="" container="true" class="morTag_dokumentendring" data-document="lov/1953-06-26-8"><div classid="" container="true" class="morTag_endring" data-change-part="lov/1953-06-26-8/§10"><p data-uid="0" class="morTag_am no-text-indent avsnitt">I <a data-id="lov/1953-06-26-8" class=" reference" href="/lov/1953-06-26-8">lov 26. juni 1953 nr. 8 om oppfinnelser av betydning for rikets forsvar</a> skal <a data-id="lov/1953-06-26-8/§10" class=" reference" href="/lov/1953-06-26-8/%C2%A710">§ 10</a> lyde:</p><p data-uid="0" class="morTag_a avsnitt">Den som forsettlig eller uaktsomt overtreder denne lovs <a data-id="lov/1953-06-26-8/§2" class=" reference" href="/lov/1953-06-26-8/%C2%A72">§ 2</a>, første eller tredje ledd, eller unnlater å gi opplysninger som kreves etter <a data-id="lov/1953-06-26-8/§4" class=" reference" href="/lov/1953-06-26-8/%C2%A74">§ 4</a>, eller gir ufullstendige eller uriktige opplysninger, eller som overtrer bestemmelser utferdiget med hjemmel i <a data-id="lov/1953-06-26-8/§6" class=" reference" href="/lov/1953-06-26-8/%C2%A76">§ 6, annet ledd</a>, eller <a data-id="lov/1953-06-26-8/§7" class=" reference" href="/lov/1953-06-26-8/%C2%A77">§ 7, første ledd</a>, straffes med bøter eller fengsel inntil 1 år hvis ikke forholdet rammes av et strengere straffebud. Medvirkning straffes ikke.</p></div></div></div><a class="namedAnchor" name="kapVI"></a><a class="namedAnchor" name="kapvi"></a><div data-level="1" data-id="KAPITTEL_6" data-refID="kapVI" class="morTag_bz center kapittel" id="KAPITTEL_6"><h2 class="  ">VI</h2><div classid="" container="true" class="morTag_dokumentendring" data-document="lov/1981-05-22-25"><p data-uid="0" class="morTag_am no-text-indent avsnitt">I <a data-id="lov/1981-05-22-25" class=" reference" href="/lov/1981-05-22-25">lov 22. mai 1981 nr. 25 om rettergangsmåten i straffesaker</a> gjøres følgende endringer:<span class="break">&nbsp;</span></p><div classid="" container="true" class="morTag_endring" data-change-part="lov/1981-05-22-25/del10"><p data-uid="0" class="morTag_am no-text-indent avsnitt">Overskriften til <a data-id="lov/1981-05-22-25/del10" class=" reference" href="/lov/1981-05-22-25/del10">tiende del</a> skal lyde:</p><div data-level="1" data-id="KAPITTEL_6-1" class="morTag_xb display-only kapittel" id="KAPITTEL_6-1"><h2 class="  ">Tiende del. Straffesaker med tilknytning til Forsvaret<span class="break">&nbsp;</span></h2></div></div><div classid="" container="true" class="morTag_endring" data-change-part="lov/1981-05-22-25/kap33 lov/1981-05-22-25/§463 lov/1981-05-22-25/§464 lov/1981-05-22-25/§465 lov/1981-05-22-25/§466 lov/1981-05-22-25/§467"><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/1981-05-22-25/kap33" class=" reference" href="/lov/1981-05-22-25/kap33">Kapittel 33</a> skal lyde:</p><div data-level="2" data-id="KAPITTEL_6-1-1" class="morTag_xo display-only kapittel" id="KAPITTEL_6-1-1"><h3 class="  ">Kap 33. Straffesaker med tilknytning til Forsvaret</h3><a class="documentPart_scrollMargin" name="§463"></a><a name="PARAGRAF_463"></a><div data-id="PARAGRAF_463" class="morTag_xp display-only paragraf" id="PARAGRAF_463"><h4 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 463.</span></span></h4><p data-uid="0" class="morTag_a avsnitt">Straffesaker med tilknytning til Forsvaret følger lovens alminnelige regler med de unntak som følger av denne del. Sakene behandles i fred og i krig ved de alminnelige domstoler.</p><p data-uid="0" class="morTag_a avsnitt">Kongen kan bestemme at krigstidsbestemmelsene i <a data-id="lov/1902-05-22-13" class=" reference" href="/lov/1902-05-22-13">militær straffelov</a> og i <a data-id="lov/2016-08-12-77/kap8" class=" reference" href="/lov/2016-08-12-77/kap8">forsvarsloven kapittel 8</a> helt eller delvis skal kunne anvendes ved handlinger foretatt av norsk militært personell i internasjonale operasjoner eller i annen internasjonal innsats.</p></div><a class="documentPart_scrollMargin" name="§464"></a><a name="PARAGRAF_464"></a><div data-id="PARAGRAF_464" class="morTag_xp display-only paragraf" id="PARAGRAF_464"><h4 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 464.</span></span></h4><p data-uid="0" class="morTag_a avsnitt">Militærpolitiet, offiserer og befal kan etterforske de straffesaker som fremgår av <a data-id="lov/1988-05-20-33/§5" class=" reference" href="/lov/1988-05-20-33/%C2%A75">lov om politimyndighet i forsvaret § 5</a>.</p><p data-uid="0" class="morTag_a avsnitt">Personer som nevnt i første ledd likestilles med polititjenestemenn ved etterforskning og bruk av tvangsmidler.</p><p data-uid="0" class="morTag_a avsnitt">Påtalemyndigheten kan i etterforskningen gi pålegg til personer som nevnt i første ledd.</p></div><a class="documentPart_scrollMargin" name="§465"></a><a name="PARAGRAF_465"></a><div data-id="PARAGRAF_465" class="morTag_xp display-only paragraf" id="PARAGRAF_465"><h4 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 465.</span></span></h4><p data-uid="0" class="morTag_a avsnitt">I saker som gjelder overtredelse av <a data-id="lov/1902-05-22-13/§34" class=" reference" href="/lov/1902-05-22-13/%C2%A734">militær straffelov § 34</a>, jf. <a data-id="lov/1902-05-22-13/§95" class=" reference" href="/lov/1902-05-22-13/%C2%A795">§ 95</a> eller <a data-id="lov/1902-05-22-13/§35" class=" reference" href="/lov/1902-05-22-13/%C2%A735">§ 35</a>, jf. <a data-id="lov/1902-05-22-13/§96" class=" reference" href="/lov/1902-05-22-13/%C2%A796">§ 96</a> og hvor tiltalte ikke er til stede, kan hovedforhandling i krig fremmes etter reglene i <a data-id="lov/1981-05-22-25/§281" class=" reference" href="/lov/1981-05-22-25/%C2%A7281">§ 281</a> uten hensyn til den straff som vil bli påstått idømt, eller etter <a data-id="lov/1981-05-22-25/§336" class=" reference" href="/lov/1981-05-22-25/%C2%A7336">§ 336 andre ledd</a> uten hensyn til den straff som er idømt.</p></div><a class="documentPart_scrollMargin" name="§466"></a><a name="PARAGRAF_466"></a><div data-id="PARAGRAF_466" class="morTag_xp display-only paragraf" id="PARAGRAF_466"><h4 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 466.</span></span></h4><p data-uid="0" class="morTag_a avsnitt">Riksadvokaten utpeker et antall tjenestepersoner i påtalemyndigheten som skal ha ansvar for å behandle straffesaker med tilknytning til Forsvaret når riket er i krig eller krig truer eller rikets selvstendighet eller sikkerhet er i fare.</p><p data-uid="0" class="morTag_a avsnitt">Slikt utpekt personell har etter søknad fra riksadvokaten fritak fra tjeneste i Forsvaret ved krig, når krig truer og ved styrkeoppbygging.</p></div><a class="documentPart_scrollMargin" name="§467"></a><a name="PARAGRAF_467"></a><div data-id="PARAGRAF_467" class="morTag_xp display-only paragraf" id="PARAGRAF_467"><h4 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 467.</span></span></h4><p data-uid="0" class="morTag_a avsnitt">Kongen kan for straffesaker med tilknytning til Forsvaret gi forskrift om</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">a.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">påtalemyndighetens behandling av slike saker</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">b.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">særskilt verneting</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">c.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">fagkyndige meddommere</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">d.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">adgangen til å sette rett i utlandet.<span class="break">&nbsp;</span></td></tr></table></div></div></div><div classid="" container="true" class="morTag_endring" data-repeal-part="lov/1981-05-22-25/kap34 lov/1981-05-22-25/kap35 lov/1981-05-22-25/kap36 lov/1981-05-22-25/§468 lov/1981-05-22-25/§469 lov/1981-05-22-25/§470 lov/1981-05-22-25/§471 lov/1981-05-22-25/§472 lov/1981-05-22-25/§473 lov/1981-05-22-25/§474 lov/1981-05-22-25/§475 lov/1981-05-22-25/§476 lov/1981-05-22-25/§477 lov/1981-05-22-25/§478 lov/1981-05-22-25/§479 lov/1981-05-22-25/§480 lov/1981-05-22-25/§481 lov/1981-05-22-25/§482"><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/1981-05-22-25/kap34" class=" reference" href="/lov/1981-05-22-25/kap34">Kapittel 34</a>, <a data-id="lov/1981-05-22-25/kap35" class=" reference" href="/lov/1981-05-22-25/kap35">35</a> og <a data-id="lov/1981-05-22-25/kap36" class=" reference" href="/lov/1981-05-22-25/kap36">36</a> oppheves.</p></div></div></div><a class="namedAnchor" name="kapVII"></a><a class="namedAnchor" name="kapvii"></a><div data-level="1" data-id="KAPITTEL_7" data-refID="kapVII" class="morTag_bz center kapittel" id="KAPITTEL_7"><h2 class="  ">VII</h2><div classid="" container="true" class="morTag_dokumentendring" data-document="lov/1988-05-20-32"><div classid="" container="true" class="morTag_endring" data-repeal-part="lov/1988-05-20-32"><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/1988-05-20-32" class=" reference" href="/lov/1988-05-20-32">Lov 20. mai 1988 nr. 32 om militær disiplinærmyndighet</a> oppheves.</p></div></div></div><a class="namedAnchor" name="kapVIII"></a><a class="namedAnchor" name="kapviii"></a><div data-level="1" data-id="KAPITTEL_8" data-refID="kapVIII" class="morTag_bz center kapittel" id="KAPITTEL_8"><h2 class="  ">VIII</h2><div classid="" container="true" class="morTag_dokumentendring" data-document="lov/1997-06-13-42"><p data-uid="0" class="morTag_am no-text-indent avsnitt">I <a data-id="lov/1997-06-13-42" class=" reference" href="/lov/1997-06-13-42">lov 13. juni 1997 nr. 42 om kystvakten</a> gjøres følgende endringer:<span class="break">&nbsp;</span></p><div classid="" container="true" class="morTag_endring" data-repeal-part="lov/1997-06-13-42/§9/ledd/1/bokstav/c"><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/1997-06-13-42/§9" class=" reference" href="/lov/1997-06-13-42/%C2%A79">§ 9 første ledd bokstav c</a> oppheves.</p></div><span class="break">&nbsp;</span><div classid="" container="true" class="morTag_endring" data-change-part="lov/1997-06-13-42/§35/ledd/5"><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/1997-06-13-42/§35" class=" reference" href="/lov/1997-06-13-42/%C2%A735">§ 35 femte ledd</a> skal lyde:</p><p data-uid="0" class="morTag_a avsnitt">For øvrig gjelder bestemmelsene om arrest i <a data-id="lov/2005-06-17-90/kap32" class=" reference" href="/lov/2005-06-17-90/kap32">tvisteloven kapittel 32</a> og <a data-id="lov/2005-06-17-90/kap33" class=" reference" href="/lov/2005-06-17-90/kap33">33</a> tilsvarende for hefte etter denne paragraf så langt de passer.</p></div></div></div><a class="namedAnchor" name="kapIX"></a><a class="namedAnchor" name="kapix"></a><div data-level="1" data-id="KAPITTEL_9" data-refID="kapIX" class="morTag_bz center kapittel" id="KAPITTEL_9"><h2 class="  ">IX</h2><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">1.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Loven gjelder fra den tid Kongen bestemmer. De enkelte bestemmelsene kan settes i kraft til ulik tid.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">2.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Kongen kan gi nærmere overgangsregler.</td></tr></table></div></div></div></div>
+		</div>
+	</div>
+	<ul class="pager">
+
+		<li class="previous">
+        
+		</li>
+				<li class="complete">
+
+				</li>
+		<li class="next ">
+
+		</li>
+	</ul>
+
+
+	</div> <!-- / Wrapper-->
+
+	<div class="modal fade" id="deleModal" tabindex="-1" role="dialog" aria-labelledby="del" aria-hidden="true">
+		<div class="modal-dialog">
+			<div class="modal-content">
+				<div class="modal-header">
+					<button type="button" class="close" data-dismiss="modal" aria-hidden="true">&times;</button>
+					<p id="del" class="modal-title">Del dokument</p>
+				</div>
+						<div class="modal-body">
+							<input id="urlTextInput" aria-label="Lenken som fører til denne siden" class="form-control dele-url" value="https://lovdata.no/LTI/lov/2023-11-24-84" autoselect/>
+							<a class="btn btn-primary btn-block URL" tabindex="0" role="button">Kopier URL</a>
+							<a class="btn btn-primary btn-block twitter" href="" target="_blank" role="button">Del på X</a>
+							<a class="btn btn-primary btn-block facebook" href="" target="_blank" role="button">Del på Facebook</a>
+							<a class="btn btn-primary btn-block linkedin" href="" target="_blank" role="button">Del på LinkedIn</a>
+							<a class="btn btn-primary btn-block email" href="" role="button">Del på e-post</a>
+						</div>
+			</div>
+			<!-- /.modal-content -->
+		</div>
+		<!-- /.modal-dialog -->
+	</div><!-- /.modal -->
+
+</main>
+
+	<script type="text/javascript">
+		$('.btn.btn-primary.btn-block.URL').click(function () {
+			$(".btn.btn-primary.btn-block.URL").select();
+			// Copy text to clipboard
+			document.execCommand('copy');
+		});
+		$(document).ready(function () {
+			var isSafari = /Safari/.test(navigator.userAgent) && /Apple Computer/.test(navigator.vendor);
+			if (navigator.userAgent.match(/(iPhone|iPod|iPad)/i) || isSafari) { // iOS + Safari does not like to have this decoded
+			} else if (location.hash != '' && decodeURIComponent(location.hash) != location.hash) {
+				location.hash = decodeURIComponent(location.hash);
+			} else if (window.location.hash == '') {
+			}
+		});
+	</script>
+
+
+
+<aside role="region" aria-labelledby="faq" class="help closed hidden-xs">
+	<h1 class="sr-only" id="faq">Brukerveiledning</h1>
+	<div class="open-help">
+		<button aria-label="Åpne informasjon om brukerveiledning" aria-expanded="false">
+			<span aria-hidden="true" class="toggle-open ss-icon ss-symbolicons-block">&#x2753;</span>
+			<span aria-hidden="true" class="toggle-close ss-icon ss-symbolicons-block">&#x2421;</span>
+		</button>
+		<noscript>
+			<a aria-label="Gå til hjelpeside" class="open-help-noscript" href="/info/faq"></a>
+		</noscript>
+	</div>
+	<div class="help-container hiddenSidePanel" aria-hidden="true">
+		<h2>Trenger du brukerveiledning?</h2>
+		<p><a class="infolink" href="/info/faq">Få svar på ofte stilte spørsmål her (FAQ)</a></p>
+		<p>Lovdata kan dessverre ikke svare på spørsmål angående juridiske problemer. Lovdata kan heller ikke bidra med å tolke regelverket eller finne frem til rettsregler som passer i et bestemt tilfelle. Kontakt den offentlige etaten spørsmålet gjelder, eventuelt advokat eller rettshjelper hvis du har behov for slik bistand.</p>
+
+		<h2>Fant du ikke det du lette etter?</h2>
+		<p>Send en e-post til <a class="infolink" href="mailto:support@lovdata.no">support@lovdata.no</a></p>
+	</div>
+</aside>
+<footer class="footer">
+	<a href="/info/personvern#cookies" class="cookieInfo" aria-hidden="true"><i class="ss-icon ss-symbolicons-line">&#x1F36A;</i><span class="cookie-label">Om informasjonskapsler</span></a>
+	<ul class="footer-nav">
+		<li><a lang="en" href="/info/information_in_english">Information in English</a></li>
+		<li class="ld-hidden-xs"><p tabindex="0" class="popover-parent" data-placement="top" data-toggle="popover" data-trigger="focus hover" title="" data-content="Hold inne Ctrl-tasten (Cmd-tasten på Mac). Trykk samtidig på + for å forstørre eller - for å forminske.">Juster tekststørrelse<span class="sr-only">Hold inne Ctrl-tasten (Cmd-tasten på Mac). Trykk samtidig på + for å forstørre eller - for å forminske.</span></p></li>
+		<li class="visible-xs"><a href="/info/faq">Hjelp</a></li>
+		<li><a href="/info/kontakt">Kontakt</a></li>
+		<li><a href="/info/brukeravtale">Brukeravtale</a></li>
+	</ul>
+</footer>
+
+	</body>
+</html>
+

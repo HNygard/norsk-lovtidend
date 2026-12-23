@@ -1,0 +1,472 @@
+
+<!DOCTYPE html
+>
+<html lang="no" class="no-js">
+
+<head>
+	
+	<!-- Le styles --><link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Caveat">
+	<!-- Modaal -->
+	<link rel="stylesheet" href="/resources/css/modaal.min.css"><!--[if lt IE 9]><![endif]--><!-- Le scripts --><script>
+			var dev = false;
+		</script>
+		<!-- Plausible -->
+		<script defer data-domain="lovdata.no" src="https://plausible.io/js/plausible.js"></script>
+		<!-- End Plausible --><!-- Modaal --><link rel="icon" href="/resources/img/logo/new/lovdata-logosymbol-stortingsrod.svg" type="image/svg+xml" sizes="16x16 32x32 48x48 64x64">
+	<link rel="apple-touch-icon-precomposed" href="/resources/img/logo/new/lovdata-logosymbol-stortingsrod.svg" type="image/svg+xml" sizes="152x152">
+	<link rel="apple-touch-icon" href="/resources/img/logo/new/lovdata-logosymbol-stortingsrod.svg" type="image/svg+xml" sizes="152x152">
+
+	<meta charset="utf-8">
+	<title>Forskrift om endring i instrumentspesifikke forskrifter - Lovdata</title>
+	<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5">
+	<meta name="google-site-verification" content="ENJVlOsNC5zBiaC_PChgiRbBrUBjN6P-Owo6nwS9--Q"/>
+	<meta name="application-name" content="Lovdata"/>
+	<meta property="fb:admins" content="711945576, 714678011"/>
+		<meta name="robots" content="noodp">
+		<meta name="description" content="Forskrift om endring i instrumentspesifikke forskrifter">
+		<meta name="twitter:card" content="summary"/>
+		<meta name="twitter:description" content="Forskrift om endring i instrumentspesifikke forskrifter">
+		<meta name="twitter:site" content="@lovdata"/>
+		<meta name="twitter:title" content="Forskrift om endring i instrumentspesifikke forskrifter"/>
+</head>
+
+	<body class="template-document">
+
+	<div aria-hidden="true" class="print-logo">
+		<img src="/resources/img/logo/new/lovdata-logo-primaer.svg" alt="Lovdata-logo"/>
+	</div>
+
+	<div id="skiplinks">
+		<a href="#main-content">Til hovedinnhold</a>
+	</div>
+
+<header>
+	<div class="ld-navbar" id="ld-navbar">
+
+		<a class="logo" href="/" aria-label="Til forsiden"></a>
+
+				<button class="open-search" aria-label="Åpne søk">
+			<i class="ss-icon ss-symbolicons-block" aria-hidden="true">&#x1F50D;</i>
+		</button>
+
+		<div class="middleContainer">
+			<a tabindex="0" role="button" aria-label="Åpne/lukk meny" class="menu_toggler" aria-expanded="false">
+				<span></span>
+			</a>
+
+			<form class="mainSearch" role="search" id="sok" action="/sok" METHOD="get">
+
+
+				<script>
+					document.addEventListener("DOMContentLoaded", function () {
+						const searchInput = document.getElementById("globSearch");
+						const form = document.querySelector("form");
+
+						form.addEventListener("submit", function () {
+							searchInput.classList.add("loading");
+						});
+
+						searchInput.addEventListener('keydown', event => { //Turn textarea into input.
+							if (event.code === 'Enter') {
+								event.preventDefault();
+								form.submit();
+								searchInput.classList.add("loading");
+							}
+						});
+					});
+
+					var searchInDocumentPlaceholder = '';
+					var searchInDocument = '';
+
+					// JavaScript function to monitor input and apply changes
+					document.addEventListener("DOMContentLoaded", function () {
+						const searchInput = document.getElementById("globSearch");
+						const form = document.getElementById("sok");
+						const wordCounter = document.getElementById("word-counter");
+						const freeSearchHelpText = document.getElementById("freesearch-help-text");
+						const bottomInfo = document.getElementById("search-bottom-info");
+
+						searchInput.placeholder = 'Søk med opp til fem søkeord eller skriv lengre for å gjøre et frisøk'
+
+						// Handle changes to the form class and action
+						searchInput.addEventListener("input", function () {
+							var startsWithQuote = (searchInput.value.startsWith("\"") || searchInput.value.startsWith("\'") || searchInput.value.startsWith("«"));
+							var blankSpaceCount = (searchInput.value.match(/ ./g) || []).length;
+							if (blankSpaceCount !== 0) {
+								blankSpaceCount += 1;
+							}
+
+							if (blankSpaceCount > 5 && !startsWithQuote) {
+								wordCounter.style.visibility = "visible"
+								searchInput.classList.add("expanded");
+
+								// Change the form action to "/frisok"
+								form.setAttribute("action", "/frisok");
+								form.setAttribute("method", "POST");
+								wordCounter.innerHTML = searchInput.value.length + "/500";
+								freeSearchHelpText.innerHTML = 'Nå gjør du et frisøk. Du kan stille et spørsmål, forklare en situasjon eller beskrive hva du leter etter.'
+								searchInput.classList.add("frisok-icon")
+							} else {
+								if (blankSpaceCount === 0) {
+									bottomInfo.style.display = "none"
+								} else {
+									bottomInfo.style.display = "flex"
+									wordCounter.innerHTML = blankSpaceCount + "/5";
+									freeSearchHelpText.innerHTML = 'Bruk mer enn fem søkeord for å gjøre et frisøk.'
+								}
+
+								searchInput.classList.remove("expanded");
+								searchInput.classList.remove("frisok-icon")
+
+								form.setAttribute("action", "/sok"); // Set the form action back to "/sok"
+								form.setAttribute("method", "GET");
+							}
+						});
+
+						const updateHeightOfSearchBox = () => {
+							var expandedSearchField = 0
+							searchInput.style.height = 'auto';
+							const newHeightOfInput = expandedSearchField + searchInput.scrollHeight;
+							searchInput.style.height = newHeightOfInput + 'px';
+						};
+						searchInput.addEventListener('input', updateHeightOfSearchBox);
+					});
+				</script>
+
+				<div class="search">
+					<label class="sr-only" for="globSearch">Søketekst</label>
+					<span class="search-box-container">
+						<div class="search-box-container-absolute">
+							<textarea class="search-input" type="text" id="globSearch" name="q"
+							
+							placeholder="Søk med opp til fem søkeord eller skriv lengre for å gjøre et frisøk"></textarea>
+							<div class="search-bottom-info" id="search-bottom-info">
+								<div class="freesearch-help-text" id="freesearch-help-text"></div>
+								<div class="word-counter" id="word-counter" title="Dersom du bruker mer enn fem søkeord vil du utføre et frisøk"></div>
+							</div>
+						</div>
+					</span>
+					<input type="submit" class="submit" value="Søk">
+					<div class="close-mobile-search">Avbryt</div>
+				</div>
+			</form>
+		</div>
+		<a class="pro-login" href="/pro&#x2f;LTI&#x2f;forskrift&#x2f;2024-12-12-3135" title="Logg inn"><span>Logg inn</span><i class="ss-icon ss-symbolicons-block">&#x1F512;</i></a>
+	</div>
+</header>
+	<nav aria-labelledby="menuHeader">
+		<h1 class="sr-only" id="menuHeader">Hovedmeny</h1>
+		<!-- Menu content -->
+		<div class="leftPanel">
+		<div class="left-menu" aria-hidden="true">
+			<div class="menu-item-container hidden">
+				<ul class="top-level-menu">
+					<li class="resIcon top-level">
+						<div class="gmi-container leftIcon">
+							<button class="gliding-menu-item menuTgl" aria-expanded="false">Rettskilder</button>
+						</div>
+						<ul class="second-level-menu hiddenSubMenu" aria-hidden="true">
+							<li class="lovIcon second-level-icon resources">
+								<div class="gmi-container leftIcon">
+									<a class="gliding-menu-item" href="/register/lover">Lover</a>
+								</div>
+							</li>
+							<li class="sntForIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/forskrifter">Sentrale forskrifter mv.</a></div>
+							</li>
+							<li class="lokForIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/lokaleForskrifter">Lokale forskrifter</a></div>
+							</li>
+							<li class="ltIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/lovtidend">Norsk Lovtidend</a></div>
+							</li>
+							<li class="storVedIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/stortingsvedtak">Stortingsvedtak</a></div>
+							</li>
+							<li class="eosIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/eosAvtalen">EØS-avtalen</a></div>
+							</li>
+							<li class="traIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/traktater">Norges traktater</a></div>
+							</li>
+							<li class="decIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/avgjørelser">Rettsavgjørelser</a></div>
+							</li>
+							<li class="trrIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/trygderetten">Trygderettssaker</a></div>
+							</li>
+							<li class="tarIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/tariffavtaler">Tariffavtaler</a></div>
+							</li>
+							<li class="forarbeidIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/husleietvistutvalget">Husleietvistutvalget</a></div>
+							</li>
+							<li class="forarbeidIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/personvernnemnda">Personvernnemnda</a></div>
+							</li>
+							<li class="sphIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/sph">Statens Personalhåndbok</a></div>
+							</li>
+							<li class="lovIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/loverEngelsk">Translated acts</a></div>
+							</li>
+							<li class="sntForIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/forskrifterEngelsk">Translated regulations</a></div>
+							</li>
+							<li class="decIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/avgjørelserEngelsk">Translated decisions</a></div>
+							</li>
+						</ul>
+					</li>
+					<li class="servIcon top-level">
+						<div class="gmi-container leftIcon">
+							<button class="gliding-menu-item menuTgl">Tjenester</button>
+						</div>
+						<ul class="second-level-menu hiddenSubMenu" aria-hidden="true">
+							<li class="proIcon second-level-icon">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="https://pro.lovdata.no">Lovdata Pro</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="https://www.europalov.no">Europalov.no</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/api">API</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/rss">RSS-feed</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/eli">ELI (beta)</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/publikasjoner">E-publikasjoner</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/tjenester/tidsskrift">Tidsskrifter</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="https://hjelp.lovdata.no/article/170-sokeoppdrag-og-utskrifter">Søkeoppdrag</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="http://hjelp.lovdata.no/article/97-kursinformasjon">Kurs</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/eksamen">Eksamen</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/landslov">Landsloven</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/22juli">22. juli-saken</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/advokater">Advokatoversikt</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/lenker">Lenker</a>
+								</div>
+							</li>
+						</ul>
+					</li>
+					<li class="infIcon top-level">
+						<div class="gmi-container leftIcon">
+							<button class="gliding-menu-item menuTgl">Om Lovdata</button>
+						</div>
+						<ul class="second-level-menu hiddenSubMenu" aria-hidden="true">
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/om_lovdata">Generell informasjon</a></div>
+							</li>
+							<li>
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/brukeravtale">Brukeravtale</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/redaktoransvar">Redaktøransvar</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/kontakt">Kontakt oss</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/milopolicy">Miljøpolicy</a></div>
+							</li>
+						</ul>
+					</li>
+				</ul>
+
+				<ul class="top-level-menu">
+					<li class="menuItm grlIcon top-level btmIcon">
+						<div class="gmi-container leftIcon"><a class="gliding-menu-item grl" href="https://grunnloven.lovdata.no">Grunnloven</a></div>
+					</li>
+					<li class="menuItm cookIcon top-level btmIcon">
+						<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/info/personvern">Personvern</a></div>
+					</li>
+					<li class="menuItm linkedinIcon top-level btmIcon">
+						<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="https://www.linkedin.com/company/lovdata/">Linkedin</a></div>
+					</li>
+				</ul>
+			</div>
+		</div>
+		</div>
+	</nav>
+
+<main id="main-content" class="docMain">
+
+
+	<script type="text/javascript">
+		var documentURL = "/dokument/LTI/forskrift/2024-12-12-3135";
+	</script>
+
+	<section aria-labelledby="toolHeader">
+		<h1 class="sr-only" id="toolHeader">Verktøylinje</h1>
+		<div class="fixed-header">
+			<div class="dropdown-wrap">
+				<div class="bgcDoc">
+					<p aria-hidden="true">Forskrift om endring i instrumentspesifikke forskrifter</p>
+				</div>
+			</div>
+			<a class="open-meta-list open-meta-list-dropdown"><i class="ss-icon  ss-symbolicons-block">&#xEE00;</i></a>
+			<ul class="meta-list">
+				<li>
+					<a role="button" aria-label="Skriv ut" href="javascript:print()" class="tooltip-parent" data-toggle="tooltip" data-placement="bottom" title="Skriv ut"><i aria-hidden="true" class="ss-icon ss-symbolicons-block">&#x2399;</i></a>
+				</li>
+						<li>
+							<a role="button" tabindex="0" aria-label="Del dokument" class="tooltip-parent share-dokument" data-toggle="tooltip" data-placement="bottom" title="Del dokument" data-id="https://lovdata.no/LTI/forskrift/2024-12-12-3135"><i aria-hidden="true" class="ss-icon  ss-symbolicons-block">&#xF601;</i></a>
+						</li>
+			</ul>
+			<ul class="meta-list-dropdown">
+				<li class="mobile-only"><a><i class="ss-icon ss-symbolicons-block">&#x2399;</i>Skriv ut</a></li>
+						<li><a tabindex="0" role="button" class="share-dokument" data-id="https://lovdata.no/LTI/forskrift/2024-12-12-3135"><i aria-hidden="true" class="ss-icon  ss-symbolicons-block">&#xF601;</i>Del dokument</a></li>
+			</ul>
+		</div>
+
+	</section>
+
+
+	<div class="outer-main-content specialDoc gazetteBorder ">
+				<div class="docStatusBanner gazette"><p>Opprinnelig kunngjort versjon</p></div>
+				<div class="printDocStatusBanner gazette"><p>Opprinnelig kunngjort versjon</p></div>
+		<div class="lt-inner-main-content main-content" > 
+			<div class="header inner-max-width">
+				<p class="hjemmel small gray"></p>
+			</div>
+
+			<div id="map" class="map"></div>
+
+<div id="maincolOneColumn"><div id="lovdataDocument" class=" commentWidget desktop"><div class="lt-ajour-varsel"><a href="/static/lovtidend/ltavd1/2024/sf-20241212-3135.pdf" target="blank" role="button" class="btn btn-default docView"><img src="/resources/images/blue-document-pdf.png" alt="PDF-ikon" class="freeBtnIcon"/>PDF-versjon</a><a href="/static/lovtidend/ltavd1/2024/sf-20241212-3135.pdf.asc" target="blank" role="button" class="btn btn-default docView"><img src="/resources/images/lock.png" alt="Hengelås-ikon" class="freeBtnIcon"/>Signatur</a><a href="/xml/LTI/sf-20241212-3135.xml" target="blank" role="button" class="btn btn-default docView"><img src="/resources/images/blue-document-node.png" alt="Dokument-ikon" class="freeBtnIcon"/>XML-versjon</a></div><div class=" metaWrapper" id="documentMeta"><table style="width:100%" class="metaTitle"><tr><td class="metaTitleEmblem mediumIcons lightgray"><img width="40" style="background-size: 100%" src="/resources/images/document/lovtidend-skjold.png" alt="Norsk Lovtidend logo"/></td><td class="metaTitleText"><h1 aria-labelledby="docStatus">Forskrift om endring i instrumentspesifikke forskrifter</h1></td></tr></table><table class=" meta" style="width:100%"><tbody><tr class="odd"><th class=" metafieldLabel">Dato</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_dato">FOR-2024-12-12-3135</td></tr><tr class="even"><th class=" metafieldLabel">Departement</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_departement">Nærings- og fiskeridepartementet</td></tr><tr class="odd"><th class=" metafieldLabel">Ikrafttredelse</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_ikraft">01.01.2025</td></tr><tr class="even"><th class=" metafieldLabel">Endrer</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_endrer"><a data-id="forskrift/2007-12-21-1735" class=" reference" href="/forskrift/2007-12-21-1735">FOR-2007-12-21-1735</a>, <a data-id="forskrift/2007-12-21-1736" class=" reference" href="/forskrift/2007-12-21-1736">FOR-2007-12-21-1736</a>, <a data-id="forskrift/2007-12-21-1737" class=" reference" href="/forskrift/2007-12-21-1737">FOR-2007-12-21-1737</a>, <a data-id="forskrift/2007-12-21-1738" class=" reference" href="/forskrift/2007-12-21-1738">FOR-2007-12-21-1738</a>, <a data-id="forskrift/2007-12-21-1741" class=" reference" href="/forskrift/2007-12-21-1741">FOR-2007-12-21-1741</a>, <a data-id="forskrift/2007-12-21-1742" class=" reference" href="/forskrift/2007-12-21-1742">FOR-2007-12-21-1742</a>, <a data-id="forskrift/2007-12-21-1743" class=" reference" href="/forskrift/2007-12-21-1743">FOR-2007-12-21-1743</a>, <a data-id="forskrift/2007-12-21-1745" class=" reference" href="/forskrift/2007-12-21-1745">FOR-2007-12-21-1745</a>, <a data-id="forskrift/2007-12-21-1747" class=" reference" href="/forskrift/2007-12-21-1747">FOR-2007-12-21-1747</a>, <a data-id="forskrift/2007-12-28-1753" class=" reference" href="/forskrift/2007-12-28-1753">FOR-2007-12-28-1753</a></td></tr><tr class="odd"><th class=" metafieldLabel">Hjemmel</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_hjemmel"><a data-id="lov/2007-01-26-4/§7" class=" reference" href="/lov/2007-01-26-4/%C2%A77">LOV-2007-01-26-4-§7</a>, <a data-id="lov/2007-01-26-4/§10" class=" reference" href="/lov/2007-01-26-4/%C2%A710">LOV-2007-01-26-4-§10</a></td></tr><tr class="even"><th class=" metafieldLabel">Kunngjort</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_kunngjort">17.12.2024   kl. 14.45</td></tr><tr class="odd"><th class=" metafieldLabel">Journalnr</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_journalfoert">2024-1436</td></tr></tbody></table></div><div class="metaBottom"></div><hr class="red"/><div id="documentBody"><p data-uid="0" class="morTag_mf small no-text-indent marg"><strong class=" ">Hjemmel:</strong> Fastsatt av Justervesenet 12. desember 2024 med hjemmel i <a data-id="lov/2007-01-26-4/§7" class=" reference" href="/lov/2007-01-26-4/%C2%A77">lov 26. januar 2007 nr. 4 om målenheter, måling og normaltid § 7 første ledd bokstav b</a> og <a data-id="lov/2007-01-26-4/§7" class=" reference" href="/lov/2007-01-26-4/%C2%A77">c</a>, <a data-id="lov/2007-01-26-4/§7" class=" reference" href="/lov/2007-01-26-4/%C2%A77">§ 7 andre ledd</a> og <a data-id="lov/2007-01-26-4/§10" class=" reference" href="/lov/2007-01-26-4/%C2%A710">§ 10 andre</a> og <a data-id="lov/2007-01-26-4/§10" class=" reference" href="/lov/2007-01-26-4/%C2%A710">tredje ledd</a>.</p><a class="namedAnchor" name="kapI"></a><a class="namedAnchor" name="kapi"></a><div data-level="1" data-id="KAPITTEL_1" data-refID="kapI" class="morTag_bz center kapittel" id="KAPITTEL_1"><h2 class="  ">I</h2><p data-uid="0" class="morTag_am no-text-indent avsnitt">I <a data-id="forskrift/2007-12-21-1735" class=" reference" href="/forskrift/2007-12-21-1735">forskrift 21. desember 2007 nr. 1735 om krav til ikke-automatiske vekter</a> gjøres følgende endringer:<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt">I <a data-id="forskrift/2007-12-21-1735/§2" class=" reference" href="/forskrift/2007-12-21-1735/%C2%A72">§ 2 første ledd</a> endres «<a data-id="forskrift/2007-12-21-1735/§1" class=" reference" href="/forskrift/2007-12-21-1735/%C2%A71">§ 1 annet ledd</a>» til «<a data-id="forskrift/2007-12-20-1723/§3-1" class=" reference" href="/forskrift/2007-12-20-1723/%C2%A73-1">forskrift 20. desember 2007 nr. 1723 om målenheter og måling § 3-1 femte ledd</a> litra a–g».<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2007-12-21-1735/§11" class=" reference" href="/forskrift/2007-12-21-1735/%C2%A711">§ 11 andre</a> og <a data-id="forskrift/2007-12-21-1735/§11" class=" reference" href="/forskrift/2007-12-21-1735/%C2%A711">tredje ledd</a> skal lyde:</p><p data-uid="0" class="morTag_a avsnitt">De største tillatte feil får anvendelse på nettoverdi og taraverdi av all mulig last, unntatt taraverdier som er fastsatt på forhånd.</p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><em class=" ">Tabell 3 – Største tillatte feil ved førstegangsgodkjenning</em></p><div class="lovdataDocumentTable  margin_1 border_1  body_margin_1 body_border_1 font_  tabell"><table class="lovdataDocumentTable  margin_1 border_1  body_margin_1 body_border_1 font_  morTableWidthPercent95"><colgroup><col class="morTableWidthPercent15" span="4"/><col class="morTableWidthPercent16" span="1"/></colgroup><thead><tr><th colspan="3" class=" complexTable morTableVerticalAlignTop morTableAlignCenter"><em class=" ">Last uttrykt i verifiseringsminstedelinger, e</em></th><th class="  morTableVerticalAlignTop morTableAlignCenter"></th><th class="  morTableVerticalAlignTop morTableAlignCenter"><em class=" ">Største tillatte feil</em></th></tr><tr><th class="  morTableVerticalAlignTop morTableAlignCenter"><em class=" ">Klasse I</em></th><th class="  morTableVerticalAlignTop morTableAlignCenter"><em class=" ">Klasse II</em></th><th class="  morTableVerticalAlignTop morTableAlignCenter"><em class=" ">Klasse III</em></th><th class="  morTableVerticalAlignTop morTableAlignCenter"><em class=" ">Klasse IIII</em></th><th class="  morTableVerticalAlignTop morTableAlignCenter"></th></tr></thead><tbody><tr><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter">0 ≤ m ≤ 50&nbsp;000</td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter">0 ≤ m ≤ 5&nbsp;000</td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter">0 ≤ m ≤ 500</td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter">0 ≤ m ≤ 50</td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter">± 0,5 e</td></tr><tr><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter">50&nbsp;000 &lt; m ≤<br/>200&nbsp;000</td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter">5&nbsp;000 &lt; m ≤ 20<br/>000</td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter">500 &lt; m ≤ 2&nbsp;000</td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter">50 &lt; m ≤ 200</td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter">± 1,0 e</td></tr><tr><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter">200&nbsp;000 &lt; m</td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter">20&nbsp;000 &lt; m ≤<br/>100&nbsp;000</td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter">2&nbsp;000 &lt; m ≤<br/>10&nbsp;000</td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter">200 &lt; m ≤<br/>1&nbsp;000</td><td class=" complexTable morTableVerticalAlignTop morTableAlignCenter">± 1,5 e</td></tr></tbody></table></div><p data-uid="0" class="morTag_a avsnitt">Tabell 3 viser største tillatte feil ved førstegangsgodkjenning. De største tillatte feil ved bruk skal være det dobbelte av de største tillatte feil fastsatt i tabell 3.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2007-12-21-1735/§49" class=" reference" href="/forskrift/2007-12-21-1735/%C2%A749">§ 49</a> litra d andre punktum skal lyde:</p><p data-uid="0" class="morTag_a avsnitt">For personvekter til privat bruk tillates det klasse IIII vekter.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2007-12-21-1735/§50" class=" reference" href="/forskrift/2007-12-21-1735/%C2%A750">§ 50 første ledd</a> skal lyde:</p><p data-uid="0" class="morTag_a avsnitt">Ved kontroll under bruk skal Justervesenet utføre inspeksjon og tester i samsvar med nasjonale prosedyrer. Feilgrensene er det dobbelte av det som er angitt i tabell 3.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2007-12-21-1735/§50" class=" reference" href="/forskrift/2007-12-21-1735/%C2%A750">§ 50 andre ledd</a> oppheves.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt">§ 51b (ny) skal lyde:</p><a class="documentPart_scrollMargin" name="§51b"></a><a name="PARAGRAF_51b"></a><div data-id="PARAGRAF_51b" class="morTag_xp display-only paragraf" id="PARAGRAF_51b"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 51b.</span><span class=" paragrafTittel "><em class=" ">Unntak fra meldingsplikt ved plombebrudd for ikke-automatiske vekter</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">For ikke-automatiske vekter som brukes i dagligvarebutikker, postkontor og post i butikk, gjøres det unntak fra plikten til å melde om plombebrudd i henhold til <a data-id="forskrift/2007-12-20-1723/§5-5" class=" reference" href="/forskrift/2007-12-20-1723/%C2%A75-5">forskrift om målenheter og måling § 5-5 andre</a> og <a data-id="forskrift/2007-12-20-1723/§5-5" class=" reference" href="/forskrift/2007-12-20-1723/%C2%A75-5">fjerde ledd</a>.</p></div></div><a class="namedAnchor" name="kapII"></a><a class="namedAnchor" name="kapii"></a><div data-level="1" data-id="KAPITTEL_2" data-refID="kapII" class="morTag_bz center kapittel" id="KAPITTEL_2"><h2 class="  ">II</h2><p data-uid="0" class="morTag_am no-text-indent avsnitt">I <a data-id="forskrift/2007-12-21-1736" class=" reference" href="/forskrift/2007-12-21-1736">forskrift 21. desember 2007 nr. 1736 om krav til transportbåndvekter</a> gjøres følgende endringer:<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2007-12-21-1736/§10" class=" reference" href="/forskrift/2007-12-21-1736/%C2%A710">§ 10</a> skal lyde:</p><a class="documentPart_scrollMargin" name="§10"></a><a name="PARAGRAF_10"></a><div data-id="PARAGRAF_10" class="morTag_xp display-only paragraf" id="PARAGRAF_10"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 10.</span><span class=" paragrafTittel "><em class=" ">Klimatisk miljø</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Produsenten skal angi øvre og nedre temperaturgrense blant verdiene i tabell 1, men slik at temperaturområdet er minimum 30 °C. Produsenten skal også angi hvorvidt vekten er konstruert for kondenserende eller ikke-kondenserende fuktighet, samt om den tiltenkte plassering er åpen eller lukket.</p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><em class=" ">Tabell 1</em></p><div class="lovdataDocumentTable  margin_1 border_1  body_margin_1 body_border_1 font_  tabell"><table class="lovdataDocumentTable  margin_1 border_1  body_margin_1 body_border_1 font_  morTableWidthPercent95"><colgroup><col class="morTableWidthPercent36" span="1"/><col class="morTableWidthPercent10" span="4"/></colgroup><tbody><tr><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">Øvre<br/>temperaturgrense</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">30 °C<br/></td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">40 °C</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">55 °C</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">70 °C</td></tr><tr><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">Nedre<br/>temperaturgrense</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">5 °C<br/></td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">–10 °C</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">–25 °C</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">–40 °C</td></tr></tbody></table></div><span class="break">&nbsp;</span><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2007-12-21-1736/§31" class=" reference" href="/forskrift/2007-12-21-1736/%C2%A731">§ 31</a> skal lyde:</p></div><a class="documentPart_scrollMargin" name="§31"></a><a name="PARAGRAF_31"></a><div data-id="PARAGRAF_31" class="morTag_xp display-only paragraf" id="PARAGRAF_31"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 31.</span><span class=" paragrafTittel "><em class=" ">Maksimal tillatt målefeil for transportbåndvekter under bruk</em></span></span></h3><p data-uid="0" class="morTag_am no-text-indent avsnitt"><em class=" ">Tabell 5</em></p><div class="lovdataDocumentTable  margin_1 border_1  body_margin_1 body_border_1 font_  tabell"><table class="lovdataDocumentTable  margin_1 border_1  body_margin_1 body_border_1 font_  morTableWidthPercent95"><colgroup><col class="morTableWidthPercent26" span="1"/><col class="morTableWidthPercent50" span="1"/></colgroup><thead><tr><th class="  morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Nøyaktighetsklasse</em></th><th class="  morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Tillatt målefeil i prosent av den summerte mengde</em></th></tr></thead><tbody><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">0,5</td><td class="  morTableVerticalAlignTop morTableAlignLeft">± 0,50&nbsp;%</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">1</td><td class="  morTableVerticalAlignTop morTableAlignLeft">± 1,00&nbsp;%</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">2</td><td class="  morTableVerticalAlignTop morTableAlignLeft">± 2,00&nbsp;%</td></tr></tbody></table></div></div></div><a class="namedAnchor" name="kapIII"></a><a class="namedAnchor" name="kapiii"></a><div data-level="1" data-id="KAPITTEL_3" data-refID="kapIII" class="morTag_bz center kapittel" id="KAPITTEL_3"><h2 class="  ">III</h2><p data-uid="0" class="morTag_am no-text-indent avsnitt">I <a data-id="forskrift/2007-12-21-1737" class=" reference" href="/forskrift/2007-12-21-1737">forskrift 21. desember 2007 nr. 1737 om krav til summerende beholdervekter (summerende beholdervekter)</a> gjøres følgende endringer:<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2007-12-21-1737/§10" class=" reference" href="/forskrift/2007-12-21-1737/%C2%A710">§ 10</a> skal lyde:</p><a class="documentPart_scrollMargin" name="§10_1"></a><a name="PARAGRAF_10_1"></a><div data-id="PARAGRAF_10_1" class="morTag_xp display-only paragraf" id="PARAGRAF_10_1"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 10.</span><span class=" paragrafTittel "><em class=" ">Klimatisk miljø</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Produsenten skal angi øvre og nedre temperaturgrense blant verdiene i tabell 1, men slik at temperaturområdet er minimum 30 °C. Produsenten skal også angi hvorvidt vekten er konstruert for kondenserende eller ikke-kondenserende fuktighet, samt om den tiltenkte plassering er åpen eller lukket.</p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><em class=" ">Tabell 1</em></p><div class="lovdataDocumentTable  margin_1 border_1  body_margin_1 body_border_1 font_  tabell"><table class="lovdataDocumentTable  margin_1 border_1  body_margin_1 body_border_1 font_  morTableWidthPercent95"><colgroup><col class="morTableWidthPercent36" span="1"/><col class="morTableWidthPercent10" span="4"/></colgroup><tbody><tr><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">Øvre<br/>temperaturgrense</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">30 °C<br/></td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">40 °C</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">55 °C</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">70 °C</td></tr><tr><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">Nedre<br/>temperaturgrense</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">5 °C<br/></td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">–10 °C</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">–25 °C</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">–40 °C</td></tr></tbody></table></div><span class="break">&nbsp;</span><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2007-12-21-1737/§30" class=" reference" href="/forskrift/2007-12-21-1737/%C2%A730">§ 30</a> skal lyde:</p></div><a class="documentPart_scrollMargin" name="§30"></a><a name="PARAGRAF_30"></a><div data-id="PARAGRAF_30" class="morTag_xp display-only paragraf" id="PARAGRAF_30"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 30.</span><span class=" paragrafTittel "><em class=" ">Maksimal tillatt målefeil for summerende beholdervekter under bruk</em></span></span></h3><p data-uid="0" class="morTag_am no-text-indent avsnitt"><em class=" ">Tabell 5</em></p><div class="lovdataDocumentTable  margin_1 border_1  body_margin_1 body_border_1 font_  tabell"><table class="lovdataDocumentTable  margin_1 border_1  body_margin_1 body_border_1 font_  morTableWidthPercent95"><colgroup><col class="morTableWidthPercent26" span="1"/><col class="morTableWidthPercent50" span="1"/></colgroup><thead><tr><th class="  morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Nøyaktighetsklasse</em></th><th class="  morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Tillatt målefeil i prosent av den summerte mengde</em></th></tr></thead><tbody><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">0,2</td><td class="  morTableVerticalAlignTop morTableAlignLeft">± 0,20&nbsp;%</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">0,5</td><td class="  morTableVerticalAlignTop morTableAlignLeft">± 0,50&nbsp;%</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">1</td><td class="  morTableVerticalAlignTop morTableAlignLeft">± 1,00&nbsp;%</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">2</td><td class="  morTableVerticalAlignTop morTableAlignLeft">± 2,00&nbsp;%</td></tr></tbody></table></div></div></div><a class="namedAnchor" name="kapIV"></a><a class="namedAnchor" name="kapiv"></a><div data-level="1" data-id="KAPITTEL_4" data-refID="kapIV" class="morTag_bz center kapittel" id="KAPITTEL_4"><h2 class="  ">IV</h2><p data-uid="0" class="morTag_am no-text-indent avsnitt">I <a data-id="forskrift/2007-12-21-1738" class=" reference" href="/forskrift/2007-12-21-1738">forskrift 21. desember 2007 nr. 1738 om krav til målesystem for kontinuerlig og dynamisk måling av andre væsker enn vann</a> gjøres følgende endring:<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt">§ 5a (ny) skal lyde:</p><a class="documentPart_scrollMargin" name="§5a"></a><a name="PARAGRAF_5a"></a><div data-id="PARAGRAF_5a" class="morTag_xp display-only paragraf" id="PARAGRAF_5a"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 5a.</span><span class=" paragrafTittel "><em class=" ">Unntak fra meldingsplikt ved plombebrudd for målesystemer for flytende drivstoff</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">For små og mellomstore målesystemer for kontinuerlig og dynamisk måling av andre væsker enn vann på bensinstasjoner og lignende, gjøres det unntak fra plikten til å melde om plombebrudd i henhold til <a data-id="forskrift/2007-12-20-1723/§5-5" class=" reference" href="/forskrift/2007-12-20-1723/%C2%A75-5">forskrift om målenheter og måling § 5-5 andre</a> og <a data-id="forskrift/2007-12-20-1723/§5-5" class=" reference" href="/forskrift/2007-12-20-1723/%C2%A75-5">fjerde ledd</a>.</p></div></div><a class="namedAnchor" name="kapV"></a><a class="namedAnchor" name="kapv"></a><div data-level="1" data-id="KAPITTEL_5" data-refID="kapV" class="morTag_bz center kapittel" id="KAPITTEL_5"><h2 class="  ">V</h2><p data-uid="0" class="morTag_am no-text-indent avsnitt">I <a data-id="forskrift/2007-12-21-1741" class=" reference" href="/forskrift/2007-12-21-1741">forskrift 21. desember 2007 nr. 1741 om krav til automatiske jernbanevekter</a> gjøres følgende endringer:<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2007-12-21-1741/§10" class=" reference" href="/forskrift/2007-12-21-1741/%C2%A710">§ 10</a> skal lyde:</p><a class="documentPart_scrollMargin" name="§10_2"></a><a name="PARAGRAF_10_2"></a><div data-id="PARAGRAF_10_2" class="morTag_xp display-only paragraf" id="PARAGRAF_10_2"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 10.</span><span class=" paragrafTittel "><em class=" ">Klimatisk miljø</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Produsenten skal angi øvre og nedre temperaturgrense blant verdiene i tabell 1, men slik at temperaturområdet er minimum 30 °C. Produsenten skal også angi hvorvidt vekten er konstruert for kondenserende eller ikke-kondenserende fuktighet, samt om den tiltenkte plassering er åpen eller lukket.</p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><em class=" ">Tabell 1</em></p><div class="lovdataDocumentTable  margin_1 border_1  body_margin_1 body_border_1 font_  tabell"><table class="lovdataDocumentTable  margin_1 border_1  body_margin_1 body_border_1 font_  morTableWidthPercent95"><colgroup><col class="morTableWidthPercent20" span="1"/><col class="morTableWidthPercent14" span="4"/></colgroup><tbody><tr><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">Øvre<br/>temperaturgrense</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">30 °C<br/></td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">40 °C</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">55 °C</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">70 °C</td></tr><tr><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">Nedre<br/>temperaturgrense</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">5 °C<br/></td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">–10 °C</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">–25 °C</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">–40 °C</td></tr></tbody></table></div><span class="break">&nbsp;</span><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2007-12-21-1741/§29" class=" reference" href="/forskrift/2007-12-21-1741/%C2%A729">§ 29</a> skal lyde:</p></div><a class="documentPart_scrollMargin" name="§29"></a><a name="PARAGRAF_29"></a><div data-id="PARAGRAF_29" class="morTag_xp display-only paragraf" id="PARAGRAF_29"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 29.</span><span class=" paragrafTittel "><em class=" ">Maksimal tillatt feil</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Maksimal tillatt feil for dynamisk veiing av én enkelt vogn eller et helt tog er vist i tabell 4 for automatiske jernbanevekter som selges eller tilbys for salg, og tabell 5 for automatiske jernbanevekter under bruk.</p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><em class=" ">Tabell 4</em></p><div class="lovdataDocumentTable  margin_1 border_1  body_margin_1 body_border_1 font_  tabell"><table class="lovdataDocumentTable  margin_1 border_1  body_margin_1 body_border_1 font_  morTableWidthPercent62"><colgroup><col class="morTableWidthPercent25" span="2"/></colgroup><thead><tr><th class="  morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Nøyaktighetsklasse</em></th><th class="  morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Maksimal tillatt målefeil ved salg</em></th></tr></thead><tbody><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">0,2</td><td class="  morTableVerticalAlignTop morTableAlignLeft">± 0,1&nbsp;%</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">0,5</td><td class="  morTableVerticalAlignTop morTableAlignLeft">± 0,25&nbsp;%</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">1</td><td class="  morTableVerticalAlignTop morTableAlignLeft">± 0,5&nbsp;%</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">2</td><td class="  morTableVerticalAlignTop morTableAlignLeft">± 1,0&nbsp;%</td></tr></tbody></table></div><p data-uid="0" class="morTag_am no-text-indent avsnitt"><em class=" ">Tabell 5</em></p><div class="lovdataDocumentTable  margin_1 border_1  body_margin_1 body_border_1 font_  tabell"><table class="lovdataDocumentTable  margin_1 border_1  body_margin_1 body_border_1 font_  morTableWidthPercent62"><colgroup><col class="morTableWidthPercent25" span="2"/></colgroup><thead><tr><th class="  morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Nøyaktighetsklasse</em></th><th class="  morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Maksimal tillatt målefeil under bruk</em></th></tr></thead><tbody><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">0,2</td><td class="  morTableVerticalAlignTop morTableAlignLeft">± 0,2&nbsp;%</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">0,5</td><td class="  morTableVerticalAlignTop morTableAlignLeft">± 0,5&nbsp;%</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">1</td><td class="  morTableVerticalAlignTop morTableAlignLeft">± 1,0&nbsp;%</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">2</td><td class="  morTableVerticalAlignTop morTableAlignLeft">± 2,0</td></tr></tbody></table></div><p data-uid="0" class="morTag_a avsnitt">Maksimal tillatt feil for dynamisk veiing av koplede eller frakoplede vogner er den høyeste av følgende verdier:</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">a.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">verdien beregnet etter tabell 4 og 5, avrundet til nærmeste deling</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">b.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">verdien beregnet etter tabell 4 og 5, avrundet til nærmeste deling for en belastning lik 35&nbsp;% av maksimum vognvekt (som angitt i påskriften)</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">c.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">en minstedeling (d).</td></tr></table><p data-uid="0" class="morTag_a avsnitt">Maksimal tillatt feil for dynamisk veiing av tog er den høyeste av følgende verdier:</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">a.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">verdien beregnet etter tabell 4 og 5, avrundet til nærmeste minstedeling</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">b.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">verdien beregnet etter tabell 4 og 5 for vekten av én enkelt vogn lik 35&nbsp;% av maksimum vognvekt (som angitt i påskriften) multiplisert med antall referansevogner (ikke over 10) i toget og avrundet til nærmeste deling</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">c.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">en minstedeling (d) for hver vogn i toget, men ikke over 10 d.</td></tr></table><p data-uid="0" class="morTag_a avsnitt">Ved veiing av koplede vogner kan høyest 10&nbsp;% av de veieresultatene som er oppnådd ved en eller flere passeringer av toget, overstige relevant maksimal tillatt feil gitt i annet ledd, men de skal ikke overstige to ganger maksimal tillatt feil.</p></div></div><a class="namedAnchor" name="kapVI"></a><a class="namedAnchor" name="kapvi"></a><div data-level="1" data-id="KAPITTEL_6" data-refID="kapVI" class="morTag_bz center kapittel" id="KAPITTEL_6"><h2 class="  ">VI</h2><p data-uid="0" class="morTag_am no-text-indent avsnitt">I <a data-id="forskrift/2007-12-21-1742" class=" reference" href="/forskrift/2007-12-21-1742">forskrift 21. desember 2007 nr. 1742 om krav til catchvekter</a> gjøres følgende endringer:<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2007-12-21-1742/§10" class=" reference" href="/forskrift/2007-12-21-1742/%C2%A710">§ 10</a> skal lyde:</p><a class="documentPart_scrollMargin" name="§10_3"></a><a name="PARAGRAF_10_3"></a><div data-id="PARAGRAF_10_3" class="morTag_xp display-only paragraf" id="PARAGRAF_10_3"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 10.</span><span class=" paragrafTittel "><em class=" ">Klimatisk miljø</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Produsenten skal angi øvre og nedre temperaturgrense blant verdiene i tabell 1, men slik at temperaturområdet er minimum 30 °C. Produsenten skal også angi hvorvidt vekten er konstruert for kondenserende eller ikke-kondenserende fuktighet, samt om den tiltenkte plassering er åpen eller lukket.</p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><em class=" ">Tabell 1</em></p><div class="lovdataDocumentTable  margin_1 border_1  body_margin_1 body_border_1 font_  tabell"><table class="lovdataDocumentTable  margin_1 border_1  body_margin_1 body_border_1 font_  morTableWidthPercent95"><colgroup><col class="morTableWidthPercent20" span="1"/><col class="morTableWidthPercent14" span="4"/></colgroup><tbody><tr><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">Øvre<br/>temperaturgrense</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">30 °C<br/></td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">40 °C</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">55 °C</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">70 °C</td></tr><tr><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">Nedre<br/>temperaturgrense</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">5 °C<br/></td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">–10 °C</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">–25 °C</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">–40 °C</td></tr></tbody></table></div><span class="break">&nbsp;</span><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2007-12-21-1742/§29" class=" reference" href="/forskrift/2007-12-21-1742/%C2%A729">§ 29 første ledd</a> skal lyde:</p><p data-uid="0" class="morTag_a avsnitt">Kategori X omfatter catchvekter som brukes til å kontrollere ferdigpakkede produkter framstilt i samsvar med kravene i <a data-id="forskrift/2021-06-16-2130" class=" reference" href="/forskrift/2021-06-16-2130">forskrift 16. juni 2021 nr. 2130 om krav til nettoinnhold i ferdigpakninger</a>.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt">Overskriften til <a data-id="forskrift/2007-12-21-1742/§31" class=" reference" href="/forskrift/2007-12-21-1742/%C2%A731">§ 31</a> skal lyde:</p></div><a class="documentPart_scrollMargin" name="§31_1"></a><a name="PARAGRAF_31_1"></a><div data-id="PARAGRAF_31_1" class="morTag_xp display-only paragraf" id="PARAGRAF_31_1"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 31.</span><span class=" paragrafTittel "><em class=" ">Maksimal tillatt feil</em><span class="break">&nbsp;</span></span></span></h3><p data-uid="0" class="morTag_am no-text-indent avsnitt">Tabell 4 og 5 skal lyde:</p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><em class=" ">Tabell 4</em></p><div class="lovdataDocumentTable  margin_1 border_1  body_margin_1 body_border_1 font_  tabell"><table class="lovdataDocumentTable  margin_1 border_1  body_margin_1 body_border_1 font_  morTableWidthPercent100"><colgroup><col class="morTableWidthPercent6" span="12"/></colgroup><thead><tr><th colspan="8" class=" complexTable morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Belastning (m) uttrykt i minstedelinger (e)</em></th><th colspan="2" class=" complexTable morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Maksimal tillatt gjennomsnittlig feil for klasse X</em></th><th colspan="2" class=" complexTable morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Maksimal tillatt feil for klasse Y</em></th></tr><tr><th class="  morTableVerticalAlignTop morTableAlignLeft"><em class=" ">XI</em></th><th class="  morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Y(I)</em><br/></th><th class="  morTableVerticalAlignTop morTableAlignLeft"><em class=" ">XII</em></th><th class="  morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Y(II)</em></th><th class="  morTableVerticalAlignTop morTableAlignLeft"><em class=" ">XIII</em></th><th class="  morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Y(a)</em><br/></th><th class="  morTableVerticalAlignTop morTableAlignLeft"><em class=" ">XIV</em></th><th class="  morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Y(b)</em><br/></th><th class="  morTableVerticalAlignTop morTableAlignLeft">Ved<br/>salg<br/></th><th class="  morTableVerticalAlignTop morTableAlignLeft">Ved kontroll under bruk</th><th class="  morTableVerticalAlignTop morTableAlignLeft">Ved<br/>salg<br/><br/></th><th class="  morTableVerticalAlignTop morTableAlignLeft">Ved kontroll under bruk</th></tr></thead><tbody><tr><td colspan="2" class=" complexTable morTableVerticalAlignTop morTableAlignLeft">0 &lt; m ≤ 50&nbsp;000</td><td colspan="2" class=" complexTable morTableVerticalAlignTop morTableAlignLeft">0 &lt; m ≤ 5&nbsp;000</td><td colspan="2" class=" complexTable morTableVerticalAlignTop morTableAlignLeft">0 &lt; m ≤ 500</td><td colspan="2" class=" complexTable morTableVerticalAlignTop morTableAlignLeft">0 &lt; m ≤ 50</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">± 0,5 e</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">± 1,0 e</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">± 1 e</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">± 2 e</td></tr><tr><td colspan="2" class=" complexTable morTableVerticalAlignTop morTableAlignLeft">50&nbsp;000 &lt; m ≤ 200&nbsp;000</td><td colspan="2" class=" complexTable morTableVerticalAlignTop morTableAlignLeft">5&nbsp;000 m ≤ 20&nbsp;000</td><td colspan="2" class=" complexTable morTableVerticalAlignTop morTableAlignLeft">500 &lt; m ≤ 2&nbsp;000</td><td colspan="2" class=" complexTable morTableVerticalAlignTop morTableAlignLeft">50 &lt; m ≤ 200</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">± 1,0 e</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">± 2,0 e</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">± 1,5 e</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">± 3 e</td></tr><tr><td colspan="2" class=" complexTable morTableVerticalAlignTop morTableAlignLeft">200&nbsp;000 &lt; m</td><td colspan="2" class=" complexTable morTableVerticalAlignTop morTableAlignLeft">20&nbsp;000 &lt; m ≤ 100&nbsp;000</td><td colspan="2" class=" complexTable morTableVerticalAlignTop morTableAlignLeft">2&nbsp;000 &lt; m ≤ 10&nbsp;000</td><td colspan="2" class=" complexTable morTableVerticalAlignTop morTableAlignLeft">200 &lt; m ≤ 1&nbsp;000</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">± 1,5 e</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">± 3,0 e</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">± 2 e</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">± 4 e</td></tr></tbody></table></div><p data-uid="0" class="morTag_am no-text-indent avsnitt"><em class=" ">Tabell 5</em></p><div class="lovdataDocumentTable  margin_1 border_1  body_margin_1 body_border_1 font_  tabell"><table class="lovdataDocumentTable  margin_1 border_1  body_margin_1 body_border_1 font_  morTableWidthPercent97"><colgroup><col class="morTableWidthPercent26" span="3"/></colgroup><thead><tr><th colspan="2" class=" complexTable morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Maksimalt tillatt standardavvik for klasse X(1)</em></th><th class="  morTableVerticalAlignTop morTableAlignLeft"></th></tr><tr><th class="  morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Belastningen m uttrykt som masse </em><br/><em class=" "> (g)</em></th><th class="  morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Ved salg</em></th><th class="  morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Ved kontroll under bruk</em></th></tr></thead><tbody><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">m ≤ 50 g</td><td class="  morTableVerticalAlignTop morTableAlignLeft">0,48&nbsp;%</td><td class="  morTableVerticalAlignTop morTableAlignLeft">0,6&nbsp;%</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">50 g &lt; m ≤ 100 g</td><td class="  morTableVerticalAlignTop morTableAlignLeft">0,24 g</td><td class="  morTableVerticalAlignTop morTableAlignLeft">0,3 g</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">100 g &lt; m ≤ 200 g</td><td class="  morTableVerticalAlignTop morTableAlignLeft">0,24&nbsp;%</td><td class="  morTableVerticalAlignTop morTableAlignLeft">0,3&nbsp;%</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">200 g &lt; m ≤ 300 g</td><td class="  morTableVerticalAlignTop morTableAlignLeft">0,48 g</td><td class="  morTableVerticalAlignTop morTableAlignLeft">0,6 g</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">300 g &lt; m ≤ 500 g</td><td class="  morTableVerticalAlignTop morTableAlignLeft">0,16&nbsp;%</td><td class="  morTableVerticalAlignTop morTableAlignLeft">0,2&nbsp;%</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">500 g &lt; m ≤ 1&nbsp;000 g</td><td class="  morTableVerticalAlignTop morTableAlignLeft">0,8 g</td><td class="  morTableVerticalAlignTop morTableAlignLeft">1,0 g</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">1&nbsp;000 g &lt; m ≤ 10&nbsp;000 g</td><td class="  morTableVerticalAlignTop morTableAlignLeft">0,08&nbsp;%</td><td class="  morTableVerticalAlignTop morTableAlignLeft">0,1&nbsp;%</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">10&nbsp;000 g &lt; m ≤ 15&nbsp;000 g</td><td class="  morTableVerticalAlignTop morTableAlignLeft">8 g</td><td class="  morTableVerticalAlignTop morTableAlignLeft">10 g</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">15&nbsp;000 g &lt; m</td><td class="  morTableVerticalAlignTop morTableAlignLeft">0,053&nbsp;%</td><td class="  morTableVerticalAlignTop morTableAlignLeft">0,067&nbsp;%</td></tr></tbody></table></div></div></div><a class="namedAnchor" name="kapVII"></a><a class="namedAnchor" name="kapvii"></a><div data-level="1" data-id="KAPITTEL_7" data-refID="kapVII" class="morTag_bz center kapittel" id="KAPITTEL_7"><h2 class="  ">VII</h2><p data-uid="0" class="morTag_am no-text-indent avsnitt">I <a data-id="forskrift/2007-12-21-1743" class=" reference" href="/forskrift/2007-12-21-1743">forskrift 21. desember 2007 nr. 1743 om krav til varmeenergimålere</a> gjøres følgende endring:<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt">§ 37a (ny) skal lyde:</p><a class="documentPart_scrollMargin" name="§37a"></a><a name="PARAGRAF_37a"></a><div data-id="PARAGRAF_37a" class="morTag_xp display-only paragraf" id="PARAGRAF_37a"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 37a.</span><span class=" paragrafTittel "><em class=" ">Unntak fra meldingsplikt ved plombebrudd</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">For varmeenergimålere gjøres det unntak fra plikten til å melde om plombebrudd i henhold til <a data-id="forskrift/2007-12-20-1723/§5-5" class=" reference" href="/forskrift/2007-12-20-1723/%C2%A75-5">forskrift om målenheter og måling § 5-5 andre</a> og <a data-id="forskrift/2007-12-20-1723/§5-5" class=" reference" href="/forskrift/2007-12-20-1723/%C2%A75-5">fjerde ledd</a>.</p></div></div><a class="namedAnchor" name="kapVIII"></a><a class="namedAnchor" name="kapviii"></a><div data-level="1" data-id="KAPITTEL_8" data-refID="kapVIII" class="morTag_bz center kapittel" id="KAPITTEL_8"><h2 class="  ">VIII</h2><p data-uid="0" class="morTag_am no-text-indent avsnitt">I <a data-id="forskrift/2007-12-21-1745" class=" reference" href="/forskrift/2007-12-21-1745">forskrift 21. desember 2007 nr. 1745 om krav til vannmålere</a> gjøres følgende endring:<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt">§ 34a (ny) skal lyde:</p><a class="documentPart_scrollMargin" name="§34a"></a><a name="PARAGRAF_34a"></a><div data-id="PARAGRAF_34a" class="morTag_xp display-only paragraf" id="PARAGRAF_34a"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 34a.</span><span class=" paragrafTittel "><em class=" ">Unntak fra meldingsplikt ved plombebrudd</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">For vannmålere gjøres det unntak fra plikten til å melde om plombebrudd i henhold til <a data-id="forskrift/2007-12-20-1723/§5-5" class=" reference" href="/forskrift/2007-12-20-1723/%C2%A75-5">forskrift om målenheter og måling § 5-5 andre</a> og <a data-id="forskrift/2007-12-20-1723/§5-5" class=" reference" href="/forskrift/2007-12-20-1723/%C2%A75-5">fjerde ledd</a>.</p></div></div><a class="namedAnchor" name="kapIX"></a><a class="namedAnchor" name="kapix"></a><div data-level="1" data-id="KAPITTEL_9" data-refID="kapIX" class="morTag_bz center kapittel" id="KAPITTEL_9"><h2 class="  ">IX</h2><p data-uid="0" class="morTag_am no-text-indent avsnitt">I <a data-id="forskrift/2007-12-21-1747" class=" reference" href="/forskrift/2007-12-21-1747">forskrift 21. desember 2007 nr. 1747 om krav til fyllemaskiner</a> gjøres følgende endringer:<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2007-12-21-1747/§10" class=" reference" href="/forskrift/2007-12-21-1747/%C2%A710">§ 10</a> skal lyde:</p><a class="documentPart_scrollMargin" name="§10_4"></a><a name="PARAGRAF_10_4"></a><div data-id="PARAGRAF_10_4" class="morTag_xp display-only paragraf" id="PARAGRAF_10_4"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 10.</span><span class=" paragrafTittel "><em class=" ">Klimatisk miljø</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Produsenten skal angi øvre og nedre temperaturgrense blant verdiene i tabell 1, men slik at temperaturområdet er minimum 30 °C. Produsenten skal også angi hvorvidt vekten er konstruert for kondenserende eller ikke-kondenserende fuktighet, samt om den tiltenkte plassering er åpen eller lukket.</p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><em class=" ">Tabell 1</em></p><div class="lovdataDocumentTable  margin_1 border_1  body_margin_1 body_border_1 font_  tabell"><table class="lovdataDocumentTable  margin_1 border_1  body_margin_1 body_border_1 font_  morTableWidthPercent95"><colgroup><col class="morTableWidthPercent36" span="1"/><col class="morTableWidthPercent10" span="4"/></colgroup><tbody><tr><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">Øvre<br/>temperaturgrense</td><td class=" complexTable morTableVerticalAlignTop morTableAlignRight">30 °C<br/></td><td class=" complexTable morTableVerticalAlignTop morTableAlignRight">40 °C</td><td class=" complexTable morTableVerticalAlignTop morTableAlignRight">55 °C</td><td class=" complexTable morTableVerticalAlignTop morTableAlignRight">70 °C</td></tr><tr><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">Nedre<br/>temperaturgrense</td><td class=" complexTable morTableVerticalAlignTop morTableAlignRight">5 °C<br/></td><td class=" complexTable morTableVerticalAlignTop morTableAlignRight">–10 °C</td><td class=" complexTable morTableVerticalAlignTop morTableAlignRight">–25 °C</td><td class=" complexTable morTableVerticalAlignTop morTableAlignRight">–40 °C</td></tr></tbody></table></div><span class="break">&nbsp;</span><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2007-12-21-1747/§30" class=" reference" href="/forskrift/2007-12-21-1747/%C2%A730">§ 30</a> tabell 4 skal lyde:</p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><em class=" ">Tabell 4</em></p><div class="lovdataDocumentTable  margin_1 border_1  body_margin_1 body_border_1 font_  tabell"><table class="lovdataDocumentTable  margin_1 border_1  body_margin_1 body_border_1 font_  morTableWidthPercent75"><colgroup><col class="morTableWidthPercent28" span="1"/><col class="morTableWidthPercent32" span="1"/></colgroup><thead><tr><th class="  morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Verdien til massen av fyllingen m</em><br/><em class=" ">(g)</em></th><th class="  morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Maksimalt tillatt avvik fra gjennomsnittsverdien for hver fylling for klasse X(1) under bruk</em></th></tr><tr><th class="  morTableVerticalAlignTop morTableAlignLeft"></th><th class="  morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Ved kontroll</em></th></tr></thead><tbody><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">m ≤ 50</td><td class="  morTableVerticalAlignTop morTableAlignLeft">9&nbsp;%</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">50 &lt; m ≤ 100</td><td class="  morTableVerticalAlignTop morTableAlignLeft">4,5 g</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">100 &lt; m ≤ 200</td><td class="  morTableVerticalAlignTop morTableAlignLeft">4,5&nbsp;%</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">200 &lt; m ≤ 300</td><td class="  morTableVerticalAlignTop morTableAlignLeft">9 g</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">300 &lt; m ≤ 500</td><td class="  morTableVerticalAlignTop morTableAlignLeft">3&nbsp;%</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">500 &lt; m ≤ 1&nbsp;000</td><td class="  morTableVerticalAlignTop morTableAlignLeft">15 g</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">1&nbsp;000 &lt; m ≤ 10&nbsp;000</td><td class="  morTableVerticalAlignTop morTableAlignLeft">1,5&nbsp;%</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">10&nbsp;000 &lt; m ≤ 15&nbsp;000</td><td class="  morTableVerticalAlignTop morTableAlignLeft">150 g</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">15&nbsp;000 &lt; m</td><td class="  morTableVerticalAlignTop morTableAlignLeft">1&nbsp;%</td></tr></tbody></table></div></div></div><a class="namedAnchor" name="kapX"></a><a class="namedAnchor" name="kapx"></a><div data-level="1" data-id="KAPITTEL_10" data-refID="kapX" class="morTag_bz center kapittel" id="KAPITTEL_10"><h2 class="  ">X</h2><p data-uid="0" class="morTag_am no-text-indent avsnitt">I <a data-id="forskrift/2007-12-28-1753" class=" reference" href="/forskrift/2007-12-28-1753">forskrift 28. desember 2007 nr. 1753 om krav til elektrisitetsmålere</a> gjøres følgende endring:<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt">§ 41a (ny) skal lyde:</p><a class="documentPart_scrollMargin" name="§41a"></a><a name="PARAGRAF_41a"></a><div data-id="PARAGRAF_41a" class="morTag_xp display-only paragraf" id="PARAGRAF_41a"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 41a.</span><span class=" paragrafTittel "><em class=" ">Unntak fra meldingsplikt ved plombebrudd</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">For elektrisitetsmålere gjøres det unntak fra plikten til å melde om plombebrudd i henhold til <a data-id="forskrift/2007-12-20-1723/§5-5" class=" reference" href="/forskrift/2007-12-20-1723/%C2%A75-5">forskrift om målenheter og måling § 5-5 andre</a> og <a data-id="forskrift/2007-12-20-1723/§5-5" class=" reference" href="/forskrift/2007-12-20-1723/%C2%A75-5">fjerde ledd</a>.</p></div></div><a class="namedAnchor" name="kapXI"></a><a class="namedAnchor" name="kapxi"></a><div data-level="1" data-id="KAPITTEL_11" data-refID="kapXI" class="morTag_bz center kapittel" id="KAPITTEL_11"><h2 class="  ">XI</h2><p data-uid="0" class="morTag_a avsnitt">Endringene trer i kraft 1. januar 2025.</p></div></div></div></div>
+		</div>
+	</div>
+	<ul class="pager">
+
+		<li class="previous">
+        
+		</li>
+				<li class="complete">
+
+				</li>
+		<li class="next ">
+
+		</li>
+	</ul>
+
+
+	</div> <!-- / Wrapper-->
+
+	<div class="modal fade" id="deleModal" tabindex="-1" role="dialog" aria-labelledby="del" aria-hidden="true">
+		<div class="modal-dialog">
+			<div class="modal-content">
+				<div class="modal-header">
+					<button type="button" class="close" data-dismiss="modal" aria-hidden="true">&times;</button>
+					<p id="del" class="modal-title">Del dokument</p>
+				</div>
+						<div class="modal-body">
+							<input id="urlTextInput" aria-label="Lenken som fører til denne siden" class="form-control dele-url" value="https://lovdata.no/LTI/forskrift/2024-12-12-3135" autoselect/>
+							<a class="btn btn-primary btn-block URL" tabindex="0" role="button">Kopier URL</a>
+							<a class="btn btn-primary btn-block twitter" href="" target="_blank" role="button">Del på X</a>
+							<a class="btn btn-primary btn-block facebook" href="" target="_blank" role="button">Del på Facebook</a>
+							<a class="btn btn-primary btn-block linkedin" href="" target="_blank" role="button">Del på LinkedIn</a>
+							<a class="btn btn-primary btn-block email" href="" role="button">Del på e-post</a>
+						</div>
+			</div>
+			<!-- /.modal-content -->
+		</div>
+		<!-- /.modal-dialog -->
+	</div><!-- /.modal -->
+
+</main>
+
+	<script type="text/javascript">
+		$('.btn.btn-primary.btn-block.URL').click(function () {
+			$(".btn.btn-primary.btn-block.URL").select();
+			// Copy text to clipboard
+			document.execCommand('copy');
+		});
+		$(document).ready(function () {
+			var isSafari = /Safari/.test(navigator.userAgent) && /Apple Computer/.test(navigator.vendor);
+			if (navigator.userAgent.match(/(iPhone|iPod|iPad)/i) || isSafari) { // iOS + Safari does not like to have this decoded
+			} else if (location.hash != '' && decodeURIComponent(location.hash) != location.hash) {
+				location.hash = decodeURIComponent(location.hash);
+			} else if (window.location.hash == '') {
+			}
+		});
+	</script>
+
+
+
+<aside role="region" aria-labelledby="faq" class="help closed hidden-xs">
+	<h1 class="sr-only" id="faq">Brukerveiledning</h1>
+	<div class="open-help">
+		<button aria-label="Åpne informasjon om brukerveiledning" aria-expanded="false">
+			<span aria-hidden="true" class="toggle-open ss-icon ss-symbolicons-block">&#x2753;</span>
+			<span aria-hidden="true" class="toggle-close ss-icon ss-symbolicons-block">&#x2421;</span>
+		</button>
+		<noscript>
+			<a aria-label="Gå til hjelpeside" class="open-help-noscript" href="/info/faq"></a>
+		</noscript>
+	</div>
+	<div class="help-container hiddenSidePanel" aria-hidden="true">
+		<h2>Trenger du brukerveiledning?</h2>
+		<p><a class="infolink" href="/info/faq">Få svar på ofte stilte spørsmål her (FAQ)</a></p>
+		<p>Lovdata kan dessverre ikke svare på spørsmål angående juridiske problemer. Lovdata kan heller ikke bidra med å tolke regelverket eller finne frem til rettsregler som passer i et bestemt tilfelle. Kontakt den offentlige etaten spørsmålet gjelder, eventuelt advokat eller rettshjelper hvis du har behov for slik bistand.</p>
+
+		<h2>Fant du ikke det du lette etter?</h2>
+		<p>Send en e-post til <a class="infolink" href="mailto:support@lovdata.no">support@lovdata.no</a></p>
+	</div>
+</aside>
+<footer class="footer">
+	<a href="/info/personvern#cookies" class="cookieInfo" aria-hidden="true"><i class="ss-icon ss-symbolicons-line">&#x1F36A;</i><span class="cookie-label">Om informasjonskapsler</span></a>
+	<ul class="footer-nav">
+		<li><a lang="en" href="/info/information_in_english">Information in English</a></li>
+		<li class="ld-hidden-xs"><p tabindex="0" class="popover-parent" data-placement="top" data-toggle="popover" data-trigger="focus hover" title="" data-content="Hold inne Ctrl-tasten (Cmd-tasten på Mac). Trykk samtidig på + for å forstørre eller - for å forminske.">Juster tekststørrelse<span class="sr-only">Hold inne Ctrl-tasten (Cmd-tasten på Mac). Trykk samtidig på + for å forstørre eller - for å forminske.</span></p></li>
+		<li class="visible-xs"><a href="/info/faq">Hjelp</a></li>
+		<li><a href="/info/kontakt">Kontakt</a></li>
+		<li><a href="/info/brukeravtale">Brukeravtale</a></li>
+	</ul>
+</footer>
+
+	</body>
+</html>
+

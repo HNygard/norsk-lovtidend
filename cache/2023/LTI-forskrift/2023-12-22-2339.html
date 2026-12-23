@@ -1,0 +1,472 @@
+
+<!DOCTYPE html
+>
+<html lang="no" class="no-js">
+
+<head>
+	
+	<!-- Le styles --><link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Caveat">
+	<!-- Modaal -->
+	<link rel="stylesheet" href="/resources/css/modaal.min.css"><!--[if lt IE 9]><![endif]--><!-- Le scripts --><script>
+			var dev = false;
+		</script>
+		<!-- Plausible -->
+		<script defer data-domain="lovdata.no" src="https://plausible.io/js/plausible.js"></script>
+		<!-- End Plausible --><!-- Modaal --><link rel="icon" href="/resources/img/logo/new/lovdata-logosymbol-stortingsrod.svg" type="image/svg+xml" sizes="16x16 32x32 48x48 64x64">
+	<link rel="apple-touch-icon-precomposed" href="/resources/img/logo/new/lovdata-logosymbol-stortingsrod.svg" type="image/svg+xml" sizes="152x152">
+	<link rel="apple-touch-icon" href="/resources/img/logo/new/lovdata-logosymbol-stortingsrod.svg" type="image/svg+xml" sizes="152x152">
+
+	<meta charset="utf-8">
+	<title>Forskrift om endring i forskrift om fartsskriververksteder - Lovdata</title>
+	<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5">
+	<meta name="google-site-verification" content="ENJVlOsNC5zBiaC_PChgiRbBrUBjN6P-Owo6nwS9--Q"/>
+	<meta name="application-name" content="Lovdata"/>
+	<meta property="fb:admins" content="711945576, 714678011"/>
+		<meta name="robots" content="noodp">
+		<meta name="description" content="Forskrift om endring i forskrift om fartsskriververksteder">
+		<meta name="twitter:card" content="summary"/>
+		<meta name="twitter:description" content="Forskrift om endring i forskrift om fartsskriververksteder">
+		<meta name="twitter:site" content="@lovdata"/>
+		<meta name="twitter:title" content="Forskrift om endring i forskrift om fartsskriververksteder"/>
+</head>
+
+	<body class="template-document">
+
+	<div aria-hidden="true" class="print-logo">
+		<img src="/resources/img/logo/new/lovdata-logo-primaer.svg" alt="Lovdata-logo"/>
+	</div>
+
+	<div id="skiplinks">
+		<a href="#main-content">Til hovedinnhold</a>
+	</div>
+
+<header>
+	<div class="ld-navbar" id="ld-navbar">
+
+		<a class="logo" href="/" aria-label="Til forsiden"></a>
+
+				<button class="open-search" aria-label="Åpne søk">
+			<i class="ss-icon ss-symbolicons-block" aria-hidden="true">&#x1F50D;</i>
+		</button>
+
+		<div class="middleContainer">
+			<a tabindex="0" role="button" aria-label="Åpne/lukk meny" class="menu_toggler" aria-expanded="false">
+				<span></span>
+			</a>
+
+			<form class="mainSearch" role="search" id="sok" action="/sok" METHOD="get">
+
+
+				<script>
+					document.addEventListener("DOMContentLoaded", function () {
+						const searchInput = document.getElementById("globSearch");
+						const form = document.querySelector("form");
+
+						form.addEventListener("submit", function () {
+							searchInput.classList.add("loading");
+						});
+
+						searchInput.addEventListener('keydown', event => { //Turn textarea into input.
+							if (event.code === 'Enter') {
+								event.preventDefault();
+								form.submit();
+								searchInput.classList.add("loading");
+							}
+						});
+					});
+
+					var searchInDocumentPlaceholder = '';
+					var searchInDocument = '';
+
+					// JavaScript function to monitor input and apply changes
+					document.addEventListener("DOMContentLoaded", function () {
+						const searchInput = document.getElementById("globSearch");
+						const form = document.getElementById("sok");
+						const wordCounter = document.getElementById("word-counter");
+						const freeSearchHelpText = document.getElementById("freesearch-help-text");
+						const bottomInfo = document.getElementById("search-bottom-info");
+
+						searchInput.placeholder = 'Søk med opp til fem søkeord eller skriv lengre for å gjøre et frisøk'
+
+						// Handle changes to the form class and action
+						searchInput.addEventListener("input", function () {
+							var startsWithQuote = (searchInput.value.startsWith("\"") || searchInput.value.startsWith("\'") || searchInput.value.startsWith("«"));
+							var blankSpaceCount = (searchInput.value.match(/ ./g) || []).length;
+							if (blankSpaceCount !== 0) {
+								blankSpaceCount += 1;
+							}
+
+							if (blankSpaceCount > 5 && !startsWithQuote) {
+								wordCounter.style.visibility = "visible"
+								searchInput.classList.add("expanded");
+
+								// Change the form action to "/frisok"
+								form.setAttribute("action", "/frisok");
+								form.setAttribute("method", "POST");
+								wordCounter.innerHTML = searchInput.value.length + "/500";
+								freeSearchHelpText.innerHTML = 'Nå gjør du et frisøk. Du kan stille et spørsmål, forklare en situasjon eller beskrive hva du leter etter.'
+								searchInput.classList.add("frisok-icon")
+							} else {
+								if (blankSpaceCount === 0) {
+									bottomInfo.style.display = "none"
+								} else {
+									bottomInfo.style.display = "flex"
+									wordCounter.innerHTML = blankSpaceCount + "/5";
+									freeSearchHelpText.innerHTML = 'Bruk mer enn fem søkeord for å gjøre et frisøk.'
+								}
+
+								searchInput.classList.remove("expanded");
+								searchInput.classList.remove("frisok-icon")
+
+								form.setAttribute("action", "/sok"); // Set the form action back to "/sok"
+								form.setAttribute("method", "GET");
+							}
+						});
+
+						const updateHeightOfSearchBox = () => {
+							var expandedSearchField = 0
+							searchInput.style.height = 'auto';
+							const newHeightOfInput = expandedSearchField + searchInput.scrollHeight;
+							searchInput.style.height = newHeightOfInput + 'px';
+						};
+						searchInput.addEventListener('input', updateHeightOfSearchBox);
+					});
+				</script>
+
+				<div class="search">
+					<label class="sr-only" for="globSearch">Søketekst</label>
+					<span class="search-box-container">
+						<div class="search-box-container-absolute">
+							<textarea class="search-input" type="text" id="globSearch" name="q"
+							
+							placeholder="Søk med opp til fem søkeord eller skriv lengre for å gjøre et frisøk"></textarea>
+							<div class="search-bottom-info" id="search-bottom-info">
+								<div class="freesearch-help-text" id="freesearch-help-text"></div>
+								<div class="word-counter" id="word-counter" title="Dersom du bruker mer enn fem søkeord vil du utføre et frisøk"></div>
+							</div>
+						</div>
+					</span>
+					<input type="submit" class="submit" value="Søk">
+					<div class="close-mobile-search">Avbryt</div>
+				</div>
+			</form>
+		</div>
+		<a class="pro-login" href="/pro&#x2f;LTI&#x2f;forskrift&#x2f;2023-12-22-2339" title="Logg inn"><span>Logg inn</span><i class="ss-icon ss-symbolicons-block">&#x1F512;</i></a>
+	</div>
+</header>
+	<nav aria-labelledby="menuHeader">
+		<h1 class="sr-only" id="menuHeader">Hovedmeny</h1>
+		<!-- Menu content -->
+		<div class="leftPanel">
+		<div class="left-menu" aria-hidden="true">
+			<div class="menu-item-container hidden">
+				<ul class="top-level-menu">
+					<li class="resIcon top-level">
+						<div class="gmi-container leftIcon">
+							<button class="gliding-menu-item menuTgl" aria-expanded="false">Rettskilder</button>
+						</div>
+						<ul class="second-level-menu hiddenSubMenu" aria-hidden="true">
+							<li class="lovIcon second-level-icon resources">
+								<div class="gmi-container leftIcon">
+									<a class="gliding-menu-item" href="/register/lover">Lover</a>
+								</div>
+							</li>
+							<li class="sntForIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/forskrifter">Sentrale forskrifter mv.</a></div>
+							</li>
+							<li class="lokForIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/lokaleForskrifter">Lokale forskrifter</a></div>
+							</li>
+							<li class="ltIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/lovtidend">Norsk Lovtidend</a></div>
+							</li>
+							<li class="storVedIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/stortingsvedtak">Stortingsvedtak</a></div>
+							</li>
+							<li class="eosIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/eosAvtalen">EØS-avtalen</a></div>
+							</li>
+							<li class="traIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/traktater">Norges traktater</a></div>
+							</li>
+							<li class="decIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/avgjørelser">Rettsavgjørelser</a></div>
+							</li>
+							<li class="trrIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/trygderetten">Trygderettssaker</a></div>
+							</li>
+							<li class="tarIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/tariffavtaler">Tariffavtaler</a></div>
+							</li>
+							<li class="forarbeidIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/husleietvistutvalget">Husleietvistutvalget</a></div>
+							</li>
+							<li class="forarbeidIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/personvernnemnda">Personvernnemnda</a></div>
+							</li>
+							<li class="sphIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/sph">Statens Personalhåndbok</a></div>
+							</li>
+							<li class="lovIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/loverEngelsk">Translated acts</a></div>
+							</li>
+							<li class="sntForIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/forskrifterEngelsk">Translated regulations</a></div>
+							</li>
+							<li class="decIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/avgjørelserEngelsk">Translated decisions</a></div>
+							</li>
+						</ul>
+					</li>
+					<li class="servIcon top-level">
+						<div class="gmi-container leftIcon">
+							<button class="gliding-menu-item menuTgl">Tjenester</button>
+						</div>
+						<ul class="second-level-menu hiddenSubMenu" aria-hidden="true">
+							<li class="proIcon second-level-icon">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="https://pro.lovdata.no">Lovdata Pro</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="https://www.europalov.no">Europalov.no</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/api">API</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/rss">RSS-feed</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/eli">ELI (beta)</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/publikasjoner">E-publikasjoner</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/tjenester/tidsskrift">Tidsskrifter</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="https://hjelp.lovdata.no/article/170-sokeoppdrag-og-utskrifter">Søkeoppdrag</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="http://hjelp.lovdata.no/article/97-kursinformasjon">Kurs</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/eksamen">Eksamen</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/landslov">Landsloven</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/22juli">22. juli-saken</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/advokater">Advokatoversikt</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/lenker">Lenker</a>
+								</div>
+							</li>
+						</ul>
+					</li>
+					<li class="infIcon top-level">
+						<div class="gmi-container leftIcon">
+							<button class="gliding-menu-item menuTgl">Om Lovdata</button>
+						</div>
+						<ul class="second-level-menu hiddenSubMenu" aria-hidden="true">
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/om_lovdata">Generell informasjon</a></div>
+							</li>
+							<li>
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/brukeravtale">Brukeravtale</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/redaktoransvar">Redaktøransvar</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/kontakt">Kontakt oss</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/milopolicy">Miljøpolicy</a></div>
+							</li>
+						</ul>
+					</li>
+				</ul>
+
+				<ul class="top-level-menu">
+					<li class="menuItm grlIcon top-level btmIcon">
+						<div class="gmi-container leftIcon"><a class="gliding-menu-item grl" href="https://grunnloven.lovdata.no">Grunnloven</a></div>
+					</li>
+					<li class="menuItm cookIcon top-level btmIcon">
+						<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/info/personvern">Personvern</a></div>
+					</li>
+					<li class="menuItm linkedinIcon top-level btmIcon">
+						<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="https://www.linkedin.com/company/lovdata/">Linkedin</a></div>
+					</li>
+				</ul>
+			</div>
+		</div>
+		</div>
+	</nav>
+
+<main id="main-content" class="docMain">
+
+
+	<script type="text/javascript">
+		var documentURL = "/dokument/LTI/forskrift/2023-12-22-2339";
+	</script>
+
+	<section aria-labelledby="toolHeader">
+		<h1 class="sr-only" id="toolHeader">Verktøylinje</h1>
+		<div class="fixed-header">
+			<div class="dropdown-wrap">
+				<div class="bgcDoc">
+					<p aria-hidden="true">Forskrift om endring i forskrift om fartsskriververksteder</p>
+				</div>
+			</div>
+			<a class="open-meta-list open-meta-list-dropdown"><i class="ss-icon  ss-symbolicons-block">&#xEE00;</i></a>
+			<ul class="meta-list">
+				<li>
+					<a role="button" aria-label="Skriv ut" href="javascript:print()" class="tooltip-parent" data-toggle="tooltip" data-placement="bottom" title="Skriv ut"><i aria-hidden="true" class="ss-icon ss-symbolicons-block">&#x2399;</i></a>
+				</li>
+						<li>
+							<a role="button" tabindex="0" aria-label="Del dokument" class="tooltip-parent share-dokument" data-toggle="tooltip" data-placement="bottom" title="Del dokument" data-id="https://lovdata.no/LTI/forskrift/2023-12-22-2339"><i aria-hidden="true" class="ss-icon  ss-symbolicons-block">&#xF601;</i></a>
+						</li>
+			</ul>
+			<ul class="meta-list-dropdown">
+				<li class="mobile-only"><a><i class="ss-icon ss-symbolicons-block">&#x2399;</i>Skriv ut</a></li>
+						<li><a tabindex="0" role="button" class="share-dokument" data-id="https://lovdata.no/LTI/forskrift/2023-12-22-2339"><i aria-hidden="true" class="ss-icon  ss-symbolicons-block">&#xF601;</i>Del dokument</a></li>
+			</ul>
+		</div>
+
+	</section>
+
+
+	<div class="outer-main-content specialDoc gazetteBorder ">
+				<div class="docStatusBanner gazette"><p>Opprinnelig kunngjort versjon</p></div>
+				<div class="printDocStatusBanner gazette"><p>Opprinnelig kunngjort versjon</p></div>
+		<div class="lt-inner-main-content main-content" > 
+			<div class="header inner-max-width">
+				<p class="hjemmel small gray"></p>
+			</div>
+
+			<div id="map" class="map"></div>
+
+<div id="maincolOneColumn"><div id="lovdataDocument" class=" commentWidget desktop"><div class="lt-ajour-varsel"><a href="/static/lovtidend/ltavd1/2023/sf-20231222-2339.pdf" target="blank" role="button" class="btn btn-default docView"><img src="/resources/images/blue-document-pdf.png" alt="PDF-ikon" class="freeBtnIcon"/>PDF-versjon</a><a href="/static/lovtidend/ltavd1/2023/sf-20231222-2339.pdf.asc" target="blank" role="button" class="btn btn-default docView"><img src="/resources/images/lock.png" alt="Hengelås-ikon" class="freeBtnIcon"/>Signatur</a><a href="/xml/LTI/sf-20231222-2339.xml" target="blank" role="button" class="btn btn-default docView"><img src="/resources/images/blue-document-node.png" alt="Dokument-ikon" class="freeBtnIcon"/>XML-versjon</a></div><div class=" metaWrapper" id="documentMeta"><table style="width:100%" class="metaTitle"><tr><td class="metaTitleEmblem mediumIcons lightgray"><img width="40" style="background-size: 100%" src="/resources/images/document/lovtidend-skjold.png" alt="Norsk Lovtidend logo"/></td><td class="metaTitleText"><h1 aria-labelledby="docStatus">Forskrift om endring i forskrift om fartsskriververksteder</h1></td></tr></table><table class=" meta" style="width:100%"><tbody><tr class="odd"><th class=" metafieldLabel">Dato</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_dato">FOR-2023-12-22-2339</td></tr><tr class="even"><th class=" metafieldLabel">Departement</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_departement">Samferdselsdepartementet</td></tr><tr class="odd"><th class=" metafieldLabel">Ikrafttredelse</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_ikraft">05.01.2024</td></tr><tr class="even"><th class=" metafieldLabel">Endrer</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_endrer"><a data-id="forskrift/2018-09-26-1467" class=" reference" href="/forskrift/2018-09-26-1467">FOR-2018-09-26-1467</a></td></tr><tr class="odd"><th class=" metafieldLabel">Hjemmel</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_hjemmel"><a data-id="lov/1965-06-18-4/§13" class=" reference" href="/lov/1965-06-18-4/%C2%A713">LOV-1965-06-18-4-§13</a>, <a data-id="lov/1965-06-18-4/§14" class=" reference" href="/lov/1965-06-18-4/%C2%A714">LOV-1965-06-18-4-§14</a>, <a data-id="lov/1965-06-18-4/§19b" class=" reference" href="/lov/1965-06-18-4/%C2%A719b">LOV-1965-06-18-4-§19b</a>, <a data-id="lov/1965-06-18-4/§20" class=" reference" href="/lov/1965-06-18-4/%C2%A720">LOV-1965-06-18-4-§20</a>, <a data-id="lov/1965-06-18-4/§21" class=" reference" href="/lov/1965-06-18-4/%C2%A721">LOV-1965-06-18-4-§21</a>, <a data-id="lov/1965-06-18-4/§32" class=" reference" href="/lov/1965-06-18-4/%C2%A732">LOV-1965-06-18-4-§32</a>, <a data-id="lov/1965-06-18-4/§36" class=" reference" href="/lov/1965-06-18-4/%C2%A736">LOV-1965-06-18-4-§36</a>, <a data-id="lov/1965-06-18-4/§43a" class=" reference" href="/lov/1965-06-18-4/%C2%A743a">LOV-1965-06-18-4-§43a</a>, <a data-id="forskrift/2018-05-04-704" class=" reference" href="/forskrift/2018-05-04-704">FOR-2018-05-04-704</a></td></tr><tr class="even"><th class=" metafieldLabel">Kunngjort</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_kunngjort">29.12.2023   kl. 15.05</td></tr><tr class="odd"><th class=" metafieldLabel">Journalnr</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_journalfoert">2023-1619</td></tr></tbody></table></div><div class="metaBottom"></div><hr class="red"/><div id="documentBody"><p data-uid="0" class="morTag_mf small no-text-indent marg"><strong class=" ">Hjemmel:</strong> Fastsatt av Vegdirektoratet 22. desember 2023 med hjemmel i <a data-id="lov/1965-06-18-4/§13" class=" reference" href="/lov/1965-06-18-4/%C2%A713">lov 18. juni 1965 nr. 4 om vegtrafikk (vegtrafikkloven) § 13 fjerde ledd</a>, <a data-id="lov/1965-06-18-4/§14" class=" reference" href="/lov/1965-06-18-4/%C2%A714">§ 14</a>, <a data-id="lov/1965-06-18-4/§19b" class=" reference" href="/lov/1965-06-18-4/%C2%A719b">§ 19b</a>, <a data-id="lov/1965-06-18-4/§20" class=" reference" href="/lov/1965-06-18-4/%C2%A720">§ 20</a>, <a data-id="lov/1965-06-18-4/§21" class=" reference" href="/lov/1965-06-18-4/%C2%A721">§ 21 annet ledd</a>, <a data-id="lov/1965-06-18-4/§32" class=" reference" href="/lov/1965-06-18-4/%C2%A732">§ 32</a>, <a data-id="lov/1965-06-18-4/§36" class=" reference" href="/lov/1965-06-18-4/%C2%A736">§ 36</a> og <a data-id="lov/1965-06-18-4/§43a" class=" reference" href="/lov/1965-06-18-4/%C2%A743a">§ 43a</a>, jf. <a data-id="forskrift/2018-05-04-704" class=" reference" href="/forskrift/2018-05-04-704">delegeringsvedtak 4. mai 2018 nr. 704</a>.</p><a class="namedAnchor" name="kapI"></a><a class="namedAnchor" name="kapi"></a><div data-level="1" data-id="KAPITTEL_1" data-refID="kapI" class="morTag_bz center kapittel" id="KAPITTEL_1"><h2 class="  ">I</h2><p data-uid="0" class="morTag_am no-text-indent avsnitt">I <a data-id="forskrift/2018-09-26-1467" class=" reference" href="/forskrift/2018-09-26-1467">forskrift 26. september 2018 nr. 1467 om fartsskriververksteder</a> gjøres følgende endringer:<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2018-09-26-1467/§1" class=" reference" href="/forskrift/2018-09-26-1467/%C2%A71">§ 1</a> skal lyde:</p><p data-uid="0" class="morTag_a avsnitt"><a data-id="avtale/avt-1992-05-02-1-v7" class=" reference" href="/avtale/avt-1992-05-02-1-v7">EØS-avtalen vedlegg VII</a> nr. 1 (direktiv <a data-id="eu/32005l0036" class=" reference" href="/eu/32005l0036">2005/36/EF</a> endret ved direktiv <a data-id="eu/32006l0100" class=" reference" href="/eu/32006l0100">2006/100/EF</a>, forordning <a data-id="eu/32007r1430" class=" reference" href="/eu/32007r1430">(EF) nr. 1430/2007</a>, forordning <a data-id="eu/32008r0755" class=" reference" href="/eu/32008r0755">(EF) nr. 755/2008</a>, forordning <a data-id="eu/32009r0279" class=" reference" href="/eu/32009r0279">(EF) nr. 279/2009</a>, forordning <a data-id="eu/32011r0213" class=" reference" href="/eu/32011r0213">(EU) nr. 213/2011</a>, forordning <a data-id="eu/32012r0623" class=" reference" href="/eu/32012r0623">(EU) nr. 623/2012</a>, direktiv <a data-id="eu/32013l0025" class=" reference" href="/eu/32013l0025">2013/25/EU</a>, direktiv <a data-id="eu/32013l0055" class=" reference" href="/eu/32013l0055">2013/55/EU</a> og forordning <a data-id="eu/32015r0983" class=" reference" href="/eu/32015r0983">(EU) 2015/983</a>) og vedlegg XIII nr. 19ac (forordning <a data-id="eu/32016r0403" class=" reference" href="/eu/32016r0403">(EU) 2016/403</a>), nr. 21 (forordning <a data-id="eu/31985r3821" class=" reference" href="/eu/31985r3821">(EØF) nr. 3821/85</a> som endret ved forordning (EØF) nr. 3314/90, forordning (EØF) nr. 3572/90, forordning (EØF) nr. 3688/92, forordning <a data-id="eu/31995r2479" class=" reference" href="/eu/31995r2479">(EF) nr. 2479/95</a>, forordning <a data-id="eu/31997r1056" class=" reference" href="/eu/31997r1056">(EF) nr. 1056/97</a>, forordning <a data-id="eu/31998r2135" class=" reference" href="/eu/31998r2135">(EF) nr. 2135/98</a>, forordning <a data-id="eu/32002r1360" class=" reference" href="/eu/32002r1360">(EF) nr. 1360/2002</a>, forordning <a data-id="eu/32004r0432" class=" reference" href="/eu/32004r0432">(EF) nr. 432/2004</a>, forordning <a data-id="eu/32006r0561" class=" reference" href="/eu/32006r0561">(EF) nr. 561/2006</a>, forordning <a data-id="eu/32006r1791" class=" reference" href="/eu/32006r1791">(EF) nr. 1791/2006</a>, forordning <a data-id="eu/32009r0068" class=" reference" href="/eu/32009r0068">(EF) nr. 68/2009</a>, forordning <a data-id="eu/32009r1266" class=" reference" href="/eu/32009r1266">(EU) nr. 1266/2009</a>, forordning <a data-id="eu/32013r0517" class=" reference" href="/eu/32013r0517">(EU) nr. 517/2013</a>, forordning <a data-id="eu/32014r1161" class=" reference" href="/eu/32014r1161">(EU) nr. 1161/2014</a> og forordning <a data-id="eu/32016r0130" class=" reference" href="/eu/32016r0130">(EU) 2016/130</a>), nr. 21a (direktiv <a data-id="eu/32006l0022" class=" reference" href="/eu/32006l0022">2006/22/EF</a> som endret ved direktiv <a data-id="eu/32009l0004" class=" reference" href="/eu/32009l0004">2009/4/EF</a>, direktiv <a data-id="eu/32009l0005" class=" reference" href="/eu/32009l0005">2009/5/EF</a> og forordning <a data-id="eu/32016r0403" class=" reference" href="/eu/32016r0403">(EU) 2016/403</a>), nr. 21b (forordning <a data-id="eu/32014r0165" class=" reference" href="/eu/32014r0165">(EU) nr. 165/2014</a>, som endret ved forordning <a data-id="eu/32020r1054" class=" reference" href="/eu/32020r1054">(EU) 2020/1054</a>), nr. 21ba (forordning <a data-id="eu/32016r0068" class=" reference" href="/eu/32016r0068">(EU) 2016/68</a>, som endret ved forordning <a data-id="eu/32017r1503" class=" reference" href="/eu/32017r1503">(EU) 2017/1503</a>), nr. 21bb (forordning <a data-id="eu/32016r0799" class=" reference" href="/eu/32016r0799">(EU) 2016/799</a>, som endret ved forordning <a data-id="eu/32018r0502" class=" reference" href="/eu/32018r0502">(EU) 2018/502</a>, forordning <a data-id="eu/32020r0158" class=" reference" href="/eu/32020r0158">(EU) 2020/158</a> og forordning <a data-id="eu/32021r1228" class=" reference" href="/eu/32021r1228">(EU) 2021/1228</a>), nr. 24e (forordning <a data-id="eu/32006r0561" class=" reference" href="/eu/32006r0561">(EF) nr. 561/2006</a> som endret ved forordning <a data-id="eu/32009r1073" class=" reference" href="/eu/32009r1073">(EF) nr. 1073/2009</a>, forordning <a data-id="eu/32014r0165" class=" reference" href="/eu/32014r0165">(EU) nr. 165/2014</a> og forordning <a data-id="eu/32020r1054" class=" reference" href="/eu/32020r1054">(EU) 2020/1054</a>), nr. 24eb (forordning <a data-id="eu/32010r0581" class=" reference" href="/eu/32010r0581">(EU) nr. 581/2010</a>) og nr. 21bc (forordning <a data-id="eu/32017r0548" class=" reference" href="/eu/32017r0548">(EU) 2017/548</a>).<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2018-09-26-1467/§2" class=" reference" href="/forskrift/2018-09-26-1467/%C2%A72">§ 2</a> skal lyde:</p><a class="documentPart_scrollMargin" name="§2"></a><a name="PARAGRAF_2"></a><div data-id="PARAGRAF_2" class="morTag_xp display-only paragraf" id="PARAGRAF_2"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 2.</span><span class=" paragrafTittel "><em class=" ">Virkeområde</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Forskriften gjelder enhver virksomhet og person som skal utføre arbeid med fartsskrivere og tilhørende komponenter, jf. § 3.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt">Gjeldende <a data-id="forskrift/2018-09-26-1467/§3" class=" reference" href="/forskrift/2018-09-26-1467/%C2%A73">§ 3</a> oppheves.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt">Nåværende <a data-id="forskrift/2018-09-26-1467/§4" class=" reference" href="/forskrift/2018-09-26-1467/%C2%A74">§ 4</a> blir ny <a data-id="forskrift/2018-09-26-1467/§3" class=" reference" href="/forskrift/2018-09-26-1467/%C2%A73">§ 3</a> og skal lyde:</p></div><a class="documentPart_scrollMargin" name="§3"></a><a name="PARAGRAF_3"></a><div data-id="PARAGRAF_3" class="morTag_xp display-only paragraf" id="PARAGRAF_3"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 3.</span><span class=" paragrafTittel "><em class=" ">Godkjenning av fartsskriververksted</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Statens vegvesen gir verksted som oppfyller vilkårene i dette kapitlet godkjenning til å installere, aktivere, kalibrere, etterprøve, kontrollere og reparere fartsskrivere og tilhørende komponenter.</p><p data-uid="0" class="morTag_a avsnitt">Godkjent fartsskriververksted har krav på å få utstedt godkjenningsskilt og godkjenningsbevis. Godkjenningsskiltet skal være plassert godt synlig for publikum.</p><p data-uid="0" class="morTag_a avsnitt">Statens vegvesen registrerer opplysninger om verksted i sitt elektroniske register.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt">Gjeldende <a data-id="forskrift/2018-09-26-1467/§5" class=" reference" href="/forskrift/2018-09-26-1467/%C2%A75">§ 5</a> blir ny <a data-id="forskrift/2018-09-26-1467/§4" class=" reference" href="/forskrift/2018-09-26-1467/%C2%A74">§ 4</a> og skal lyde:</p></div><a class="documentPart_scrollMargin" name="§4"></a><a name="PARAGRAF_4"></a><div data-id="PARAGRAF_4" class="morTag_xp display-only paragraf" id="PARAGRAF_4"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 4.</span><span class=" paragrafTittel "><em class=" ">Krav til lokaler</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Lokaler som skal benyttes av godkjent fartsskriververksted etter denne forskriften skal være egnet til formålet og ha nødvendige tillatelser.</p><p data-uid="0" class="morTag_a avsnitt">Ambulerende verkstedsvirksomhet (verkstedvirksomhet utøvd utenfor virksomhetens lokaler) kan finne sted, men kun hvis de krav som følger av forordningen og denne forskrift ivaretas.</p><p data-uid="0" class="morTag_a avsnitt">Statens vegvesen fastsetter nærmere vilkår for adgangen til å utføre ambulerende verkstedvirksomhet, herunder til omfanget, kompetanse, lokasjoner, verktøy og utstyr.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt">Gjeldende <a data-id="forskrift/2018-09-26-1467/§6" class=" reference" href="/forskrift/2018-09-26-1467/%C2%A76">§ 6</a> blir ny <a data-id="forskrift/2018-09-26-1467/§5" class=" reference" href="/forskrift/2018-09-26-1467/%C2%A75">§ 5</a>.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt">Gjeldende <a data-id="forskrift/2018-09-26-1467/§7" class=" reference" href="/forskrift/2018-09-26-1467/%C2%A77">§ 7</a> blir ny <a data-id="forskrift/2018-09-26-1467/§6" class=" reference" href="/forskrift/2018-09-26-1467/%C2%A76">§ 6</a> og skal lyde:</p></div><a class="documentPart_scrollMargin" name="§6"></a><a name="PARAGRAF_6"></a><div data-id="PARAGRAF_6" class="morTag_xp display-only paragraf" id="PARAGRAF_6"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 6.</span><span class=" paragrafTittel "><em class=" ">Plomberingsverktøy</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Plombering skal foretas med plomberingsverktøy godkjent av Statens vegvesen. Godkjent fartsskriververksted tildeles plombenummer av Statens vegvesen. Fartsskriververksted skal på forespørsel fra Statens vegvesen oppgi hvor mange plomberingsverktøy det har. Tap eller tyveri av plomberingsverktøy skal meldes fra skriftlig til Statens vegvesen.</p><p data-uid="0" class="morTag_a avsnitt">Plomberingsverktøy skal oppbevares nedlåst i sikkerhetsskap eller lignende i tilknytning til verkstedet når det ikke er i bruk.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt">Gjeldende <a data-id="forskrift/2018-09-26-1467/§8" class=" reference" href="/forskrift/2018-09-26-1467/%C2%A78">§ 8</a> blir ny <a data-id="forskrift/2018-09-26-1467/§7" class=" reference" href="/forskrift/2018-09-26-1467/%C2%A77">§ 7</a> og skal lyde:</p></div><a class="documentPart_scrollMargin" name="§7"></a><a name="PARAGRAF_7"></a><div data-id="PARAGRAF_7" class="morTag_xp display-only paragraf" id="PARAGRAF_7"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 7.</span><span class=" paragrafTittel "><em class=" ">Krav til utstyr for datahåndtering</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Verkstedets datautstyr skal kunne behandle data fra fartsskriveren og verkstedkortet i henhold til forordning <a data-id="eu/31985r3821" class=" reference" href="/eu/31985r3821">(EØF) nr. 3821/85</a> vedlegg IB, tillegg 7 og forordning <a data-id="eu/32014r0165" class=" reference" href="/eu/32014r0165">(EU) 165/2014</a> artikkel 7. Dataoverføring skal skje på en slik måte at sikkerhetselementene som beskytter dataenes integritet og ekthet er intakte.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt">Gjeldende <a data-id="forskrift/2018-09-26-1467/§9" class=" reference" href="/forskrift/2018-09-26-1467/%C2%A79">§ 9</a> blir ny <a data-id="forskrift/2018-09-26-1467/§8" class=" reference" href="/forskrift/2018-09-26-1467/%C2%A78">§ 8</a>. Det gjøres følgende endringer i <a data-id="forskrift/2018-09-26-1467/§8" class=" reference" href="/forskrift/2018-09-26-1467/%C2%A78">§ 8 første ledd</a>:</p><p data-uid="0" class="morTag_a avsnitt">Godkjent fartsskriververksted skal ha en ansvarlig leder og stedfortreder. Ansvarlig leder skal være heltidsbeskjeftiget og oppfylle kompetansekravene til mekaniker etter <a data-id="forskrift/2018-09-26-1467/§9" class=" reference" href="/forskrift/2018-09-26-1467/%C2%A79">§ 9</a>.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt">Gjeldende <a data-id="forskrift/2018-09-26-1467/§10" class=" reference" href="/forskrift/2018-09-26-1467/%C2%A710">§ 10</a> blir ny <a data-id="forskrift/2018-09-26-1467/§9" class=" reference" href="/forskrift/2018-09-26-1467/%C2%A79">§ 9</a>.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt">Gjeldende <a data-id="forskrift/2018-09-26-1467/§11" class=" reference" href="/forskrift/2018-09-26-1467/%C2%A711">§ 11</a> blir ny <a data-id="forskrift/2018-09-26-1467/§10" class=" reference" href="/forskrift/2018-09-26-1467/%C2%A710">§ 10</a> og skal lyde:</p></div><a class="documentPart_scrollMargin" name="§10"></a><a name="PARAGRAF_10"></a><div data-id="PARAGRAF_10" class="morTag_xp display-only paragraf" id="PARAGRAF_10"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 10.</span><span class=" paragrafTittel "><em class=" ">Krav til skikkethet</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Virksomhet som søker om godkjenning, må godtgjøre med ordinær politiattest at dens ansvarlige leder og stedfortreder har slik vandel at de finnes skikket til å ivareta fartsskriververkstedets plikter og krav. Straff for uriktig forklaring til offentlig myndighet, dokumentfalsk, vinningslovbrudd eller økonomisk kriminalitet vil særlig kunne medføre at ansvarlig leder eller stedfortreder ikke anses skikket.</p><p data-uid="0" class="morTag_a avsnitt">Politiattesten som fremlegges kan ikke være eldre enn 3 måneder.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt">Ny <a data-id="forskrift/2018-09-26-1467/§11" class=" reference" href="/forskrift/2018-09-26-1467/%C2%A711">§ 11</a> skal lyde:</p></div><a class="documentPart_scrollMargin" name="§11"></a><a name="PARAGRAF_11"></a><div data-id="PARAGRAF_11" class="morTag_xp display-only paragraf" id="PARAGRAF_11"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 11.</span><span class=" paragrafTittel "><em class=" ">Elektronisk register</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Statens vegvesen registrerer opplysninger, herunder personopplysninger, om ansvarlige ledere, stedfortredere og mekanikere i sitt elektroniske register i forbindelse med søknader, godkjenninger, tilsyn og reaksjoner.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt">Gjeldende <a data-id="forskrift/2018-09-26-1467/§13" class=" reference" href="/forskrift/2018-09-26-1467/%C2%A713">§ 13</a> oppheves.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt">Nåværende <a data-id="forskrift/2018-09-26-1467/§14" class=" reference" href="/forskrift/2018-09-26-1467/%C2%A714">§ 14</a> blir ny <a data-id="forskrift/2018-09-26-1467/§13" class=" reference" href="/forskrift/2018-09-26-1467/%C2%A713">§ 13</a> og skal lyde:</p></div><a class="documentPart_scrollMargin" name="§13"></a><a name="PARAGRAF_13"></a><div data-id="PARAGRAF_13" class="morTag_xp display-only paragraf" id="PARAGRAF_13"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 13.</span><span class=" paragrafTittel "><em class=" ">Sikkerhetsrelaterte plikter for fartsskriververksted</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Fartsskriververksted skal sikre at fartsskrivere, tilhørende komponenter, kjøre- og hviletidsdata og data om utført arbeid på fartsskrivere håndteres og oppbevares slik at risikoen for manipulasjon, misbruk, tap eller ødeleggelse minimeres. Kjøre- og hviletidsdata og data om utført arbeid på fartsskrivere som er lagret på den enkelte mekanikers verkstedkort og i fartsskriveren, overføres og lagres på en sikker måte i et eksternt lagringsmedium hos verkstedet. Utrangerte fartsskrivere skal håndteres slik at risikoen for uautorisert tilgang til data minimeres.</p><p data-uid="0" class="morTag_a avsnitt">Dersom virksomheten overdras fullt ut til annet godkjent fartsskriververksted, skal data fra fartsskrivere og alle kontrollskjemaer overføres til dette verkstedet. Dersom fartsskriververkstedet opphører eller overdras fullt ut til annet verksted som ikke er godkjent fartsskriververksted, skal data fra fartsskriveren overføres til rette eier eller Statens vegvesen. Alle kontrollskjemaer skal oversendes til Statens vegvesen.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt">Gjeldende <a data-id="forskrift/2018-09-26-1467/§15" class=" reference" href="/forskrift/2018-09-26-1467/%C2%A715">§ 15</a> blir ny <a data-id="forskrift/2018-09-26-1467/§14" class=" reference" href="/forskrift/2018-09-26-1467/%C2%A714">§ 14</a> og skal lyde:</p></div><a class="documentPart_scrollMargin" name="§14"></a><a name="PARAGRAF_14"></a><div data-id="PARAGRAF_14" class="morTag_xp display-only paragraf" id="PARAGRAF_14"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 14.</span><span class=" paragrafTittel "><em class=" ">Krav til etablering og ajourhold av kvalitetsstyringssystem</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Den som er gitt godkjenning som fartsskriververksted skal etablere og ajourholde et kvalitetsstyringssystem for fartsskriververkstedets aktiviteter knyttet til fartsskrivere slik dette er definert i denne forskrift og nærmere avgrenses i Statens vegvesens vedtak om godkjenning. Systemet skal utarbeides og ajourholdes i samarbeid med ansvarlig leder og personale.</p><p data-uid="0" class="morTag_a avsnitt">Formålet med kvalitetsstyringssystemet er å sikre riktig kvalitet på arbeidet, at arbeid på fartsskrivere oppfyller kravene i denne forskrift og gjennom kontinuerlig forbedring bidrar til økt kundetilfredshet.</p><p data-uid="0" class="morTag_a avsnitt">Kvalitetsstyringssystemet skal inneholde nødvendige beskrivelser, prosedyrebeskrivelser og krav til registreringer for å sikre formålet. Med prosedyrebeskrivelse menes et dokument som angir fremgangsmåten for å utføre en aktivitet eller arbeidsprosess. Med registreringer menes et dokument som beviser oppnådd resultat eller gjennomførte aktiviteter.</p><p data-uid="0" class="morTag_a avsnitt">Ansvarlig leder plikter å føre tilsyn med at arbeidet organiseres og gjennomføres slik dette er fastsatt i kvalitetsstyringssystemet.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt">Gjeldende <a data-id="forskrift/2018-09-26-1467/§16" class=" reference" href="/forskrift/2018-09-26-1467/%C2%A716">§ 16</a> blir ny <a data-id="forskrift/2018-09-26-1467/§15" class=" reference" href="/forskrift/2018-09-26-1467/%C2%A715">§ 15</a> og skal lyde:</p></div><a class="documentPart_scrollMargin" name="§15"></a><a name="PARAGRAF_15"></a><div data-id="PARAGRAF_15" class="morTag_xp display-only paragraf" id="PARAGRAF_15"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 15.</span><span class=" paragrafTittel "><em class=" ">Utforming og innhold av kvalitetsstyringssystemet</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Kvalitetsstyringssystemet skal minimum inneholde følgende:</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">a.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Beskrivelse av hvordan arbeidet på fartsskrivere er organisert; hvilke roller som inngår, hvilke oppgaver (arbeidsinstruks) som er knyttet til de ulike rollene og hvem som til enhver tid innehar de ulike rollene.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">b.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Beskrivelse av hvilke krav til kompetanse som gjelder ved tilsetting i de ulike rollene, virksomhetens plan for vedlikehold av kompetanse samt registreringer av de ansattes faktiske kompetanse.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">c.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Oversikt over utstyr, plombeutstyr og plombenummer som tilhører fartsskriververkstedet og prosedyrebeskrivelse for oppbevaring av plombeverktøy, installasjonsplater og annet utstyr som kan endre innstillingene til fartsskriveren.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">d.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Beskrivelse av hvilke tjenester virksomheten tilbyr, registreringer av eventuelle samarbeidsavtaler (utstyr og kjøp av tjenester) og prosedyrebeskrivelse for gjennomføring av arbeid på fartsskrivere.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">e.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Prosedyrebeskrivelse for og registreringer av kontroll med kvaliteten på utført arbeid.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">f.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Prosedyrebeskrivelse for og registreringer av kalibrering og periodisk vedlikehold av utstyr, herunder registreringer av nødvendige sertifikater og godkjenningsattester for teknisk utstyr.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">g.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Prosedyrebeskrivelse for behandling av elektroniske data tilknyttet fartsskriveren.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">h.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Prosedyrebeskrivelse for sikring av habiliteten ved arbeid på og kontroll av fartsskriver.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">i.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Prosedyrebeskrivelse for og registeringer av avvikshåndtering.<span class="break">&nbsp;</span></td></tr></table><p data-uid="0" class="morTag_am no-text-indent avsnitt">Ny <a data-id="forskrift/2018-09-26-1467/§16" class=" reference" href="/forskrift/2018-09-26-1467/%C2%A716">§ 16</a> skal lyde:</p></div><a class="documentPart_scrollMargin" name="§16"></a><a name="PARAGRAF_16"></a><div data-id="PARAGRAF_16" class="morTag_xp display-only paragraf" id="PARAGRAF_16"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 16.</span><span class=" paragrafTittel "><em class=" ">Dokumentasjon</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Kvalitetsstyringssystemet skal dokumenteres skriftlig. Dokumentasjonen skal til enhver tid være tilgjengelig for tilsynsmyndigheten og fartsskriververkstedets ansatte. Nødvendige sertifikater og godkjenningsattester for teknisk utstyr fra utstyrsfabrikanten eller fra kompetent uavhengig laboratorium skal ligge ved.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2018-09-26-1467/§17" class=" reference" href="/forskrift/2018-09-26-1467/%C2%A717">§ 17</a> skal lyde:</p></div><a class="documentPart_scrollMargin" name="§17"></a><a name="PARAGRAF_17"></a><div data-id="PARAGRAF_17" class="morTag_xp display-only paragraf" id="PARAGRAF_17"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 17.</span><span class=" paragrafTittel "><em class=" ">Krav og rutiner vedrørende verkstedkort</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Statens vegvesen utsteder verkstedkort med PIN-kode som definert i forordning <a data-id="eu/32014r0165" class=" reference" href="/eu/32014r0165">(EU) nr. 165/2014</a> artikkel 2. Søknad om verkstedkort skal skrives på fastsatt skjema, og gyldig legitimasjon skal fremlegges. Verkstedkort skal bare utstedes til godkjent fartsskriververksted (korteier), og skal bare benyttes av mekaniker (kortbruker) utpekt av verkstedet. Mekaniker som arbeider for flere verksteder, skal ha ett verkstedkort for hvert verksted. Verkstedkort er kun tillatt brukt når det er gyldig etter denne forskriften. Verkstedkortets gyldighetstid er ett år.</p><p data-uid="0" class="morTag_a avsnitt">Korteier og kortbruker er ansvarlig for at kortet brukes i overensstemmelse med forordning <a data-id="eu/32016r0799" class=" reference" href="/eu/32016r0799">(EU) 2016/799</a> og forordning <a data-id="eu/31985r3821" class=" reference" href="/eu/31985r3821">(EØF) nr. 3821/85</a> vedlegg IB. Kort og PIN-kode må oppbevares atskilt og på en sikker måte. PIN-koden er personlig for kortbruker og skal ikke oppgis til andre, heller ikke andre på verkstedet. Kortbruker er ansvarlig for at verken kort eller kode kommer uvedkommende i hende. Verkstedkortet skal oppbevares nedlåst i sikkerhetsskap eller lignende i tilknytning til verkstedet når det ikke er i bruk. Verkstedkort kan tas ut fra verkstedet ved ambulerende verkstedsvirksomhet jf. <a data-id="forskrift/2018-09-26-1467/§5" class=" reference" href="/forskrift/2018-09-26-1467/%C2%A75">§ 5 annet ledd</a> og ved behov for gjennomføring av nødreparasjon langs veg.</p><p data-uid="0" class="morTag_a avsnitt">Verkstedkort utstedt på grunnlag av uriktige opplysninger skal tilbakekalles av Statens vegvesen. Statens vegvesen kan også vedta tilbakekall av verkstedkort ved bruk av en annens verkstedkort, forfalskning av verkstedkort, eller annen bruk i strid med denne forskriften.</p><p data-uid="0" class="morTag_a avsnitt">Kortbruker skal rapportere til ansvarlig leder ved fartsskriververkstedet dersom det er mistanke om at kortet er blitt misbrukt. Skadet eller på annen måte defekt kort skal korteier eller bruker returnere til Statens vegvesen uten ugrunnet opphold. Er kortet tapt, stjålet eller misbrukt, skal korteier eller bruker uten ugrunnet opphold melde fra om dette til Statens vegvesen. Verkstedkort som er meldt tapt eller stjålet og som gjenfinnes skal ikke brukes. Unntak gjelder dersom det registreres ved Statens vegvesen at kortet er kommet tilbake til rette korteier eller kortbruker, og det ikke er blitt utstedt et erstatningskort.</p><p data-uid="0" class="morTag_a avsnitt">Kortbruker er ansvarlig for nedlastingen og de nedlastete data fra kortet inntil data er overført til fartsskriververkstedet, jf. <a data-id="forskrift/2018-09-26-1467/§14" class=" reference" href="/forskrift/2018-09-26-1467/%C2%A714">§ 14</a>. Dersom kortbruker slutter hos vedkommende verksted, eller verkstedet slutter sin virksomhet med fartsskrivere, skal kortbruker eller korteier returnere verkstedkort uten PIN-kode til Statens vegvesen.</p><p data-uid="0" class="morTag_a avsnitt">Statens vegvesen fører register over utstedte, stjålne, tapte og defekte verkstedkort.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2018-09-26-1467/§18" class=" reference" href="/forskrift/2018-09-26-1467/%C2%A718">§ 18</a> skal lyde:</p></div><a class="documentPart_scrollMargin" name="§18"></a><a name="PARAGRAF_18"></a><div data-id="PARAGRAF_18" class="morTag_xp display-only paragraf" id="PARAGRAF_18"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 18.</span><span class=" paragrafTittel "><em class=" ">Verkstedkort i kvalitetsstyringssystemet</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Kvalitetsstyringssystemet skal inneholde følgende rutiner for oppbevaring og håndtering av verkstedkort:</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">a.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Oversikt over verkstedkort med mekanikeres navn og fødselsdato, kortnummer, kortets gyldighetstid, samt dato for når kortet er tatt i bruk og eventuell inndragning</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">b.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">at verkstedkortet bare brukes av den mekaniker som kortet er utstedt til</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">c.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">at mekaniker som arbeider på flere verksteder, bare utfører arbeid på fartsskriver med det verkstedkortet som er utstedt til verkstedet</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">d.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">at verkstedkortet skal låses inn og oppbevares forsvarlig når det ikke er i bruk</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">e.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">inndragning av verkstedkort hvis mekaniker misbruker kortet, eller på annen måte ikke overholder reglene for bruk av kort eller PIN-kode</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">f.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">tilbakelevering av sitt kort uten PIN-kode til ansvarlig leder ved arbeidsforholdets opphør</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">g.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">at verkstedkort som verkstedet inndrar eller får tilbakelevert, jf. bokstav e) og f), straks sendes til Statens vegvesen med opplysninger om årsaken</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">h.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">varsling av Statens vegvesen om verkstedkort som er mistet, stjålet eller defekt</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">i.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">verkstedets oppbevaring av opplysninger om mekanikere og verkstedkort i ett år etter arbeidsforholdets opphør</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">j.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">oppbevaring og sikring av data fra verkstedkort.<span class="break">&nbsp;</span></td></tr></table><p data-uid="0" class="morTag_am no-text-indent avsnitt">Gjeldende <a data-id="forskrift/2018-09-26-1467/§19" class=" reference" href="/forskrift/2018-09-26-1467/%C2%A719">§ 19</a> oppheves.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt">Nåværende <a data-id="forskrift/2018-09-26-1467/§20" class=" reference" href="/forskrift/2018-09-26-1467/%C2%A720">§ 20</a> blir ny <a data-id="forskrift/2018-09-26-1467/§19" class=" reference" href="/forskrift/2018-09-26-1467/%C2%A719">§ 19</a> og skal lyde:</p></div><a class="documentPart_scrollMargin" name="§19"></a><a name="PARAGRAF_19"></a><div data-id="PARAGRAF_19" class="morTag_xp display-only paragraf" id="PARAGRAF_19"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 19.</span><span class=" paragrafTittel "><em class=" ">Krav til habilitet</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Ansvarlig leder, stedfortreder og mekanikere i fartsskriververksted har ikke anledning til å utføre arbeid på og kontroll av fartsskriver i kjøretøy de selv eller deres nærstående eier eller råder over. De har heller ikke anledning til å utføre slikt arbeid eller kontroll på kjøretøy som kollegaer eller overordnete i verkstedet eier eller råder over.</p><p data-uid="0" class="morTag_a avsnitt">Dersom fartsskriververkstedet utfører arbeid på fartsskriver i kjøretøy det selv eier eller på annen måte har råderett over eller har vesentlig interesse i, skal fartsskriververkstedet ha særlige rutiner som sikrer objektivitet og kvalitet i arbeidet, jf. 15 bokstav h).<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt">Gjeldende <a data-id="forskrift/2018-09-26-1467/§21" class=" reference" href="/forskrift/2018-09-26-1467/%C2%A721">§ 21</a> blir ny <a data-id="forskrift/2018-09-26-1467/§20" class=" reference" href="/forskrift/2018-09-26-1467/%C2%A720">§ 20</a> og skal lyde:</p></div><a class="documentPart_scrollMargin" name="§20"></a><a name="PARAGRAF_20"></a><div data-id="PARAGRAF_20" class="morTag_xp display-only paragraf" id="PARAGRAF_20"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 20.</span><span class=" paragrafTittel "><em class=" ">Øvrige plikter</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Ved endring av forhold som kan ha betydning for godkjenningen, herunder opphør, flytting, endring av organisasjonsnummer, bytte av ansvarlig leder eller stedfortreder samt pliktig utstyr, skal det straks gis melding til Statens vegvesen.</p><p data-uid="0" class="morTag_a avsnitt">Ved avvikling av virksomhet skal godkjenningsskiltet leveres til Statens vegvesen.</p><p data-uid="0" class="morTag_a avsnitt">I de tilfeller hvor det er gjennomført kontroll av kjøretøy langs veg, og kontrollmyndigheten beslutter at ytterligere kontroll skal gjøres ved fartsskriververksted, plikter fartsskriververkstedet å stille lokaler, utstyr og personell til disposisjon for å bistå kontrollmyndigheten. Fartsskriververkstedet kan fakturere kontrollmyndigheten som rekvirerte bistand vanlig timesats for arbeidet.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt">Gjeldende <a data-id="forskrift/2018-09-26-1467/§22" class=" reference" href="/forskrift/2018-09-26-1467/%C2%A722">§ 22</a> blir ny <a data-id="forskrift/2018-09-26-1467/§21" class=" reference" href="/forskrift/2018-09-26-1467/%C2%A721">§ 21</a> og skal lyde:</p></div><a class="documentPart_scrollMargin" name="§21"></a><a name="PARAGRAF_21"></a><div data-id="PARAGRAF_21" class="morTag_xp display-only paragraf" id="PARAGRAF_21"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 21.</span><span class=" paragrafTittel "><em class=" ">Gjennomføring av arbeid og kontroll med fartsskriver</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Kalibrering, installering, etterprøving, kontroll og reparasjoner av fartsskriver skal gjennomføres i henhold til forordning <a data-id="eu/32016r0799" class=" reference" href="/eu/32016r0799">(EU) 2016/799</a> eller <a data-id="eu/31985r3821" class=" reference" href="/eu/31985r3821">(EØF) nr. 3821/85</a> vedlegg IB.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt">Nåværende <a data-id="forskrift/2018-09-26-1467/§24" class=" reference" href="/forskrift/2018-09-26-1467/%C2%A724">§ 24</a> blir ny <a data-id="forskrift/2018-09-26-1467/§22" class=" reference" href="/forskrift/2018-09-26-1467/%C2%A722">§ 22</a>.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt">Gjeldende <a data-id="forskrift/2018-09-26-1467/§23" class=" reference" href="/forskrift/2018-09-26-1467/%C2%A723">§ 23</a> oppheves.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt">Gjeldende <a data-id="forskrift/2018-09-26-1467/§25" class=" reference" href="/forskrift/2018-09-26-1467/%C2%A725">§ 25</a> blir ny <a data-id="forskrift/2018-09-26-1467/§23" class=" reference" href="/forskrift/2018-09-26-1467/%C2%A723">§ 23</a> og skal lyde:</p></div><a class="documentPart_scrollMargin" name="§23"></a><a name="PARAGRAF_23"></a><div data-id="PARAGRAF_23" class="morTag_xp display-only paragraf" id="PARAGRAF_23"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 23.</span><span class=" paragrafTittel "><em class=" ">Dokumentasjon</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Utført arbeid på fartsskriver skal registreres på et kontrollskjema godkjent av Statens vegvesen, og oppbevares i originalt eksemplar av fartsskriververkstedet i minst tre år. Skjemaet skal uten ugrunnet opphold utleveres til Statens vegvesen på skriftlig anmodning.</p><p data-uid="0" class="morTag_a avsnitt">Ved kontroll av fartsskriver skal det kontrolleres at det på kjøretøyet ikke finnes anordninger eller programvare som kan ødelegge eller forstyrre fartsskriverens funksjon. Funn av forstyrrende anordning eller programvare på kjøretøyet eller forsøk på montering av slikt utstyr skal registreres som mangel og straks meldes til Statens vegvesen.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt">Gjeldende <a data-id="forskrift/2018-09-26-1467/§26" class=" reference" href="/forskrift/2018-09-26-1467/%C2%A726">§ 26</a> blir ny <a data-id="forskrift/2018-09-26-1467/§24" class=" reference" href="/forskrift/2018-09-26-1467/%C2%A724">§ 24</a> og skal lyde:</p></div><a class="documentPart_scrollMargin" name="§24"></a><a name="PARAGRAF_24"></a><div data-id="PARAGRAF_24" class="morTag_xp display-only paragraf" id="PARAGRAF_24"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 24.</span><span class=" paragrafTittel "><em class=" ">Reparasjon</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Fartsskriver skal etter utført reparasjon kontrolleres i overensstemmelse med denne forskrift og de metoder angitt av produsenten av fartsskriveren eller produsentens representant. Fartsskriverens evne til å vise og registrere avstand og hastighet skal kontrolleres. Testutstyret skal trinnløst kunne generere alle hastigheter innenfor fartsskriverens visnings- og registreringsområde med en måleusikkerhet mindre enn 0,3 km/t. Fartsskriverens evne til å vise og registrere hastighet skal kontrolleres i minst tre punkter jevnt fordelt innenfor fartsskriverens visnings- og registreringsområde.</p><p data-uid="0" class="morTag_a avsnitt">Resultatet av de utførte kontroller skal for:</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">a.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">analog fartsskriver føres på prøvediagramskive og oppbevares sammen med kontrollskjemaer i tre år</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">b.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">digital fartsskriver og smart fartsskriver registreres på verkstedkortet, kopieres til et eksternt lagringsmedium og oppbevares i tre år</td></tr></table><p data-uid="0" class="morTag_a avsnitt">Ved reparasjon eller utskifting av digital fartsskriver skal fartsskriververkstedet laste ned alle data fra fartsskriveren før reparasjon eller utskiftning påbegynnes. Nedlastede data skal oppbevares i et eksternt lagringsmedium i ett år og deretter destrueres. Kopi av nedlastede data sendes til transportforetaket uten ugrunnet opphold. I tilfeller hvor nedlasting ikke er teknisk mulig eller data har gått tapt skal verkstedet bekrefte dette skriftlig overfor dataenes eier med kopi til Statens vegvesen. Kopi av bekreftelsen skal fartsskriververkstedet oppbevare sammen med kontrollskjemaet i tre år.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt">Gjeldende <a data-id="forskrift/2018-09-26-1467/§27" class=" reference" href="/forskrift/2018-09-26-1467/%C2%A727">§ 27</a> blir ny <a data-id="forskrift/2018-09-26-1467/§25" class=" reference" href="/forskrift/2018-09-26-1467/%C2%A725">§ 25</a> og skal lyde:</p></div><a class="documentPart_scrollMargin" name="§25"></a><a name="PARAGRAF_25"></a><div data-id="PARAGRAF_25" class="morTag_xp display-only paragraf" id="PARAGRAF_25"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 25.</span><span class=" paragrafTittel "><em class=" ">Tilsyn</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Statens vegvesen fører tilsyn med virksomheter og personer som det er rimelig grunn til å anta utfører godkjenningspliktig arbeid på fartsskriver, jf. <a data-id="forskrift/2018-09-26-1467/§4" class=" reference" href="/forskrift/2018-09-26-1467/%C2%A74">§ 4</a>. Tilsynet skal ha en hyppighet og et innhold som beskrevet i forordning <a data-id="eu/32014r0165" class=" reference" href="/eu/32014r0165">(EU) nr. 165/2014</a> artikkel 24 nr. 3 a) og b).</p><p data-uid="0" class="morTag_a avsnitt">Fartsskriververksted plikter å gi Statens vegvesen adgang til steder og bistå slik det ellers er nødvendig for å gjennomføre tilsyn, herunder fremvise og utlevere dokumenter som angår arbeid på fartsskriver og virksomheten for øvrig. Statens vegvesen kan utføre kontroll med pågående arbeid på fartsskrivere. Dersom det er nødvendig for å gjennomføre tilsynet kan Statens vegvesen innkalle kjøretøy til kontroll.</p><p data-uid="0" class="morTag_a avsnitt">Ved gjennomført tilsyn minst hvert annet år betales et gebyr på kroner 12&nbsp;880.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt">Gjeldende <a data-id="forskrift/2018-09-26-1467/§28" class=" reference" href="/forskrift/2018-09-26-1467/%C2%A728">§ 28</a> blir ny <a data-id="forskrift/2018-09-26-1467/§26" class=" reference" href="/forskrift/2018-09-26-1467/%C2%A726">§ 26</a>.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt">Gjeldende <a data-id="forskrift/2018-09-26-1467/§29" class=" reference" href="/forskrift/2018-09-26-1467/%C2%A729">§ 29</a> blir ny <a data-id="forskrift/2018-09-26-1467/§27" class=" reference" href="/forskrift/2018-09-26-1467/%C2%A727">§ 27</a>.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt">Gjeldende <a data-id="forskrift/2018-09-26-1467/§30" class=" reference" href="/forskrift/2018-09-26-1467/%C2%A730">§ 30</a> blir ny <a data-id="forskrift/2018-09-26-1467/§28" class=" reference" href="/forskrift/2018-09-26-1467/%C2%A728">§ 28</a>.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt">Gjeldende <a data-id="forskrift/2018-09-26-1467/§31" class=" reference" href="/forskrift/2018-09-26-1467/%C2%A731">§ 31</a> blir ny <a data-id="forskrift/2018-09-26-1467/§29" class=" reference" href="/forskrift/2018-09-26-1467/%C2%A729">§ 29</a> og skal lyde:</p></div><a class="documentPart_scrollMargin" name="§29"></a><a name="PARAGRAF_29"></a><div data-id="PARAGRAF_29" class="morTag_xp display-only paragraf" id="PARAGRAF_29"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 29.</span><span class=" paragrafTittel "><em class=" ">Overgangsordninger</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Fartsskriververksted godkjent før 5. januar 2024 må innen 5. januar 2025 ha på plass et kvalitetsstyringssystem i samsvar med <a data-id="forskrift/2018-09-26-1467/§14" class=" reference" href="/forskrift/2018-09-26-1467/%C2%A714">§ 14</a>, <a data-id="forskrift/2018-09-26-1467/§15" class=" reference" href="/forskrift/2018-09-26-1467/%C2%A715">§ 15</a> og <a data-id="forskrift/2018-09-26-1467/§16" class=" reference" href="/forskrift/2018-09-26-1467/%C2%A716">§ 16</a>.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt">Gjeldende <a data-id="forskrift/2018-09-26-1467/§32" class=" reference" href="/forskrift/2018-09-26-1467/%C2%A732">§ 32</a> blir ny <a data-id="forskrift/2018-09-26-1467/§30" class=" reference" href="/forskrift/2018-09-26-1467/%C2%A730">§ 30</a>.</p></div></div><a class="namedAnchor" name="kapII"></a><a class="namedAnchor" name="kapii"></a><div data-level="1" data-id="KAPITTEL_2" data-refID="kapII" class="morTag_bz center kapittel" id="KAPITTEL_2"><h2 class="  ">II</h2><p data-uid="0" class="morTag_a avsnitt">Endringene trer i kraft 5. januar 2024.</p></div></div></div></div>
+		</div>
+	</div>
+	<ul class="pager">
+
+		<li class="previous">
+        
+		</li>
+				<li class="complete">
+
+				</li>
+		<li class="next ">
+
+		</li>
+	</ul>
+
+
+	</div> <!-- / Wrapper-->
+
+	<div class="modal fade" id="deleModal" tabindex="-1" role="dialog" aria-labelledby="del" aria-hidden="true">
+		<div class="modal-dialog">
+			<div class="modal-content">
+				<div class="modal-header">
+					<button type="button" class="close" data-dismiss="modal" aria-hidden="true">&times;</button>
+					<p id="del" class="modal-title">Del dokument</p>
+				</div>
+						<div class="modal-body">
+							<input id="urlTextInput" aria-label="Lenken som fører til denne siden" class="form-control dele-url" value="https://lovdata.no/LTI/forskrift/2023-12-22-2339" autoselect/>
+							<a class="btn btn-primary btn-block URL" tabindex="0" role="button">Kopier URL</a>
+							<a class="btn btn-primary btn-block twitter" href="" target="_blank" role="button">Del på X</a>
+							<a class="btn btn-primary btn-block facebook" href="" target="_blank" role="button">Del på Facebook</a>
+							<a class="btn btn-primary btn-block linkedin" href="" target="_blank" role="button">Del på LinkedIn</a>
+							<a class="btn btn-primary btn-block email" href="" role="button">Del på e-post</a>
+						</div>
+			</div>
+			<!-- /.modal-content -->
+		</div>
+		<!-- /.modal-dialog -->
+	</div><!-- /.modal -->
+
+</main>
+
+	<script type="text/javascript">
+		$('.btn.btn-primary.btn-block.URL').click(function () {
+			$(".btn.btn-primary.btn-block.URL").select();
+			// Copy text to clipboard
+			document.execCommand('copy');
+		});
+		$(document).ready(function () {
+			var isSafari = /Safari/.test(navigator.userAgent) && /Apple Computer/.test(navigator.vendor);
+			if (navigator.userAgent.match(/(iPhone|iPod|iPad)/i) || isSafari) { // iOS + Safari does not like to have this decoded
+			} else if (location.hash != '' && decodeURIComponent(location.hash) != location.hash) {
+				location.hash = decodeURIComponent(location.hash);
+			} else if (window.location.hash == '') {
+			}
+		});
+	</script>
+
+
+
+<aside role="region" aria-labelledby="faq" class="help closed hidden-xs">
+	<h1 class="sr-only" id="faq">Brukerveiledning</h1>
+	<div class="open-help">
+		<button aria-label="Åpne informasjon om brukerveiledning" aria-expanded="false">
+			<span aria-hidden="true" class="toggle-open ss-icon ss-symbolicons-block">&#x2753;</span>
+			<span aria-hidden="true" class="toggle-close ss-icon ss-symbolicons-block">&#x2421;</span>
+		</button>
+		<noscript>
+			<a aria-label="Gå til hjelpeside" class="open-help-noscript" href="/info/faq"></a>
+		</noscript>
+	</div>
+	<div class="help-container hiddenSidePanel" aria-hidden="true">
+		<h2>Trenger du brukerveiledning?</h2>
+		<p><a class="infolink" href="/info/faq">Få svar på ofte stilte spørsmål her (FAQ)</a></p>
+		<p>Lovdata kan dessverre ikke svare på spørsmål angående juridiske problemer. Lovdata kan heller ikke bidra med å tolke regelverket eller finne frem til rettsregler som passer i et bestemt tilfelle. Kontakt den offentlige etaten spørsmålet gjelder, eventuelt advokat eller rettshjelper hvis du har behov for slik bistand.</p>
+
+		<h2>Fant du ikke det du lette etter?</h2>
+		<p>Send en e-post til <a class="infolink" href="mailto:support@lovdata.no">support@lovdata.no</a></p>
+	</div>
+</aside>
+<footer class="footer">
+	<a href="/info/personvern#cookies" class="cookieInfo" aria-hidden="true"><i class="ss-icon ss-symbolicons-line">&#x1F36A;</i><span class="cookie-label">Om informasjonskapsler</span></a>
+	<ul class="footer-nav">
+		<li><a lang="en" href="/info/information_in_english">Information in English</a></li>
+		<li class="ld-hidden-xs"><p tabindex="0" class="popover-parent" data-placement="top" data-toggle="popover" data-trigger="focus hover" title="" data-content="Hold inne Ctrl-tasten (Cmd-tasten på Mac). Trykk samtidig på + for å forstørre eller - for å forminske.">Juster tekststørrelse<span class="sr-only">Hold inne Ctrl-tasten (Cmd-tasten på Mac). Trykk samtidig på + for å forstørre eller - for å forminske.</span></p></li>
+		<li class="visible-xs"><a href="/info/faq">Hjelp</a></li>
+		<li><a href="/info/kontakt">Kontakt</a></li>
+		<li><a href="/info/brukeravtale">Brukeravtale</a></li>
+	</ul>
+</footer>
+
+	</body>
+</html>
+

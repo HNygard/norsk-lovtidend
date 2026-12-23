@@ -1,0 +1,472 @@
+
+<!DOCTYPE html
+>
+<html lang="no" class="no-js">
+
+<head>
+	
+	<!-- Le styles --><link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Caveat">
+	<!-- Modaal -->
+	<link rel="stylesheet" href="/resources/css/modaal.min.css"><!--[if lt IE 9]><![endif]--><!-- Le scripts --><script>
+			var dev = false;
+		</script>
+		<!-- Plausible -->
+		<script defer data-domain="lovdata.no" src="https://plausible.io/js/plausible.js"></script>
+		<!-- End Plausible --><!-- Modaal --><link rel="icon" href="/resources/img/logo/new/lovdata-logosymbol-stortingsrod.svg" type="image/svg+xml" sizes="16x16 32x32 48x48 64x64">
+	<link rel="apple-touch-icon-precomposed" href="/resources/img/logo/new/lovdata-logosymbol-stortingsrod.svg" type="image/svg+xml" sizes="152x152">
+	<link rel="apple-touch-icon" href="/resources/img/logo/new/lovdata-logosymbol-stortingsrod.svg" type="image/svg+xml" sizes="152x152">
+
+	<meta charset="utf-8">
+	<title>Forskrift om endring i husdyravlsforskriften, gjennomføring av forordning (EU) 2022/2077 - Lovdata</title>
+	<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5">
+	<meta name="google-site-verification" content="ENJVlOsNC5zBiaC_PChgiRbBrUBjN6P-Owo6nwS9--Q"/>
+	<meta name="application-name" content="Lovdata"/>
+	<meta property="fb:admins" content="711945576, 714678011"/>
+		<meta name="robots" content="noodp">
+		<meta name="description" content="Endr. i husdyravlsforskriften">
+		<meta name="twitter:card" content="summary"/>
+		<meta name="twitter:description" content="Endr. i husdyravlsforskriften">
+		<meta name="twitter:site" content="@lovdata"/>
+		<meta name="twitter:title" content="Forskrift om endring i husdyravlsforskriften, gjennomføring av forordning (EU) 2022/2077"/>
+</head>
+
+	<body class="template-document">
+
+	<div aria-hidden="true" class="print-logo">
+		<img src="/resources/img/logo/new/lovdata-logo-primaer.svg" alt="Lovdata-logo"/>
+	</div>
+
+	<div id="skiplinks">
+		<a href="#main-content">Til hovedinnhold</a>
+	</div>
+
+<header>
+	<div class="ld-navbar" id="ld-navbar">
+
+		<a class="logo" href="/" aria-label="Til forsiden"></a>
+
+				<button class="open-search" aria-label="Åpne søk">
+			<i class="ss-icon ss-symbolicons-block" aria-hidden="true">&#x1F50D;</i>
+		</button>
+
+		<div class="middleContainer">
+			<a tabindex="0" role="button" aria-label="Åpne/lukk meny" class="menu_toggler" aria-expanded="false">
+				<span></span>
+			</a>
+
+			<form class="mainSearch" role="search" id="sok" action="/sok" METHOD="get">
+
+
+				<script>
+					document.addEventListener("DOMContentLoaded", function () {
+						const searchInput = document.getElementById("globSearch");
+						const form = document.querySelector("form");
+
+						form.addEventListener("submit", function () {
+							searchInput.classList.add("loading");
+						});
+
+						searchInput.addEventListener('keydown', event => { //Turn textarea into input.
+							if (event.code === 'Enter') {
+								event.preventDefault();
+								form.submit();
+								searchInput.classList.add("loading");
+							}
+						});
+					});
+
+					var searchInDocumentPlaceholder = '';
+					var searchInDocument = '';
+
+					// JavaScript function to monitor input and apply changes
+					document.addEventListener("DOMContentLoaded", function () {
+						const searchInput = document.getElementById("globSearch");
+						const form = document.getElementById("sok");
+						const wordCounter = document.getElementById("word-counter");
+						const freeSearchHelpText = document.getElementById("freesearch-help-text");
+						const bottomInfo = document.getElementById("search-bottom-info");
+
+						searchInput.placeholder = 'Søk med opp til fem søkeord eller skriv lengre for å gjøre et frisøk'
+
+						// Handle changes to the form class and action
+						searchInput.addEventListener("input", function () {
+							var startsWithQuote = (searchInput.value.startsWith("\"") || searchInput.value.startsWith("\'") || searchInput.value.startsWith("«"));
+							var blankSpaceCount = (searchInput.value.match(/ ./g) || []).length;
+							if (blankSpaceCount !== 0) {
+								blankSpaceCount += 1;
+							}
+
+							if (blankSpaceCount > 5 && !startsWithQuote) {
+								wordCounter.style.visibility = "visible"
+								searchInput.classList.add("expanded");
+
+								// Change the form action to "/frisok"
+								form.setAttribute("action", "/frisok");
+								form.setAttribute("method", "POST");
+								wordCounter.innerHTML = searchInput.value.length + "/500";
+								freeSearchHelpText.innerHTML = 'Nå gjør du et frisøk. Du kan stille et spørsmål, forklare en situasjon eller beskrive hva du leter etter.'
+								searchInput.classList.add("frisok-icon")
+							} else {
+								if (blankSpaceCount === 0) {
+									bottomInfo.style.display = "none"
+								} else {
+									bottomInfo.style.display = "flex"
+									wordCounter.innerHTML = blankSpaceCount + "/5";
+									freeSearchHelpText.innerHTML = 'Bruk mer enn fem søkeord for å gjøre et frisøk.'
+								}
+
+								searchInput.classList.remove("expanded");
+								searchInput.classList.remove("frisok-icon")
+
+								form.setAttribute("action", "/sok"); // Set the form action back to "/sok"
+								form.setAttribute("method", "GET");
+							}
+						});
+
+						const updateHeightOfSearchBox = () => {
+							var expandedSearchField = 0
+							searchInput.style.height = 'auto';
+							const newHeightOfInput = expandedSearchField + searchInput.scrollHeight;
+							searchInput.style.height = newHeightOfInput + 'px';
+						};
+						searchInput.addEventListener('input', updateHeightOfSearchBox);
+					});
+				</script>
+
+				<div class="search">
+					<label class="sr-only" for="globSearch">Søketekst</label>
+					<span class="search-box-container">
+						<div class="search-box-container-absolute">
+							<textarea class="search-input" type="text" id="globSearch" name="q"
+							
+							placeholder="Søk med opp til fem søkeord eller skriv lengre for å gjøre et frisøk"></textarea>
+							<div class="search-bottom-info" id="search-bottom-info">
+								<div class="freesearch-help-text" id="freesearch-help-text"></div>
+								<div class="word-counter" id="word-counter" title="Dersom du bruker mer enn fem søkeord vil du utføre et frisøk"></div>
+							</div>
+						</div>
+					</span>
+					<input type="submit" class="submit" value="Søk">
+					<div class="close-mobile-search">Avbryt</div>
+				</div>
+			</form>
+		</div>
+		<a class="pro-login" href="/pro&#x2f;LTI&#x2f;forskrift&#x2f;2023-07-10-1261" title="Logg inn"><span>Logg inn</span><i class="ss-icon ss-symbolicons-block">&#x1F512;</i></a>
+	</div>
+</header>
+	<nav aria-labelledby="menuHeader">
+		<h1 class="sr-only" id="menuHeader">Hovedmeny</h1>
+		<!-- Menu content -->
+		<div class="leftPanel">
+		<div class="left-menu" aria-hidden="true">
+			<div class="menu-item-container hidden">
+				<ul class="top-level-menu">
+					<li class="resIcon top-level">
+						<div class="gmi-container leftIcon">
+							<button class="gliding-menu-item menuTgl" aria-expanded="false">Rettskilder</button>
+						</div>
+						<ul class="second-level-menu hiddenSubMenu" aria-hidden="true">
+							<li class="lovIcon second-level-icon resources">
+								<div class="gmi-container leftIcon">
+									<a class="gliding-menu-item" href="/register/lover">Lover</a>
+								</div>
+							</li>
+							<li class="sntForIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/forskrifter">Sentrale forskrifter mv.</a></div>
+							</li>
+							<li class="lokForIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/lokaleForskrifter">Lokale forskrifter</a></div>
+							</li>
+							<li class="ltIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/lovtidend">Norsk Lovtidend</a></div>
+							</li>
+							<li class="storVedIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/stortingsvedtak">Stortingsvedtak</a></div>
+							</li>
+							<li class="eosIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/eosAvtalen">EØS-avtalen</a></div>
+							</li>
+							<li class="traIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/traktater">Norges traktater</a></div>
+							</li>
+							<li class="decIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/avgjørelser">Rettsavgjørelser</a></div>
+							</li>
+							<li class="trrIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/trygderetten">Trygderettssaker</a></div>
+							</li>
+							<li class="tarIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/tariffavtaler">Tariffavtaler</a></div>
+							</li>
+							<li class="forarbeidIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/husleietvistutvalget">Husleietvistutvalget</a></div>
+							</li>
+							<li class="forarbeidIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/personvernnemnda">Personvernnemnda</a></div>
+							</li>
+							<li class="sphIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/sph">Statens Personalhåndbok</a></div>
+							</li>
+							<li class="lovIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/loverEngelsk">Translated acts</a></div>
+							</li>
+							<li class="sntForIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/forskrifterEngelsk">Translated regulations</a></div>
+							</li>
+							<li class="decIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/avgjørelserEngelsk">Translated decisions</a></div>
+							</li>
+						</ul>
+					</li>
+					<li class="servIcon top-level">
+						<div class="gmi-container leftIcon">
+							<button class="gliding-menu-item menuTgl">Tjenester</button>
+						</div>
+						<ul class="second-level-menu hiddenSubMenu" aria-hidden="true">
+							<li class="proIcon second-level-icon">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="https://pro.lovdata.no">Lovdata Pro</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="https://www.europalov.no">Europalov.no</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/api">API</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/rss">RSS-feed</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/eli">ELI (beta)</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/publikasjoner">E-publikasjoner</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/tjenester/tidsskrift">Tidsskrifter</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="https://hjelp.lovdata.no/article/170-sokeoppdrag-og-utskrifter">Søkeoppdrag</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="http://hjelp.lovdata.no/article/97-kursinformasjon">Kurs</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/eksamen">Eksamen</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/landslov">Landsloven</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/22juli">22. juli-saken</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/advokater">Advokatoversikt</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/lenker">Lenker</a>
+								</div>
+							</li>
+						</ul>
+					</li>
+					<li class="infIcon top-level">
+						<div class="gmi-container leftIcon">
+							<button class="gliding-menu-item menuTgl">Om Lovdata</button>
+						</div>
+						<ul class="second-level-menu hiddenSubMenu" aria-hidden="true">
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/om_lovdata">Generell informasjon</a></div>
+							</li>
+							<li>
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/brukeravtale">Brukeravtale</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/redaktoransvar">Redaktøransvar</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/kontakt">Kontakt oss</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/milopolicy">Miljøpolicy</a></div>
+							</li>
+						</ul>
+					</li>
+				</ul>
+
+				<ul class="top-level-menu">
+					<li class="menuItm grlIcon top-level btmIcon">
+						<div class="gmi-container leftIcon"><a class="gliding-menu-item grl" href="https://grunnloven.lovdata.no">Grunnloven</a></div>
+					</li>
+					<li class="menuItm cookIcon top-level btmIcon">
+						<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/info/personvern">Personvern</a></div>
+					</li>
+					<li class="menuItm linkedinIcon top-level btmIcon">
+						<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="https://www.linkedin.com/company/lovdata/">Linkedin</a></div>
+					</li>
+				</ul>
+			</div>
+		</div>
+		</div>
+	</nav>
+
+<main id="main-content" class="docMain">
+
+
+	<script type="text/javascript">
+		var documentURL = "/dokument/LTI/forskrift/2023-07-10-1261";
+	</script>
+
+	<section aria-labelledby="toolHeader">
+		<h1 class="sr-only" id="toolHeader">Verktøylinje</h1>
+		<div class="fixed-header">
+			<div class="dropdown-wrap">
+				<div class="bgcDoc">
+					<p aria-hidden="true">Forskrift om endring i husdyravlsforskriften, gjennomføring av forordning (EU) 2022/2077</p>
+				</div>
+			</div>
+			<a class="open-meta-list open-meta-list-dropdown"><i class="ss-icon  ss-symbolicons-block">&#xEE00;</i></a>
+			<ul class="meta-list">
+				<li>
+					<a role="button" aria-label="Skriv ut" href="javascript:print()" class="tooltip-parent" data-toggle="tooltip" data-placement="bottom" title="Skriv ut"><i aria-hidden="true" class="ss-icon ss-symbolicons-block">&#x2399;</i></a>
+				</li>
+						<li>
+							<a role="button" tabindex="0" aria-label="Del dokument" class="tooltip-parent share-dokument" data-toggle="tooltip" data-placement="bottom" title="Del dokument" data-id="https://lovdata.no/LTI/forskrift/2023-07-10-1261"><i aria-hidden="true" class="ss-icon  ss-symbolicons-block">&#xF601;</i></a>
+						</li>
+			</ul>
+			<ul class="meta-list-dropdown">
+				<li class="mobile-only"><a><i class="ss-icon ss-symbolicons-block">&#x2399;</i>Skriv ut</a></li>
+						<li><a tabindex="0" role="button" class="share-dokument" data-id="https://lovdata.no/LTI/forskrift/2023-07-10-1261"><i aria-hidden="true" class="ss-icon  ss-symbolicons-block">&#xF601;</i>Del dokument</a></li>
+			</ul>
+		</div>
+
+	</section>
+
+
+	<div class="outer-main-content specialDoc gazetteBorder ">
+				<div class="docStatusBanner gazette"><p>Opprinnelig kunngjort versjon</p></div>
+				<div class="printDocStatusBanner gazette"><p>Opprinnelig kunngjort versjon</p></div>
+		<div class="lt-inner-main-content main-content" > 
+			<div class="header inner-max-width">
+				<p class="hjemmel small gray"></p>
+			</div>
+
+			<div id="map" class="map"></div>
+
+<div id="maincolOneColumn"><div id="lovdataDocument" class=" commentWidget desktop"><div class="lt-ajour-varsel"><a href="/static/lovtidend/ltavd1/2023/sf-20230710-1261.pdf" target="blank" role="button" class="btn btn-default docView"><img src="/resources/images/blue-document-pdf.png" alt="PDF-ikon" class="freeBtnIcon"/>PDF-versjon</a><a href="/static/lovtidend/ltavd1/2023/sf-20230710-1261.pdf.asc" target="blank" role="button" class="btn btn-default docView"><img src="/resources/images/lock.png" alt="Hengelås-ikon" class="freeBtnIcon"/>Signatur</a><a href="/xml/LTI/sf-20230710-1261.xml" target="blank" role="button" class="btn btn-default docView"><img src="/resources/images/blue-document-node.png" alt="Dokument-ikon" class="freeBtnIcon"/>XML-versjon</a></div><div class=" metaWrapper" id="documentMeta"><table style="width:100%" class="metaTitle"><tr><td class="metaTitleEmblem mediumIcons lightgray"><img width="40" style="background-size: 100%" src="/resources/images/document/lovtidend-skjold.png" alt="Norsk Lovtidend logo"/></td><td class="metaTitleText"><h1 aria-labelledby="docStatus">Forskrift om endring i husdyravlsforskriften, gjennomføring av forordning (EU) 2022/2077</h1></td></tr></table><table class=" meta" style="width:100%"><tbody><tr class="odd"><th class=" metafieldLabel">Dato</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_dato">FOR-2023-07-10-1261</td></tr><tr class="even"><th class=" metafieldLabel">Departement</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_departement">Landbruks- og matdepartementet</td></tr><tr class="odd"><th class=" metafieldLabel">Ikrafttredelse</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_ikraft">10.07.2023</td></tr><tr class="even"><th class=" metafieldLabel">Endrer</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_endrer"><a data-id="forskrift/2018-01-31-145" class=" reference" href="/forskrift/2018-01-31-145">FOR-2018-01-31-145</a></td></tr><tr class="odd"><th class=" metafieldLabel">Hjemmel</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_hjemmel"><a data-id="lov/1992-12-04-130/§3" class=" reference" href="/lov/1992-12-04-130/%C2%A73">LOV-1992-12-04-130-§3</a></td></tr><tr class="even"><th class=" metafieldLabel">Kunngjort</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_kunngjort">11.07.2023   kl. 13.40</td></tr><tr class="odd"><th class=" metafieldLabel">Journalnr</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_journalfoert">2023-0872</td></tr><tr class="even"><th class=" metafieldLabel">Korttittel</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_korttittel">Endr. i husdyravlsforskriften</td></tr></tbody></table></div><div class="metaBottom"></div><hr class="red"/><div id="documentBody"><p data-uid="0" class="morTag_mf small no-text-indent marg"><strong class=" ">Hjemmel:</strong> Fastsatt av Landbruks- og matdepartementet 10. juli 2023 med hjemmel i <a data-id="lov/1992-12-04-130/§3" class=" reference" href="/lov/1992-12-04-130/%C2%A73">lov 4. desember 1992 nr. 130 om husdyravl § 3</a>.<br/><strong class=" ">EØS-henvisninger:</strong> <a data-id="avtale/avt-1992-05-02-1-v1/kapI" class=" reference" href="/avtale/avt-1992-05-02-1-v1/kapI">EØS-avtalen vedlegg I kap. I</a> del 2.2 nr. 38 (forordning <a data-id="eu/32022r2077" class=" reference" href="/eu/32022r2077">(EU) 2022/2077</a>).</p><a class="namedAnchor" name="kapI"></a><a class="namedAnchor" name="kapi"></a><div data-level="1" data-id="KAPITTEL_1" data-refID="kapI" class="morTag_bz center kapittel" id="KAPITTEL_1"><h2 class="  ">I</h2><p data-uid="0" class="morTag_am no-text-indent avsnitt">I <a data-id="forskrift/2018-01-31-145" class=" reference" href="/forskrift/2018-01-31-145">forskrift 31. januar 2018 nr. 145 om avl av storfe, svin, sau, geit og hest (husdyravlsforskriften)</a> gjøres følgende endringer:<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt">EØS-henvisningsfeltet skal lyde:</p><p data-uid="0" class="morTag_a avsnitt"><a data-id="avtale/avt-1992-05-02-1-v1/kapI" class=" reference" href="/avtale/avt-1992-05-02-1-v1/kapI">EØS-avtalen vedlegg I kap. I</a> del 2.1 nr. 8 (forordning <a data-id="eu/32016r1012" class=" reference" href="/eu/32016r1012">(EU) 2016/1012</a>) og nr. 9 (forordning <a data-id="eu/32017r1422" class=" reference" href="/eu/32017r1422">(EU) 2017/1422</a>), og del 2.2 nr. 35 (forordning <a data-id="eu/32017r0716" class=" reference" href="/eu/32017r0716">(EU) 2017/716</a>), nr. 36 (forordning <a data-id="eu/32017r0717" class=" reference" href="/eu/32017r0717">(EU) 2017/717</a> sist endret ved forordning <a data-id="eu/32021r0761" class=" reference" href="/eu/32021r0761">(EU) 2021/761</a>) og nr. 37 (forordning <a data-id="eu/32017r1940" class=" reference" href="/eu/32017r1940">(EU) 2017/1940</a>) og nr. 38 (forordning <a data-id="eu/32022r2077" class=" reference" href="/eu/32022r2077">(EU) 2022/2077</a>).<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2018-01-31-145/§2" class=" reference" href="/forskrift/2018-01-31-145/%C2%A72">§ 2</a> første ledd skal lyde:</p><p data-uid="0" class="morTag_a avsnitt"><a data-id="avtale/avt-1992-05-02-1-v1/kapI" class=" reference" href="/avtale/avt-1992-05-02-1-v1/kapI">EØS-avtalen vedlegg I kapittel I</a> del 2.1 nr. 8 (forordning <a data-id="eu/32016r1012" class=" reference" href="/eu/32016r1012">(EU) 2016/1012</a>) om avls- og avstamningsvilkår for avl, handel med og innførsel til Unionen av renrasede avlsdyr, hybridavlsdyr av svin og formeringsmateriale fra dem og om endring av forordning (EU) nr. 652/2014, rådsdirektiv 89/608/EØF og 90/425/EØF og om oppheving av visse rettsakter med hensyn til dyreavl («dyreavlsforordningen») gjelder som forskrift med de tilpasninger som følger av vedlegg I, protokoll 1 til avtalen og avtalen for øvrig.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2018-01-31-145/§2" class=" reference" href="/forskrift/2018-01-31-145/%C2%A72">§ 2</a> annet ledd oppheves. <a data-id="forskrift/2018-01-31-145/§2" class=" reference" href="/forskrift/2018-01-31-145/%C2%A72">§ 2</a> tredje til femte ledd blir nytt annet til fjerde ledd.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt">Ny § 2a skal lyde:</p><a class="documentPart_scrollMargin" name="§2a"></a><a name="PARAGRAF_2a"></a><div data-id="PARAGRAF_2a" class="morTag_xp display-only paragraf" id="PARAGRAF_2a"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 2a.</span><span class=" paragrafTittel "><em class=" ">EUs referansesenter på avlsområde</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt"><a data-id="avtale/avt-1992-05-02-1-v1/kapI" class=" reference" href="/avtale/avt-1992-05-02-1-v1/kapI">EØS-avtalen vedlegg I kapittel I</a> del 2.1 nr. 9 (forordning <a data-id="eu/32017r1422" class=" reference" href="/eu/32017r1422">(EU) 2017/1422</a>) om utpeking av EU-referansesenteret med ansvar for det vitenskapelige og tekniske bidraget til harmoniseringen og forbedringen av metodene for individgransking og avlsverdivurdering av renrasede avlsdyr av storfe gjelder som forskrift med de tilpasninger som følger av vedlegg I, protokoll 1 til avtalen og avtalen for øvrig.</p><p data-uid="0" class="morTag_a avsnitt"><a data-id="avtale/avt-1992-05-02-1-v1/kapI" class=" reference" href="/avtale/avt-1992-05-02-1-v1/kapI">EØS-avtalen vedlegg I kapittel I</a> del 2.2 nr. 38 (forordning <a data-id="eu/32022r2077" class=" reference" href="/eu/32022r2077">(EU) 2022/2077</a>) om utpeking av EU-referansesenter for vitenskapelig og teknisk bidrag til opprettelsen og harmoniseringen av metoder for bevaring av truede raser, og bevaring av genetisk mangfold som eksisterer innen disse rasene gjelder som forskrift med de tilpasninger som følger av vedlegg I, protokoll 1 til avtalen og avtalen for øvrig.</p></div></div><a class="namedAnchor" name="kapII"></a><a class="namedAnchor" name="kapii"></a><div data-level="1" data-id="KAPITTEL_2" data-refID="kapII" class="morTag_bz center kapittel" id="KAPITTEL_2"><h2 class="  ">II</h2><p data-uid="0" class="morTag_a avsnitt">Denne forskrift trer i kraft straks.</p></div><a class="namedAnchor" name=""></a><div data-level="1" data-id="KAPITTEL_3" data-refID="" class="morTag_b kapittel" id="KAPITTEL_3"><h2 class="  ">Forordninger</h2><p data-uid="0" class="morTag_am no-text-indent avsnitt">Under avsnittet forordninger i <a data-id="forskrift/2018-01-31-145" class=" reference" href="/forskrift/2018-01-31-145">husdyravlsforskriften</a> gjøres følgende endringer:<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt">Etter oversettelsen av forordning <a data-id="eu/32016r1012" class=" reference" href="/eu/32016r1012">(EU) 2016/1012</a> settes følgende titler, innledningstekster og oversettelser inn:</p><div data-level="2" data-id="KAPITTEL_3-1" class="morTag_xo display-only kapittel" id="KAPITTEL_3-1"><h3 class="  ">Forordning (EU) 2017/1422 om utpeking av EUs referansesenter for individgranskning og avlsverdivurdering av storfe</h3><p data-uid="0" class="morTag_a avsnitt">Kommisjonens gjennomføringsforordning <a data-id="eu/32017r1422" class=" reference" href="/eu/32017r1422">(EU) 2017/1422</a> av 4. august 2017 om utpeking av EU-referansesenteret med ansvar for det vitenskapelige og tekniske bidraget til harmoniseringen og forbedringen av metodene for individgransking og avlsverdivurdering av renrasede avlsdyr av storfe gjelder som forskrift med de tilpasninger som følger av vedlegg I, protokoll 1 til avtalen og avtalen for øvrig.</p></div><a class="namedAnchor" name=""></a><div data-level="3" data-id="KAPITTEL_3-2" data-refID="" class="morTag_ybz center forordning kapittel" id="KAPITTEL_3-2"><h4 class="  ">KOMMISJONENS GJENNOMFØRINGSFORORDNING (EU) 2017/1422<br/>av 4. august 2017<br/>om utpeking av EU-referansesenteret med ansvar for det vitenskapelige og tekniske bidraget til harmoniseringen og forbedringen av metodene for individgransking og avlsverdivurdering av renrasede avlsdyr av storfe</h4><p data-uid="0" class="morTag_am no-text-indent avsnitt">EUROPAKOMMISJONEN HAR –</p><p data-uid="0" class="morTag_am no-text-indent avsnitt">under henvisning til <a data-id="eu/12016e" class=" reference" href="/eu/12016e">traktaten om Den europeiske unions virkemåte</a>,</p><p data-uid="0" class="morTag_am no-text-indent avsnitt">under henvisning til europaparlaments- og rådsforordning <a data-id="eu/32016r1012" class=" reference" href="/eu/32016r1012">(EU) nr. 2016/1012</a> av 8. juni 2016 om avls- og avstamningsvilkår for avl, handel med og innførsel til Unionen av renrasede avlsdyr, hybridavlsdyr av svin og formeringsmateriale fra dem og om endring av forordning (EU) nr. 652/2014, rådsdirektiv 89/608/EØF og 90/425/EØF og om oppheving av visse rettsakter med hensyn til dyreavl («dyreavlsforordningen»)<sup class=" fotnoteref"><a href="#fotnote_1" class="supAnchor fotnoteref" id="fotnoteref_1">​1</a></sup>, særlig artikkel 29 nr. 1, og</p><p data-uid="0" class="morTag_am no-text-indent avsnitt">ut fra følgende betraktninger:</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">1.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">På møtet i Kommisjonens arbeidsgruppe for avlsspørsmål 15. November 2016 ga sakkyndige fra medlemsstatene uttrykk for et fortsatt behov for å fremme harmoniseringen og forbedringen av de metodene for individgransking og avlsverdivurdering av renrasede avlsdyr av storfe som brukes av avlslag eller av tredjemann utpekt av disse avlslagene.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">2.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Kommisjonen har i samsvar med artikkel 29 nr. 3 i forordning <a data-id="eu/32016r1012" class=" reference" href="/eu/32016r1012">(EU) nr. 2016/1012</a> gjennomført en offentlig prosess med henblikk på utvelging og utpeking av EU-referansesenteret som med ansvar for det vitenskapelige og tekniske bidraget til harmoniseringen og forbedringen av metodene i forbindelse med renrasede avlsdyr av storfe.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">3.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Evaluerings- og utvelgingsrådet nedsatt for nevnte prosess konkluderte med at «Interbull Centre» oppfyller kravene fastsatt i nr. 1 i vedlegg IV til forordning <a data-id="eu/32016r1012" class=" reference" href="/eu/32016r1012">(EU) 2016/1012</a> og kan være ansvarlig for oppgavene angitt i nr. 2 i nevnte vedlegg.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">4.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">«Interbull Centre» bør derfor utpekes som EU-referansesenteret med ansvar for det vitenskapelige og tekniske bidraget til harmoniseringen og forbedringen av metodene for individgransking og avlsverdivurdering av renrasede avlsdyr av storfe. Utpekingen skal gjennomgås jevnlig i samsvar med artikkel 29 nr. 3 i forordning <a data-id="eu/32016r1012" class=" reference" href="/eu/32016r1012">(EF) nr. 2016/1012</a>.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">5.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Denne forordning bør få anvendelse fra 1. november 2018 i samsvar med anvendelsesdatoen fastsatt i artikkel 69 i <a data-id="eu/32016r1012" class=" reference" href="/eu/32016r1012">forordning (EU) 2016/1012</a>.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">6.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Tiltakene fastsatt i denne forordning er i samsvar med uttalelse fra Den faste komité for avlsspørsmål –</td></tr></table><table class="textList fotnote avsnitt liste" style="width:100%"><tr><td data-id="fotnote_1" class="morTag_fn fotnoteNummer"><span class="namedAnchor" data-id="fotnoteNummer_1"></span><a href="#fotnoteref_1" id="fotnote_1">1</a></td><td class="fotnote" data-id="fotnoteContent_1"><span class="namedAnchor" data-id="fotnoteContent_1"></span>EUT L 171 av 29.6.2016, s. 66.</td></tr></table><p data-uid="0" class="morTag_am no-text-indent avsnitt">VEDTATT DENNE FORORDNING:</p><a class="documentPart_scrollMargin" name="a1"></a><a name="ARTIKKEL_1"></a><div data-id="ARTIKKEL_1" class="morTag_ypz center forordning paragraf" id="ARTIKKEL_1"><h5 class="paragrafHeader center"><span class=" center paragrafhode "><span class=" paragrafValue ">Artikkel 1</span></span></h5><p data-uid="0" class="morTag_a avsnitt">Følgende senter skal utpekes som EU-referansesenteret med ansvar for det vitenskapelige og tekniske bidraget til harmoniseringen og forbedringen av metodene for individgransking og avlsverdivurdering av renrasede avlsdyr av storfe:</p><p data-uid="0" class="morTag_am no-text-indent avsnitt">Interbull Centre<br/>Institutionen för husdjursgenetik<br/>Sveriges lantbruksuniversitet (SLU)<br/>Ulls väg 26<br/>Box 7023<br/>SE-750 07 Uppsala<br/>Sverige</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2023-07-10-1261/a1" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="a2"></a><a name="ARTIKKEL_2"></a><div data-id="ARTIKKEL_2" class="morTag_ypz center forordning paragraf" id="ARTIKKEL_2"><h5 class="paragrafHeader center"><span class=" center paragrafhode "><span class=" paragrafValue ">Artikkel 2</span></span></h5><p data-uid="0" class="morTag_a avsnitt">Denne forordning trer i kraft den 20. dagen etter at den er kunngjort i <em class=" ">Den europeiske unions tidende</em>.</p><p data-uid="0" class="morTag_a avsnitt">Den får anvendelse fra 1. november 2018.</p><blockquote data-container="true" class="morTag_sitat "><p data-uid="0" class="morTag_a leftMargin_0 avsnitt">Denne forordning er bindende i alle deler og kommer direkte til anvendelse i alle medlemsstater.</p><p data-uid="0" class="morTag_a leftMargin_0 avsnitt">Utferdiget i Brussel 4. august 2017.</p><div class="lovdataDocumentTable  margin_1 border_0  body_margin_1 body_border_0 font_  tabell"><table class="lovdataDocumentTable  margin_1 border_0  body_margin_1 body_border_0 font_  morTableWidthPercent95"><colgroup><col class="morTableWidthPercent50" span="1"/><col class="morTableWidthPercent26" span="1"/></colgroup><tbody><tr><td class="  morTableVerticalAlignTop morTableAlignLeft"></td><td class="  morTableVerticalAlignTop morTableAlignLeft"><em class=" ">For Kommisjonen</em></td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft"></td><td class="  morTableVerticalAlignTop morTableAlignLeft"></td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft"></td><td class="  morTableVerticalAlignTop morTableAlignLeft">Jean-Claude Juncker</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft"></td><td class="  morTableVerticalAlignTop morTableAlignLeft"></td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft"></td><td class="  morTableVerticalAlignTop morTableAlignLeft"><em class=" ">President</em></td></tr></tbody></table></div></blockquote><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2023-07-10-1261/a2" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><div data-level="2" data-id="KAPITTEL_3-2-1" class="morTag_xo display-only kapittel" id="KAPITTEL_3-2-1"><h3 class="  ">Forordning (EU) 2017/716 om standardskjema for lister over anerkjente avlslag og avlsvirksomheter</h3><p data-uid="0" class="morTag_a avsnitt">Kommisjonens gjennomføringsforordning <a data-id="eu/32017r0716" class=" reference" href="/eu/32017r0716">(EU) 2017/716</a> av 10. april 2017 om fastsettelse av regler for anvendelse av europaparlaments- og rådsforordning <a data-id="eu/32016r1012" class=" reference" href="/eu/32016r1012">(EU) 2016/1012</a> med hensyn til standardskjemaene som skal brukes til opplysninger som skal inngå i listene over anerkjente avlslag og avlsvirksomheter gjelder som forskrift med de tilpasninger som følger av vedlegg I, protokoll 1 til avtalen og avtalen for øvrig.</p></div></div><a class="namedAnchor" name=""></a><div data-level="3" data-id="KAPITTEL_3-3" data-refID="" class="morTag_ybz center forordning kapittel" id="KAPITTEL_3-3"><h4 class="  ">KOMMISJONENS GJENNOMFØRINGSFORORDNING (EU) 2017/716<br/>av 10. april 2017<br/>om fastsettelse av regler for anvendelse av europaparlaments- og rådsforordning (EU) 2016/1012 med hensyn til standardskjemaene som skal brukes til opplysninger som skal inngå i listene over anerkjente avlslag og avlsvirksomheter</h4><p data-uid="0" class="morTag_am no-text-indent avsnitt">EUROPAKOMMISJONEN HAR –</p><p data-uid="0" class="morTag_am no-text-indent avsnitt">under henvisning til <a data-id="eu/12016e" class=" reference" href="/eu/12016e">traktaten om Den europeiske unions virkemåte</a>,</p><p data-uid="0" class="morTag_am no-text-indent avsnitt">under henvisning til europaparlaments- og rådsforordning <a data-id="eu/32016r1012" class=" reference" href="/eu/32016r1012">(EU) nr. 2016/1012</a> av 8. juni 2016 om avls- og avstamningsvilkår for avl, handel med og innførsel til Unionen av renrasede avlsdyr, hybridavlsdyr av svin og formeringsmateriale fra dem og om endring av forordning (EU) nr. 652/2014, rådsdirektiv 89/608/EØF og 90/425/EØF og om oppheving av visse rettsakter med hensyn til dyreavl («dyreavlsforordningen»)<sup class=" fotnoteref"><a href="#fotnote_2" class="supAnchor fotnoteref" id="fotnoteref_2">​1</a></sup>, særlig artikkel 7 nr. 5, og</p><p data-uid="0" class="morTag_am no-text-indent avsnitt">ut fra følgende betraktninger:</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">1</td><td class=" morTableVerticalAlignTop morTableAlignLeft">I artikkel 7 nr. 1 i forordning <a data-id="eu/32016r1012" class=" reference" href="/eu/32016r1012">(EU) 2016/1012</a> er det fastsatt at medlemsstatene skal utarbeide og oppdatere en liste over avlslag og avlsvirksomheter som deres vedkommende myndigheter har anerkjent i samsvar med artikkel 4 nr. 3 i nevnte forordning, og som gjennomfører minst ett avlsprogram som er godkjent i samsvar med artikkel 8 nr. 3 i nevnte forordning. I forordning <a data-id="eu/32016r1012" class=" reference" href="/eu/32016r1012">(EU) 2016/1012</a> er det dessuten fastsatt at medlemsstatene skal gjøre denne listen tilgjengelig for offentligheten.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">2.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">I artikkel 7 nr. 2 og artikkel 19 nr. 5 samt i del 1 kapittel III nr. 2 i vedlegg II til forordning <a data-id="eu/32016r1012" class=" reference" href="/eu/32016r1012">(EU) 2016/1012</a> angis hvilke opplysninger som skal føres opp på listen over anerkjente avlslag og avlsvirksomheter.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">3.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">I henhold til artikkel 7 nr. 3 i forordning <a data-id="eu/32016r1012" class=" reference" href="/eu/32016r1012">(EU) 2016/1012</a> fastsettes det dessuten at medlemsstatene også skal føre opp på listen over anerkjente avlslag og avlsvirksomheter enhver vedkommende myndighet som gjennomfører et avlsprogram i samsvar med artikkel 38 i nevnte forordning.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">4.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Det er derfor nødvendig å fastsette standardskjemaer som medlemsstatene skal bruke til listeføring av avlslag for renrasede avlsdyr av storfe, svin, sau, geit og hest og avlsvirksomheter for hybridavlsdyr av svin som er godkjent av deres vedkommende myndigheter i samsvar med forordning <a data-id="eu/32016r1012" class=" reference" href="/eu/32016r1012">(EU) 2016/1012</a>.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">5.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Idet det tas hensyn til medlemsstatenes rolle ved anerkjennelse av en rase som er truet av utryddelse, i samsvar med definisjonen i artikkel 2 nr. 24 i forordning <a data-id="eu/32016r1012" class=" reference" href="/eu/32016r1012">(EU) 2016/1012</a>, er det nødvendig å innlemme disse opplysningene på listene over anerkjente avlslag som er fastsatt i nevnte forordning.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">6.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">For å forenkle handel med avlsdyr og de offentlige kontrollene som utføres av vedkommende myndigheter, er det også nødvendig å angi på listen over anerkjente avlslag og avlsvirksomheter fastsatt i artikkel 7 i forordning <a data-id="eu/32016r1012" class=" reference" href="/eu/32016r1012">(EU) 2016/1012</a> datoene da anerkjennelse ble gitt eller tilbakekalt, idet det tas hensyn til bestemmelsene i artikkel 64 nr. 4 i nevnte forordning, eller da godkjenningen av et avlsprogram ble gitt, midlertidig opphevet eller tilbakekalt.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">7.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Denne forordning bør få anvendelse fra 1. november 2018 i samsvar med anvendelsesdatoen fastsatt i forordning <a data-id="eu/32016r1012" class=" reference" href="/eu/32016r1012">(EU) 2016/1012</a>.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">8.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Tiltakene fastsatt i denne forordning er i samsvar med uttalelse fra Den faste komité for avlsspørsmål –</td></tr></table><table class="textList fotnote avsnitt liste" style="width:100%"><tr><td data-id="fotnote_1" class="morTag_fn fotnoteNummer"><span class="namedAnchor" data-id="fotnoteNummer_2"></span><a href="#fotnoteref_2" id="fotnote_2">1</a></td><td class="fotnote" data-id="fotnoteContent_2"><span class="namedAnchor" data-id="fotnoteContent_2"></span>EUT L 171 av 29.6.2016, s. 66.</td></tr></table><p data-uid="0" class="morTag_am no-text-indent avsnitt">VEDTATT DENNE FORORDNING:</p><a class="documentPart_scrollMargin" name="a1_1"></a><a name="ARTIKKEL_1_1"></a><div data-id="ARTIKKEL_1_1" class="morTag_ypz center forordning paragraf" id="ARTIKKEL_1_1"><h5 class="paragrafHeader center"><span class=" center paragrafhode "><span class=" paragrafValue ">Artikkel 1</span></span></h5><p data-uid="0" class="morTag_a avsnitt">Opplysningene som skal inngå på listene over anerkjente avlslag og avlsvirksomheter fastsatt i artikkel 7 i <a data-id="eu/32016r1012" class=" reference" href="/eu/32016r1012">forordning (EU) 2016/1012</a>, skal framlegges i samsvar med standardskjemaene angitt i vedlegget til denne forordning.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2023-07-10-1261/a1_1" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="a2_1"></a><a name="ARTIKKEL_2_1"></a><div data-id="ARTIKKEL_2_1" class="morTag_ypz center forordning paragraf" id="ARTIKKEL_2_1"><h5 class="paragrafHeader center"><span class=" center paragrafhode "><span class=" paragrafValue ">Artikkel 2</span></span></h5><p data-uid="0" class="morTag_a avsnitt">Denne forordning trer i kraft den 20. dagen etter at den er kunngjort i <em class=" ">Den europeiske unions tidende</em>.</p><p data-uid="0" class="morTag_a avsnitt">Den får anvendelse fra 1. november 2018.</p><blockquote data-container="true" class="morTag_sitat "><p data-uid="0" class="morTag_a leftMargin_0 avsnitt">Denne forordning er bindende i alle deler og kommer direkte til anvendelse i alle medlemsstater.</p><p data-uid="0" class="morTag_a leftMargin_0 avsnitt">Utferdiget i Brussel 10. april 2017.</p><div class="lovdataDocumentTable  margin_1 border_0  body_margin_1 body_border_0 font_  tabell"><table class="lovdataDocumentTable  margin_1 border_0  body_margin_1 body_border_0 font_  morTableWidthPercent95"><colgroup><col class="morTableWidthPercent50" span="1"/><col class="morTableWidthPercent26" span="1"/></colgroup><tbody><tr><td class="  morTableVerticalAlignTop morTableAlignLeft"></td><td class="  morTableVerticalAlignTop morTableAlignLeft"><em class=" ">For Kommisjonen</em></td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft"></td><td class="  morTableVerticalAlignTop morTableAlignLeft"></td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft"></td><td class="  morTableVerticalAlignTop morTableAlignLeft">Jean-Claude Juncker</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft"></td><td class="  morTableVerticalAlignTop morTableAlignLeft"></td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft"></td><td class="  morTableVerticalAlignTop morTableAlignLeft"><em class=" ">President</em></td></tr></tbody></table></div></blockquote><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2023-07-10-1261/a2_1" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="namedAnchor" name=""></a><div data-level="5" data-id="KAPITTEL_3-3-1" data-refID="" class="morTag_ykz center forordning kapittel" id="KAPITTEL_3-3-1"><h6 class="  ">VEDLEGG</h6><p data-uid="0" class="morTag_am no-text-indent avsnitt">For å lese vedlegget se her: <a class="link" href="/static/LTI/sf-20230710-1261-01-01.pdf?timestamp=1773100897540"> <img src="/static/lovdatafiles/pdf.png?timestamp=1773100897540" style="max-width:100%" alt="pdf-ikon"/> </a><span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt">Etter oversettelse av forordning <a data-id="eu/32017r0717" class=" reference" href="/eu/32017r0717">(EU) 2017/717</a> settes følgende titler, innledningstekster og oversettelser inn:</p><div data-level="2" data-id="KAPITTEL_3-3-1-1" class="morTag_xo display-only kapittel" id="KAPITTEL_3-3-1-1"><h3 class="  ">Forordning (EU) 2017/1940 om avlssertifikat for renrasede avsldyr som inngår i identifikasjonsdokumentet for hestedyr</h3><p data-uid="0" class="morTag_a avsnitt">Kommisjonens gjennomføringsforordning <a data-id="eu/32017r1940" class=" reference" href="/eu/32017r1940">(EU) 2017/1940</a> av 13. juli 2017 om utfylling av europaparlaments- og rådsforordning <a data-id="eu/32016r1012" class=" reference" href="/eu/32016r1012">(EU) 2016/1012</a> med hensyn til innholdet i og formatet til avlssertifikater utstedt for renrasede avlsdyr av hest som inngår i ett enkelt identifikasjonsdokument for dyr av hestefamilien som er gyldig i hele dyrets levetid gjelder som forskrift med de tilpasninger som følger av vedlegg I, protokoll 1 til avtalen og avtalen for øvrig.</p></div></div></div><a class="namedAnchor" name=""></a><div data-level="3" data-id="KAPITTEL_3-4" data-refID="" class="morTag_ybz center forordning kapittel" id="KAPITTEL_3-4"><h4 class="  ">KOMMISJONENS GJENNOMFØRINGSFORORDNING (EU) 2017/1940<br/>av 13. juli 2017<br/>om utfylling av europaparlaments- og rådsforordning (EU) 2016/1012 med hensyn til innholdet i og formatet til avlssertifikater utstedt for renrasede avlsdyr av hest som inngår i ett enkelt identifikasjonsdokument for dyr av hestefamilien som er gyldig i hele dyrets levetid</h4><p data-uid="0" class="morTag_am no-text-indent avsnitt">EUROPAKOMMISJONEN HAR</p><p data-uid="0" class="morTag_am no-text-indent avsnitt">under henvisning til <a data-id="eu/12016e" class=" reference" href="/eu/12016e">traktaten om Den europeiske unions virkemåte</a>,</p><p data-uid="0" class="morTag_am no-text-indent avsnitt">under henvisning til europaparlaments- og rådsforordning <a data-id="eu/32016r1012" class=" reference" href="/eu/32016r1012">(EU) 2016/1012</a> av 8. juni 2016 om avls- og avstamningsvilkår for avl, handel med og innførsel til Unionen av renrasede avlsdyr, hybridavlsdyr av svin og formeringsmateriale fra dem og om endring av forordning (EU) nr. 652/2014, rådsdirektiv 89/608/EØF og 90/425/EØF og om oppheving av visse rettsakter med hensyn til dyreavl («dyreavlsforordningen»)<sup class=" fotnoteref"><a href="#fotnote_3" class="supAnchor fotnoteref" id="fotnoteref_3">​1</a></sup>, særlig artikkel 32 nr. 1, og</p><p data-uid="0" class="morTag_am no-text-indent avsnitt">ut fra følgende betraktninger:</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">1.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Forordning <a data-id="eu/32016r1012" class=" reference" href="/eu/32016r1012">(EU) 2016/1012</a> fastsetter regler for avl og avstamning for handel med avlsdyr, og for innførsel av dem til Unionen. Forordning <a data-id="eu/32016r1012" class=" reference" href="/eu/32016r1012">(EU) 2016/1012</a> får anvendelse fra 1. november 2018.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">2.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Artikkel 30 i forordning <a data-id="eu/32016r1012" class=" reference" href="/eu/32016r1012">(EU) 2016/1012</a> fastsetter regler for utstedelse, innhold og format for avlssertifikater som ledsager avlsdyr og formeringsmateriale fra dem (heretter kalt «avlssertifikatet»). Det fastsettes at dersom det forekommer handel med renrasede avlsdyr som er ført inn i en stambok som føres av et avlslag, og dersom det er bestemt at disse renrasede avlsdyrene skal innføres i en annen stambok, skal avlsdyrene ledsages av et avlssertifikat.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">3.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Artikkel 30 nr. 6 i forordning <a data-id="eu/32016r1012" class=" reference" href="/eu/32016r1012">(EU) 2016/1012</a> fastsetter at avlssertifikater skal inneholde opplysningene angitt i de relevante delene og kapitlene i vedlegg V til nevnte forordning. Artikkel 32 nr. 1 i forordning <a data-id="eu/32016r1012" class=" reference" href="/eu/32016r1012">(EU) 2016/1012</a> fastsetter at, som unntak fra artikkel 30 nr. 6 i nevnte forordning, når det gjelder renrasede avlsdyr av hest, skal opplysningene fastsatt i del 2 kapittel I i vedlegg V til nevnte forordning inngå i ett enkelt identifikasjonsdokument for dyr av hestefamilien som er gyldig i hele dyrets levetid, og at det skal vedtas delegerte rettsakter om innholdet i og formatet til disse identifikasjonsdokumentene.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">4.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Del 2 kapittel I i vedlegg V til forordning <a data-id="eu/32016r1012" class=" reference" href="/eu/32016r1012">(EU) 2016/1012</a> fastsetter regler for opplysningene som skal inngå i avlssertifikatet for renrasede avlsdyr. Disse opplysningene skal omfatte identifikasjonssystemet og det individuelle identifikasjonsnummeret som det renrasede avlsdyret er tildelt i samsvar med Unionens dyrehelseregelverk for identifisering og registrering av dyr av de aktuelle artene.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">5.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Europaparlaments- og rådsforordning <a data-id="eu/32016r0429" class=" reference" href="/eu/32016r0429">(EU) 2016/429</a><sup class=" fotnoteref"><a href="#fotnote_4" class="supAnchor fotnoteref" id="fotnoteref_4">​2</a></sup> fastsetter krav til sporbarhet for holdte landdyr og formeringsmateriale. Artikkel 114 i nevnte forordning fastsetter at driftsansvarlige som holder dyr av hestefamilien, skal sikre at hvert enkelt dyr identifiseres ved hjelp av en entydig kode som er registrert i databasen omhandlet i nevnte forordning, og av et korrekt utfylt identifikasjonsdokument som er gyldig i hele dyrets levetid. For å sikre størst mulig grad av samsvar mellom avlssertifikatet og identifikasjonsdokumentet med hensyn til innhold og forvaltningsprosedyre skal det i henhold til forordning <a data-id="eu/32016r1012" class=" reference" href="/eu/32016r1012">(EU) 2016/1012</a> vedtas delegert rettsakter om innholdet i og formatet til et identifikasjonsdokument for hest som er gyldig i hele dyrets levetid.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">6.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Det er derfor nødvendig å fastsette innholdet i og formatet til avlssertifikatet som skal inngå i identifikasjonsdokumentet for dyr av hestefamilien som er gyldig i hele dyrets levetid, som skal brukes til å identifisere dyr av hestefamilien i samsvar med artikkel 114 nr. 1 bokstav c) i forordning <a data-id="eu/32016r0429" class=" reference" href="/eu/32016r0429">(EU) 2016/429</a>, og som skal ledsage renrasede avlsdyr av hest til enhver tid når de omsettes i Unionen.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">7.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Artikkel 31 i forordning <a data-id="eu/32016r1012" class=" reference" href="/eu/32016r1012">(EU) 2016/1012</a> fastsetter unntak fra kravene knyttet til utstedelse av, innholdet i og formatet til avlssertifikater for handel med avlsdyr. Det fastsettes at dersom resultatene av individgransking eller avlsverdivurdering er gjort offentlig tilgjengelige på et nettsted, kan en henvisning til nettstedet der disse resultatene er gjort tilgjengelige, angis i avlssertifikatet i stedet for å angi resultatene i avlssertifikatet. Denne muligheten bør gjenspeiles i kravene til avlssertifikatet for handel med renrasede avlsdyr av hest som er fastsatt i denne forordning.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">8.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Del 3 i vedlegg I til <a data-id="eu/32016r1012" class=" reference" href="/eu/32016r1012">forordning (EU) 2016/1012</a> fastsetter ytterligere krav til avlslag som oppretter eller fører stambøker for renrasede avlsdyr av hest. I henhold til del 3 nr. 1 i vedlegget skal renrasede avlsdyr av hest føres inn i en stambok bare dersom de er identifisert ved hjelp av et bedekningssertifikat, og dersom det kreves av avlsprogrammet, som «føll under moren». Som unntak fra denne regelen kan en medlemsstat eller, dersom den beslutter det, dens vedkommende myndighet tillate at et avlslag fører inn renrasede avlsdyr av hest i den stamboken som føres av dette avlslaget, når disse dyrene identifiseres ved hjelp av en annen hensiktsmessig metode som gir minst samme grad av sikkerhet som et bedekningssertifikat, for eksempel avstamningskontroll basert på DNA-analyse eller analyse av deres blodtyper, forutsatt at denne tillatelsen er i samsvar med prinsippene fastsatt av det avlslaget som fører den opprinnelige stamboken for denne rasen.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">9.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Idet det tas hensyn til kravene fastsatt i del 3 nr. 1 i vedlegg I til forordning <a data-id="eu/32016r1012" class=" reference" href="/eu/32016r1012">(EU) 2016/1012</a> bør opplysninger om bedekningssertifikatet, identifikasjon som «føll under moren» og resultatene av avstamningskontroll gjenspeiles i reglene for innholdet i avlssertifikater for renrasede avlsdyr av hest som er fastsatt i denne forordning.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">10.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">For å sikre entydighet og kontinuitet i identifiseringen av renrasede avlsdyr av hest, og i samsvar med kravene i nr. 1 bokstav c) og del 1 kapittel I nr. 3 i vedlegg II til forordning <a data-id="eu/32016r1012" class=" reference" href="/eu/32016r1012">(EU) 2016/1012</a>, bør den entydige koden omhandlet i artikkel 114 nr. 1 bokstav a) i forordning <a data-id="eu/32016r0429" class=" reference" href="/eu/32016r0429">(EU) 2016/429</a> og navnet på slike avlsdyr inngå i avlssertifikatet for handel som en del av identifikasjonsopplysningene.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">11.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">I henhold til Kommisjonens gjennomføringsforordning <a data-id="eu/32015r0262" class=" reference" href="/eu/32015r0262">(EU) 2015/262</a><sup class=" fotnoteref"><a href="#fotnote_5" class="supAnchor fotnoteref" id="fotnoteref_5">​3</a></sup> skal et utstedende organ, herunder organisasjoner eller lag som oppretter eller fører stambøker for registrerte dyr av hestefamilien, tildele hvert dyr et unikt individnummer i form av en alfanumerisk kode knyttet til opplysninger om det individuelle dyret av hestefamilien samt den databasen og den staten der disse opplysningene første gang ble registrert. Denne unike individnummeret må være forenlig med UELN-systemet (UELN = Universal Equine Life Number).</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">12.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">UELN-systemet er godkjent på verdensbasis av de største hesteavlsorganisasjonene og konkurranseorganene. Systemet er utviklet på initiativ fra <em class=" ">World Breeding Federation for Sport Horses</em> (WBFSH), <em class=" ">International Stud Book Committee</em> (ISBC), <em class=" ">World Arabian Horse Organization</em> (WAHO), <em class=" ">European Conference of Arabian Horse Organisations</em> (ECAHO), <em class=" ">Conférence internationale de l'anglo-arabe</em> (CIAA), Det internasjonale rideforbund (<em class=" ">Fédération équestre internationale</em>) (FEI) og Den europeiske travunion (<em class=" ">Union européenne du trot</em>) (UET), og det finnes opplysninger om systemet på UELNs nettsted<sup class=" fotnoteref"><a href="#fotnote_6" class="supAnchor fotnoteref" id="fotnoteref_6">​4</a></sup>.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">13.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Formatet til og innholdet i det individuelle identifikasjonsnummeret nevnt i del 1 kapittel I nr. 3 i vedlegg II til forordning <a data-id="eu/32016r1012" class=" reference" href="/eu/32016r1012">(EU) 2016/1012</a> kan ikke fastsettes før det er vedtatt delegerte rettsakter med nærmere krav til identifikasjonsmerker og -metoder, herunder deres anvendelse og bruk, i samsvar med artikkel 118 nr. 1 bokstav a) i forordning <a data-id="eu/32016r0429" class=" reference" href="/eu/32016r0429">(EU) 2016/429</a>. Avlssertifikatet bør imidlertid inneholde tomme felter som kan brukes til å angi det entydige individnummeret som er tildelt renrasede avlsdyr av hest i samsvar med gjennomføringsforordning <a data-id="eu/32015r0262" class=" reference" href="/eu/32015r0262">(EU) 2015/262</a>.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">14)</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Fram til 21. april 2021, som er anvendelsesdatoen for forordning <a data-id="eu/32016r0429" class=" reference" href="/eu/32016r0429">(EU) 2016/429</a>, er del I i avlssertifikatet angitt i vedlegget til denne forordning valgfri dersom et identifikasjonsdokument for dyr av hestefamilien som er gyldig i hele dyrets levetid, omfatter avsnitt V i modellen for identifikasjonsdokument angitt i del 1 i vedlegg I til gjennomføringsforordning <a data-id="eu/32015r0262" class=" reference" href="/eu/32015r0262">(EU) 2015/262</a>.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">15.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Denne forordning bør få anvendelse fra 1. november 2018 i samsvar med den anvendelsesdatoen som fastsettes i forordning <a data-id="eu/32016r1012" class=" reference" href="/eu/32016r1012">(EU) 2016/1012</a>.</td></tr></table><table class="textList fotnote avsnitt liste" style="width:100%"><tr><td data-id="fotnote_1" class="morTag_fn fotnoteNummer"><span class="namedAnchor" data-id="fotnoteNummer_3"></span><a href="#fotnoteref_3" id="fotnote_3">1</a></td><td class="fotnote" data-id="fotnoteContent_3"><span class="namedAnchor" data-id="fotnoteContent_3"></span>EUT L 171 av 29.6.2016, s. 66.</td></tr><tr><td data-id="fotnote_2" class="morTag_fn fotnoteNummer"><span class="namedAnchor" data-id="fotnoteNummer_4"></span><a href="#fotnoteref_4" id="fotnote_4">2</a></td><td class="fotnote" data-id="fotnoteContent_4"><span class="namedAnchor" data-id="fotnoteContent_4"></span>Europaparlaments- og rådsforordning <a data-id="eu/32016r0429" class=" reference" href="/eu/32016r0429">(EU) 2016/429</a> av 9. mars 2016 om smittsomme dyresykdommer og om endring og opp-heving av visse rettsakter på dyrehelseområdet («dyrehelseregelverket») (EUT L 84 av 31.3.2016, s. 1).</td></tr><tr><td data-id="fotnote_3" class="morTag_fn fotnoteNummer"><span class="namedAnchor" data-id="fotnoteNummer_5"></span><a href="#fotnoteref_5" id="fotnote_5">3</a></td><td class="fotnote" data-id="fotnoteContent_5"><span class="namedAnchor" data-id="fotnoteContent_5"></span>Kommisjonens gjennomføringsforordning <a data-id="eu/32015r0262" class=" reference" href="/eu/32015r0262">(EU) 2015/262</a> av 17. februar 2015 om fastsettelse av regler i henhold til rådsdirektiv 90/427/EØF og <a data-id="eu/32009l0156" class=" reference" href="/eu/32009l0156">2009/156/EF</a> for metoder for identifikasjon av dyr av hestefamilien (hestepassforordningen) (EUT L 59 av 3.3.2015, s. 1).</td></tr><tr><td data-id="fotnote_4" class="morTag_fn fotnoteNummer"><span class="namedAnchor" data-id="fotnoteNummer_6"></span><a href="#fotnoteref_6" id="fotnote_6">4</a></td><td class="fotnote" data-id="fotnoteContent_6"><span class="namedAnchor" data-id="fotnoteContent_6"></span><a class="link" href="https://www.ueln.net">http://www.ueln.net</a>.</td></tr></table><p data-uid="0" class="morTag_am no-text-indent avsnitt">VEDTATT DENNE FORORDNING:</p><a class="documentPart_scrollMargin" name="a1_2"></a><a name="ARTIKKEL_1_2"></a><div data-id="ARTIKKEL_1_2" class="morTag_ypz center forordning paragraf" id="ARTIKKEL_1_2"><h5 class="paragrafHeader center"><span class=" center paragrafhode "><span class=" paragrafValue ">Artikkel 1</span></span></h5><p data-uid="0" class="morTag_a avsnitt">Innholdet i og formatet til avlssertifikatet som utgjør en del av identifikasjonsdokumentet for renrasede avlsdyr av hest som er gyldig i hele dyrets levetid, fastsatt i artikkel 32 nr. 1 i forordning <a data-id="eu/32016r1012" class=" reference" href="/eu/32016r1012">(EU) 2016/1012</a> (heretter kalt «avlssertifikatet»), skal være som fastsatt i vedlegget til denne forordning.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2023-07-10-1261/a1_2" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="a2_2"></a><a name="ARTIKKEL_2_2"></a><div data-id="ARTIKKEL_2_2" class="morTag_ypz center forordning paragraf" id="ARTIKKEL_2_2"><h5 class="paragrafHeader center"><span class=" center paragrafhode "><span class=" paragrafValue ">Artikkel 2</span></span></h5><p data-uid="0" class="morTag_a avsnitt">Del I og II i avlssertifikatet skal inngå i identifikasjonsdokumentet for renrasede avlsdyr av hest som er gyldig i hele dyrets levetid og utstedt i samsvar med artikkel 114 nr. 1 bokstav c) i forordning <a data-id="eu/32016r0429" class=" reference" href="/eu/32016r0429">(EU) 2016/429</a>, og skal oppfylle følgende krav:</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">a.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Del I skal være et avsnitt i identifikasjonsdokumentet som er gyldig i hele dyrets levetid, som skal utarbeides i samsvar med artikkel 118 nr. 2 bokstav b) i forordning <a data-id="eu/32016r0429" class=" reference" href="/eu/32016r0429">(EU) 2016/429</a>.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">b.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Del II skal</td></tr></table><table data-level="2" class="morTag_nn leftMargin_2 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="2" class="morTag_nn leftMargin_2 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent10">i.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">enten være en del av avsnittet nevnt i bokstav a) i denne artikkel, og i så fall skal del II være på mer enn én side slik at opplysningene kan ajourføres, eller</td></tr></table><table data-level="2" class="morTag_nn leftMargin_2 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="2" class="morTag_nn leftMargin_2 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent10">ii.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">dersom vedkommende myndighet tillater det i samsvar med artikkel 32 nr. 4 i forordning <a data-id="eu/32016r1012" class=" reference" href="/eu/32016r1012">(EU) 2016/1012</a>, være vedlagt identifikasjonsdokument som er gyldig i hele dyrets levetid, og i så fall skal den være knyttet til del I nevnt i bokstav a) i denne artikkel gjennom angivelse av det individuelle identifikasjonsnummeret, kalt «entydig kode» i artikkel 114 nr. 1 bokstav a) i forordning <a data-id="eu/32016r0429" class=" reference" href="/eu/32016r0429">(EU) 2016/429</a>.</td></tr></table><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2023-07-10-1261/a2_2" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="a3"></a><a name="ARTIKKEL_3"></a><div data-id="ARTIKKEL_3" class="morTag_ypz center forordning paragraf" id="ARTIKKEL_3"><h5 class="paragrafHeader center"><span class=" center paragrafhode "><span class=" paragrafValue ">Artikkel 3</span></span></h5><table data-id="AVSNITT_1" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">1.</span> Fra og med 1. november 2018 skal avsnitt V i identifikasjonsdokumentet som utstedes for et renraset avlsdyr av hest i samsvar med gjennomføringsforordning <a data-id="eu/32015r0262" class=" reference" href="/eu/32015r0262">(EU) 2015/262</a>, fylles ut i samsvar med artikkel 9 nr. 2 i nevnte forordning og om nødvendig i henhold til artikkel 30 nr. 4 i forordning <a data-id="eu/32016r1012" class=" reference" href="/eu/32016r1012">(EU) 2016/1012</a>, suppleres med del II av avlssertifikatet som beskrevet i artikkel 2 bokstav b) ii) i denne forordning.</td></tr></table><table data-id="AVSNITT_2" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">2.</span> Del II i avlssertifikatet skal være vedlagt identifikasjonsdokument som er gyldig i hele dyrets levetid og utstedt i samsvar med gjennomføringsforordning <a data-id="eu/32015r0262" class=" reference" href="/eu/32015r0262">(EU) 2015/262</a>, og skal være knyttet til opprinnelsesbeviset som fastsatt i del 1 avsnitt V i vedlegg I til nevnte forordning gjennom angivelse av det unike individnummeret som definert i artikkel 2 bokstav o) i nevnte forordning.</td></tr></table><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2023-07-10-1261/a3" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="a4"></a><a name="ARTIKKEL_4"></a><div data-id="ARTIKKEL_4" class="morTag_ypz center forordning paragraf" id="ARTIKKEL_4"><h5 class="paragrafHeader center"><span class=" center paragrafhode "><span class=" paragrafValue ">Artikkel 4</span></span></h5><p data-uid="0" class="morTag_a avsnitt">Denne forordning trer i kraft den 20. dagen etter at den er kunngjort i <em class=" ">Den europeiske unions tidende</em>.</p><p data-uid="0" class="morTag_a avsnitt">Den får anvendelse fra 1. november 2018.</p><blockquote data-container="true" class="morTag_sitat "><p data-uid="0" class="morTag_a leftMargin_0 avsnitt">Denne forordning er bindende i alle deler og kommer direkte til anvendelse i alle medlemsstater.</p><p data-uid="0" class="morTag_a leftMargin_0 avsnitt">Utferdiget i Brussel 13. juli 2017.</p><div class="lovdataDocumentTable  margin_1 border_0  body_margin_1 body_border_0 font_  tabell"><table class="lovdataDocumentTable  margin_1 border_0  body_margin_1 body_border_0 font_  morTableWidthPercent95"><colgroup><col class="morTableWidthPercent50" span="1"/><col class="morTableWidthPercent26" span="1"/></colgroup><tbody><tr><td class="  morTableVerticalAlignTop morTableAlignCenter"></td><td class="  morTableVerticalAlignTop morTableAlignCenter"><em class=" ">For Kommisjonen</em></td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignCenter"></td><td class="  morTableVerticalAlignTop morTableAlignCenter"></td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignCenter"></td><td class="  morTableVerticalAlignTop morTableAlignCenter">Jean-Claude Juncker</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignCenter"></td><td class="  morTableVerticalAlignTop morTableAlignCenter"></td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignCenter"></td><td class="  morTableVerticalAlignTop morTableAlignCenter"><em class=" ">President</em></td></tr></tbody></table></div></blockquote><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2023-07-10-1261/a4" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="namedAnchor" name=""></a><div data-level="5" data-id="KAPITTEL_3-4-1" data-refID="" class="morTag_ykz center forordning kapittel" id="KAPITTEL_3-4-1"><h6 class="  ">VEDLEGG<br/>Avlssertifikat for handel med renrasede avlsdyr av hest (<em class=" ">Equus caballus</em> og <em class=" ">Equus asinus</em>) i samsvar med del 2 kapittel I i vedlegg V til forordning (EU) 2016/1012</h6><p data-uid="0" class="morTag_am no-text-indent avsnitt">For å lese vedlegget se her: <a class="link" href="/static/LTI/sf-20230710-1261-02-01.pdf?timestamp=1773100897540"> <img src="/static/lovdatafiles/pdf.png?timestamp=1773100897540" style="max-width:100%" alt="pdf-ikon"/> </a></p><div data-level="2" data-id="KAPITTEL_3-4-1-1" class="morTag_xo display-only kapittel" id="KAPITTEL_3-4-1-1"><h3 class="  ">Forordning (EU) 2022/2077 om utpeking av EUs referansesenter for bevaring av truede raser</h3><p data-uid="0" class="morTag_a avsnitt">Kommisjonens gjennomføringsforordning <a data-id="eu/32022r2077" class=" reference" href="/eu/32022r2077">(EU) 2022/2077</a> av 27. oktober 2022 om utpeking av EU-referansesenter for vitenskapelig og teknisk bidrag til opprettelsen og harmoniseringen av metoder for bevaring av truede raser, og bevaring av genetisk mangfold som eksisterer innen disse rasene.</p></div></div></div><a class="namedAnchor" name=""></a><div data-level="3" data-id="KAPITTEL_3-5" data-refID="" class="morTag_ybz center forordning kapittel" id="KAPITTEL_3-5"><h4 class="  ">KOMMISJONENS GJENNOMFØRINGSFORORDNING (EU) 2022/2077<br/>av 27. oktober 2022<br/>om utpeking av EU-referansesenter for vitenskapelig og teknisk bidrag til opprettelsen og harmoniseringen av metoder for bevaring av truede raser, og bevaring av genetisk mangfold som eksisterer innen disse rasene.</h4><p data-uid="0" class="morTag_am no-text-indent avsnitt">EUROPAKOMMISJONEN HAR –</p><p data-uid="0" class="morTag_am no-text-indent avsnitt">med tilvising til traktaten om verkemåten til Den europeiske unionen,</p><p data-uid="0" class="morTag_am no-text-indent avsnitt">med tilvising til europaparlaments- og rådsforordning <a data-id="eu/32016r1012" class=" reference" href="/eu/32016r1012">(EU) 2016/1012</a> av 8. juni 2016 om avls- og avstamningsvilkår for avl, handel med og innførsel til Unionen av renrasede avlsdyr, hybridavlsdyr av svin og formeringsmateriale fra dem og om endring av forordning (EU) nr. 652/2014, rådsdirektiv 89/608/EØF og 90/425/EØF og om oppheving av visse rettsakter med hensyn til dyreavl («dyreavlsforordningen»)<sup class=" fotnoteref"><a href="#fotnote_7" class="supAnchor fotnoteref" id="fotnoteref_7">​1</a></sup>, særleg artikkel 29 nr. 2, og</p><p data-uid="0" class="morTag_am no-text-indent avsnitt">ut frå desse synsmåtane:</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">1.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Medlemsstatar og interessepartar har uttrykt behov for å fremje innføring og harmonisering av dei metodane som avlslag og tredjepartar som er utpeikte av avlslag i samsvar med artikkel 27 nr. 1 bokstav b) i forordning <a data-id="eu/32016r1012" class=" reference" href="/eu/32016r1012">(EU) 2016/1012</a>, nyttar for bevaring av trua rasar eller av det genetiske mangfaldet innanfor desse rasane.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">2.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">I samsvar med artikkel 29 nr. 3 i forordning <a data-id="eu/32016r1012" class=" reference" href="/eu/32016r1012">(EU) 2016/1012</a> har Kommisjonen gjennomført ein offentleg utveljingsprosess for å peike ut eit EU-referansesenter som skal ha ansvaret for det vitskaplege og tekniske bidraget til innføring og harmonisering av metodar for bevaring av trua rasar og av det genetiske mangfaldet innanfor desse rasane («EU-referansesenteret for trua dyrerasar»).</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">3.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Evaluerings- og utveljingsutvalet som er oppnemnt for denne prosessen, konkluderte med at konsortiet som vert leidd av Stichting Wageningen Research, Wageningen Livestock Research, Nederland, og omfattar Institut de l'Elevage, Frankrike og Die Bundesanstalt für Landwirtschaft und Ernährung, Tyskland, oppfyller krava i nr. 1 i vedlegg IV til forordning <a data-id="eu/32016r1012" class=" reference" href="/eu/32016r1012">(EU) 2016/1012</a> og har kapasitet til å utføre dei oppgåvene som er fastsette i nr. 3 i det nemnde vedlegget.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">4.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Konsortiet som er leidd av Stichting Wageningen Research, Wageningen Livestock Research, Nederland, og omfattar Institut de l'Elevage, Frankrike og Die Bundesanstalt für Landwirtschaft und Ernährung, Tyskland, bør difor peikast ut som EU-referansesenter for trua dyrerasar. Verkeområdet for forordning <a data-id="eu/32016r1012" class=" reference" href="/eu/32016r1012">(EU) 2016/1012</a> er avgrensa til avlsdyr av storfe, svin, sau, geit og dyr av hestefamilien, og verksemda til det nemnde EU-referansesenteret bør difor gjelde berre for trua rasar av desse dyreartane.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">5.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Utpeikinga av EU-referansesenteret for trua dyrerasar bør ikkje vere tidsavgrensa, men bør evaluerast jamleg slik det er nemnt i artikkel 29 nr. 3 i forordning <a data-id="eu/32016r1012" class=" reference" href="/eu/32016r1012">(EU) 2016/1012</a>.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">6.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">EU-referansesenteret for trua dyrerasar bør starte verksemda si frå 1. januar 2023, ettersom senteret medverkar til dei politiske initiativa for den europeiske grøne given, og difor bør denne forordninga nyttast frå den same datoen.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">7.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Dei tiltaka som er fastsette i denne forordninga, er i samsvar med fråsegna frå Det faste utvalet for avlsspørsmål.</td></tr></table><table class="textList fotnote avsnitt liste" style="width:100%"><tr><td data-id="fotnote_1" class="morTag_fn fotnoteNummer"><span class="namedAnchor" data-id="fotnoteNummer_7"></span><a href="#fotnoteref_7" id="fotnote_7">1</a></td><td class="fotnote" data-id="fotnoteContent_7"><span class="namedAnchor" data-id="fotnoteContent_7"></span>TEU L 171 av 29.6.2016, s. 66.</td></tr></table><p data-uid="0" class="morTag_am no-text-indent avsnitt">VEDTEKE DENNE FORORDNINGA:</p><a class="documentPart_scrollMargin" name="a1_3"></a><a name="ARTIKKEL_1_3"></a><div data-id="ARTIKKEL_1_3" class="morTag_ypz center forordning paragraf" id="ARTIKKEL_1_3"><h5 class="paragrafHeader center"><span class=" center paragrafhode "><span class=" paragrafValue ">Artikkel 1</span></span></h5><p data-uid="0" class="morTag_a avsnitt">Det følgjande senteret skal peikast ut som EU-referansesenter med ansvar for det vitskaplege og tekniske bidraget til innføring og harmonisering av metodar for bevaring av trua rasar og av det genetiske mangfaldet innanfor desse rasane:</p><p data-uid="0" class="morTag_a avsnitt">Konsortiet som er leidd av Stichting Wageningen Research, Wageningen Livestock Research, P.O.Box 338, 6700 AH Wageningen, Nederland, og omfattar Institut de l'Elevage, 149 Rue de Bercy, 75012 Paris, Frankrike og Die Bundesanstalt für Landwirtschaft und Ernährung, Deichmanns Aue 29, 53179 Bonn, Tyskland.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2023-07-10-1261/a1_3" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="a2_3"></a><a name="ARTIKKEL_2_3"></a><div data-id="ARTIKKEL_2_3" class="morTag_ypz center forordning paragraf" id="ARTIKKEL_2_3"><h5 class="paragrafHeader center"><span class=" center paragrafhode "><span class=" paragrafValue ">Artikkel 2</span></span></h5><p data-uid="0" class="morTag_a avsnitt">Denne forordninga trer i kraft 20. dagen etter at ho er kunngjord i <em class=" ">Tidend for Den europeiske unionen</em>.</p><p data-uid="0" class="morTag_a avsnitt">Ho skal nyttast frå 1. januar 2023.</p><blockquote data-container="true" class="morTag_sitat "><p data-uid="0" class="morTag_a leftMargin_0 avsnitt">Denne forordninga er bindande i alle delar og gjeld direkte i alle medlemsstatane.</p><p data-uid="0" class="morTag_a leftMargin_0 avsnitt">Utferda i Brussel 27. oktober 2022.</p><div class="lovdataDocumentTable  margin_1 border_0  body_margin_1 body_border_0 font_  tabell"><table class="lovdataDocumentTable  margin_1 border_0  body_margin_1 body_border_0 font_  morTableWidthPercent95"><colgroup><col class="morTableWidthPercent50" span="1"/><col class="morTableWidthPercent26" span="1"/></colgroup><tbody><tr><td class="  morTableVerticalAlignTop morTableAlignCenter"></td><td class="  morTableVerticalAlignTop morTableAlignCenter"><em class=" ">For Kommisjonen</em></td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignCenter"></td><td class="  morTableVerticalAlignTop morTableAlignCenter"></td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignCenter"></td><td class="  morTableVerticalAlignTop morTableAlignCenter">Ursula von der Leyen</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignCenter"></td><td class="  morTableVerticalAlignTop morTableAlignCenter"><em class=" ">President</em></td></tr></tbody></table></div></blockquote><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2023-07-10-1261/a2_3" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div></div></div></div></div></div>
+		</div>
+	</div>
+	<ul class="pager">
+
+		<li class="previous">
+        
+		</li>
+				<li class="complete">
+
+				</li>
+		<li class="next ">
+
+		</li>
+	</ul>
+
+
+	</div> <!-- / Wrapper-->
+
+	<div class="modal fade" id="deleModal" tabindex="-1" role="dialog" aria-labelledby="del" aria-hidden="true">
+		<div class="modal-dialog">
+			<div class="modal-content">
+				<div class="modal-header">
+					<button type="button" class="close" data-dismiss="modal" aria-hidden="true">&times;</button>
+					<p id="del" class="modal-title">Del dokument</p>
+				</div>
+						<div class="modal-body">
+							<input id="urlTextInput" aria-label="Lenken som fører til denne siden" class="form-control dele-url" value="https://lovdata.no/LTI/forskrift/2023-07-10-1261" autoselect/>
+							<a class="btn btn-primary btn-block URL" tabindex="0" role="button">Kopier URL</a>
+							<a class="btn btn-primary btn-block twitter" href="" target="_blank" role="button">Del på X</a>
+							<a class="btn btn-primary btn-block facebook" href="" target="_blank" role="button">Del på Facebook</a>
+							<a class="btn btn-primary btn-block linkedin" href="" target="_blank" role="button">Del på LinkedIn</a>
+							<a class="btn btn-primary btn-block email" href="" role="button">Del på e-post</a>
+						</div>
+			</div>
+			<!-- /.modal-content -->
+		</div>
+		<!-- /.modal-dialog -->
+	</div><!-- /.modal -->
+
+</main>
+
+	<script type="text/javascript">
+		$('.btn.btn-primary.btn-block.URL').click(function () {
+			$(".btn.btn-primary.btn-block.URL").select();
+			// Copy text to clipboard
+			document.execCommand('copy');
+		});
+		$(document).ready(function () {
+			var isSafari = /Safari/.test(navigator.userAgent) && /Apple Computer/.test(navigator.vendor);
+			if (navigator.userAgent.match(/(iPhone|iPod|iPad)/i) || isSafari) { // iOS + Safari does not like to have this decoded
+			} else if (location.hash != '' && decodeURIComponent(location.hash) != location.hash) {
+				location.hash = decodeURIComponent(location.hash);
+			} else if (window.location.hash == '') {
+			}
+		});
+	</script>
+
+
+
+<aside role="region" aria-labelledby="faq" class="help closed hidden-xs">
+	<h1 class="sr-only" id="faq">Brukerveiledning</h1>
+	<div class="open-help">
+		<button aria-label="Åpne informasjon om brukerveiledning" aria-expanded="false">
+			<span aria-hidden="true" class="toggle-open ss-icon ss-symbolicons-block">&#x2753;</span>
+			<span aria-hidden="true" class="toggle-close ss-icon ss-symbolicons-block">&#x2421;</span>
+		</button>
+		<noscript>
+			<a aria-label="Gå til hjelpeside" class="open-help-noscript" href="/info/faq"></a>
+		</noscript>
+	</div>
+	<div class="help-container hiddenSidePanel" aria-hidden="true">
+		<h2>Trenger du brukerveiledning?</h2>
+		<p><a class="infolink" href="/info/faq">Få svar på ofte stilte spørsmål her (FAQ)</a></p>
+		<p>Lovdata kan dessverre ikke svare på spørsmål angående juridiske problemer. Lovdata kan heller ikke bidra med å tolke regelverket eller finne frem til rettsregler som passer i et bestemt tilfelle. Kontakt den offentlige etaten spørsmålet gjelder, eventuelt advokat eller rettshjelper hvis du har behov for slik bistand.</p>
+
+		<h2>Fant du ikke det du lette etter?</h2>
+		<p>Send en e-post til <a class="infolink" href="mailto:support@lovdata.no">support@lovdata.no</a></p>
+	</div>
+</aside>
+<footer class="footer">
+	<a href="/info/personvern#cookies" class="cookieInfo" aria-hidden="true"><i class="ss-icon ss-symbolicons-line">&#x1F36A;</i><span class="cookie-label">Om informasjonskapsler</span></a>
+	<ul class="footer-nav">
+		<li><a lang="en" href="/info/information_in_english">Information in English</a></li>
+		<li class="ld-hidden-xs"><p tabindex="0" class="popover-parent" data-placement="top" data-toggle="popover" data-trigger="focus hover" title="" data-content="Hold inne Ctrl-tasten (Cmd-tasten på Mac). Trykk samtidig på + for å forstørre eller - for å forminske.">Juster tekststørrelse<span class="sr-only">Hold inne Ctrl-tasten (Cmd-tasten på Mac). Trykk samtidig på + for å forstørre eller - for å forminske.</span></p></li>
+		<li class="visible-xs"><a href="/info/faq">Hjelp</a></li>
+		<li><a href="/info/kontakt">Kontakt</a></li>
+		<li><a href="/info/brukeravtale">Brukeravtale</a></li>
+	</ul>
+</footer>
+
+	</body>
+</html>
+

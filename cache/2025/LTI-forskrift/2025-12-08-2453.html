@@ -1,0 +1,472 @@
+
+<!DOCTYPE html
+>
+<html lang="no" class="no-js">
+
+<head>
+	
+	<!-- Le styles --><link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Caveat">
+	<!-- Modaal -->
+	<link rel="stylesheet" href="/resources/css/modaal.min.css"><!--[if lt IE 9]><![endif]--><!-- Le scripts --><script>
+			var dev = false;
+		</script>
+		<!-- Plausible -->
+		<script defer data-domain="lovdata.no" src="https://plausible.io/js/plausible.js"></script>
+		<!-- End Plausible --><!-- Modaal --><link rel="icon" href="/resources/img/logo/new/lovdata-logosymbol-stortingsrod.svg" type="image/svg+xml" sizes="16x16 32x32 48x48 64x64">
+	<link rel="apple-touch-icon-precomposed" href="/resources/img/logo/new/lovdata-logosymbol-stortingsrod.svg" type="image/svg+xml" sizes="152x152">
+	<link rel="apple-touch-icon" href="/resources/img/logo/new/lovdata-logosymbol-stortingsrod.svg" type="image/svg+xml" sizes="152x152">
+
+	<meta charset="utf-8">
+	<title>Forskrift om endring i aromaforskriften - Lovdata</title>
+	<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5">
+	<meta name="google-site-verification" content="ENJVlOsNC5zBiaC_PChgiRbBrUBjN6P-Owo6nwS9--Q"/>
+	<meta name="application-name" content="Lovdata"/>
+	<meta property="fb:admins" content="711945576, 714678011"/>
+		<meta name="robots" content="noodp">
+		<meta name="description" content="Endr. i aromaforskriften">
+		<meta name="twitter:card" content="summary"/>
+		<meta name="twitter:description" content="Endr. i aromaforskriften">
+		<meta name="twitter:site" content="@lovdata"/>
+		<meta name="twitter:title" content="Forskrift om endring i aromaforskriften"/>
+</head>
+
+	<body class="template-document">
+
+	<div aria-hidden="true" class="print-logo">
+		<img src="/resources/img/logo/new/lovdata-logo-primaer.svg" alt="Lovdata-logo"/>
+	</div>
+
+	<div id="skiplinks">
+		<a href="#main-content">Til hovedinnhold</a>
+	</div>
+
+<header>
+	<div class="ld-navbar" id="ld-navbar">
+
+		<a class="logo" href="/" aria-label="Til forsiden"></a>
+
+				<button class="open-search" aria-label="Åpne søk">
+			<i class="ss-icon ss-symbolicons-block" aria-hidden="true">&#x1F50D;</i>
+		</button>
+
+		<div class="middleContainer">
+			<a tabindex="0" role="button" aria-label="Åpne/lukk meny" class="menu_toggler" aria-expanded="false">
+				<span></span>
+			</a>
+
+			<form class="mainSearch" role="search" id="sok" action="/sok" METHOD="get">
+
+
+				<script>
+					document.addEventListener("DOMContentLoaded", function () {
+						const searchInput = document.getElementById("globSearch");
+						const form = document.querySelector("form");
+
+						form.addEventListener("submit", function () {
+							searchInput.classList.add("loading");
+						});
+
+						searchInput.addEventListener('keydown', event => { //Turn textarea into input.
+							if (event.code === 'Enter') {
+								event.preventDefault();
+								form.submit();
+								searchInput.classList.add("loading");
+							}
+						});
+					});
+
+					var searchInDocumentPlaceholder = '';
+					var searchInDocument = '';
+
+					// JavaScript function to monitor input and apply changes
+					document.addEventListener("DOMContentLoaded", function () {
+						const searchInput = document.getElementById("globSearch");
+						const form = document.getElementById("sok");
+						const wordCounter = document.getElementById("word-counter");
+						const freeSearchHelpText = document.getElementById("freesearch-help-text");
+						const bottomInfo = document.getElementById("search-bottom-info");
+
+						searchInput.placeholder = 'Søk med opp til fem søkeord eller skriv lengre for å gjøre et frisøk'
+
+						// Handle changes to the form class and action
+						searchInput.addEventListener("input", function () {
+							var startsWithQuote = (searchInput.value.startsWith("\"") || searchInput.value.startsWith("\'") || searchInput.value.startsWith("«"));
+							var blankSpaceCount = (searchInput.value.match(/ ./g) || []).length;
+							if (blankSpaceCount !== 0) {
+								blankSpaceCount += 1;
+							}
+
+							if (blankSpaceCount > 5 && !startsWithQuote) {
+								wordCounter.style.visibility = "visible"
+								searchInput.classList.add("expanded");
+
+								// Change the form action to "/frisok"
+								form.setAttribute("action", "/frisok");
+								form.setAttribute("method", "POST");
+								wordCounter.innerHTML = searchInput.value.length + "/500";
+								freeSearchHelpText.innerHTML = 'Nå gjør du et frisøk. Du kan stille et spørsmål, forklare en situasjon eller beskrive hva du leter etter.'
+								searchInput.classList.add("frisok-icon")
+							} else {
+								if (blankSpaceCount === 0) {
+									bottomInfo.style.display = "none"
+								} else {
+									bottomInfo.style.display = "flex"
+									wordCounter.innerHTML = blankSpaceCount + "/5";
+									freeSearchHelpText.innerHTML = 'Bruk mer enn fem søkeord for å gjøre et frisøk.'
+								}
+
+								searchInput.classList.remove("expanded");
+								searchInput.classList.remove("frisok-icon")
+
+								form.setAttribute("action", "/sok"); // Set the form action back to "/sok"
+								form.setAttribute("method", "GET");
+							}
+						});
+
+						const updateHeightOfSearchBox = () => {
+							var expandedSearchField = 0
+							searchInput.style.height = 'auto';
+							const newHeightOfInput = expandedSearchField + searchInput.scrollHeight;
+							searchInput.style.height = newHeightOfInput + 'px';
+						};
+						searchInput.addEventListener('input', updateHeightOfSearchBox);
+					});
+				</script>
+
+				<div class="search">
+					<label class="sr-only" for="globSearch">Søketekst</label>
+					<span class="search-box-container">
+						<div class="search-box-container-absolute">
+							<textarea class="search-input" type="text" id="globSearch" name="q"
+							
+							placeholder="Søk med opp til fem søkeord eller skriv lengre for å gjøre et frisøk"></textarea>
+							<div class="search-bottom-info" id="search-bottom-info">
+								<div class="freesearch-help-text" id="freesearch-help-text"></div>
+								<div class="word-counter" id="word-counter" title="Dersom du bruker mer enn fem søkeord vil du utføre et frisøk"></div>
+							</div>
+						</div>
+					</span>
+					<input type="submit" class="submit" value="Søk">
+					<div class="close-mobile-search">Avbryt</div>
+				</div>
+			</form>
+		</div>
+		<a class="pro-login" href="/pro&#x2f;LTI&#x2f;forskrift&#x2f;2025-12-08-2453" title="Logg inn"><span>Logg inn</span><i class="ss-icon ss-symbolicons-block">&#x1F512;</i></a>
+	</div>
+</header>
+	<nav aria-labelledby="menuHeader">
+		<h1 class="sr-only" id="menuHeader">Hovedmeny</h1>
+		<!-- Menu content -->
+		<div class="leftPanel">
+		<div class="left-menu" aria-hidden="true">
+			<div class="menu-item-container hidden">
+				<ul class="top-level-menu">
+					<li class="resIcon top-level">
+						<div class="gmi-container leftIcon">
+							<button class="gliding-menu-item menuTgl" aria-expanded="false">Rettskilder</button>
+						</div>
+						<ul class="second-level-menu hiddenSubMenu" aria-hidden="true">
+							<li class="lovIcon second-level-icon resources">
+								<div class="gmi-container leftIcon">
+									<a class="gliding-menu-item" href="/register/lover">Lover</a>
+								</div>
+							</li>
+							<li class="sntForIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/forskrifter">Sentrale forskrifter mv.</a></div>
+							</li>
+							<li class="lokForIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/lokaleForskrifter">Lokale forskrifter</a></div>
+							</li>
+							<li class="ltIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/lovtidend">Norsk Lovtidend</a></div>
+							</li>
+							<li class="storVedIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/stortingsvedtak">Stortingsvedtak</a></div>
+							</li>
+							<li class="eosIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/eosAvtalen">EØS-avtalen</a></div>
+							</li>
+							<li class="traIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/traktater">Norges traktater</a></div>
+							</li>
+							<li class="decIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/avgjørelser">Rettsavgjørelser</a></div>
+							</li>
+							<li class="trrIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/trygderetten">Trygderettssaker</a></div>
+							</li>
+							<li class="tarIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/tariffavtaler">Tariffavtaler</a></div>
+							</li>
+							<li class="forarbeidIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/husleietvistutvalget">Husleietvistutvalget</a></div>
+							</li>
+							<li class="forarbeidIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/personvernnemnda">Personvernnemnda</a></div>
+							</li>
+							<li class="sphIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/sph">Statens Personalhåndbok</a></div>
+							</li>
+							<li class="lovIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/loverEngelsk">Translated acts</a></div>
+							</li>
+							<li class="sntForIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/forskrifterEngelsk">Translated regulations</a></div>
+							</li>
+							<li class="decIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/avgjørelserEngelsk">Translated decisions</a></div>
+							</li>
+						</ul>
+					</li>
+					<li class="servIcon top-level">
+						<div class="gmi-container leftIcon">
+							<button class="gliding-menu-item menuTgl">Tjenester</button>
+						</div>
+						<ul class="second-level-menu hiddenSubMenu" aria-hidden="true">
+							<li class="proIcon second-level-icon">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="https://pro.lovdata.no">Lovdata Pro</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="https://www.europalov.no">Europalov.no</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/api">API</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/rss">RSS-feed</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/eli">ELI (beta)</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/publikasjoner">E-publikasjoner</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/tjenester/tidsskrift">Tidsskrifter</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="https://hjelp.lovdata.no/article/170-sokeoppdrag-og-utskrifter">Søkeoppdrag</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="http://hjelp.lovdata.no/article/97-kursinformasjon">Kurs</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/eksamen">Eksamen</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/landslov">Landsloven</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/22juli">22. juli-saken</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/advokater">Advokatoversikt</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/lenker">Lenker</a>
+								</div>
+							</li>
+						</ul>
+					</li>
+					<li class="infIcon top-level">
+						<div class="gmi-container leftIcon">
+							<button class="gliding-menu-item menuTgl">Om Lovdata</button>
+						</div>
+						<ul class="second-level-menu hiddenSubMenu" aria-hidden="true">
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/om_lovdata">Generell informasjon</a></div>
+							</li>
+							<li>
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/brukeravtale">Brukeravtale</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/redaktoransvar">Redaktøransvar</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/kontakt">Kontakt oss</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/milopolicy">Miljøpolicy</a></div>
+							</li>
+						</ul>
+					</li>
+				</ul>
+
+				<ul class="top-level-menu">
+					<li class="menuItm grlIcon top-level btmIcon">
+						<div class="gmi-container leftIcon"><a class="gliding-menu-item grl" href="https://grunnloven.lovdata.no">Grunnloven</a></div>
+					</li>
+					<li class="menuItm cookIcon top-level btmIcon">
+						<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/info/personvern">Personvern</a></div>
+					</li>
+					<li class="menuItm linkedinIcon top-level btmIcon">
+						<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="https://www.linkedin.com/company/lovdata/">Linkedin</a></div>
+					</li>
+				</ul>
+			</div>
+		</div>
+		</div>
+	</nav>
+
+<main id="main-content" class="docMain">
+
+
+	<script type="text/javascript">
+		var documentURL = "/dokument/LTI/forskrift/2025-12-08-2453";
+	</script>
+
+	<section aria-labelledby="toolHeader">
+		<h1 class="sr-only" id="toolHeader">Verktøylinje</h1>
+		<div class="fixed-header">
+			<div class="dropdown-wrap">
+				<div class="bgcDoc">
+					<p aria-hidden="true">Forskrift om endring i aromaforskriften</p>
+				</div>
+			</div>
+			<a class="open-meta-list open-meta-list-dropdown"><i class="ss-icon  ss-symbolicons-block">&#xEE00;</i></a>
+			<ul class="meta-list">
+				<li>
+					<a role="button" aria-label="Skriv ut" href="javascript:print()" class="tooltip-parent" data-toggle="tooltip" data-placement="bottom" title="Skriv ut"><i aria-hidden="true" class="ss-icon ss-symbolicons-block">&#x2399;</i></a>
+				</li>
+						<li>
+							<a role="button" tabindex="0" aria-label="Del dokument" class="tooltip-parent share-dokument" data-toggle="tooltip" data-placement="bottom" title="Del dokument" data-id="https://lovdata.no/LTI/forskrift/2025-12-08-2453"><i aria-hidden="true" class="ss-icon  ss-symbolicons-block">&#xF601;</i></a>
+						</li>
+			</ul>
+			<ul class="meta-list-dropdown">
+				<li class="mobile-only"><a><i class="ss-icon ss-symbolicons-block">&#x2399;</i>Skriv ut</a></li>
+						<li><a tabindex="0" role="button" class="share-dokument" data-id="https://lovdata.no/LTI/forskrift/2025-12-08-2453"><i aria-hidden="true" class="ss-icon  ss-symbolicons-block">&#xF601;</i>Del dokument</a></li>
+			</ul>
+		</div>
+
+	</section>
+
+
+	<div class="outer-main-content specialDoc gazetteBorder ">
+				<div class="docStatusBanner gazette"><p>Opprinnelig kunngjort versjon</p></div>
+				<div class="printDocStatusBanner gazette"><p>Opprinnelig kunngjort versjon</p></div>
+		<div class="lt-inner-main-content main-content" > 
+			<div class="header inner-max-width">
+				<p class="hjemmel small gray"></p>
+			</div>
+
+			<div id="map" class="map"></div>
+
+<div id="maincolOneColumn"><div id="lovdataDocument" class=" commentWidget desktop"><div class="lt-ajour-varsel"><a href="/static/lovtidend/ltavd1/2025/sf-20251208-2453.pdf" target="blank" role="button" class="btn btn-default docView"><img src="/resources/images/blue-document-pdf.png" alt="PDF-ikon" class="freeBtnIcon"/>PDF-versjon</a><a href="/static/lovtidend/ltavd1/2025/sf-20251208-2453.pdf.asc" target="blank" role="button" class="btn btn-default docView"><img src="/resources/images/lock.png" alt="Hengelås-ikon" class="freeBtnIcon"/>Signatur</a><a href="/xml/LTI/sf-20251208-2453.xml" target="blank" role="button" class="btn btn-default docView"><img src="/resources/images/blue-document-node.png" alt="Dokument-ikon" class="freeBtnIcon"/>XML-versjon</a></div><div class=" metaWrapper" id="documentMeta"><table style="width:100%" class="metaTitle"><tr><td class="metaTitleEmblem mediumIcons lightgray"><img width="40" style="background-size: 100%" src="/resources/images/document/lovtidend-skjold.png" alt="Norsk Lovtidend logo"/></td><td class="metaTitleText"><h1 aria-labelledby="docStatus">Forskrift om endring i aromaforskriften</h1></td></tr></table><table class=" meta" style="width:100%"><tbody><tr class="odd"><th class=" metafieldLabel">Dato</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_dato">FOR-2025-12-08-2453</td></tr><tr class="even"><th class=" metafieldLabel">Departement</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_departement">Helse- og omsorgsdepartementet</td></tr><tr class="odd"><th class=" metafieldLabel">Ikrafttredelse</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_ikraft">08.12.2025</td></tr><tr class="even"><th class=" metafieldLabel">Endrer</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_endrer"><a data-id="forskrift/2011-06-06-669" class=" reference" href="/forskrift/2011-06-06-669">FOR-2011-06-06-669</a></td></tr><tr class="odd"><th class=" metafieldLabel">Hjemmel</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_hjemmel"><a data-id="lov/2003-12-19-124/§9" class=" reference" href="/lov/2003-12-19-124/%C2%A79">LOV-2003-12-19-124-§9</a>, <a data-id="forskrift/2003-12-19-1790" class=" reference" href="/forskrift/2003-12-19-1790">FOR-2003-12-19-1790</a>, <a data-id="forskrift/2004-05-05-884" class=" reference" href="/forskrift/2004-05-05-884">FOR-2004-05-05-884</a></td></tr><tr class="even"><th class=" metafieldLabel">Kunngjort</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_kunngjort">09.12.2025   kl. 14.25</td></tr><tr class="odd"><th class=" metafieldLabel">Journalnr</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_journalfoert">2025-1514</td></tr><tr class="even"><th class=" metafieldLabel">Korttittel</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_korttittel">Endr. i aromaforskriften</td></tr></tbody></table></div><div class="metaBottom"></div><hr class="red"/><div id="documentBody"><p data-uid="0" class="morTag_mf small no-text-indent marg"><strong class=" ">Hjemmel:</strong> Fastsatt av Mattilsynet 8. desember 2025 med hjemmel i <a data-id="lov/2003-12-19-124/§9" class=" reference" href="/lov/2003-12-19-124/%C2%A79">lov 19. desember 2003 nr. 124 om matproduksjon og mattrygghet mv. (matloven) § 9 første ledd</a> jf. <a data-id="forskrift/2003-12-19-1790" class=" reference" href="/forskrift/2003-12-19-1790">delegeringsvedtak 19. desember 2003 nr. 1790</a> og <a data-id="forskrift/2004-05-05-884" class=" reference" href="/forskrift/2004-05-05-884">delegeringsvedtak 5. mai 2004 nr. 884</a>.<br/><strong class=" ">EØS-henvisninger:</strong> <a data-id="avtale/avt-1992-05-02-1-v2/kapXII" class=" reference" href="/avtale/avt-1992-05-02-1-v2/kapXII">EØS-avtalen vedlegg II kapittel XII</a> nr. 54zzzzs (forordning <a data-id="eu/32024r0234" class=" reference" href="/eu/32024r0234">(EU) 2024/234</a> og forordning <a data-id="eu/32024r0238" class=" reference" href="/eu/32024r0238">(EU) 2024/238</a>).</p><a class="namedAnchor" name="kapI"></a><a class="namedAnchor" name="kapi"></a><div data-level="1" data-id="KAPITTEL_1" data-refID="kapI" class="morTag_bz center kapittel" id="KAPITTEL_1"><h2 class="  ">I</h2><p data-uid="0" class="morTag_am no-text-indent avsnitt">I <a data-id="forskrift/2011-06-06-669" class=" reference" href="/forskrift/2011-06-06-669">forskrift 6. juni 2011 nr. 669 om aroma og næringsmiddelingredienser med aromagivende egenskaper til anvendelse i og på næringsmidler (aromaforskriften)</a> gjøres følgende endringer:<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt">EØS-henvisningene skal lyde:</p><p data-uid="0" class="morTag_amf small no-text-indent avsnitt"><strong class=" ">EØS-henvisninger:</strong> <a data-id="avtale/avt-1992-05-02-1-v2/kapXII" class=" reference" href="/avtale/avt-1992-05-02-1-v2/kapXII">EØS-avtalen vedlegg II kap. XII</a> nr. 54q (forordning <a data-id="eu/31996r2232" class=" reference" href="/eu/31996r2232">(EF) nr. 2232/96</a> som endret ved forordning <a data-id="eu/32008r1334" class=" reference" href="/eu/32008r1334">(EF) nr. 1334/2008</a>), nr. 54zg (forordning <a data-id="eu/32000r1565" class=" reference" href="/eu/32000r1565">(EF) nr. 1565/2000</a>), nr. 54zy (forordning <a data-id="eu/32002r0622" class=" reference" href="/eu/32002r0622">(EF) nr. 622/2002</a>), nr. 54zzp (forordning <a data-id="eu/32003r2065" class=" reference" href="/eu/32003r2065">(EF) nr. 2065/2003</a>), nr. 54zzks (forordning <a data-id="eu/32006r0627" class=" reference" href="/eu/32006r0627">(EF) nr. 627/2006</a>), nr. 54zzzzs (forordning <a data-id="eu/32008r1334" class=" reference" href="/eu/32008r1334">(EF) nr. 1334/2008</a> som endret ved forordning <a data-id="eu/32012r0872" class=" reference" href="/eu/32012r0872">(EU) nr. 872/2012</a>, forordning <a data-id="eu/32013r0545" class=" reference" href="/eu/32013r0545">(EU) nr. 545/2013</a>, forordning <a data-id="eu/32013r0985" class=" reference" href="/eu/32013r0985">(EU) nr. 985/2013</a>, forordning <a data-id="eu/32014r0246" class=" reference" href="/eu/32014r0246">(EU) nr. 246/2014</a>, forordning <a data-id="eu/32014r1098" class=" reference" href="/eu/32014r1098">(EU) nr. 1098/2014</a>, forordning <a data-id="eu/32015r0648" class=" reference" href="/eu/32015r0648">(EU) 2015/648</a>, forordning <a data-id="eu/32015r1102" class=" reference" href="/eu/32015r1102">(EU) 2015/1102</a>, forordning <a data-id="eu/32015r1760" class=" reference" href="/eu/32015r1760">(EU) 2015/1760</a>), forordning <a data-id="eu/32016r0054" class=" reference" href="/eu/32016r0054">(EU) 2016/54</a>, forordning <a data-id="eu/32016r0055" class=" reference" href="/eu/32016r0055">(EU) 2016/55</a>, forordning <a data-id="eu/32016r0178" class=" reference" href="/eu/32016r0178">(EU) 2016/178</a>, forordning <a data-id="eu/32016r0637" class=" reference" href="/eu/32016r0637">(EU) 2016/637</a>, forordning (EU), 2016/692, forordning <a data-id="eu/32016r1244" class=" reference" href="/eu/32016r1244">(EU) 2016/1244</a>, forordning <a data-id="eu/32017r0378" class=" reference" href="/eu/32017r0378">(EU) 2017/378</a>, forordning <a data-id="eu/32017r1250" class=" reference" href="/eu/32017r1250">(EU) 2017/1250</a>, forordning <a data-id="eu/32018r0678" class=" reference" href="/eu/32018r0678">(EU) 2018/678</a>, forordning <a data-id="eu/32018r1246" class=" reference" href="/eu/32018r1246">(EU) 2018/1246</a>, forordning <a data-id="eu/32018r1482" class=" reference" href="/eu/32018r1482">(EU) 2018/1482</a>, forordning <a data-id="eu/32018r1649" class=" reference" href="/eu/32018r1649">(EU) 2018/1649</a>, forordning <a data-id="eu/32019r0036" class=" reference" href="/eu/32019r0036">(EU) 2019/36</a>, forordning <a data-id="eu/32019r0799" class=" reference" href="/eu/32019r0799">(EU) 2019/799</a>, forordning <a data-id="eu/32020r1681" class=" reference" href="/eu/32020r1681">(EU) 2020/1681</a>, forordning <a data-id="eu/32021r1532" class=" reference" href="/eu/32021r1532">(EU) 2021/1532</a>, forordning <a data-id="eu/32021r1916" class=" reference" href="/eu/32021r1916">(EU) 2021/1916</a>, forordning <a data-id="eu/32021r1917" class=" reference" href="/eu/32021r1917">(EU) 2021/1917</a>, forordning <a data-id="eu/32022r1465" class=" reference" href="/eu/32022r1465">(EU) 2022/1465</a>, forordning <a data-id="eu/32022r1466" class=" reference" href="/eu/32022r1466">(EU) 2022/1466</a>, forordning <a data-id="eu/32023r0441" class=" reference" href="/eu/32023r0441">(EU) 2023/441</a>, forordning <a data-id="eu/32024r0234" class=" reference" href="/eu/32024r0234">(EU) 2024/234</a>, forordning <a data-id="eu/32024r0238" class=" reference" href="/eu/32024r0238">(EU) 2024/238</a>, forordning <a data-id="eu/32024r2856" class=" reference" href="/eu/32024r2856">(EU) 2024/2856</a>, forordning <a data-id="eu/32025r0140" class=" reference" href="/eu/32025r0140">(EU) 2025/140</a>, forordning <a data-id="eu/32025r0147" class=" reference" href="/eu/32025r0147">(EU) 2025/147</a> og forordning <a data-id="eu/32025r1112" class=" reference" href="/eu/32025r1112">(EU) 2025/1112</a>), nr. 54zzzzzr (forordning <a data-id="eu/32012r0873" class=" reference" href="/eu/32012r0873">(EU) nr. 873/2012</a> som endret ved forordning <a data-id="eu/32018r1259" class=" reference" href="/eu/32018r1259">(EU) 2018/1259</a>) og nr. 84 (forordning <a data-id="eu/32013r1321" class=" reference" href="/eu/32013r1321">(EU) nr. 1321/2013</a> som endret ved forordning <a data-id="eu/32022r0502" class=" reference" href="/eu/32022r0502">(EU) 2022/502</a>, forordning <a data-id="eu/32023r0952" class=" reference" href="/eu/32023r0952">(EU) 2023/952</a> og forordning <a data-id="eu/32024r2067" class=" reference" href="/eu/32024r2067">(EU) 2024/2067</a>).<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="forskrift/2011-06-06-669/§1" class=" reference" href="/forskrift/2011-06-06-669/%C2%A71">§ 1 første ledd</a> skal lyde:</p><p data-uid="0" class="morTag_a avsnitt"><a data-id="avtale/avt-1992-05-02-1-v2/kapXII" class=" reference" href="/avtale/avt-1992-05-02-1-v2/kapXII">EØS-avtalen vedlegg II kapittel XII</a> nr. 54zzzzs (forordning <a data-id="eu/32008r1334" class=" reference" href="/eu/32008r1334">(EF) nr. 1334/2008</a> som endret ved forordning <a data-id="eu/32012r0872" class=" reference" href="/eu/32012r0872">(EU) nr. 872/2012</a>, forordning <a data-id="eu/32013r0545" class=" reference" href="/eu/32013r0545">(EU) nr. 545/2013</a>, forordning <a data-id="eu/32013r0985" class=" reference" href="/eu/32013r0985">(EU) nr. 985/2013</a>, forordning <a data-id="eu/32014r0246" class=" reference" href="/eu/32014r0246">(EU) nr. 246/2014</a>, forordning <a data-id="eu/32014r1098" class=" reference" href="/eu/32014r1098">(EU) nr. 1098/2014</a>, forordning <a data-id="eu/32015r0648" class=" reference" href="/eu/32015r0648">(EU) 2015/648</a>, forordning <a data-id="eu/32015r1102" class=" reference" href="/eu/32015r1102">(EU) 2015/1102</a>, forordning <a data-id="eu/32015r1760" class=" reference" href="/eu/32015r1760">(EU) 2015/1760</a>), forordning <a data-id="eu/32016r0054" class=" reference" href="/eu/32016r0054">(EU) 2016/54</a>, forordning <a data-id="eu/32016r0055" class=" reference" href="/eu/32016r0055">(EU) 2016/55</a>, forordning <a data-id="eu/32016r0178" class=" reference" href="/eu/32016r0178">(EU) 2016/178</a>, forordning <a data-id="eu/32016r0637" class=" reference" href="/eu/32016r0637">(EU) 2016/637</a>, forordning (EU), 2016/692, forordning <a data-id="eu/32016r1244" class=" reference" href="/eu/32016r1244">(EU) 2016/1244</a>, forordning <a data-id="eu/32017r0378" class=" reference" href="/eu/32017r0378">(EU) 2017/378</a>, forordning <a data-id="eu/32017r1250" class=" reference" href="/eu/32017r1250">(EU) 2017/1250</a>, forordning <a data-id="eu/32018r0678" class=" reference" href="/eu/32018r0678">(EU) 2018/678</a>, forordning <a data-id="eu/32018r1246" class=" reference" href="/eu/32018r1246">(EU) 2018/1246</a>, forordning <a data-id="eu/32018r1482" class=" reference" href="/eu/32018r1482">(EU) 2018/1482</a>, forordning <a data-id="eu/32018r1649" class=" reference" href="/eu/32018r1649">(EU) 2018/1649</a>, forordning <a data-id="eu/32019r0036" class=" reference" href="/eu/32019r0036">(EU) 2019/36</a>, forordning <a data-id="eu/32019r0799" class=" reference" href="/eu/32019r0799">(EU) 2019/799</a>, forordning <a data-id="eu/32020r1681" class=" reference" href="/eu/32020r1681">(EU) 2020/1681</a>, forordning <a data-id="eu/32021r1532" class=" reference" href="/eu/32021r1532">(EU) 2021/1532</a>, forordning <a data-id="eu/32021r1916" class=" reference" href="/eu/32021r1916">(EU) 2021/1916</a>, forordning <a data-id="eu/32021r1917" class=" reference" href="/eu/32021r1917">(EU) 2021/1917</a>, forordning <a data-id="eu/32022r1465" class=" reference" href="/eu/32022r1465">(EU) 2022/1465</a>, forordning <a data-id="eu/32022r1466" class=" reference" href="/eu/32022r1466">(EU) 2022/1466</a>, forordning <a data-id="eu/32023r0441" class=" reference" href="/eu/32023r0441">(EU) 2023/441</a>, forordning <a data-id="eu/32024r0234" class=" reference" href="/eu/32024r0234">(EU) 2024/234</a>, forordning <a data-id="eu/32024r0238" class=" reference" href="/eu/32024r0238">(EU) 2024/238</a>, forordning <a data-id="eu/32024r2856" class=" reference" href="/eu/32024r2856">(EU) 2024/2856</a>, forordning <a data-id="eu/32025r0140" class=" reference" href="/eu/32025r0140">(EU) 2025/140</a>, forordning <a data-id="eu/32025r0147" class=" reference" href="/eu/32025r0147">(EU) 2025/147</a> og forordning <a data-id="eu/32025r1112" class=" reference" href="/eu/32025r1112">(EU) 2025/1112</a>), om aroma og næringsmiddelingredienser med aromagivende egenskaper til anvendelse i og på næringsmidler og om endring av rådsforordning (EØF) nr. 1601/91, forordningene <a data-id="eu/31996r2232" class=" reference" href="/eu/31996r2232">(EF) nr. 2232/96</a> og <a data-id="eu/32008l0110" class=" reference" href="/eu/32008l0110">(EF) nr. 110/2008</a> og direktiv <a data-id="eu/32000l0013" class=" reference" href="/eu/32000l0013">2000/13/EF</a> gjelder som forskrift med de tilpasningene som følger av <a data-id="avtale/avt-1992-05-02-1-v2" class=" reference" href="/avtale/avt-1992-05-02-1-v2">vedlegg II</a>, protokoll 1 til avtalen og avtalen for øvrig.</p></div><a class="namedAnchor" name="kapII"></a><a class="namedAnchor" name="kapii"></a><div data-level="1" data-id="KAPITTEL_2" data-refID="kapII" class="morTag_bz center kapittel" id="KAPITTEL_2"><h2 class="  ">II</h2><p data-uid="0" class="morTag_a avsnitt">Endringene trer i kraft straks.</p></div><a class="namedAnchor" name=""></a><div data-level="1" data-id="KAPITTEL_3" data-refID="" class="morTag_b kapittel" id="KAPITTEL_3"><h2 class="  ">Forordninger</h2><p data-uid="0" class="morTag_am no-text-indent avsnitt">I konsolideringsoversikten legges følgende nye punkter til mellom punkt ►<strong class=" ">M29</strong> og punkt ►<strong class=" ">M34</strong>:</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5"></td><td class=" morTableVerticalAlignTop morTableAlignLeft">►<strong class=" ">M32</strong> Forordning <a data-id="eu/32024r0234" class=" reference" href="/eu/32024r0234">(EU) 2024/234</a></td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5"></td><td class=" morTableVerticalAlignTop morTableAlignLeft">►<strong class=" ">M33</strong> Forordning <a data-id="eu/32024r0238" class=" reference" href="/eu/32024r0238">(EU) 2024/238</a><span class="break">&nbsp;</span></td></tr></table><p data-uid="0" class="morTag_am no-text-indent avsnitt">I vedlegg I til forordning <a data-id="eu/32008r1334" class=" reference" href="/eu/32008r1334">(EF) nr. 1334/2008</a> gjøres følgende endringer som følge av forordning <a data-id="eu/32024r0234" class=" reference" href="/eu/32024r0234">(EU) 2024/234</a>:<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt">I del A i vedlegg I til forordning <a data-id="eu/32008r1334" class=" reference" href="/eu/32008r1334">(EF) nr. 1334/2008</a> slettes følgende poster:</p><p data-uid="0" class="morTag_a avsnitt"></p><div class="lovdataDocumentTable  margin_1 border_1  body_margin_1 body_border_1 font_  tabell"><table class="lovdataDocumentTable  margin_1 border_1  body_margin_1 body_border_1 font_  morTableWidthPercent95"><colgroup><col class="morTableWidthPercent6" span="1"/><col class="morTableWidthPercent13" span="1"/><col class="morTableWidthPercent5" span="3"/><col class="morTableWidthPercent12" span="1"/><col class="morTableWidthPercent20" span="1"/><col class="morTableWidthPercent5" span="2"/></colgroup><tbody><tr><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">05.175</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">2-fenylpent-2-enal</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">3491-63-2</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft"></td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft"></td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft"></td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft"></td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">2</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">EFSA</td></tr><tr><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">05.222</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">2-fenyl-4-metyl-2-heksenal</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">26643-92-5</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft"></td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft"></td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft"></td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft"></td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">2</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">EFSA</td></tr><tr><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">15.029</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">2-(sec-butyl)-4,5-dimetyl-3-tiazolin</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">65894-82-8</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">1059</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft"></td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft"></td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft"></td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">2</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">EFSA</td></tr><tr><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">15.030</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">4,5-dimetyl-2-etyl-3-tiazolin</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">76788-46-0</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">1058</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft"></td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft"></td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft"></td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">2</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">EFSA</td></tr><tr><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">15.060</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">2,4-dimetyl-3-tiazolin</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">60755-05-7</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft"></td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft"></td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft"></td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft"></td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">2</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">EFSA</td></tr><tr><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">15.119</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">2-isobutyl-3-tiazolin</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">39800-92-5</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft"></td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft"></td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft"></td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft"></td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">2</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">EFSA</td></tr><tr><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">15.130</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">5-etyl-4-metyl-2-(2-metylpropyl)-tiazolin</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">83418-53-5</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">1761</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft"></td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft"></td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft"></td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">2</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">EFSA</td></tr><tr><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">15.131</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">5-etyl-4-metyl-2-(2-butyl)-tiazolin</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">83418-54-6</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">1762</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft"></td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft"></td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft"></td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">2</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">EFSA</td></tr></tbody></table></div><span class="break">&nbsp;</span><p data-uid="0" class="morTag_am no-text-indent avsnitt">Stedene der postene over tidligere var oppført, skal etter sletting markeres med: ►<strong class=" ">M32</strong> ◄<strong class=" ">M32</strong>.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt">I vedlegg I til forordning <a data-id="eu/32008r1334" class=" reference" href="/eu/32008r1334">(EF) nr. 1334/2008</a> gjøres følgende endringer som følge av forordning <a data-id="eu/32024r0238" class=" reference" href="/eu/32024r0238">(EU) 2024/238</a>:<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt">I del A i vedlegg I til forordning <a data-id="eu/32008r1334" class=" reference" href="/eu/32008r1334">(EF) nr. 1334/2008</a> gjøres følgende endringer:<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt">1. I avsnitt 1 gjøres følgende endringer:<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt">a. Tabellen med listen over næringsmiddelkategorier skal lyde:</p><p data-uid="0" class="morTag_am no-text-indent avsnitt">►<strong class=" ">M33</strong></p><div class="lovdataDocumentTable  margin_1 border_1  body_margin_1 body_border_1 font_  tabell"><table class="lovdataDocumentTable  margin_1 border_1  body_margin_1 body_border_1 font_  morTableWidthPercent50"><colgroup><col class="morTableWidthPercent20" span="2"/></colgroup><thead><tr><th class="  morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Kategorinummer</em></th><th class="  morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Næringsmiddelkategori</em></th></tr></thead><tbody><tr><td class="  morTableVerticalAlignTop morTableAlignLeft"><em class=" ">0.</em></td><td class="  morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Alle næringsmiddelkategorier</em></td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft"><em class=" ">01.</em></td><td class="  morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Melkeprodukter og melkeprodukterstatninger</em></td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">01.1</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Pasteurisert og sterilisert (herunder UHT-behandlet) melk ikke tilsatt aroma</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">01.2</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Ikke-aromatiserte syrnede melkeprodukter, herunder naturlig ikke-aromatisert kjernemelk (unntatt sterilisert kjernemelk) som ikke er varmebehandlet etter syrning</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">01.3</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Ikke-aromatiserte syrnede melkeprodukter som er varmebehandlet etter syrning</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">01.4</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Aromatiserte syrnede melkeprodukter, herunder varmebehandlede produkter</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">01.5</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Inndampet melk, som definert i direktiv <a data-id="eu/32001l0114" class=" reference" href="/eu/32001l0114">2001/114/EF</a></td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">01.6</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Fløte og fløtepulver</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">01.6.1</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Pasteurisert fløte ikke tilsatt aroma (unntatt fløte med redusert fettinnhold)</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">01.6.2</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Fløteprodukter ikke tilsatt aroma, syrnet med levende mikroorganismer, samt erstatningsprodukter, med et fettinnhold under 20&nbsp;%</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">01.6.3</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Annen fløte</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">01.7</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Ost og osteprodukter</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">01.7.1</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Umodnet ost, unntatt produkter som omfattes av kategori 16</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">01.7.2</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Modnet ost</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">01.7.3</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Spiselig osteskorpe</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">01.7.4</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Mysost</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">01.7.5</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Smelteost</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">01.7.6</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Osteprodukter (unntatt produkter som omfattes av kategori 16)</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">01.8</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Melkeprodukterstatninger, herunder hvitemidler til drikker</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">01.9</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Kaseinater til konsum</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft"><em class=" ">02.</em></td><td class="  morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Fettstoffer samt fett- og oljeemulsjoner</em></td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">02.1</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Hovedsakelig vannfrie fettstoffer og oljer (unntatt vannfritt melkefett)</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">02.2</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Fett- og oljeemulsjoner, hovedsakelig av typen vann i olje</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">02.2.1</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Smør, konsentrert smør, smørolje og vannfritt melkefett</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">02.2.2</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Andre fett- og oljeemulsjoner, herunder smørbart fett som definert i forordning <a data-id="eu/32007r1234" class=" reference" href="/eu/32007r1234">(EF) nr. 1234/2007</a>, og flytende emulsjoner</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">02.3</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Vegetabilsk olje i sprayform</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft"><em class=" ">03.</em></td><td class="  morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Spiseis</em></td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft"><em class=" ">04.</em></td><td class="  morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Frukt og grønnsaker</em></td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">04.1</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Ubearbeidede frukter og grønnsaker</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">04.1.1</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Hele friske frukter og grønnsaker</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">04.1.2</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Skrelte, snittede og revne frukter og grønnsaker</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">04.1.3</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Fryste frukter og grønnsaker</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">04.2</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Bearbeidede frukter og grønnsaker</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">04.2.1</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Tørkede frukter og grønnsaker</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">04.2.2</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Frukt og grønnsaker i eddik, olje eller saltlake</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">04.2.3</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Frukt og grønnsaker på boks eller glass</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">04.2.4</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Bearbeidede produkter av frukt og grønnsaker, unntatt produkter som omfattes av kategori 5.4</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">04.2.4.1</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Bearbeidede produkter av frukt og grønnsaker, unntatt kompott</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">04.2.4.2</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Kompott, unntatt produkter som omfattes av kategori 16</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">04.2.5</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Syltetøy, gelé, marmelade og lignende produkter</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">04.2.5.1</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Syltetøy ekstra og gelé ekstra, som definert i direktiv <a data-id="eu/32001l0113" class=" reference" href="/eu/32001l0113">2001/113/EF</a></td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">04.2.5.2</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Syltetøy, gelé, marmelade og kastanjepuré, som definert i direktiv <a data-id="eu/32001l0113" class=" reference" href="/eu/32001l0113">2001/113/EF</a></td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">04.2.5.3</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Andre smørbare produkter av frukt eller grønnsaker</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">04.2.5.4</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Nøttesmør og smørbare nøtteprodukter</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">04.2.6</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Bearbeidede potetprodukter</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft"><em class=" ">05.</em></td><td class="  morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Sukkervarer</em></td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">05.1</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Kakao- og sjokoladeprodukter som omfattes av direktiv <a data-id="eu/32000l0036" class=" reference" href="/eu/32000l0036">2000/36/EF</a></td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">05.2</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Andre sukkervarer, herunder svært små pastiller for frisk pust</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">05.3</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Tyggegummi</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">05.4</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Pynt, overtrekk og fyll, unntatt fruktbasert fyll som omfattes av kategori 4.2.4</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft"><em class=" ">06.</em></td><td class="  morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Korn og kornprodukter</em></td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">06.1</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Hele korn, knekte eller i flak</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">06.2</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Mel og andre malte produkter samt stivelse</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">06.2.1</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Mel</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">06.2.2</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Stivelse</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">06.3</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Frokostkorn</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">06.4</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Pasta</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">06.4.1</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Fersk pasta</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">06.4.2</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Tørrpasta</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">06.4.3</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Forkokt fersk pasta</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">06.4.4</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Potetgnocchi</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">06.4.5</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Fyll til pasta (ravioli og lignende)</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">06.5</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Nudler</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">06.6</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Røre</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">06.7</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Forkokt eller bearbeidet korn</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft"><em class=" ">07.</em></td><td class="  morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Bakervarer</em></td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">07.1</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Brød og rundstykker</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">07.1.1</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Brød framstilt utelukkende av hvetemel, vann, gjær eller surdeig samt salt</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">07.1.2</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Pain courant français, friss búzakenyér, fehér és félbarna kenyerek</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">07.2</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Fine bakervarer</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft"><em class=" ">08.</em></td><td class="  morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Kjøtt</em></td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">08.1</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Ferskt kjøtt, unntatt bearbeidet kjøtt som definert i forordning <a data-id="eu/32004r0853" class=" reference" href="/eu/32004r0853">(EF) nr. 853/2004</a></td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">08.2</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Tilberedt kjøtt som definert i forordning <a data-id="eu/32004r0853" class=" reference" href="/eu/32004r0853">(EF) nr. 853/2004</a></td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">08.3</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Kjøttprodukter</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">08.3.1</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Ikke-varmebehandlede kjøttprodukter</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">08.3.2</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Varmebehandlede kjøttprodukter</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">08.3.3</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Tarmer samt overtrekk og pynt til kjøtt</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">08.3.4</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Tradisjonelle og tradisjonelt saltede kjøttprodukter som omfattes av særlige bestemmelser om nitritter og nitrater</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">08.3.4.1</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Tradisjonelle produkter saltet i bad (kjøttproduktene legges i en løsning som inneholder nitritter og/eller nitrater, salt og andre bestanddeler)</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">08.3.4.2</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Tradisjonelle tørrsaltede kjøttprodukter (tørrsaltingsprosessen innebærer tørr påføring av en saltblanding som inneholder nitritter og/eller nitrater, salt og andre bestanddeler, på kjøttets overflate etterfulgt av en periode med stabilisering/modning)</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">08.3.4.3</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Andre tradisjonelle og tradisjonelt saltede produkter (saltbad og tørrsalting i kombinasjon, eller salting der nitritt og/eller nitrat inngår i et sammensatt produkt, eller der saltløsningen sprøytes inn i produktet før koking/steking)</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft"><em class=" ">09.</em></td><td class="  morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Fisk og fiskerivarer</em></td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">09.1</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Ubearbeidet fisk og ubearbeidede fiskerivarer</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">09.1.1</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Ubearbeidet fisk</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">09.1.2</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Ubearbeidede bløtdyr og krepsdyr</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">09.2</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Bearbeidet fisk og bearbeidede fiskerivarer, herunder bløtdyr og krepsdyr</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">09.3</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Fiskerogn</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft"><em class=" ">10.</em></td><td class="  morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Egg og eggprodukter</em></td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">10.1</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Ubearbeidede egg</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">10.2</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Bearbeidede egg og eggprodukter</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft"><em class=" ">11.</em></td><td class="  morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Sukker, sirup, honning og bordsøtningsmidler</em></td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">11.1</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Sukker og sirup som definert i direktiv <a data-id="eu/32001l0111" class=" reference" href="/eu/32001l0111">2001/111/EF</a></td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">11.2</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Andre former for sukker og sirup</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">11.3</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Honning som definert i direktiv <a data-id="eu/32001l0110" class=" reference" href="/eu/32001l0110">2001/110/EF</a></td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">11.4</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Bordsøtningsmidler</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">11.4.1</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Bordsøtningsmidler i flytende form</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">11.4.2</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Bordsøtningsmidler i pulverform</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">11.4.3</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Bordsøtningsmidler i tablettform</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft"><em class=" ">12.</em></td><td class="  morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Salt, krydder, supper, sauser, salater og proteinprodukter</em></td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">12.1</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Salt og salterstatninger</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">12.1.1</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Salt</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">12.1.2</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Salterstatninger</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">12.2</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Urter, krydder, smaksingredienser</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">12.2.1</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Urter og krydder</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">12.2.2</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Smaksingredienser</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">12.3</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Eddik og fortynnet eddiksyre (fortynnet med vann til 4–30 volumprosent)</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">12.4</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Sennep</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">12.5</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Supper og buljonger</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">12.6</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Sauser</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">12.7</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Salater og salt smørepålegg</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">12.8</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Gjær og gjærprodukter</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">12.9</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Proteinprodukter, unntatt produkter som omfattes av kategori 1.8</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft"><em class=" ">13.</em></td><td class="  morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Næringsmidler til bruk ved spesielle ernæringsmessige behov, som definert i direktiv <a data-id="eu/32009l0039" class=" reference" href="/eu/32009l0039">2009/39/EF</a></em></td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">13.1</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Næringsmidler beregnet på spedbarn og småbarn</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">13.1.1</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Morsmelkerstatning som definert i kommisjonsdirektiv <a data-id="eu/32006l0141" class=" reference" href="/eu/32006l0141">2006/141/EF</a><sup class=" fotnoteref"><a href="#fotnote_1" class="supAnchor fotnoteref" id="fotnoteref_1">​1</a></sup></td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">13.1.2</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Tilskuddsblandinger som definert i direktiv <a data-id="eu/32006l0141" class=" reference" href="/eu/32006l0141">2006/141/EF</a></td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">13.1.3</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Bearbeidede kornbaserte næringsmidler og barnemat for spedbarn og småbarn som definert i kommisjonsdirektiv <a data-id="eu/32006l0125" class=" reference" href="/eu/32006l0125">2006/125/EF</a><sup class=" fotnoteref"><a href="#fotnote_2" class="supAnchor fotnoteref" id="fotnoteref_2">​2</a></sup></td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">13.1.4</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Andre næringsmidler til småbarn</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">13.1.5</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Næringsmidler til spesielle medisinske formål for spedbarn og småbarn, som definert i kommisjonsdirektiv <a data-id="eu/31999l0021" class=" reference" href="/eu/31999l0021">1999/21/EF</a><sup class=" fotnoteref"><a href="#fotnote_3" class="supAnchor fotnoteref" id="fotnoteref_3">​3</a></sup>, og spesialprodukter til spedbarn</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">13.1.5.1</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Næringsmidler til spesielle medisinske formål for spedbarn og spesialprodukter til spedbarn</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">13.1.5.2</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Næringsmidler til spesielle medisinske formål for spedbarn og småbarn, som definert i direktiv <a data-id="eu/31999l0021" class=" reference" href="/eu/31999l0021">1999/21/EF</a></td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">13.2</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Næringsmidler til spesielle medisinske formål, som definert i direktiv <a data-id="eu/31999l0021" class=" reference" href="/eu/31999l0021">1999/21/EF</a> (unntatt produkter fra næringsmiddelkategori 13.1.5)</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">13.3</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Næringsmidler til slanking beregnet på å erstatte det samlede daglige næringsinntaket eller ett enkelt måltid (hele eller deler av den daglige kosten)</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">13.4</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Næringsmidler for personer med glutenintoleranse, som definert i kommisjonsforordning <a data-id="eu/32009r0041" class=" reference" href="/eu/32009r0041">(EF) nr. 41/2009</a><sup class=" fotnoteref"><a href="#fotnote_4" class="supAnchor fotnoteref" id="fotnoteref_4">​4</a></sup></td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft"><em class=" ">14.</em></td><td class="  morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Drikkevarer</em></td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">14.1</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Alkoholfrie drikker</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">14.1.1</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Vann, herunder naturlig mineralvann som definert i direktiv <a data-id="eu/32009l0054" class=" reference" href="/eu/32009l0054">2009/54/EF</a>, kildevann og alt annet vann som er tappet på flaske eller emballert</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">14.1.2</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Fruktjuice som definert i direktiv <a data-id="eu/32001l0112" class=" reference" href="/eu/32001l0112">2001/112/EF</a> og grønnsakjuice</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">14.1.3</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Fruktnektar som definert i direktiv <a data-id="eu/32001l0112" class=" reference" href="/eu/32001l0112">2001/112/EF</a>, grønnsaknektar og lignende produkter</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">14.1.4</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Aromatiserte drikker</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">14.1.5</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Kaffe, te, urtete og fruktte, sikori; ekstrakter av te, urtete, fruktte og sikori; bearbeidede produkter av te, urter, frukt og korn til uttrekk, samt blandinger og lettløselige pulverpreparater av disse produktene</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">14.1.5.1</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Kaffe og kaffeekstrakter</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">14.1.5.2</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Annet</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">14.2</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Alkoholholdige drikker og tilsvarende drikker uten alkohol eller med lavt alkoholinnhold</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">14.2.1</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Øl og maltdrikker</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">14.2.2</td><td class="  morTableVerticalAlignTop morTableAlignLeft">«Vin og andre produkter» som definert i del II i vedlegg VII til forordning <a data-id="eu/32013r1308" class=" reference" href="/eu/32013r1308">(EU) nr. 1308/2013</a></td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">14.2.3</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Eplesider og pæresider</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">14.2.4</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Fruktvin og made wine</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">14.2.5</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Mjød</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">14.2.6</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Alkoholsterke drikker som definert i forordning <a data-id="eu/32019r0787" class=" reference" href="/eu/32019r0787">(EU) 2019/787</a></td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">14.2.7</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Aromatiserte vinprodukter som definert i forordning <a data-id="eu/32014r0251" class=" reference" href="/eu/32014r0251">(EØF) nr. 251/2014</a></td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">14.2.7.1</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Aromatiserte viner</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">14.2.7.2</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Aromatiserte vinbaserte drikker</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">14.2.7.3</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Aromatiserte cocktailer</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">14.2.8</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Andre alkoholholdige drikker, herunder blandinger av alkoholholdige drikker med alkoholfrie drikker og andre alkoholholdige drikker basert på destillert alkohol med en alkoholstyrke på under 15 volumprosent</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft"><em class=" ">15.</em></td><td class="  morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Spiseferdig snacks</em></td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">15.1</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Snacks basert på poteter, korn, mel eller stivelse</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">15.2</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Bearbeidede nøtter</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft"><em class=" ">16.</em></td><td class="  morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Desserter, unntatt produkter som omfattes av kategori 1, 3 og 4.</em></td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft"><em class=" ">17.</em></td><td class="  morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Kosttilskudd som definert i direktiv <a data-id="eu/32002l0046" class=" reference" href="/eu/32002l0046">2002/46/EF</a></em></td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">17.1</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Kosttilskudd i fast form, unntatt kosttilskudd til spedbarn og småbarn</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft">17.2</td><td class="  morTableVerticalAlignTop morTableAlignLeft">Kosttilskudd i flytende form, unntatt kosttilskudd til spedbarn og småbarn</td></tr><tr><td class="  morTableVerticalAlignTop morTableAlignLeft"><em class=" ">18.</em></td><td class="  morTableVerticalAlignTop morTableAlignLeft"><em class=" ">Bearbeidede næringsmidler som ikke omfattes av kategori 1-17, unntatt næringsmidler til spedbarn og småbarn</em></td></tr></tbody></table></div><table class="textList fotnote avsnitt liste" style="width:100%"><tr><td data-id="fotnote_1" class="morTag_fn fotnoteNummer"><span class="namedAnchor" data-id="fotnoteNummer_1"></span><a href="#fotnoteref_1" id="fotnote_1">1</a></td><td class="fotnote" data-id="fotnoteContent_1"><span class="namedAnchor" data-id="fotnoteContent_1"></span>EUT L 401 av 30.12.2006, s. 1.</td></tr><tr><td data-id="fotnote_2" class="morTag_fn fotnoteNummer"><span class="namedAnchor" data-id="fotnoteNummer_2"></span><a href="#fotnoteref_2" id="fotnote_2">2</a></td><td class="fotnote" data-id="fotnoteContent_2"><span class="namedAnchor" data-id="fotnoteContent_2"></span>EUT L 339 av 6.12.2006, s. 16.</td></tr><tr><td data-id="fotnote_3" class="morTag_fn fotnoteNummer"><span class="namedAnchor" data-id="fotnoteNummer_3"></span><a href="#fotnoteref_3" id="fotnote_3">3</a></td><td class="fotnote" data-id="fotnoteContent_3"><span class="namedAnchor" data-id="fotnoteContent_3"></span>EFT L 91 av 7.4.1999, s. 29.</td></tr><tr><td data-id="fotnote_4" class="morTag_fn fotnoteNummer"><span class="namedAnchor" data-id="fotnoteNummer_4"></span><a href="#fotnoteref_4" id="fotnote_4">4</a></td><td class="fotnote" data-id="fotnoteContent_4"><span class="namedAnchor" data-id="fotnoteContent_4"></span>EUT L 16 av 21.1.2009, s. 3.</td></tr></table><p data-uid="0" class="morTag_am no-text-indent avsnitt">◄<strong class=" ">M33</strong><span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt">b. I kolonne 8 (fotnoter) skal ny fotnote lyde:</p><p data-uid="0" class="morTag_am no-text-indent avsnitt">►<strong class=" ">M33</strong></p><table class="textList fotnote avsnitt liste" style="width:100%"><tr><td data-id="fotnote_5" class="morTag_fn fotnoteNummer"><a href="#fotnoteref_" id="fotnote_">5</a></td><td class="fotnote" data-id="fotnoteContent_">ytterligere vitenskapelige opplysninger skal framlegges innen en frist som avtales med Kommisjonens kontorer, slik at vurderingen kan fullføres av myndigheten. ◄<strong class=" ">M33</strong></td></tr></table><span class="break">&nbsp;</span><p data-uid="0" class="morTag_am no-text-indent avsnitt">2. I tabellen i avsnitt 2 skal postene 05.062 og 05.099 lyde som følger:</p><p data-uid="0" class="morTag_a avsnitt"></p><div class="lovdataDocumentTable  margin_1 border_1  body_margin_1 body_border_1 font_  tabell"><table class="lovdataDocumentTable  margin_1 border_1  body_margin_1 body_border_1 font_  morTableWidthPercent95"><colgroup><col class="morTableWidthPercent6" span="1"/><col class="morTableWidthPercent13" span="1"/><col class="morTableWidthPercent5" span="3"/><col class="morTableWidthPercent12" span="1"/><col class="morTableWidthPercent20" span="1"/><col class="morTableWidthPercent5" span="2"/></colgroup><tbody><tr><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft"><strong class=" ">►M33</strong><br/>05.062</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">2-fenylkrotonaldehyd</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">4411-89-6</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">1474</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">670</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft"></td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">I kategori 1.4 – høyst 0,50 mg/kg<br/>I kategori 1.7 – høyst 1,40 mg/kg<br/>I kategori 1.8 – høyst 1,30 mg/kg<br/>I kategori 2.1, 2.2, 2.3 – høyst 1,60 mg/kg<br/>I kategori 3.0 – høyst 1,15 mg/kg<br/>I kategori 4.2 – høyst 0,05 mg/kg<br/>I kategori 4.2.2 – høyst 0,20 mg/kg<br/>I kategori 4.2.5 – høyst 0,30 mg/kg<br/>I kategori 5.1 – høyst 2,00 mg/kg<br/>I kategori 5.2 – høyst 2,00 mg/kg<br/>I kategori 5.3 – høyst 2,00 mg/kg<br/>I kategori 5.4 – høyst 1,10 mg/kg<br/>I kategori 6.3 – høyst 2,00 mg/kg<br/>I kategori 6.4 – høyst 0,04 mg/kg<br/>I kategori 6.6 – høyst 0,30 mg/kg<br/>I kategori 6.7 – høyst 0,60 mg/kg<br/>I kategori 7.1 – høyst 2,00 mg/kg<br/>I kategori 7.2 – høyst 2,00 mg/kg<br/>I kategori 8.2, 8.3 – høyst 0,80 mg/kg<br/>I kategori 9.2, 9.3 – høyst 0,50 mg/kg<br/>I kategori 10.2 – høyst 0,20 mg/kg<br/>I kategori 11.2 – høyst 1,5 mg/kg<br/>I kategori 12.2 – høyst 0,60 mg/kg<br/>I kategori 12.3 – høyst 1,80 mg/kg<br/>I kategori 12.4 – høyst 0,20 mg/kg<br/>I kategori 12.5 – høyst 0,40 mg/kg<br/>I kategori 12.6 – høyst 1,90 mg/kg<br/>I kategori 12.7 – høyst 0,20 mg/kg<br/>I kategori 12.9 – høyst 2,00 mg/kg<br/>I kategori 13.2, 13.3, 13.4 – høyst 2,00 mg/kg<br/>I kategori 14.1 – høyst 2,00 mg/kg<br/>I kategori 14.2.1 – høyst 0,20 mg/kg<br/>I kategori 14.2.2 – høyst 0,30 mg/kg<br/>I kategori 14.5.2 – høyst 0,50 mg/kg<br/>I kategori 14.6.2 – høyst 1,50 mg/kg<br/>I kategori 15.0 – høyst 2,00 mg/kg<br/>I kategori 16 – høyst 2,00 mg/kg<br/>I kategori 18.0 – høyst 0,40 mg/kg</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">5</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">EFSA<br/><strong class=" ">◄M33</strong></td></tr><tr><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft"><br/><strong class=" ">►M33</strong><br/>05.099</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">5-metyl-2-fenylheks-2-enal</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">21834-92-4</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">1472</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">10365</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft"></td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">I kategori 1.4 – høyst 5,00 mg/kg<br/>I kategori 1.7 – høyst 3,20 mg/kg<br/>I kategori 1.8 – høyst 5,00 mg/kg<br/>I kategori 2.1, 2.2, 2.3 – høyst 5,00 mg/kg<br/>I kategori 3.0 – høyst 5,00 mg/kg<br/>I kategori 4.2 – høyst 1,10 mg/kg<br/>I kategori 4.2.2 – høyst 0,50 mg/kg<br/>I kategori 4.5.2 – høyst 2,70 mg/kg<br/>I kategori 5.1 – høyst 5,00 mg/kg<br/>I kategori 5.2 – høyst 5,00 mg/kg<br/>I kategori 5.3 – høyst 5,00 mg/kg<br/>I kategori 5.4 – høyst 5,00 mg/kg<br/>I kategori 6.3 – høyst 2,10 mg/kg<br/>I kategori 6.4 – høyst 0,30 mg/kg<br/>I kategori 6.6 – høyst 3,00 mg/kg<br/>I kategori 6.7 – høyst 0,06 mg/kg<br/>I kategori 7.1 – høyst 5,00 mg/kg<br/>I kategori 7.2 – høyst 5,00 mg/kg<br/>I kategori 8.2, 8.3 – høyst 0,20 mg/kg<br/>I kategori 9.2, 9.3 – høyst 5,00 mg/kg<br/>I kategori 10.2 – høyst 0,50 mg/kg<br/>I kategori 11.1 – høyst 2,40 mg/kg<br/>I kategori 11.2 – høyst 5 mg/kg<br/>I kategori 11.4 – høyst 0,02 mg/kg<br/>I kategori 12.2 – høyst 5,00 mg/kg<br/>I kategori 12.3 – høyst 3,00 mg/kg<br/>I kategori 12.4 – høyst 5,00 mg/kg<br/>I kategori 12.5 – høyst 0,20 mg/kg<br/>I kategori 12.6 – høyst 1,60 mg/kg<br/>I kategori 12.7 – høyst 0,60 mg/kg<br/>I kategori 12.9 – høyst 5,00 mg/kg<br/>I kategori 13.2, 13.3, 13.4 – høyst 1,10 mg/kg<br/>I kategori 14.1 – høyst 5,00 mg/kg<br/>I kategori 14.1.2 – høyst 1,25 mg/kg<br/>I kategori 14.2.2 – høyst 5,00 mg/kg<br/>I kategori 14.2.5 – høyst 5,00 mg/kg<br/>I kategori 14.6.2 – høyst 5,00 mg/kg<br/>I kategori 15.0 – høyst 5,00 mg/kg<br/>I kategori 16 – høyst 5,00 mg/kg<br/>I kategori 17 – høyst 5,00 mg/kg<br/>I kategori 18.0 – høyst 2,30 mg/kg</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">5</td><td class=" complexTable morTableVerticalAlignTop morTableAlignLeft">EFSA<br/><strong class=" ">◄M33</strong></td></tr></tbody></table></div></div></div></div></div>
+		</div>
+	</div>
+	<ul class="pager">
+
+		<li class="previous">
+        
+		</li>
+				<li class="complete">
+
+				</li>
+		<li class="next ">
+
+		</li>
+	</ul>
+
+
+	</div> <!-- / Wrapper-->
+
+	<div class="modal fade" id="deleModal" tabindex="-1" role="dialog" aria-labelledby="del" aria-hidden="true">
+		<div class="modal-dialog">
+			<div class="modal-content">
+				<div class="modal-header">
+					<button type="button" class="close" data-dismiss="modal" aria-hidden="true">&times;</button>
+					<p id="del" class="modal-title">Del dokument</p>
+				</div>
+						<div class="modal-body">
+							<input id="urlTextInput" aria-label="Lenken som fører til denne siden" class="form-control dele-url" value="https://lovdata.no/LTI/forskrift/2025-12-08-2453" autoselect/>
+							<a class="btn btn-primary btn-block URL" tabindex="0" role="button">Kopier URL</a>
+							<a class="btn btn-primary btn-block twitter" href="" target="_blank" role="button">Del på X</a>
+							<a class="btn btn-primary btn-block facebook" href="" target="_blank" role="button">Del på Facebook</a>
+							<a class="btn btn-primary btn-block linkedin" href="" target="_blank" role="button">Del på LinkedIn</a>
+							<a class="btn btn-primary btn-block email" href="" role="button">Del på e-post</a>
+						</div>
+			</div>
+			<!-- /.modal-content -->
+		</div>
+		<!-- /.modal-dialog -->
+	</div><!-- /.modal -->
+
+</main>
+
+	<script type="text/javascript">
+		$('.btn.btn-primary.btn-block.URL').click(function () {
+			$(".btn.btn-primary.btn-block.URL").select();
+			// Copy text to clipboard
+			document.execCommand('copy');
+		});
+		$(document).ready(function () {
+			var isSafari = /Safari/.test(navigator.userAgent) && /Apple Computer/.test(navigator.vendor);
+			if (navigator.userAgent.match(/(iPhone|iPod|iPad)/i) || isSafari) { // iOS + Safari does not like to have this decoded
+			} else if (location.hash != '' && decodeURIComponent(location.hash) != location.hash) {
+				location.hash = decodeURIComponent(location.hash);
+			} else if (window.location.hash == '') {
+			}
+		});
+	</script>
+
+
+
+<aside role="region" aria-labelledby="faq" class="help closed hidden-xs">
+	<h1 class="sr-only" id="faq">Brukerveiledning</h1>
+	<div class="open-help">
+		<button aria-label="Åpne informasjon om brukerveiledning" aria-expanded="false">
+			<span aria-hidden="true" class="toggle-open ss-icon ss-symbolicons-block">&#x2753;</span>
+			<span aria-hidden="true" class="toggle-close ss-icon ss-symbolicons-block">&#x2421;</span>
+		</button>
+		<noscript>
+			<a aria-label="Gå til hjelpeside" class="open-help-noscript" href="/info/faq"></a>
+		</noscript>
+	</div>
+	<div class="help-container hiddenSidePanel" aria-hidden="true">
+		<h2>Trenger du brukerveiledning?</h2>
+		<p><a class="infolink" href="/info/faq">Få svar på ofte stilte spørsmål her (FAQ)</a></p>
+		<p>Lovdata kan dessverre ikke svare på spørsmål angående juridiske problemer. Lovdata kan heller ikke bidra med å tolke regelverket eller finne frem til rettsregler som passer i et bestemt tilfelle. Kontakt den offentlige etaten spørsmålet gjelder, eventuelt advokat eller rettshjelper hvis du har behov for slik bistand.</p>
+
+		<h2>Fant du ikke det du lette etter?</h2>
+		<p>Send en e-post til <a class="infolink" href="mailto:support@lovdata.no">support@lovdata.no</a></p>
+	</div>
+</aside>
+<footer class="footer">
+	<a href="/info/personvern#cookies" class="cookieInfo" aria-hidden="true"><i class="ss-icon ss-symbolicons-line">&#x1F36A;</i><span class="cookie-label">Om informasjonskapsler</span></a>
+	<ul class="footer-nav">
+		<li><a lang="en" href="/info/information_in_english">Information in English</a></li>
+		<li class="ld-hidden-xs"><p tabindex="0" class="popover-parent" data-placement="top" data-toggle="popover" data-trigger="focus hover" title="" data-content="Hold inne Ctrl-tasten (Cmd-tasten på Mac). Trykk samtidig på + for å forstørre eller - for å forminske.">Juster tekststørrelse<span class="sr-only">Hold inne Ctrl-tasten (Cmd-tasten på Mac). Trykk samtidig på + for å forstørre eller - for å forminske.</span></p></li>
+		<li class="visible-xs"><a href="/info/faq">Hjelp</a></li>
+		<li><a href="/info/kontakt">Kontakt</a></li>
+		<li><a href="/info/brukeravtale">Brukeravtale</a></li>
+	</ul>
+</footer>
+
+	</body>
+</html>
+

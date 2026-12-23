@@ -1,0 +1,472 @@
+
+<!DOCTYPE html
+>
+<html lang="no" class="no-js">
+
+<head>
+	
+	<!-- Le styles --><link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Caveat">
+	<!-- Modaal -->
+	<link rel="stylesheet" href="/resources/css/modaal.min.css"><!--[if lt IE 9]><![endif]--><!-- Le scripts --><script>
+			var dev = false;
+		</script>
+		<!-- Plausible -->
+		<script defer data-domain="lovdata.no" src="https://plausible.io/js/plausible.js"></script>
+		<!-- End Plausible --><!-- Modaal --><link rel="icon" href="/resources/img/logo/new/lovdata-logosymbol-stortingsrod.svg" type="image/svg+xml" sizes="16x16 32x32 48x48 64x64">
+	<link rel="apple-touch-icon-precomposed" href="/resources/img/logo/new/lovdata-logosymbol-stortingsrod.svg" type="image/svg+xml" sizes="152x152">
+	<link rel="apple-touch-icon" href="/resources/img/logo/new/lovdata-logosymbol-stortingsrod.svg" type="image/svg+xml" sizes="152x152">
+
+	<meta charset="utf-8">
+	<title>Lov om endringer i tvisteloven mv. (rettsmekling, ankenektelse mv.) - Lovdata</title>
+	<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5">
+	<meta name="google-site-verification" content="ENJVlOsNC5zBiaC_PChgiRbBrUBjN6P-Owo6nwS9--Q"/>
+	<meta name="application-name" content="Lovdata"/>
+	<meta property="fb:admins" content="711945576, 714678011"/>
+		<meta name="robots" content="noodp">
+		<meta name="description" content="Endringslov til tvisteloven mv.">
+		<meta name="twitter:card" content="summary"/>
+		<meta name="twitter:description" content="Endringslov til tvisteloven mv.">
+		<meta name="twitter:site" content="@lovdata"/>
+		<meta name="twitter:title" content="Lov om endringer i tvisteloven mv. (rettsmekling, ankenektelse mv.)"/>
+</head>
+
+	<body class="template-document">
+
+	<div aria-hidden="true" class="print-logo">
+		<img src="/resources/img/logo/new/lovdata-logo-primaer.svg" alt="Lovdata-logo"/>
+	</div>
+
+	<div id="skiplinks">
+		<a href="#main-content">Til hovedinnhold</a>
+	</div>
+
+<header>
+	<div class="ld-navbar" id="ld-navbar">
+
+		<a class="logo" href="/" aria-label="Til forsiden"></a>
+
+				<button class="open-search" aria-label="Åpne søk">
+			<i class="ss-icon ss-symbolicons-block" aria-hidden="true">&#x1F50D;</i>
+		</button>
+
+		<div class="middleContainer">
+			<a tabindex="0" role="button" aria-label="Åpne/lukk meny" class="menu_toggler" aria-expanded="false">
+				<span></span>
+			</a>
+
+			<form class="mainSearch" role="search" id="sok" action="/sok" METHOD="get">
+
+
+				<script>
+					document.addEventListener("DOMContentLoaded", function () {
+						const searchInput = document.getElementById("globSearch");
+						const form = document.querySelector("form");
+
+						form.addEventListener("submit", function () {
+							searchInput.classList.add("loading");
+						});
+
+						searchInput.addEventListener('keydown', event => { //Turn textarea into input.
+							if (event.code === 'Enter') {
+								event.preventDefault();
+								form.submit();
+								searchInput.classList.add("loading");
+							}
+						});
+					});
+
+					var searchInDocumentPlaceholder = '';
+					var searchInDocument = '';
+
+					// JavaScript function to monitor input and apply changes
+					document.addEventListener("DOMContentLoaded", function () {
+						const searchInput = document.getElementById("globSearch");
+						const form = document.getElementById("sok");
+						const wordCounter = document.getElementById("word-counter");
+						const freeSearchHelpText = document.getElementById("freesearch-help-text");
+						const bottomInfo = document.getElementById("search-bottom-info");
+
+						searchInput.placeholder = 'Søk med opp til fem søkeord eller skriv lengre for å gjøre et frisøk'
+
+						// Handle changes to the form class and action
+						searchInput.addEventListener("input", function () {
+							var startsWithQuote = (searchInput.value.startsWith("\"") || searchInput.value.startsWith("\'") || searchInput.value.startsWith("«"));
+							var blankSpaceCount = (searchInput.value.match(/ ./g) || []).length;
+							if (blankSpaceCount !== 0) {
+								blankSpaceCount += 1;
+							}
+
+							if (blankSpaceCount > 5 && !startsWithQuote) {
+								wordCounter.style.visibility = "visible"
+								searchInput.classList.add("expanded");
+
+								// Change the form action to "/frisok"
+								form.setAttribute("action", "/frisok");
+								form.setAttribute("method", "POST");
+								wordCounter.innerHTML = searchInput.value.length + "/500";
+								freeSearchHelpText.innerHTML = 'Nå gjør du et frisøk. Du kan stille et spørsmål, forklare en situasjon eller beskrive hva du leter etter.'
+								searchInput.classList.add("frisok-icon")
+							} else {
+								if (blankSpaceCount === 0) {
+									bottomInfo.style.display = "none"
+								} else {
+									bottomInfo.style.display = "flex"
+									wordCounter.innerHTML = blankSpaceCount + "/5";
+									freeSearchHelpText.innerHTML = 'Bruk mer enn fem søkeord for å gjøre et frisøk.'
+								}
+
+								searchInput.classList.remove("expanded");
+								searchInput.classList.remove("frisok-icon")
+
+								form.setAttribute("action", "/sok"); // Set the form action back to "/sok"
+								form.setAttribute("method", "GET");
+							}
+						});
+
+						const updateHeightOfSearchBox = () => {
+							var expandedSearchField = 0
+							searchInput.style.height = 'auto';
+							const newHeightOfInput = expandedSearchField + searchInput.scrollHeight;
+							searchInput.style.height = newHeightOfInput + 'px';
+						};
+						searchInput.addEventListener('input', updateHeightOfSearchBox);
+					});
+				</script>
+
+				<div class="search">
+					<label class="sr-only" for="globSearch">Søketekst</label>
+					<span class="search-box-container">
+						<div class="search-box-container-absolute">
+							<textarea class="search-input" type="text" id="globSearch" name="q"
+							
+							placeholder="Søk med opp til fem søkeord eller skriv lengre for å gjøre et frisøk"></textarea>
+							<div class="search-bottom-info" id="search-bottom-info">
+								<div class="freesearch-help-text" id="freesearch-help-text"></div>
+								<div class="word-counter" id="word-counter" title="Dersom du bruker mer enn fem søkeord vil du utføre et frisøk"></div>
+							</div>
+						</div>
+					</span>
+					<input type="submit" class="submit" value="Søk">
+					<div class="close-mobile-search">Avbryt</div>
+				</div>
+			</form>
+		</div>
+		<a class="pro-login" href="/pro&#x2f;LTI&#x2f;lov&#x2f;2023-05-11-13" title="Logg inn"><span>Logg inn</span><i class="ss-icon ss-symbolicons-block">&#x1F512;</i></a>
+	</div>
+</header>
+	<nav aria-labelledby="menuHeader">
+		<h1 class="sr-only" id="menuHeader">Hovedmeny</h1>
+		<!-- Menu content -->
+		<div class="leftPanel">
+		<div class="left-menu" aria-hidden="true">
+			<div class="menu-item-container hidden">
+				<ul class="top-level-menu">
+					<li class="resIcon top-level">
+						<div class="gmi-container leftIcon">
+							<button class="gliding-menu-item menuTgl" aria-expanded="false">Rettskilder</button>
+						</div>
+						<ul class="second-level-menu hiddenSubMenu" aria-hidden="true">
+							<li class="lovIcon second-level-icon resources">
+								<div class="gmi-container leftIcon">
+									<a class="gliding-menu-item" href="/register/lover">Lover</a>
+								</div>
+							</li>
+							<li class="sntForIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/forskrifter">Sentrale forskrifter mv.</a></div>
+							</li>
+							<li class="lokForIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/lokaleForskrifter">Lokale forskrifter</a></div>
+							</li>
+							<li class="ltIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/lovtidend">Norsk Lovtidend</a></div>
+							</li>
+							<li class="storVedIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/stortingsvedtak">Stortingsvedtak</a></div>
+							</li>
+							<li class="eosIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/eosAvtalen">EØS-avtalen</a></div>
+							</li>
+							<li class="traIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/traktater">Norges traktater</a></div>
+							</li>
+							<li class="decIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/avgjørelser">Rettsavgjørelser</a></div>
+							</li>
+							<li class="trrIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/trygderetten">Trygderettssaker</a></div>
+							</li>
+							<li class="tarIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/tariffavtaler">Tariffavtaler</a></div>
+							</li>
+							<li class="forarbeidIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/husleietvistutvalget">Husleietvistutvalget</a></div>
+							</li>
+							<li class="forarbeidIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/personvernnemnda">Personvernnemnda</a></div>
+							</li>
+							<li class="sphIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/sph">Statens Personalhåndbok</a></div>
+							</li>
+							<li class="lovIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/loverEngelsk">Translated acts</a></div>
+							</li>
+							<li class="sntForIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/forskrifterEngelsk">Translated regulations</a></div>
+							</li>
+							<li class="decIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/avgjørelserEngelsk">Translated decisions</a></div>
+							</li>
+						</ul>
+					</li>
+					<li class="servIcon top-level">
+						<div class="gmi-container leftIcon">
+							<button class="gliding-menu-item menuTgl">Tjenester</button>
+						</div>
+						<ul class="second-level-menu hiddenSubMenu" aria-hidden="true">
+							<li class="proIcon second-level-icon">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="https://pro.lovdata.no">Lovdata Pro</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="https://www.europalov.no">Europalov.no</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/api">API</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/rss">RSS-feed</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/eli">ELI (beta)</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/publikasjoner">E-publikasjoner</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/tjenester/tidsskrift">Tidsskrifter</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="https://hjelp.lovdata.no/article/170-sokeoppdrag-og-utskrifter">Søkeoppdrag</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="http://hjelp.lovdata.no/article/97-kursinformasjon">Kurs</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/eksamen">Eksamen</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/landslov">Landsloven</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/22juli">22. juli-saken</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/advokater">Advokatoversikt</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/lenker">Lenker</a>
+								</div>
+							</li>
+						</ul>
+					</li>
+					<li class="infIcon top-level">
+						<div class="gmi-container leftIcon">
+							<button class="gliding-menu-item menuTgl">Om Lovdata</button>
+						</div>
+						<ul class="second-level-menu hiddenSubMenu" aria-hidden="true">
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/om_lovdata">Generell informasjon</a></div>
+							</li>
+							<li>
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/brukeravtale">Brukeravtale</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/redaktoransvar">Redaktøransvar</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/kontakt">Kontakt oss</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/milopolicy">Miljøpolicy</a></div>
+							</li>
+						</ul>
+					</li>
+				</ul>
+
+				<ul class="top-level-menu">
+					<li class="menuItm grlIcon top-level btmIcon">
+						<div class="gmi-container leftIcon"><a class="gliding-menu-item grl" href="https://grunnloven.lovdata.no">Grunnloven</a></div>
+					</li>
+					<li class="menuItm cookIcon top-level btmIcon">
+						<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/info/personvern">Personvern</a></div>
+					</li>
+					<li class="menuItm linkedinIcon top-level btmIcon">
+						<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="https://www.linkedin.com/company/lovdata/">Linkedin</a></div>
+					</li>
+				</ul>
+			</div>
+		</div>
+		</div>
+	</nav>
+
+<main id="main-content" class="docMain">
+
+
+	<script type="text/javascript">
+		var documentURL = "/dokument/LTI/lov/2023-05-11-13";
+	</script>
+
+	<section aria-labelledby="toolHeader">
+		<h1 class="sr-only" id="toolHeader">Verktøylinje</h1>
+		<div class="fixed-header">
+			<div class="dropdown-wrap">
+				<div class="bgcDoc">
+					<p aria-hidden="true">Lov om endringer i tvisteloven mv. (rettsmekling, ankenektelse mv.)</p>
+				</div>
+			</div>
+			<a class="open-meta-list open-meta-list-dropdown"><i class="ss-icon  ss-symbolicons-block">&#xEE00;</i></a>
+			<ul class="meta-list">
+				<li>
+					<a role="button" aria-label="Skriv ut" href="javascript:print()" class="tooltip-parent" data-toggle="tooltip" data-placement="bottom" title="Skriv ut"><i aria-hidden="true" class="ss-icon ss-symbolicons-block">&#x2399;</i></a>
+				</li>
+						<li>
+							<a role="button" tabindex="0" aria-label="Del dokument" class="tooltip-parent share-dokument" data-toggle="tooltip" data-placement="bottom" title="Del dokument" data-id="https://lovdata.no/LTI/lov/2023-05-11-13"><i aria-hidden="true" class="ss-icon  ss-symbolicons-block">&#xF601;</i></a>
+						</li>
+			</ul>
+			<ul class="meta-list-dropdown">
+				<li class="mobile-only"><a><i class="ss-icon ss-symbolicons-block">&#x2399;</i>Skriv ut</a></li>
+						<li><a tabindex="0" role="button" class="share-dokument" data-id="https://lovdata.no/LTI/lov/2023-05-11-13"><i aria-hidden="true" class="ss-icon  ss-symbolicons-block">&#xF601;</i>Del dokument</a></li>
+			</ul>
+		</div>
+
+	</section>
+
+
+	<div class="outer-main-content specialDoc gazetteBorder ">
+				<div class="docStatusBanner gazette"><p>Opprinnelig kunngjort versjon</p></div>
+				<div class="printDocStatusBanner gazette"><p>Opprinnelig kunngjort versjon</p></div>
+		<div class="lt-inner-main-content main-content" > 
+			<div class="header inner-max-width">
+				<p class="hjemmel small gray"></p>
+			</div>
+
+			<div id="map" class="map"></div>
+
+<div id="maincolOneColumn"><div id="lovdataDocument" class=" commentWidget desktop"><div class="lt-ajour-varsel"><a href="/static/lovtidend/ltavd1/2023/nl-20230511-013.pdf" target="blank" role="button" class="btn btn-default docView"><img src="/resources/images/blue-document-pdf.png" alt="PDF-ikon" class="freeBtnIcon"/>PDF-versjon</a><a href="/static/lovtidend/ltavd1/2023/nl-20230511-013.pdf.asc" target="blank" role="button" class="btn btn-default docView"><img src="/resources/images/lock.png" alt="Hengelås-ikon" class="freeBtnIcon"/>Signatur</a><a href="/xml/LTI/nl-20230511-013.xml" target="blank" role="button" class="btn btn-default docView"><img src="/resources/images/blue-document-node.png" alt="Dokument-ikon" class="freeBtnIcon"/>XML-versjon</a></div><div class=" metaWrapper" id="documentMeta"><table style="width:100%" class="metaTitle"><tr><td class="metaTitleEmblem mediumIcons lightgray"><img width="40" style="background-size: 100%" src="/resources/images/document/lovtidend-skjold.png" alt="Norsk Lovtidend logo"/></td><td class="metaTitleText"><h1 aria-labelledby="docStatus">Lov om endringer i tvisteloven mv. (rettsmekling, ankenektelse mv.)</h1></td></tr></table><table class=" meta" style="width:100%"><tbody><tr class="odd"><th class=" metafieldLabel">Dato</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_dato">LOV-2023-05-11-13</td></tr><tr class="even"><th class=" metafieldLabel">Departement</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_departement">Justis- og beredskapsdepartementet</td></tr><tr class="odd"><th class=" metafieldLabel">Ikrafttredelse</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_ikraft">Kongen bestemmer</td></tr><tr class="even"><th class=" metafieldLabel">Endrer</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_endrer"><a data-id="lov/2005-06-17-90" class=" reference" href="/lov/2005-06-17-90">LOV-2005-06-17-90</a>, <a data-id="lov/2013-06-21-100" class=" reference" href="/lov/2013-06-21-100">LOV-2013-06-21-100</a>, <a data-id="lov/2021-06-18-97" class=" reference" href="/lov/2021-06-18-97">LOV-2021-06-18-97</a>, <a data-id="lov/1915-08-13-5" class=" reference" href="/lov/1915-08-13-5">LOV-1915-08-13-5</a></td></tr><tr class="odd"><th class=" metafieldLabel">Kunngjort</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_kunngjort">11.05.2023   kl. 11.00</td></tr><tr class="even"><th class=" metafieldLabel">Journalnr</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_journalfoert">2023-0452</td></tr><tr class="odd"><th class=" metafieldLabel">Korttittel</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_korttittel">Endringslov til tvisteloven mv.</td></tr></tbody></table></div><div class="metaBottom"></div><hr class="red"/><div id="documentBody"><p data-uid="0" class="morTag_mf small no-text-indent marg"><a data-id="forarbeid/prop-34-l-202223" class=" reference" href="/forarbeid/prop-34-l-202223">Prop.34 L (2022–2023)</a>, <a data-id="forarbeid/inns-273-l-202223" class=" reference" href="/forarbeid/inns-273-l-202223">Innst.273 L (2022–2023)</a>, <a data-id="forarbeid/lovvedtak-50-202223" class=" reference" href="/forarbeid/lovvedtak-50-202223">Lovvedtak 50 (2022–2023)</a>. Stortingets første og andre gangs behandling hhv. 25. april og 2. mai 2023. Fremmet av Justis- og beredskapsdepartementet.</p><p data-uid="0" class="morTag_amf small no-text-indent avsnitt">Endringer i følgende lover:</p><table data-level="1" class="morTag_nf small leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_nf small leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">1</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><a data-id="lov/2005-06-17-90" class=" reference" href="/lov/2005-06-17-90">Lov 17. juni 2005 nr. 90 om mekling og rettergang i sivile tvister (tvisteloven)</a>.</td></tr></table><table data-level="1" class="morTag_nf small leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_nf small leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">2</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><a data-id="lov/1915-08-13-5" class=" reference" href="/lov/1915-08-13-5">Lov 13. august 1915 nr. 5 om domstolene (domstolloven)</a>.</td></tr></table><table data-level="1" class="morTag_nf small leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_nf small leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">3</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><a data-id="lov/2013-06-21-100" class=" reference" href="/lov/2013-06-21-100">Lov 21. juni 2013 nr. 100 om fastsetjing og endring av eigedoms- og rettshøve på fast eigedom m.m. (jordskiftelova)</a>.</td></tr></table><table data-level="1" class="morTag_nf small leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_nf small leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">4</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><a data-id="lov/2021-06-18-97" class=" reference" href="/lov/2021-06-18-97">Lov 18. juni 2021 nr. 97 om barnevern (barnevernsloven)</a>.</td></tr></table><a class="namedAnchor" name="kapI"></a><a class="namedAnchor" name="kapi"></a><div data-level="1" data-id="KAPITTEL_1" data-refID="kapI" class="morTag_bz center kapittel" id="KAPITTEL_1"><h2 class="  ">I</h2><p data-uid="0" class="morTag_am no-text-indent avsnitt">I <a data-id="lov/2005-06-17-90" class=" reference" href="/lov/2005-06-17-90">lov 17. juni 2005 nr. 90 om mekling og rettergang i sivile tvister</a> gjøres følgende endringer:<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/2005-06-17-90/§1-3" class=" reference" href="/lov/2005-06-17-90/%C2%A71-3">§ 1-3</a> andre ledd første punktum skal lyde:</p><p data-uid="0" class="morTag_a avsnitt">Den som reiser saken, må påvise et reelt behov for å få kravet avgjort overfor saksøkte.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/2005-06-17-90/§2-1" class=" reference" href="/lov/2005-06-17-90/%C2%A72-1">§ 2-1</a> første ledd bokstav b skal lyde:</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">b.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">stat, kommuner og fylkeskommuner,<span class="break">&nbsp;</span></td></tr></table><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/2005-06-17-90/§3-4" class=" reference" href="/lov/2005-06-17-90/%C2%A73-4">§ 3-4</a> første ledd andre punktum skal lyde:</p><p data-uid="0" class="morTag_a avsnitt">Begrensninger i prosessfullmakten er uten virkning for retten og motparten.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/2005-06-17-90/§3-8" class=" reference" href="/lov/2005-06-17-90/%C2%A73-8">§ 3-8</a> nytt tredje ledd skal lyde:</p><a class="namedAnchor" name="a3"></a><a class="namedAnchor" name="AVSNITT_3"></a><table data-id="AVSNITT_3" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(3)</span> Dersom en parts krav på sakskostnader etter <a data-id="lov/2005-06-17-90/kap20" class=" reference" href="/lov/2005-06-17-90/kap20">kapittel 20</a> klart overstiger det som synes å være nødvendig i saken, skal retten i avgjørelsen gjøre parten oppmerksom på adgangen til å be om at retten fastsetter prosessfullmektigens godtgjøring etter første ledd, og fristen etter annet ledd.<span class="break">&nbsp;</span></td></tr></table><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/2005-06-17-90/§4-2" class=" reference" href="/lov/2005-06-17-90/%C2%A74-2">§ 4-2</a> skal lyde:</p><a class="documentPart_scrollMargin" name="§4-2"></a><a name="PARAGRAF_4-2"></a><div data-id="PARAGRAF_4-2" class="morTag_xp display-only paragraf" id="PARAGRAF_4-2"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 4-2.</span><span class=" paragrafTittel "><em class=" ">Overføring av sak til saklig kompetent domstol</em></span></span></h3><a class="namedAnchor" name="a1"></a><a class="namedAnchor" name="AVSNITT_1"></a><table data-id="AVSNITT_1" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(1)</span> Er søksmål reist ved en tingrett som ikke har saklig domsmyndighet, skal saken henvises til en kompetent domstol.</td></tr></table><a class="namedAnchor" name="a2"></a><a class="namedAnchor" name="AVSNITT_2"></a><table data-id="AVSNITT_2" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(2)</span> Er søksmål reist direkte for en tingrett i strid med <a data-id="lov/2005-06-17-90/§6-2" class=" reference" href="/lov/2005-06-17-90/%C2%A76-2">§ 6-2</a> annet ledd, skal saken henvises til et stedlig kompetent forliksråd. Er flere forliksråd kompetente, kan saksøkeren velge hvilket forliksråd saken skal henvises til. Overføringen gjør at stevningen anses som en forliksklage.<span class="break">&nbsp;</span></td></tr></table><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/2005-06-17-90/§4-4" class=" reference" href="/lov/2005-06-17-90/%C2%A74-4">§ 4-4</a> tredje ledd første punktum skal lyde:</p><p data-uid="0" class="morTag_a avsnitt">Virksomheter registrert i Foretaksregisteret har alminnelig verneting på det sted virksomhetens forretningskontor ifølge registreringen ligger.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/2005-06-17-90/§6-2" class=" reference" href="/lov/2005-06-17-90/%C2%A76-2">§ 6-2</a> andre ledd bokstav d skal lyde:</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">d.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">det etter reglene i <a data-id="lov/2005-06-17-90/§15-1" class=" reference" href="/lov/2005-06-17-90/%C2%A715-1">§§ 15-1</a> til <a data-id="lov/2005-06-17-90/§15-3" class=" reference" href="/lov/2005-06-17-90/%C2%A715-3">15-3</a> bringes inn et nytt krav eller en ny part i saken.<span class="break">&nbsp;</span></td></tr></table><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/2005-06-17-90/§6-6" class=" reference" href="/lov/2005-06-17-90/%C2%A76-6">§ 6-6</a> tredje ledd nytt fjerde punktum skal lyde:</p><p data-uid="0" class="morTag_a avsnitt">Avvisning av saken som følge av klagerens uteblivelse etter første punktum er ikke til hinder for at det kan inngis ny forliksklage om kravet.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/2005-06-17-90/§6-11" class=" reference" href="/lov/2005-06-17-90/%C2%A76-11">§ 6-11</a> andre ledd første punktum skal lyde:</p><p data-uid="0" class="morTag_a avsnitt">Inntil én uke før rettsmøtet kan klagemotparten kreve behandlingen innstilt dersom saken er brakt inn for en nemnd som nevnt i <a data-id="lov/2005-06-17-90/§6-2" class=" reference" href="/lov/2005-06-17-90/%C2%A76-2">§ 6-2</a> første ledd bokstav e eller <a data-id="lov/2005-06-17-90/§6-2" class=" reference" href="/lov/2005-06-17-90/%C2%A76-2">§ 6-2</a> annet ledd bokstav c.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/2005-06-17-90/§6-13" class=" reference" href="/lov/2005-06-17-90/%C2%A76-13">§ 6-13</a> tredje ledd nytt andre punktum skal lyde:</p><p data-uid="0" class="morTag_a avsnitt">Staten ved departementet er motpart.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/2005-06-17-90/§6-14" class=" reference" href="/lov/2005-06-17-90/%C2%A76-14">§ 6-14</a> fjerde ledd syvende punktum skal lyde:</p><p data-uid="0" class="morTag_a avsnitt">I stedet for oppfriskning kan klagemotparten ta ut stevning til tingretten etter første ledd.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/2005-06-17-90/§8-3" class=" reference" href="/lov/2005-06-17-90/%C2%A78-3">§ 8-3</a> skal lyde:</p></div><a class="documentPart_scrollMargin" name="§8-3"></a><a name="PARAGRAF_8-3"></a><div data-id="PARAGRAF_8-3" class="morTag_xp display-only paragraf" id="PARAGRAF_8-3"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 8-3.</span><span class=" paragrafTittel "><em class=" ">Rettsmekling</em></span></span></h3><a class="namedAnchor" name="a1"></a><a class="namedAnchor" name="AVSNITT_1"></a><table data-id="AVSNITT_1" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(1)</span> Retten skal beslutte at det skal foretas rettsmekling etter <a data-id="lov/2005-06-17-90/§8-4" class=" reference" href="/lov/2005-06-17-90/%C2%A78-4">§§ 8-4</a> til <a data-id="lov/2005-06-17-90/§8-6" class=" reference" href="/lov/2005-06-17-90/%C2%A78-6">8-6</a> når den finner at saken egner seg for det. Rettsmekling kan foretas i stedet for eller i tillegg til mekling etter § 8-2.</td></tr></table><a class="namedAnchor" name="a2"></a><a class="namedAnchor" name="AVSNITT_2"></a><table data-id="AVSNITT_2" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(2)</span> Ved avgjørelsen legges det vekt på partenes holdning til rettsmekling og mulighetene for å oppnå et forlik eller en forenkling i saken. Det legges videre vekt på om ulikt styrkeforhold mellom partene, kostnadene ved rettsmekling, tidligere meklingsforsøk eller andre forhold gjør rettsmekling betenkelig.<span class="break">&nbsp;</span></td></tr></table><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/2005-06-17-90/§9-4" class=" reference" href="/lov/2005-06-17-90/%C2%A79-4">§ 9-4</a> skal lyde:</p></div><a class="documentPart_scrollMargin" name="§9-4"></a><a name="PARAGRAF_9-4"></a><div data-id="PARAGRAF_9-4" class="morTag_xp display-only paragraf" id="PARAGRAF_9-4"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 9-4.</span><span class=" paragrafTittel "><em class=" ">Saksstyring. Plan for den videre behandling</em></span></span></h3><a class="namedAnchor" name="a1"></a><a class="namedAnchor" name="AVSNITT_1"></a><table data-id="AVSNITT_1" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(1)</span> Retten skal aktivt og planmessig styre saksforberedelsen for å oppnå en rask, prosessøkonomisk og forsvarlig behandling. Retten skal virke for at tvistespørsmål blir klarlagt under saksforberedelsen.</td></tr></table><a class="namedAnchor" name="a2"></a><a class="namedAnchor" name="AVSNITT_2"></a><table data-id="AVSNITT_2" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(2)</span> Straks tilsvar er inngitt etter <a data-id="lov/2005-06-17-90/§9-3" class=" reference" href="/lov/2005-06-17-90/%C2%A79-3">§ 9-3</a>, skal retten legge opp en plan for den videre behandlingen etter drøfting med partene og herunder fastsette frister og treffe nødvendige beslutninger. Dette omfatter</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">a.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">om det bør gjennomføres rettsmekling eller mekling i rettsmøte,</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">b.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">om saken bør behandles etter særlige regler,</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">c.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">om rettsmøter skal holdes under saksforberedelsen, og om det kan være hensiktsmessig å avgjøre saken etter et slikt rettsmøte,</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">d.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">om det skal inngis skriftlige innlegg som en del av avgjørelsesgrunnlaget,</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">e.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">om behandlingen av saken bør deles opp,</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">f.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">gjennomgåelse av bevisføringen, herunder om det kreves befaring eller tilgang til eller framleggelse av bevis, om bevis skal sikres, om det bør oppnevnes sakkyndig, og om bevisføringen bør begrenses ut fra proporsjonalitet,</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">g.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">om sluttinnlegg skal inngis,</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">h.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">berammelse av hovedforhandling, som bare hvis særlige grunner gjør det nødvendig kan settes til et tidspunkt senere enn seks måneder etter at stevning ble inngitt i saken,</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">i.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">om det skal være fagkyndige eller alminnelige meddommere, og</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">j.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">andre forhold av betydning for saksforberedelsen.</td></tr></table><a class="namedAnchor" name="a3"></a><a class="namedAnchor" name="AVSNITT_3"></a><table data-id="AVSNITT_3" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(3)</span> Drøfting etter annet ledd skal skje i rettsmøte, som kan være et fjernmøte. Hvis sakens framdrift tilsier det, eller drøfting i rettsmøte åpenbart er unødvendig, kan retten be om partenes skriftlige uttalelse eller få den nødvendige avklaring på annen måte.</td></tr></table><a class="namedAnchor" name="a4"></a><a class="namedAnchor" name="AVSNITT_4"></a><table data-id="AVSNITT_4" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(4)</span> Finner retten etter inngivelse av tilsvar at mekling bør forsøkes straks, kan drøfting etter annet ledd utstå til mekling er forsøkt.<span class="break">&nbsp;</span></td></tr></table><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/2005-06-17-90/§9-10" class=" reference" href="/lov/2005-06-17-90/%C2%A79-10">§ 9-10</a> skal lyde:</p></div><a class="documentPart_scrollMargin" name="§9-10"></a><a name="PARAGRAF_9-10"></a><div data-id="PARAGRAF_9-10" class="morTag_xp display-only paragraf" id="PARAGRAF_9-10"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 9-10.</span><span class=" paragrafTittel "><em class=" ">Avsluttet saksforberedelse. Sluttinnlegg</em></span></span></h3><a class="namedAnchor" name="a1"></a><a class="namedAnchor" name="AVSNITT_1"></a><table data-id="AVSNITT_1" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(1)</span> Saksforberedelsen avsluttes tre uker før hovedforhandlingen hvis ikke retten fastsetter et annet tidspunkt.</td></tr></table><a class="namedAnchor" name="a2"></a><a class="namedAnchor" name="AVSNITT_2"></a><table data-id="AVSNITT_2" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(2)</span> Retten skal som regel kreve at partene inngir et sluttinnlegg. Sluttinnlegget skal inngis innen to uker før hovedforhandlingen hvis ikke retten fastsetter et annet tidspunkt. Sluttinnlegget skal kort angi den påstand, de påstandsgrunnlag og de rettsregler som påberopes, og de bevis parten vil føre. Med sluttinnlegget skal følge forslag til framdriftsplan for hovedforhandlingen, jf. <a data-id="lov/2005-06-17-90/§9-11" class=" reference" href="/lov/2005-06-17-90/%C2%A79-11">§ 9-11</a> annet ledd.<span class="break">&nbsp;</span></td></tr></table><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/2005-06-17-90/§9-16" class=" reference" href="/lov/2005-06-17-90/%C2%A79-16">§ 9-16</a> første ledd første punktum skal lyde:</p><p data-uid="0" class="morTag_a avsnitt">Etter avsluttet saksforberedelse kan en part ikke mot motpartens protest sette fram nye krav, utvide påstanden til et framsatt krav, sette fram et nytt påstandsgrunnlag eller tilby nye bevis med mindre det skjer før hovedforhandlingen og er foranlediget av motpartens prosesskriv som parten ikke med rimelighet kunne besvart tidligere, eller retten tillater det.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/2005-06-17-90/§10-2" class=" reference" href="/lov/2005-06-17-90/%C2%A710-2">§ 10-2</a> nytt tredje og fjerde ledd skal lyde:</p><a class="namedAnchor" name="a3"></a><a class="namedAnchor" name="AVSNITT_3"></a><table data-id="AVSNITT_3" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(3)</span> En part som vil sette fram et nytt krav, utvide påstanden til et framsatt krav, sette fram et nytt påstandsgrunnlag eller tilby nye bevis, må foreta prosesshandlingen så snart parten har mulighet for det. Foretas prosesshandlingen senere, kan retten ved kjennelse nekte endringen foretatt hvis et rettsmøte må utsettes eller saken vil bli vesentlig forsinket.</td></tr></table><a class="namedAnchor" name="a4"></a><a class="namedAnchor" name="AVSNITT_4"></a><table data-id="AVSNITT_4" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(4)</span> Partene plikter innen en uke før rettsmøtet etter <a data-id="lov/2005-06-17-90/§10-3" class=" reference" href="/lov/2005-06-17-90/%C2%A710-3">§ 10-3</a> å varsle om bevis og sende inn dokumentbevis som ikke tidligere er varslet eller innsendt. Partene kan innen samme frist avgi skriftlige utredninger når særlige grunner taler for det. Tredje ledd annet punktum gjelder tilsvarende.<span class="break">&nbsp;</span></td></tr></table><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/2005-06-17-90/§10-4" class=" reference" href="/lov/2005-06-17-90/%C2%A710-4">§ 10-4</a> første ledd skal lyde:</p><a class="namedAnchor" name="a1"></a><a class="namedAnchor" name="AVSNITT_1"></a><table data-id="AVSNITT_1" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(1)</span> Hvis ikke saken avsluttes på annen måte, skal den normalt være avsluttet med dom innen fire måneder etter at stevning ble inngitt.<span class="break">&nbsp;</span></td></tr></table><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/2005-06-17-90/§14-6" class=" reference" href="/lov/2005-06-17-90/%C2%A714-6">§ 14-6</a> andre ledd skal lyde:</p><a class="namedAnchor" name="a2"></a><a class="namedAnchor" name="AVSNITT_2"></a><table data-id="AVSNITT_2" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(2)</span> Retten til innsyn bedømmes for hvert enkelt dokument eller del av dokument.<span class="break">&nbsp;</span></td></tr></table><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/2005-06-17-90/§15-5" class=" reference" href="/lov/2005-06-17-90/%C2%A715-5">§ 15-5</a> første ledd første punktum skal lyde:</p><p data-uid="0" class="morTag_a avsnitt">Flere parter på samme side i et søksmål betraktes som selvstendige parter overfor motparten.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/2005-06-17-90/§16-16" class=" reference" href="/lov/2005-06-17-90/%C2%A716-16">§ 16-16</a> første ledd bokstav c skal lyde:</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">c.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">boet til parten som anla saken, blir tatt under konkursbehandling, dersom tvistegjenstanden inngår i bomassen.<span class="break">&nbsp;</span></td></tr></table><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/2005-06-17-90/§18-2" class=" reference" href="/lov/2005-06-17-90/%C2%A718-2">§ 18-2</a> andre ledd nytt andre punktum skal lyde:</p><p data-uid="0" class="morTag_a avsnitt">Når en sak er innstilt i forliksrådet etter <a data-id="lov/2005-06-17-90/§6-11" class=" reference" href="/lov/2005-06-17-90/%C2%A76-11">§ 6-11</a>, opphører virkningen som nevnt i første punktum når det er gått én måned fra forliksrådet innstilte behandlingen av saken, uten at stevning er sendt til retten.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/2005-06-17-90/§19-4" class=" reference" href="/lov/2005-06-17-90/%C2%A719-4">§ 19-4</a> andre ledd første punktum skal lyde:</p><p data-uid="0" class="morTag_a avsnitt">Avgjørelsen er avsagt skriftlig når alle rettens medlemmer har undertegnet den eller et likelydende dokument.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/2005-06-17-90/§20-5" class=" reference" href="/lov/2005-06-17-90/%C2%A720-5">§ 20-5</a> tredje ledd fjerde punktum skal lyde:</p><p data-uid="0" class="morTag_a avsnitt">Utgiftspostene skal spesifiseres og begrunnes slik at retten har tilstrekkelig grunnlag for å foreta utmålingen.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/2005-06-17-90/§20-5" class=" reference" href="/lov/2005-06-17-90/%C2%A720-5">§ 20-5</a> femte ledd andre punktum oppheves.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/2005-06-17-90/§20-6" class=" reference" href="/lov/2005-06-17-90/%C2%A720-6">§ 20-6</a> første ledd skal lyde:</p><a class="namedAnchor" name="a1"></a><a class="namedAnchor" name="AVSNITT_1"></a><table data-id="AVSNITT_1" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(1)</span> Er det flere parter på samme side, avgjøres rett og plikt til sakskostnader overfor motparten særskilt for hver part.<span class="break">&nbsp;</span></td></tr></table><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/2005-06-17-90/§20-10" class=" reference" href="/lov/2005-06-17-90/%C2%A720-10">§ 20-10</a> første punktum skal lyde:</p><p data-uid="0" class="morTag_a avsnitt">Prosessfullmektigen har fortrinnsrett foran sin parts øvrige fordringshavere til de sakskostnader parten tilkjennes for sitt tilgodehavende.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/2005-06-17-90/§20-12" class=" reference" href="/lov/2005-06-17-90/%C2%A720-12">§ 20-12</a> skal lyde:</p></div><a class="documentPart_scrollMargin" name="§20-12"></a><a name="PARAGRAF_20-12"></a><div data-id="PARAGRAF_20-12" class="morTag_xp display-only paragraf" id="PARAGRAF_20-12"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 20-12.</span><span class=" paragrafTittel "><em class=" ">Statens ansvar for partenes sakskostnader</em></span></span></h3><a class="namedAnchor" name="a1"></a><a class="namedAnchor" name="AVSNITT_1"></a><table data-id="AVSNITT_1" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(1)</span> En part som er påført sakskostnader på grunn av feil ved rettens behandling av saken, kan kreve tapet erstattet av staten dersom feilen</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">a.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">ubetinget skal tillegges virkning etter <a data-id="lov/2005-06-17-90/§29-21" class=" reference" href="/lov/2005-06-17-90/%C2%A729-21">§ 29-21</a> annet ledd bokstav b eller etter bokstav d fordi parten ikke var lovlig innkalt, eller</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">b.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">skyldes at retten er vesentlig å bebreide.</td></tr></table><p data-uid="0" class="morTag_m no-text-indent marg">Er partens sakskostnader påført ved at feilen har fått virkning for en avgjørelse i saken, må også vilkårene i <a data-id="lov/1915-08-13-5/§200" class=" reference" href="/lov/1915-08-13-5/%C2%A7200">domstolloven § 200</a> tredje ledd være oppfylt.</p><a class="namedAnchor" name="a2"></a><a class="namedAnchor" name="AVSNITT_2"></a><table data-id="AVSNITT_2" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(2)</span> Staten ved Domstoladministrasjonen er motpart for krav om erstatning etter første ledd, med mindre kravet gjelder feil ved forliksrådets behandling av saken, jf. <a data-id="lov/2005-06-17-90/§6-13" class=" reference" href="/lov/2005-06-17-90/%C2%A76-13">§ 6-13</a> tredje ledd annet punktum. Før kravet settes fram for domstolen, skal parten skriftlig varsle motparten om kravet. Reglene i <a data-id="lov/2005-06-17-90/§5-2" class=" reference" href="/lov/2005-06-17-90/%C2%A75-2">§§ 5-2</a> til <a data-id="lov/2005-06-17-90/§5-4" class=" reference" href="/lov/2005-06-17-90/%C2%A75-4">5-4</a> om plikter før sak reises gjelder tilsvarende så langt de passer.</td></tr></table><a class="namedAnchor" name="a3"></a><a class="namedAnchor" name="AVSNITT_3"></a><table data-id="AVSNITT_3" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(3)</span> Krav om erstatning etter første ledd må settes fram innen seks måneder etter at saken er rettskraftig avgjort. Er det avsagt dom i straffesak etter <a data-id="lov/1915-08-13-5/§200" class=" reference" href="/lov/1915-08-13-5/%C2%A7200">domstolloven § 200</a> tredje ledd bokstav c, løper fristen fra dommen er rettskraftig. Det kan begjæres oppfriskning etter kapittel 16 III ved oversitting av fristen.</td></tr></table><a class="namedAnchor" name="a4"></a><a class="namedAnchor" name="AVSNITT_4"></a><table data-id="AVSNITT_4" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(4)</span> Kravet settes fram for den domstolen som har saken til behandling, eller som traff avgjørelsen i siste instans. Når feilen anføres å være begått i den domstolen, settes kravet fram for overprøvingsinstansen. Gjelder kravet feil begått av forliksrådet eller tingretten, kan Høyesterett bestemme at kravet i stedet skal avgjøres av lagmannsretten.</td></tr></table><a class="namedAnchor" name="a5"></a><a class="namedAnchor" name="AVSNITT_5"></a><table data-id="AVSNITT_5" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(5)</span> For behandlingen av kravet gjelder reglene om anke over kjennelser tilsvarende så langt de passer. Fremmes kravet mens saken verserer, kan det forenes med denne hvis det er hensiktsmessig.<span class="break">&nbsp;</span></td></tr></table><p data-uid="0" class="morTag_am no-text-indent avsnitt">Ny § 22-6 a skal lyde:</p></div><a class="documentPart_scrollMargin" name="§22-6a"></a><a name="PARAGRAF_22-6a"></a><div data-id="PARAGRAF_22-6a" class="morTag_xp display-only paragraf" id="PARAGRAF_22-6a"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 22-6 a.</span><span class=" paragrafTittel "><em class=" ">Bevisforbud om interne straffesaksopplysninger</em></span></span></h3><a class="namedAnchor" name="a1"></a><a class="namedAnchor" name="AVSNITT_1"></a><table data-id="AVSNITT_1" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(1)</span> Det kan ikke føres bevis om politiets og påtalemyndighetens interne saksforberedelse i straffesaker.</td></tr></table><a class="namedAnchor" name="a2"></a><a class="namedAnchor" name="AVSNITT_2"></a><table data-id="AVSNITT_2" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(2)</span> Riksadvokaten kan samtykke i at beviset føres. Samtykke kan bare nektes så langt opplysningene kan unntas fra innsyn etter straffeprosessens regler.</td></tr></table><a class="namedAnchor" name="a3"></a><a class="namedAnchor" name="AVSNITT_3"></a><table data-id="AVSNITT_3" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(3)</span> Selv om samtykke er nektet, kan retten ved kjennelse bestemme at beviset skal føres når det er strengt nødvendig for sakens opplysning, og hensynet til sakens opplysning klart veier tyngre enn hensynene som tilsier hemmelighold. Riksadvokaten skal få redegjøre for sitt syn før retten treffer avgjørelse. Redegjørelsen meddeles partene.<span class="break">&nbsp;</span></td></tr></table><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/2005-06-17-90/§26-8" class=" reference" href="/lov/2005-06-17-90/%C2%A726-8">§ 26-8</a> andre ledd skal lyde:</p><a class="namedAnchor" name="a2"></a><a class="namedAnchor" name="AVSNITT_2"></a><table data-id="AVSNITT_2" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(2)</span> Det samme gjelder overfor en part i saker hvor retten har plikt til å sørge for et forsvarlig faktisk avgjørelsesgrunnlag, jf. <a data-id="lov/2005-06-17-90/§21-3" class=" reference" href="/lov/2005-06-17-90/%C2%A721-3">§ 21-3</a> annet ledd.<span class="break">&nbsp;</span></td></tr></table><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/2005-06-17-90/§29-13" class=" reference" href="/lov/2005-06-17-90/%C2%A729-13">§ 29-13</a> andre ledd første punktum skal lyde:</p><p data-uid="0" class="morTag_a avsnitt">Anke over dom kan nektes fremmet når lagmannsretten finner at det er klar sannsynlighetsovervekt for at anken ikke vil føre fram.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/2005-06-17-90/§29-13" class=" reference" href="/lov/2005-06-17-90/%C2%A729-13">§ 29-13</a> fjerde ledd andre punktum skal lyde:</p><p data-uid="0" class="morTag_a avsnitt">Slikt varsel kan bare gis inntil den videre saksforberedelse er tatt opp med partene etter <a data-id="lov/2005-06-17-90/§29-14" class=" reference" href="/lov/2005-06-17-90/%C2%A729-14">§ 29-14</a> tredje ledd, og inntil to måneder etter at lagmannsretten mottok ankesaken.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/2005-06-17-90/§29-17" class=" reference" href="/lov/2005-06-17-90/%C2%A729-17">§ 29-17</a> andre punktum skal lyde:</p><p data-uid="0" class="morTag_a avsnitt"><a data-id="lov/2005-06-17-90/§9-12" class=" reference" href="/lov/2005-06-17-90/%C2%A79-12">§ 9-12</a> første til tredje ledd gjelder tilsvarende.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/2005-06-17-90/§35-8" class=" reference" href="/lov/2005-06-17-90/%C2%A735-8">§ 35-8</a> femte ledd første punktum skal lyde:</p><p data-uid="0" class="morTag_a avsnitt">En som har fremmet krav ved individuelt søksmål, betraktes som utmeldt av gruppesøksmålet.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/2005-06-17-90/§35-12" class=" reference" href="/lov/2005-06-17-90/%C2%A735-12">§ 35-12</a> første ledd skal lyde:</p><a class="namedAnchor" name="a1"></a><a class="namedAnchor" name="AVSNITT_1"></a><table data-id="AVSNITT_1" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(1)</span> Grupperepresentanten har rett og plikt til sakskostnader i gruppesøksmålet.<span class="break">&nbsp;</span></td></tr></table><p data-uid="0" class="morTag_am no-text-indent avsnitt">Ny § 36-6 a skal lyde:</p></div><a class="documentPart_scrollMargin" name="§36-6a"></a><a name="PARAGRAF_36-6a"></a><div data-id="PARAGRAF_36-6a" class="morTag_xp display-only paragraf" id="PARAGRAF_36-6a"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 36-6 a.</span><span class=" paragrafTittel "><em class=" ">Innledning til vitneavhør mv. i barnevernssaker ved skjult adresse</em></span></span></h3><a class="namedAnchor" name="a1"></a><a class="namedAnchor" name="AVSNITT_1"></a><table data-id="AVSNITT_1" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(1)</span> I saker hvor det er truffet vedtak om eller som omhandler skjult adresse etter <a data-id="lov/2021-06-18-97" class=" reference" href="/lov/2021-06-18-97">barnevernsloven</a>, kan retten beslutte at opplysninger som nevnt i <a data-id="lov/2005-06-17-90/§24-8" class=" reference" href="/lov/2005-06-17-90/%C2%A724-8">§ 24-8</a> første ledd første punktum bare skal gis skriftlig til retten, når det er nødvendig for å holde barnets adresse skjult.</td></tr></table><a class="namedAnchor" name="a2"></a><a class="namedAnchor" name="AVSNITT_2"></a><table data-id="AVSNITT_2" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(2)</span> Når retten har truffet beslutning etter første ledd, kan den i tillegg beslutte at det ved gjennomføringen av vitneavhøret skal settes i verk fysiske eller tekniske tiltak som er nødvendige for å holde vitnets identitet hemmelig.</td></tr></table><a class="namedAnchor" name="a3"></a><a class="namedAnchor" name="AVSNITT_3"></a><table data-id="AVSNITT_3" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(3)</span> Opplysninger som er gitt skriftlig til retten etter første ledd, skal ikke føres inn i rettsboken.</td></tr></table><a class="namedAnchor" name="a4"></a><a class="namedAnchor" name="AVSNITT_4"></a><table data-id="AVSNITT_4" class="numeral morTag_an avsnitt" style="width:100%"><tr><td class="morTableVerticalAlignTop morTableAlignLeft "><span class="avsnittNummer numeral">(4)</span> Når retten har truffet beslutning etter første ledd, har den private part ikke rett til innsyn i opplysninger som kan føre til at vitnets identitet blir kjent.</td></tr></table></div></div><a class="namedAnchor" name="kapII"></a><a class="namedAnchor" name="kapii"></a><div data-level="1" data-id="KAPITTEL_2" data-refID="kapII" class="morTag_bz center kapittel" id="KAPITTEL_2"><h2 class="  ">II</h2><p data-uid="0" class="morTag_am no-text-indent avsnitt">I <a data-id="lov/1915-08-13-5" class=" reference" href="/lov/1915-08-13-5">lov 13. august 1915 nr. 5 om domstolene</a> skal <a data-id="lov/1915-08-13-5/§146" class=" reference" href="/lov/1915-08-13-5/%C2%A7146">§ 146</a> andre ledd nytt fjerde punktum lyde:</p><p data-uid="0" class="morTag_a avsnitt">Når bruk av bestemte elektroniske løsninger i skriftlig kommunikasjon med domstolene er obligatorisk etter <a data-id="lov/1915-08-13-5/§197a" class=" reference" href="/lov/1915-08-13-5/%C2%A7197a">§ 197 a</a> tredje ledd, skal fristen avbrytes ved bruk av de elektroniske løsningene.</p></div><a class="namedAnchor" name="kapIII"></a><a class="namedAnchor" name="kapiii"></a><div data-level="1" data-id="KAPITTEL_3" data-refID="kapIII" class="morTag_bz center kapittel" id="KAPITTEL_3"><h2 class="  ">III</h2><p data-uid="0" class="morTag_am no-text-indent avsnitt">I <a data-id="lov/2013-06-21-100" class=" reference" href="/lov/2013-06-21-100">lov 21. juni 2013 nr. 100 om fastsetjing og endring av eigedoms- og rettshøve på fast eigedom m.m.</a> gjøres følgende endringer:<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/2013-06-21-100/§7-9" class=" reference" href="/lov/2013-06-21-100/%C2%A77-9">§ 7-9</a> første ledd andre punktum skal lyde:</p><p data-uid="0" class="morTag_a avsnitt">Dersom tvistesummen er under 250&nbsp;000 kr, gjeld <a data-id="lov/2005-06-17-90/§10-5" class=" reference" href="/lov/2005-06-17-90/%C2%A710-5">tvisteloven § 10-5</a> første og andre ledd.<span class="break">&nbsp;</span></p><p data-uid="0" class="morTag_am no-text-indent avsnitt"><a data-id="lov/2013-06-21-100/§8-8" class=" reference" href="/lov/2013-06-21-100/%C2%A78-8">§ 8-8</a> tredje ledd første punktum skal lyde:</p><p data-uid="0" class="morTag_a avsnitt">Ved anke over jordskifteavgjerd kan lagmannsretten nekte å ta anken opp til behandling dersom retten finn at det er klar sannsynleg overvekt for at anken ikkje vil føre fram.</p></div><a class="namedAnchor" name="kapIV"></a><a class="namedAnchor" name="kapiv"></a><div data-level="1" data-id="KAPITTEL_4" data-refID="kapIV" class="morTag_bz center kapittel" id="KAPITTEL_4"><h2 class="  ">IV</h2><p data-uid="0" class="morTag_am no-text-indent avsnitt">I <a data-id="lov/2021-06-18-97" class=" reference" href="/lov/2021-06-18-97">lov 18. juni 2021 nr. 97 om barnevern</a> skal <a data-id="lov/2021-06-18-97/§14-18" class=" reference" href="/lov/2021-06-18-97/%C2%A714-18">§ 14-18</a> første ledd bokstav c lyde:</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">c.</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><a data-id="lov/2005-06-17-90/kap24" class=" reference" href="/lov/2005-06-17-90/kap24">kapittel 24</a> om vitnebevis og § 36-6 a</td></tr></table></div><a class="namedAnchor" name="kapV"></a><a class="namedAnchor" name="kapv"></a><div data-level="1" data-id="KAPITTEL_5" data-refID="kapV" class="morTag_bz center kapittel" id="KAPITTEL_5"><h2 class="  ">V</h2><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">1.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Loven gjelder fra den tiden Kongen bestemmer. Kongen kan sette i kraft de enkelte bestemmelsene til forskjellig tid.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">2.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Kongen kan gi nærmere overgangsregler.</td></tr></table></div></div></div></div>
+		</div>
+	</div>
+	<ul class="pager">
+
+		<li class="previous">
+        
+		</li>
+				<li class="complete">
+
+				</li>
+		<li class="next ">
+
+		</li>
+	</ul>
+
+
+	</div> <!-- / Wrapper-->
+
+	<div class="modal fade" id="deleModal" tabindex="-1" role="dialog" aria-labelledby="del" aria-hidden="true">
+		<div class="modal-dialog">
+			<div class="modal-content">
+				<div class="modal-header">
+					<button type="button" class="close" data-dismiss="modal" aria-hidden="true">&times;</button>
+					<p id="del" class="modal-title">Del dokument</p>
+				</div>
+						<div class="modal-body">
+							<input id="urlTextInput" aria-label="Lenken som fører til denne siden" class="form-control dele-url" value="https://lovdata.no/LTI/lov/2023-05-11-13" autoselect/>
+							<a class="btn btn-primary btn-block URL" tabindex="0" role="button">Kopier URL</a>
+							<a class="btn btn-primary btn-block twitter" href="" target="_blank" role="button">Del på X</a>
+							<a class="btn btn-primary btn-block facebook" href="" target="_blank" role="button">Del på Facebook</a>
+							<a class="btn btn-primary btn-block linkedin" href="" target="_blank" role="button">Del på LinkedIn</a>
+							<a class="btn btn-primary btn-block email" href="" role="button">Del på e-post</a>
+						</div>
+			</div>
+			<!-- /.modal-content -->
+		</div>
+		<!-- /.modal-dialog -->
+	</div><!-- /.modal -->
+
+</main>
+
+	<script type="text/javascript">
+		$('.btn.btn-primary.btn-block.URL').click(function () {
+			$(".btn.btn-primary.btn-block.URL").select();
+			// Copy text to clipboard
+			document.execCommand('copy');
+		});
+		$(document).ready(function () {
+			var isSafari = /Safari/.test(navigator.userAgent) && /Apple Computer/.test(navigator.vendor);
+			if (navigator.userAgent.match(/(iPhone|iPod|iPad)/i) || isSafari) { // iOS + Safari does not like to have this decoded
+			} else if (location.hash != '' && decodeURIComponent(location.hash) != location.hash) {
+				location.hash = decodeURIComponent(location.hash);
+			} else if (window.location.hash == '') {
+			}
+		});
+	</script>
+
+
+
+<aside role="region" aria-labelledby="faq" class="help closed hidden-xs">
+	<h1 class="sr-only" id="faq">Brukerveiledning</h1>
+	<div class="open-help">
+		<button aria-label="Åpne informasjon om brukerveiledning" aria-expanded="false">
+			<span aria-hidden="true" class="toggle-open ss-icon ss-symbolicons-block">&#x2753;</span>
+			<span aria-hidden="true" class="toggle-close ss-icon ss-symbolicons-block">&#x2421;</span>
+		</button>
+		<noscript>
+			<a aria-label="Gå til hjelpeside" class="open-help-noscript" href="/info/faq"></a>
+		</noscript>
+	</div>
+	<div class="help-container hiddenSidePanel" aria-hidden="true">
+		<h2>Trenger du brukerveiledning?</h2>
+		<p><a class="infolink" href="/info/faq">Få svar på ofte stilte spørsmål her (FAQ)</a></p>
+		<p>Lovdata kan dessverre ikke svare på spørsmål angående juridiske problemer. Lovdata kan heller ikke bidra med å tolke regelverket eller finne frem til rettsregler som passer i et bestemt tilfelle. Kontakt den offentlige etaten spørsmålet gjelder, eventuelt advokat eller rettshjelper hvis du har behov for slik bistand.</p>
+
+		<h2>Fant du ikke det du lette etter?</h2>
+		<p>Send en e-post til <a class="infolink" href="mailto:support@lovdata.no">support@lovdata.no</a></p>
+	</div>
+</aside>
+<footer class="footer">
+	<a href="/info/personvern#cookies" class="cookieInfo" aria-hidden="true"><i class="ss-icon ss-symbolicons-line">&#x1F36A;</i><span class="cookie-label">Om informasjonskapsler</span></a>
+	<ul class="footer-nav">
+		<li><a lang="en" href="/info/information_in_english">Information in English</a></li>
+		<li class="ld-hidden-xs"><p tabindex="0" class="popover-parent" data-placement="top" data-toggle="popover" data-trigger="focus hover" title="" data-content="Hold inne Ctrl-tasten (Cmd-tasten på Mac). Trykk samtidig på + for å forstørre eller - for å forminske.">Juster tekststørrelse<span class="sr-only">Hold inne Ctrl-tasten (Cmd-tasten på Mac). Trykk samtidig på + for å forstørre eller - for å forminske.</span></p></li>
+		<li class="visible-xs"><a href="/info/faq">Hjelp</a></li>
+		<li><a href="/info/kontakt">Kontakt</a></li>
+		<li><a href="/info/brukeravtale">Brukeravtale</a></li>
+	</ul>
+</footer>
+
+	</body>
+</html>
+

@@ -1,0 +1,472 @@
+
+<!DOCTYPE html
+>
+<html lang="no" class="no-js">
+
+<head>
+	
+	<!-- Le styles --><link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Caveat">
+	<!-- Modaal -->
+	<link rel="stylesheet" href="/resources/css/modaal.min.css"><!--[if lt IE 9]><![endif]--><!-- Le scripts --><script>
+			var dev = false;
+		</script>
+		<!-- Plausible -->
+		<script defer data-domain="lovdata.no" src="https://plausible.io/js/plausible.js"></script>
+		<!-- End Plausible --><!-- Modaal --><link rel="icon" href="/resources/img/logo/new/lovdata-logosymbol-stortingsrod.svg" type="image/svg+xml" sizes="16x16 32x32 48x48 64x64">
+	<link rel="apple-touch-icon-precomposed" href="/resources/img/logo/new/lovdata-logosymbol-stortingsrod.svg" type="image/svg+xml" sizes="152x152">
+	<link rel="apple-touch-icon" href="/resources/img/logo/new/lovdata-logosymbol-stortingsrod.svg" type="image/svg+xml" sizes="152x152">
+
+	<meta charset="utf-8">
+	<title>Forskrift om tilskudd til integreringsarbeid i regi av frivillige organisasjoner - Lovdata</title>
+	<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5">
+	<meta name="google-site-verification" content="ENJVlOsNC5zBiaC_PChgiRbBrUBjN6P-Owo6nwS9--Q"/>
+	<meta name="application-name" content="Lovdata"/>
+	<meta property="fb:admins" content="711945576, 714678011"/>
+		<meta name="robots" content="noodp">
+		<meta name="description" content="Forskrift om tilskudd til integreringsarbeid i regi av frivillige organisasjoner">
+		<meta name="twitter:card" content="summary"/>
+		<meta name="twitter:description" content="Forskrift om tilskudd til integreringsarbeid i regi av frivillige organisasjoner">
+		<meta name="twitter:site" content="@lovdata"/>
+		<meta name="twitter:title" content="Forskrift om tilskudd til integreringsarbeid i regi av frivillige organisasjoner"/>
+</head>
+
+	<body class="template-document">
+
+	<div aria-hidden="true" class="print-logo">
+		<img src="/resources/img/logo/new/lovdata-logo-primaer.svg" alt="Lovdata-logo"/>
+	</div>
+
+	<div id="skiplinks">
+		<a href="#main-content">Til hovedinnhold</a>
+	</div>
+
+<header>
+	<div class="ld-navbar" id="ld-navbar">
+
+		<a class="logo" href="/" aria-label="Til forsiden"></a>
+
+				<button class="open-search" aria-label="Åpne søk">
+			<i class="ss-icon ss-symbolicons-block" aria-hidden="true">&#x1F50D;</i>
+		</button>
+
+		<div class="middleContainer">
+			<a tabindex="0" role="button" aria-label="Åpne/lukk meny" class="menu_toggler" aria-expanded="false">
+				<span></span>
+			</a>
+
+			<form class="mainSearch" role="search" id="sok" action="/sok" METHOD="get">
+
+
+				<script>
+					document.addEventListener("DOMContentLoaded", function () {
+						const searchInput = document.getElementById("globSearch");
+						const form = document.querySelector("form");
+
+						form.addEventListener("submit", function () {
+							searchInput.classList.add("loading");
+						});
+
+						searchInput.addEventListener('keydown', event => { //Turn textarea into input.
+							if (event.code === 'Enter') {
+								event.preventDefault();
+								form.submit();
+								searchInput.classList.add("loading");
+							}
+						});
+					});
+
+					var searchInDocumentPlaceholder = '';
+					var searchInDocument = '';
+
+					// JavaScript function to monitor input and apply changes
+					document.addEventListener("DOMContentLoaded", function () {
+						const searchInput = document.getElementById("globSearch");
+						const form = document.getElementById("sok");
+						const wordCounter = document.getElementById("word-counter");
+						const freeSearchHelpText = document.getElementById("freesearch-help-text");
+						const bottomInfo = document.getElementById("search-bottom-info");
+
+						searchInput.placeholder = 'Søk med opp til fem søkeord eller skriv lengre for å gjøre et frisøk'
+
+						// Handle changes to the form class and action
+						searchInput.addEventListener("input", function () {
+							var startsWithQuote = (searchInput.value.startsWith("\"") || searchInput.value.startsWith("\'") || searchInput.value.startsWith("«"));
+							var blankSpaceCount = (searchInput.value.match(/ ./g) || []).length;
+							if (blankSpaceCount !== 0) {
+								blankSpaceCount += 1;
+							}
+
+							if (blankSpaceCount > 5 && !startsWithQuote) {
+								wordCounter.style.visibility = "visible"
+								searchInput.classList.add("expanded");
+
+								// Change the form action to "/frisok"
+								form.setAttribute("action", "/frisok");
+								form.setAttribute("method", "POST");
+								wordCounter.innerHTML = searchInput.value.length + "/500";
+								freeSearchHelpText.innerHTML = 'Nå gjør du et frisøk. Du kan stille et spørsmål, forklare en situasjon eller beskrive hva du leter etter.'
+								searchInput.classList.add("frisok-icon")
+							} else {
+								if (blankSpaceCount === 0) {
+									bottomInfo.style.display = "none"
+								} else {
+									bottomInfo.style.display = "flex"
+									wordCounter.innerHTML = blankSpaceCount + "/5";
+									freeSearchHelpText.innerHTML = 'Bruk mer enn fem søkeord for å gjøre et frisøk.'
+								}
+
+								searchInput.classList.remove("expanded");
+								searchInput.classList.remove("frisok-icon")
+
+								form.setAttribute("action", "/sok"); // Set the form action back to "/sok"
+								form.setAttribute("method", "GET");
+							}
+						});
+
+						const updateHeightOfSearchBox = () => {
+							var expandedSearchField = 0
+							searchInput.style.height = 'auto';
+							const newHeightOfInput = expandedSearchField + searchInput.scrollHeight;
+							searchInput.style.height = newHeightOfInput + 'px';
+						};
+						searchInput.addEventListener('input', updateHeightOfSearchBox);
+					});
+				</script>
+
+				<div class="search">
+					<label class="sr-only" for="globSearch">Søketekst</label>
+					<span class="search-box-container">
+						<div class="search-box-container-absolute">
+							<textarea class="search-input" type="text" id="globSearch" name="q"
+							
+							placeholder="Søk med opp til fem søkeord eller skriv lengre for å gjøre et frisøk"></textarea>
+							<div class="search-bottom-info" id="search-bottom-info">
+								<div class="freesearch-help-text" id="freesearch-help-text"></div>
+								<div class="word-counter" id="word-counter" title="Dersom du bruker mer enn fem søkeord vil du utføre et frisøk"></div>
+							</div>
+						</div>
+					</span>
+					<input type="submit" class="submit" value="Søk">
+					<div class="close-mobile-search">Avbryt</div>
+				</div>
+			</form>
+		</div>
+		<a class="pro-login" href="/pro&#x2f;LTI&#x2f;forskrift&#x2f;2025-11-30-2373" title="Logg inn"><span>Logg inn</span><i class="ss-icon ss-symbolicons-block">&#x1F512;</i></a>
+	</div>
+</header>
+	<nav aria-labelledby="menuHeader">
+		<h1 class="sr-only" id="menuHeader">Hovedmeny</h1>
+		<!-- Menu content -->
+		<div class="leftPanel">
+		<div class="left-menu" aria-hidden="true">
+			<div class="menu-item-container hidden">
+				<ul class="top-level-menu">
+					<li class="resIcon top-level">
+						<div class="gmi-container leftIcon">
+							<button class="gliding-menu-item menuTgl" aria-expanded="false">Rettskilder</button>
+						</div>
+						<ul class="second-level-menu hiddenSubMenu" aria-hidden="true">
+							<li class="lovIcon second-level-icon resources">
+								<div class="gmi-container leftIcon">
+									<a class="gliding-menu-item" href="/register/lover">Lover</a>
+								</div>
+							</li>
+							<li class="sntForIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/forskrifter">Sentrale forskrifter mv.</a></div>
+							</li>
+							<li class="lokForIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/lokaleForskrifter">Lokale forskrifter</a></div>
+							</li>
+							<li class="ltIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/lovtidend">Norsk Lovtidend</a></div>
+							</li>
+							<li class="storVedIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/stortingsvedtak">Stortingsvedtak</a></div>
+							</li>
+							<li class="eosIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/eosAvtalen">EØS-avtalen</a></div>
+							</li>
+							<li class="traIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/traktater">Norges traktater</a></div>
+							</li>
+							<li class="decIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/avgjørelser">Rettsavgjørelser</a></div>
+							</li>
+							<li class="trrIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/trygderetten">Trygderettssaker</a></div>
+							</li>
+							<li class="tarIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/tariffavtaler">Tariffavtaler</a></div>
+							</li>
+							<li class="forarbeidIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/husleietvistutvalget">Husleietvistutvalget</a></div>
+							</li>
+							<li class="forarbeidIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/personvernnemnda">Personvernnemnda</a></div>
+							</li>
+							<li class="sphIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/sph">Statens Personalhåndbok</a></div>
+							</li>
+							<li class="lovIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/loverEngelsk">Translated acts</a></div>
+							</li>
+							<li class="sntForIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/forskrifterEngelsk">Translated regulations</a></div>
+							</li>
+							<li class="decIcon second-level-icon resources">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/register/avgjørelserEngelsk">Translated decisions</a></div>
+							</li>
+						</ul>
+					</li>
+					<li class="servIcon top-level">
+						<div class="gmi-container leftIcon">
+							<button class="gliding-menu-item menuTgl">Tjenester</button>
+						</div>
+						<ul class="second-level-menu hiddenSubMenu" aria-hidden="true">
+							<li class="proIcon second-level-icon">
+								<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="https://pro.lovdata.no">Lovdata Pro</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="https://www.europalov.no">Europalov.no</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/api">API</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/rss">RSS-feed</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/eli">ELI (beta)</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/publikasjoner">E-publikasjoner</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/tjenester/tidsskrift">Tidsskrifter</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="https://hjelp.lovdata.no/article/170-sokeoppdrag-og-utskrifter">Søkeoppdrag</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="http://hjelp.lovdata.no/article/97-kursinformasjon">Kurs</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/eksamen">Eksamen</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/landslov">Landsloven</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/22juli">22. juli-saken</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/advokater">Advokatoversikt</a>
+								</div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container">
+									<a class="gliding-menu-item" href="/info/lenker">Lenker</a>
+								</div>
+							</li>
+						</ul>
+					</li>
+					<li class="infIcon top-level">
+						<div class="gmi-container leftIcon">
+							<button class="gliding-menu-item menuTgl">Om Lovdata</button>
+						</div>
+						<ul class="second-level-menu hiddenSubMenu" aria-hidden="true">
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/om_lovdata">Generell informasjon</a></div>
+							</li>
+							<li>
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/brukeravtale">Brukeravtale</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/redaktoransvar">Redaktøransvar</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/kontakt">Kontakt oss</a></div>
+							</li>
+							<li class="extLink">
+								<div class="gmi-container"><a class="gliding-menu-item" href="/info/milopolicy">Miljøpolicy</a></div>
+							</li>
+						</ul>
+					</li>
+				</ul>
+
+				<ul class="top-level-menu">
+					<li class="menuItm grlIcon top-level btmIcon">
+						<div class="gmi-container leftIcon"><a class="gliding-menu-item grl" href="https://grunnloven.lovdata.no">Grunnloven</a></div>
+					</li>
+					<li class="menuItm cookIcon top-level btmIcon">
+						<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="/info/personvern">Personvern</a></div>
+					</li>
+					<li class="menuItm linkedinIcon top-level btmIcon">
+						<div class="gmi-container leftIcon"><a class="gliding-menu-item" href="https://www.linkedin.com/company/lovdata/">Linkedin</a></div>
+					</li>
+				</ul>
+			</div>
+		</div>
+		</div>
+	</nav>
+
+<main id="main-content" class="docMain">
+
+
+	<script type="text/javascript">
+		var documentURL = "/dokument/LTI/forskrift/2025-11-30-2373";
+	</script>
+
+	<section aria-labelledby="toolHeader">
+		<h1 class="sr-only" id="toolHeader">Verktøylinje</h1>
+		<div class="fixed-header">
+			<div class="dropdown-wrap">
+				<div class="bgcDoc">
+					<p aria-hidden="true">Forskrift om tilskudd til integreringsarbeid i regi av frivillige organisasjoner</p>
+				</div>
+			</div>
+			<a class="open-meta-list open-meta-list-dropdown"><i class="ss-icon  ss-symbolicons-block">&#xEE00;</i></a>
+			<ul class="meta-list">
+				<li>
+					<a role="button" aria-label="Skriv ut" href="javascript:print()" class="tooltip-parent" data-toggle="tooltip" data-placement="bottom" title="Skriv ut"><i aria-hidden="true" class="ss-icon ss-symbolicons-block">&#x2399;</i></a>
+				</li>
+						<li>
+							<a role="button" tabindex="0" aria-label="Del dokument" class="tooltip-parent share-dokument" data-toggle="tooltip" data-placement="bottom" title="Del dokument" data-id="https://lovdata.no/LTI/forskrift/2025-11-30-2373"><i aria-hidden="true" class="ss-icon  ss-symbolicons-block">&#xF601;</i></a>
+						</li>
+			</ul>
+			<ul class="meta-list-dropdown">
+				<li class="mobile-only"><a><i class="ss-icon ss-symbolicons-block">&#x2399;</i>Skriv ut</a></li>
+						<li><a tabindex="0" role="button" class="share-dokument" data-id="https://lovdata.no/LTI/forskrift/2025-11-30-2373"><i aria-hidden="true" class="ss-icon  ss-symbolicons-block">&#xF601;</i>Del dokument</a></li>
+			</ul>
+		</div>
+
+	</section>
+
+
+	<div class="outer-main-content specialDoc gazetteBorder ">
+				<div class="docStatusBanner gazette"><p>Opprinnelig kunngjort versjon</p></div>
+				<div class="printDocStatusBanner gazette"><p>Opprinnelig kunngjort versjon</p></div>
+		<div class="lt-inner-main-content main-content" > 
+			<div class="header inner-max-width">
+				<p class="hjemmel small gray"></p>
+			</div>
+
+			<div id="map" class="map"></div>
+
+<div id="maincolOneColumn"><div id="lovdataDocument" class=" commentWidget desktop"><div class="lt-ajour-varsel"><a href="/static/lovtidend/ltavd1/2025/sf-20251130-2373.pdf" target="blank" role="button" class="btn btn-default docView"><img src="/resources/images/blue-document-pdf.png" alt="PDF-ikon" class="freeBtnIcon"/>PDF-versjon</a><a href="/static/lovtidend/ltavd1/2025/sf-20251130-2373.pdf.asc" target="blank" role="button" class="btn btn-default docView"><img src="/resources/images/lock.png" alt="Hengelås-ikon" class="freeBtnIcon"/>Signatur</a><a href="/xml/LTI/sf-20251130-2373.xml" target="blank" role="button" class="btn btn-default docView"><img src="/resources/images/blue-document-node.png" alt="Dokument-ikon" class="freeBtnIcon"/>XML-versjon</a><a class="reference btn btn-default docView" href="/SF/forskrift/2025-11-30-2373">➦ Gå til ajourført versjon</a></div><div class=" metaWrapper" id="documentMeta"><table style="width:100%" class="metaTitle"><tr><td class="metaTitleEmblem mediumIcons lightgray"><img width="40" style="background-size: 100%" src="/resources/images/document/lovtidend-skjold.png" alt="Norsk Lovtidend logo"/></td><td class="metaTitleText"><h1 aria-labelledby="docStatus">Forskrift om tilskudd til integreringsarbeid i regi av frivillige organisasjoner</h1></td></tr></table><table class=" meta" style="width:100%"><tbody><tr class="odd"><th class=" metafieldLabel">Dato</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_dato">FOR-2025-11-30-2373</td></tr><tr class="even"><th class=" metafieldLabel">Departement</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_departement">Arbeids- og inkluderingsdepartementet</td></tr><tr class="odd"><th class=" metafieldLabel">Ikrafttredelse</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_ikraft">01.01.2026</td></tr><tr class="even"><th class=" metafieldLabel">Endrer</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_endrer"><a data-id="forskrift/2024-01-02-25" class=" reference" href="/forskrift/2024-01-02-25">FOR-2024-01-02-25</a></td></tr><tr class="odd"><th class=" metafieldLabel">Hjemmel</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_hjemmel">Stortingets budsjettvedtak</td></tr><tr class="even"><th class=" metafieldLabel">Kunngjort</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_kunngjort">02.12.2025   kl. 14.30</td></tr><tr class="odd"><th class=" metafieldLabel">Journalnr</th><td class=" metavalue morTableAlignLeft morTableVerticalAlignTop" id="metaField_journalfoert">2025-1468</td></tr></tbody></table></div><div class="metaBottom"></div><hr class="red"/><div id="documentBody"><p data-uid="0" class="morTag_mf small no-text-indent marg"><strong class=" ">Hjemmel:</strong> Fastsatt av Arbeids- og inkluderingsdepartementet 30. november 2025 til oppfølging av Stortingets budsjettvedtak på kapittel 671, post 71.</p><a class="namedAnchor" name="kap1"></a><div data-level="1" data-id="KAPITTEL_1" data-refID="kap1" class="morTag_b kapittel" id="KAPITTEL_1"><h2 class="  ">Kapittel 1. Innledende bestemmelser</h2><a class="documentPart_scrollMargin" name="§1-1"></a><a name="PARAGRAF_1-1"></a><div data-id="PARAGRAF_1-1" class="morTag_p paragraf" id="PARAGRAF_1-1"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 1-1.</span><span class=" paragrafTittel "><em class=" ">Mål</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Målet med tilskuddsordningen er å fremme deltakelse og integrering i samfunn og arbeidsliv blant personer med innvandrerbakgrunn i Norge gjennom</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">a.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">økt deltakelse, medvirkning og representasjon blant personer med innvandrerbakgrunn på ulike samfunnsarenaer og i det frivillige organisasjonslivet lokalt og nasjonalt</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">b.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">økt kunnskap om det norske samfunnet, bedre norskferdigheter og digitale ferdigheter og å bidra til kvalifisering for deltakelse i arbeid og utdanning blant personer med innvandrerbakgrunn</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">c.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">motvirkning av barrierer mot integrering, slik som rasisme, diskriminering, negativ sosial kontroll, æresmotivert vold, kjønnslemlestelse og tvangsekteskap samt arbeid med økt likestilling mellom kjønnene</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">d.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">økt kunnskap om deltakelse og integrering i befolkningen, styrket kompetanse og kapasitet i frivillige innvandrerorganisasjoner og økt samarbeid mellom organisasjonene og med offentlige myndigheter.</td></tr></table><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2025-11-30-2373/§1-1" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§1-2"></a><a name="PARAGRAF_1-2"></a><div data-id="PARAGRAF_1-2" class="morTag_p paragraf" id="PARAGRAF_1-2"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 1-2.</span><span class=" paragrafTittel "><em class=" ">Målgruppe</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Målgruppen for tilskuddsordningen er personer med innvandrerbakgrunn etter § 1-4 bokstav c, inkludert beboere i asylmottak, og øvrig befolkning.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2025-11-30-2373/§1-2" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§1-3"></a><a name="PARAGRAF_1-3"></a><div data-id="PARAGRAF_1-3" class="morTag_p paragraf" id="PARAGRAF_1-3"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 1-3.</span><span class=" paragrafTittel "><em class=" ">Kriterier for måloppnåelse</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">I hvilken grad tilskuddsmottaker har bidratt til å nå målet med tilskuddsordningen, blir vurdert på grunnlag av aktivitetene som er gjennomført og resultatene av aktivitetene sett opp mot søknaden, kravene i denne forskriften og tilskuddsbrevet.</p><p data-uid="0" class="morTag_a avsnitt">Disse kriteriene er sentrale for å vurdere måloppnåelse for ordningen som helhet:</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">a.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Større mangfold i frivillige organisasjoner, ved at flere personer med innvandrerbakgrunn blir frivillige, medlemmer, tillitsvalgte og ansatte lokalt og nasjonalt</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">b.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Flere deltakere i tiltaket kommer i arbeid eller utdanning</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">c.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Flere jenter og kvinner med innvandrerbakgrunn deltar på ulike samfunnsarenaer og i fritidsaktiviteter</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">d.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Flere inkluderende sosiale møteplasser og aktivitetstilbud hvor personer med innvandrerbakgrunn deltar</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">e.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Økt samarbeid mellom innvandrerorganisasjoner og andre frivillige og offentlige aktører</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">f.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Flere personer med innvandrerbakgrunn deltar i den offentlige debatten</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">g.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Økt kunnskapsdeling og styrket kunnskapsgrunnlag om integreringsarbeid som er relevant for målet i § 1-1, for eksempel gjennom forskning og erfaringsdeling.</td></tr></table><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2025-11-30-2373/§1-3" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§1-4"></a><a name="PARAGRAF_1-4"></a><div data-id="PARAGRAF_1-4" class="morTag_p paragraf" id="PARAGRAF_1-4"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 1-4.</span><span class=" paragrafTittel "><em class=" ">Definisjoner</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">I denne forskriften betyr</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">a.</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><em class=" ">tilskuddsår:</em> kalenderåret søknaden gjelder for, og tilskuddet utbetales i.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">b.</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><em class=" ">grunnlagsår:</em> kalenderåret tilskuddsforvalteren krever dokumentasjon for, i utlysningen av tilskuddet.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">c.</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><em class=" ">personer med innvandrerbakgrunn:</em> person født i utlandet av to utenlandsfødte foreldre eller født i Norge av to utenlandsfødte foreldre.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">d.</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><em class=" ">frivillig organisasjon:</em> en sammenslutning av personer eller virksomheter som driver virksomhet på ikke-fortjenestebasert og ikke-offentlig basis, etter definisjonen i <a data-id="lov/2007-06-29-88/§3" class=" reference" href="/lov/2007-06-29-88/%C2%A73">frivillighetsregisterloven § 3</a> og <a data-id="lov/2007-06-29-88/§4" class=" reference" href="/lov/2007-06-29-88/%C2%A74">§ 4</a>. En frivillig organisasjon baserer en stor del av driften på medlemskontingenter, gaver, innsamlede midler og/eller frivillig arbeidsinnsats og offentlig støtte.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">e.</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><em class=" ">innvandrerorganisasjon:</em> en frivillig organisasjon hvor flertallet av tellende medlemmer er personer med innvandrerbakgrunn.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">f.</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><em class=" ">tellende medlem:</em> medlem som per 31. desember i grunnlagsåret er frivillig og individuelt innmeldt i organisasjonen, står i medlemsregisteret, har betalt kontingent for grunnlagsåret og etter fylte 15 år har fulle demokratiske rettigheter i organisasjonen. Fulle demokratiske rettigheter er stemme-, møte-, tale- og forslagsrett og rett til å la seg velge som representant. Medlemmer under 15 år kan være innmeldt av foresatt eller verge. Ved bruk av familie- eller søskenmedlemsskap, teller hvert medlem som individuelt medlem. De demokratiske rettighetene til medlemmene skal følge av vedtektene.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">g.</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><em class=" ">lokal organisasjon:</em> en frivillig organisasjon som er registrert i en av de utvalgte kommunene etter § 2-1 og som har hoveddelen av sin virksomhet og aktivitet rettet mot personer i målgruppen etter § 1-2 i kommunen organisasjonen er registrert i.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">h.</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><em class=" ">nasjonal organisasjon:</em> en frivillig organisasjon som oppfyller minst ett av disse kravene: hoveddelen av organisasjonens virksomhet og aktiviteter er rettet mot personer i målgruppen etter § 1-2 i minst tre fylker, organisasjonen har tellende medlemmer i minst tre fylker eller organisasjonen har tellende region- eller lokallag i minst tre fylker. Tellende lokallag er laveste nivå av selvstendig, demokratisk organisert enhet i en organisasjon.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">i.</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><em class=" ">nasjonalt ressurssenter for integrering:</em> en frivillig organisasjon som oppfyller kravene for å være en nasjonal organisasjon etter § 1-4 bokstav h og kravene for å være et nasjonalt ressurssenter for integrering etter § 1-6 andre ledd bokstav c.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">j.</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><em class=" ">nasjonalt prosjekt:</em> et prosjekt som oppfyller minst ett av disse kravene: prosjektet er i regi av sentralleddet og minst tre underledd i en nasjonal organisasjon, prosjektet skal utvikle metoder, samarbeidsformer og erfaringsdeling med nasjonal overføringsverdi eller prosjektet er et tiltak rettet mot personer i målgruppen etter § 1-2 som bor i minst tre fylker.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">k.</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><em class=" ">innvandrerråd:</em> en paraplyorganisasjon som består av representanter med innvandrerbakgrunn som er utpekt eller valgt blant underorganisasjoner.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">l.</td><td class=" morTableVerticalAlignTop morTableAlignLeft"><em class=" ">tiltak:</em> aktivitetene som inngår i prosjektet det søkes om prosjekttilskudd til, eller aktivitetene som inngår i organisasjonens virksomhet som det søkes om driftstilskudd til.</td></tr></table><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2025-11-30-2373/§1-4" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§1-5"></a><a name="PARAGRAF_1-5"></a><div data-id="PARAGRAF_1-5" class="morTag_p paragraf" id="PARAGRAF_1-5"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 1-5.</span><span class=" paragrafTittel "><em class=" ">Hva det kan gis tilskudd til</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Det kan gis driftstilskudd til lokale og nasjonale innvandrerorganisasjoner, innvandrerråd og nasjonale ressurssentre for integrering. Det kan gis prosjekttilskudd til lokale organisasjoner, nasjonale prosjekter og til prosjekter for beboere i asylmottak som ligger utenfor de utvalgte kommunene etter § 2-1 første ledd.</p><p data-uid="0" class="morTag_a avsnitt">En organisasjon kan ikke motta tilskudd til drift eller det samme prosjektet fra flere tilskuddsforvaltere etter denne tilskuddsordningen. Det kan ikke gis tilskudd til dekning av samme kostnad eller aktivitet fra flere offentlige tilskuddsordninger.</p><p data-uid="0" class="morTag_a avsnitt">Tilskudd kan ikke benyttes til aktivitet som danner grunnlag for profitt for tilskuddsmottaker eller nærstående part, til tilbud om norskopplæring som faller inn under norskopplæringsordningen eller til tjenester som er pålagt offentlige myndigheter med hjemmel i <a data-id="lov/2020-11-06-127" class=" reference" href="/lov/2020-11-06-127">integreringsloven</a> eller andre lover.</p><p data-uid="0" class="morTag_a avsnitt">Tilskudd kan ikke benyttes til investeringer. Investeringer er anskaffelser med varighet utover tilskuddsperioden, som forventes å lede til framtidig avkastning, slik som inventar, transportmidler, kostbart IT-utstyr, prosjektering av bygninger og uteområder. Utgifter til nødvendige driftsmidler, slik som IT-utstyr med en levetid på tre til fem år, og utstyr som er nødvendig for å gjennomføre tiltaket det er gitt tilskudd til, regnes ikke som investeringer.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2025-11-30-2373/§1-5" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§1-6"></a><a name="PARAGRAF_1-6"></a><div data-id="PARAGRAF_1-6" class="morTag_p paragraf" id="PARAGRAF_1-6"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 1-6.</span><span class=" paragrafTittel "><em class=" ">Hvilke organisasjoner kan motta tilskudd</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Tilskudd kan gis til frivillige organisasjoner etter definisjonen i § 1-4 bokstav d, som er registrert i Frivillighetsregisteret.</p><p data-uid="0" class="morTag_a avsnitt">For å kunne motta driftstilskudd er det krav at organisasjonens formål, slik det står i vedtektene, bidrar til å oppnå ett eller flere av delmålene i § 1-1. I tillegg gjelder disse kravene:</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">a.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Lokale organisasjoner må være en innvandrerorganisasjon, ha eksistert i minimum ett år før søknadstidspunktet, ha minst 20 tellende medlemmer og et flertall av organisasjonens tellende medlemmer må ha bostedsadresse i kommunen organisasjonen er registrert i. Lokale organisasjoner registrert i Oslo kommune må ha minst 80 tellende medlemmer.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">b.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Nasjonale organisasjoner må være en innvandrerorganisasjon, ha eksistert i minimum ett år før søknadstidspunktet, ha minst 60 tellende medlemmer og et flertall av organisasjonens tellende medlemmer må ha bostedsadresse i minst tre fylker.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">c.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Nasjonale ressurssentre for integrering må ha eksistert i minimum tre år før søknadstidspunktet og gjennom vedtektene sikre at personer med innvandrerbakgrunn er representert i organisasjonens styrende organ. Et nasjonalt ressurssenter for integrering er en organisasjon med bredt nedslagsfelt på integreringsfeltet, og som i hovedsak retter sin virksomhet mot ulike innvandrergrupper. Organisasjonen må kunne vise til at hoveddelen av organisasjonens aktivitet faller inn under ett eller flere av delmålene i § 1-1, og redegjøre for hvilke målgrupper aktivitetene retter seg mot. Organisasjonen må levere tjenester og tiltak som bidrar til deltakelse og integrering nasjonalt og bidra til styrket kunnskapsgrunnlag eller kunnskapsdeling om arbeid som er relevant for målet i § 1-1. Organisasjonen må ha brede kontaktflater mot innvandrerbefolkningen gjennom å representere og formidle kunnskap og synspunkter fra og av betydning for personer med innvandrerbakgrunn. Organisasjonen skal også ha samarbeid med andre innvandrerorganisasjoner.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">d.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Innvandrerråd må ha eksistert i minimum ett år før søknadstidspunktet og ha underorganisasjoner og minst 60 tellende medlemmer totalt. Underorganisasjonene må være innvandrerorganisasjoner. Innvandrerrådet må gjennom vedtektene sikre at personer med innvandrerbakgrunn er representert i innvandrerrådets styrende organ.</td></tr></table><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2025-11-30-2373/§1-6" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§1-7"></a><a name="PARAGRAF_1-7"></a><div data-id="PARAGRAF_1-7" class="morTag_p paragraf" id="PARAGRAF_1-7"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 1-7.</span><span class=" paragrafTittel "><em class=" ">Tilskuddsperiode og beregning av tilskuddsbeløp</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Organisasjoner kan søke om tilskudd for inntil tre år. For søknader om driftstilskudd til nasjonale ressurssentre for integrering etter § 1-4 bokstav i, kan organisasjonen søke om tilskudd for inntil fire år. Tilskudd skal brukes og regnskapsføres i regnskapsåret, med mindre noe annet følger av tilskuddsbrevet.</p><p data-uid="0" class="morTag_a avsnitt">Størrelsen på tilskuddet skal tilskuddsforvalteren fastsette på grunnlag av en helhetlig vurdering av behovet organisasjonen har synliggjort i søknaden, sett opp mot krav og forutsetninger i forskriften.</p><p data-uid="0" class="morTag_a avsnitt">Departementet kan sette beløpsgrenser for de enkelte typene tilskudd hvert tilskuddsår. Beløpsgrenser satt av departementet skal følge av IMDis utlysning av tilskuddet.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2025-11-30-2373/§1-7" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div></div><a class="namedAnchor" name="kap2"></a><div data-level="1" data-id="KAPITTEL_2" data-refID="kap2" class="morTag_b kapittel" id="KAPITTEL_2"><h2 class="  ">Kapittel 2. Om saksbehandlingen</h2><a class="documentPart_scrollMargin" name="§2-1"></a><a name="PARAGRAF_2-1"></a><div data-id="PARAGRAF_2-1" class="morTag_p paragraf" id="PARAGRAF_2-1"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 2-1.</span><span class=" paragrafTittel "><em class=" ">Forvaltning av tilskuddsordningen</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Utvalgte kommuner forvalter driftstilskudd til lokale innvandrerorganisasjoner registrert i kommunen og prosjekttilskudd til lokale organisasjoner registrert i kommunen. Hvilke kommuner som forvalter tilskudd etter tilskuddsordningen, skal fremgå av IMDis utlysning for det enkelte tilskuddsår. Tildeling av tilskudd for det enkelte tilskuddsår kunngjøres offentlig.</p><p data-uid="0" class="morTag_a avsnitt">IMDi forvalter</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">a.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">driftstilskudd til nasjonale innvandrerorganisasjoner, etter § 1-4 bokstav e og h</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">b.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">driftstilskudd til nasjonale ressurssentre for integrering etter § 1-4 bokstav i</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">c.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">driftstilskudd til innvandrerråd, etter § 1-4 bokstav k</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">d.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">prosjekttilskudd til nasjonale prosjekter, etter § 1-4 bokstav j</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">e.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">prosjekttilskudd for beboere i asylmottak som ligger utenfor de utvalgte kommunene etter første ledd.</td></tr></table><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2025-11-30-2373/§2-1" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§2-2"></a><a name="PARAGRAF_2-2"></a><div data-id="PARAGRAF_2-2" class="morTag_p paragraf" id="PARAGRAF_2-2"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 2-2.</span><span class=" paragrafTittel "><em class=" ">Krav til alle søknader</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Organisasjonen må søke om tilskudd innenfor fristene tilskuddsforvalteren setter. Søknaden skal sendes til den som forvalter det aktuelle tilskuddet etter § 2-1.</p><p data-uid="0" class="morTag_a avsnitt">Søknaden skal inneholde dokumentasjon som gir grunnlag for å vurdere om kravene for tilskudd i forskriften og tilskuddsbrevet er oppfylt. Alle søknader skal inneholde:</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">a.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">organisasjonens navn, adresse, organisasjonsnummer, kontonummer og kontaktperson i organisasjonen</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">b.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">informasjon om det søkes om driftstilskudd eller prosjekttilskudd</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">c.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">beløpet organisasjonen søker om og hvilke kostnader og aktiviteter tilskuddet skal finansiere</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">d.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">informasjon om hvordan tilskuddet vil bidra til å nå ett eller flere av delmålene med tilskuddsordningen i § 1-1, opplysning om hvem tiltaket retter seg mot, hvordan organisasjonen vil nå dem, det geografiske nedslagsfeltet for tiltaket og en beskrivelse av resultatene organisasjonen forventer at tiltaket vil ha</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">e.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">organisasjonens vedtekter som blant annet viser organisasjonens formål</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">f.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">regnskap for organisasjonens virksomhet. Dersom organisasjonen er regnskapsplikt etter <a data-id="lov/1998-07-17-56" class=" reference" href="/lov/1998-07-17-56">regnskapsloven</a>, skal organisasjonen sende inn årsregnskap for organisasjonen fra siste avsluttede regnskapsår</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">g.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">budsjett for grunnlagsåret og budsjettåret organisasjonen søker om tilskudd for</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">h.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">informasjon om organisasjonen søker om tilskudd fra flere tilskuddsforvaltere etter denne tilskuddsordningen, har mottatt eller søker om tilskudd over andre offentlige tilskuddsordninger eller fra andre finansieringskilder, og hvilke beløp det i så fall gjelder</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">i.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">en beskrivelse av hvordan organisasjonen skal sikre god økonomistyring.</td></tr></table><p data-uid="0" class="morTag_a avsnitt">Organisasjoner som har fått tilsagn om flerårig tilskudd, skal hvert år i tilskuddsperioden sende forenklet søknad. Krav til innholdet i den forenklede søknaden skal komme frem av det første tilskuddsbrevet. Tilskuddsforvalteren setter frist for den forenklede søknaden.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2025-11-30-2373/§2-2" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§2-3"></a><a name="PARAGRAF_2-3"></a><div data-id="PARAGRAF_2-3" class="morTag_p paragraf" id="PARAGRAF_2-3"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 2-3.</span><span class=" paragrafTittel "><em class=" ">Krav til søknader om prosjekttilskudd</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">I tillegg til kravene i § 2-2, skal søknader om prosjekttilskudd inneholde:</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">a.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">aktivitets- og fremdriftsplan</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">b.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">eget budsjett for prosjektet</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">c.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">en plan for graden av frivillig innsats i prosjektet</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">d.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">informasjon om eventuelle samarbeidspartnere</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">e.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">opplysninger om organisasjonens kompetanse og tidligere erfaring med tilsvarende prosjekter.</td></tr></table><p data-uid="0" class="morTag_a avsnitt">Ved søknader om prosjekttilskudd til inkluderende sosiale møteplasser og aktivitetstilbud skal organisasjonen beskrive hvordan tiltaket kan supplere eksisterende lignende fritidstilbud i lokalsamfunnet.</p><p data-uid="0" class="morTag_a avsnitt">Ved søknader om prosjekttilskudd rettet mot beboere i asylmottak må organisasjonen dokumentere avtalt eller inngått samarbeid med ledelse, samarbeids- eller beboerråd eller vertskommune.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2025-11-30-2373/§2-3" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§2-4"></a><a name="PARAGRAF_2-4"></a><div data-id="PARAGRAF_2-4" class="morTag_p paragraf" id="PARAGRAF_2-4"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 2-4.</span><span class=" paragrafTittel "><em class=" ">Krav til søknader om driftstilskudd</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">I tillegg til kravene i § 2-2, skal søknader om driftstilskudd inneholde:</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">a.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">en oversikt over organisasjonens aktivitet</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">b.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">organisasjonens årsmelding eller årsrapport fra grunnlagsåret</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">c.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">en egenerklæring på at organisasjonen oppfyller kravene til innvandrerrepresentasjon etter § 1-6 andre ledd og § 1-4 bokstav e.</td></tr></table><p data-uid="0" class="morTag_a avsnitt">I tillegg til kravene i første ledd, skal søknader om driftstilskudd til nasjonale ressurssentre for integrering inneholde denne dokumentasjonen på at de oppfyller kravene i § 1-6 andre ledd bokstav c:</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">a.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">en redegjørelse for resultater og organisasjonens vurdering av nytten av avsluttede relevante aktiviteter i regi av organisasjonen de siste tre årene</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">b.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">en redegjørelse for organisasjonens strategi for og erfaring med kunnskapsutvikling og kunnskapsdeling til og fra relevante aktører på integreringsfeltet</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">c.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">dokumentasjon av organisasjonens arbeid med formidling av kunnskap og erfaringer til myndigheter, andre relevante aktører og offentligheten for øvrig</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">d.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">dokumentasjon på organisasjonens samarbeid med innvandrerorganisasjoner</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">e.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">dokumentasjon av organisasjonens interne rutiner og metoder for vurdering av organisasjonens måloppnåelse</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">f.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">dokumentasjon av organisasjonens rutiner for risikovurdering og internkontroll.</td></tr></table><p data-uid="0" class="morTag_a avsnitt">I tillegg til kravene i første ledd, må søknader om driftstilskudd til lokale og nasjonale innvandrerorganisasjoner og innvandrerråd inneholde:</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">a.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">en egenerklæring om antall tellende medlemmer</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">b.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">informasjon om hvilke kommuner og fylker organisasjonen har aktivitet og medlemmer i</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">c.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">for innvandrerråd skal søknaden også opplyse om hvilke eventuelle underorganisasjoner som inngår i søknaden.</td></tr></table><p data-uid="0" class="morTag_a avsnitt">I tillegg må organisasjoner som søker om driftstilskudd til lokale og nasjonale innvandrerorganisasjoner og innvandrerråd kunne gjøre denne dokumentasjonen tilgjengelig for kontroll:</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">a.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Tellende medlemmer dokumentert ved sentralt medlemsregister. Registeret kan være en samling av oversikter fra lokallagene. Registeret skal inneholde navn, kontaktinformasjon, eventuell tilknytning til lokallag og informasjon om betalt kontingent for hvert medlem per 31. desember i grunnlagsåret. Registeret skal skille mellom tellende og andre medlemmer og oversikt over tellende medlemmer skal kunne hentes ut av registeret.</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">b.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">Tellende lokallag dokumentert ved årlig rapport sendt til sentralleddet med navn på styremedlemmer, når de er valgt og orientering om aktivitet. Årsmøtereferat kan brukes som rapport hvis den inneholder nødvendig informasjon. Antall medlemmer i lokallaget dokumenteres med opplysning om lokallagstilknytning i det sentrale medlemsregisteret.</td></tr></table><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2025-11-30-2373/§2-4" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§2-5"></a><a name="PARAGRAF_2-5"></a><div data-id="PARAGRAF_2-5" class="morTag_p paragraf" id="PARAGRAF_2-5"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 2-5.</span><span class=" paragrafTittel "><em class=" ">Hvordan søknadene skal vurderes</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Tilskuddsforvalteren skal treffe vedtak etter å ha vurdert om og i hvilken grad driften eller prosjektet søknaden gjelder, bidrar til å oppfylle målet for tilskuddsordningen etter § 1-1 og om søknaden oppfyller kravene i forskriften og tilskuddsbrevet.</p><p data-uid="0" class="morTag_a avsnitt">I vurderingen av søknaden skal tilskuddsforvalteren legge vekt på:</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">a.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">om formålet organisasjonen søker om tilskudd til, er klart definert og faller inn under målet med tilskuddsordningen etter § 1-1, og at søknaden beskriver på en tydelig måte hvordan organisasjonen vil nå målet og personene tiltaket er rettet mot</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">b.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">organisasjonens regnskap og budsjett, og organisasjonens årsregnskap dersom organisasjonen er revisjonspliktig etter <a data-id="lov/1998-07-17-56" class=" reference" href="/lov/1998-07-17-56">regnskapsloven</a></td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">c.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">organisasjonens totale økonomi, inkludert støtte fra andre finansieringskilder</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">d.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">organisasjonens kompetanse, inkludert tidligere erfaring og måloppnåelse</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">e.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">risiko ved å gjennomføre prosjektet eller ved drift og hva organisasjonen gjør for å redusere risikoen.</td></tr></table><p data-uid="0" class="morTag_a avsnitt">For søknader om prosjekttilskudd skal tilskuddsforvalteren også legge vekt på organisasjonens aktivitets- og fremdriftsplan, budsjett for prosjektet og graden av frivillig innsats i prosjektet.</p><p data-uid="0" class="morTag_a avsnitt">For søknader om prosjekttilskudd til inkluderende sosiale møteplasser og aktivitetstilbud skal tilskuddsforvalteren legge vekt på om tiltaket er et supplement, og ikke en konkurrerende aktivitet, til eksisterende lignende fritidstilbud i lokalsamfunnet.</p><p data-uid="0" class="morTag_a avsnitt">For søknader om driftstilskudd til nasjonale ressurssentre for integrering skal tilskuddsforvalteren også legge vekt på tidligere strategisk arbeid med kunnskapsutvikling og kunnskapsdeling til og fra relevante aktører på integreringsfeltet og organisasjonens arbeid med formidling av kunnskap og erfaringer til myndigheter, andre relevante aktører og offentligheten for øvrig.</p><p data-uid="0" class="morTag_a avsnitt">Ved søknad om flerårig tilskudd, skal tilskuddsforvalteren hvert år vurdere om kravene for videre tilskudd er oppfylt.</p><p data-uid="0" class="morTag_a avsnitt">Tilskuddsforvalteren kan legge vekt på variasjon i type prosjekter, geografisk nedslagsfelt, hvem tiltakene retter seg mot og organisasjoner som mottar tilskudd.</p><p data-uid="0" class="morTag_a avsnitt">Tilskuddsforvalteren kan avslå eller redusere prosjekttilskudd eller driftstilskudd hvis organisasjonen mottar finansiering fra andre offentlige tilskuddsordninger eller andre finansieringskilder.</p><p data-uid="0" class="morTag_a avsnitt">Departementet kan bestemme prioriteringer for tilskuddsordningen innenfor rammene av denne forskriften.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2025-11-30-2373/§2-5" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§2-6"></a><a name="PARAGRAF_2-6"></a><div data-id="PARAGRAF_2-6" class="morTag_p paragraf" id="PARAGRAF_2-6"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 2-6.</span><span class=" paragrafTittel "><em class=" ">Vilkår for utbetaling</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Tilskuddet blir tildelt og utbetalt for ett år om gangen, med forbehold om</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">a.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">føringer i Stortingets årlige budsjettvedtak</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">b.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">at tilskuddsmottakeren oppfyller kravene for tilskudd gjennom hele støtteperioden</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">c.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">at tilskuddsmottakeren oppfyller kravene til rapportering og regnskap.</td></tr></table><p data-uid="0" class="morTag_a avsnitt">Tilskuddsforvalteren kan i tilskuddsbrevet stille flere vilkår for utbetalingen.</p><p data-uid="0" class="morTag_a avsnitt">Tilskuddsforvalteren ser det slik at når tilskuddsmottakeren mottar tilskuddet, aksepterer tilskuddsmottaker forskriftens og tilskuddsbrevets vilkår for å motta tilskudd.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2025-11-30-2373/§2-6" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div></div><a class="namedAnchor" name="kap3"></a><div data-level="1" data-id="KAPITTEL_3" data-refID="kap3" class="morTag_b kapittel" id="KAPITTEL_3"><h2 class="  ">Kapittel 3. Rapportering og kontroll</h2><a class="documentPart_scrollMargin" name="§3-1"></a><a name="PARAGRAF_3-1"></a><div data-id="PARAGRAF_3-1" class="morTag_p paragraf" id="PARAGRAF_3-1"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 3-1.</span><span class=" paragrafTittel "><em class=" ">Rapportering og regnskap for alle tilskudd</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Tilskuddsmottakeren skal levere rapport og regnskap om hvordan tilskuddet er brukt, sett opp mot kravene i forskriften og i tilskuddsbrevet. Rapporten og regnskapet skal vise hvordan tilskuddet har bidratt til å oppnå målet med tilskuddsordningen etter § 1-1, i tråd med kriteriene for måloppnåelse i § 1-3 og målet og aktivitetene organisasjonen har beskrevet i søknaden. Tilskuddsmottakeren må sende regnskap og rapport til tilskuddsforvalteren innen fristen som er fastsatt i tilskuddsbrevet.</p><p data-uid="0" class="morTag_a avsnitt">Bruken av tilskuddet skal settes opp i egen regnskapsoppstilling eller i en note til regnskapet. Dersom deler av tilskuddet ikke er brukt, må det fremgå. Tilskuddsmottakeren må også redegjøre for eventuelle avvik fra søknaden og kravene i tilskuddsbrevet.</p><p data-uid="0" class="morTag_a avsnitt">Mottakere av driftstilskudd til nasjonale ressurssentre for integrering skal alltid levere revisorbekreftet ordinært årsregnskap for organisasjonen fra statsautorisert revisor. Andre tilskuddsmottakere skal levere dette dersom organisasjonen er revisjonspliktig. Revisoren kan ikke være inhabil etter <a data-id="lov/2020-11-20-128" class=" reference" href="/lov/2020-11-20-128">revisorloven</a>.</p><p data-uid="0" class="morTag_a avsnitt">Ved flerårige tilskudd må tilskuddsmottakeren sende inn framdriftsrapporter underveis i perioden. Dersom deler av tilskuddet ikke er blitt brukt, kan tilskuddsmottakeren søke om å få tilskuddet overført til neste år. Sluttrapport og årsregnskap skal sendes inn etter siste året for tildeling. Krav til innholdet i framdriftsrapport skal følge av det første tilskuddsbrevet.</p><p data-uid="0" class="morTag_a avsnitt">Dersom tilskudd blir viderefordelt i egen organisasjon, skal sentralleddet gi en samlet rapportering på bruken av tilskuddet.</p><p data-uid="0" class="morTag_a avsnitt">Tilskuddsforvalteren kan utdype kravene og fastsette flere krav til regnskap og rapportering i tilskuddsbrevet.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2025-11-30-2373/§3-1" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§3-2"></a><a name="PARAGRAF_3-2"></a><div data-id="PARAGRAF_3-2" class="morTag_p paragraf" id="PARAGRAF_3-2"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 3-2.</span><span class=" paragrafTittel "><em class=" ">Rapportering og regnskap for prosjekttilskudd</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">I tillegg til kravene etter § 3-1, skal mottakere av prosjekttilskudd sende inn et eget regnskap for prosjektet som viser hvordan tilskuddet er brukt.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2025-11-30-2373/§3-2" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§3-3"></a><a name="PARAGRAF_3-3"></a><div data-id="PARAGRAF_3-3" class="morTag_p paragraf" id="PARAGRAF_3-3"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 3-3.</span><span class=" paragrafTittel "><em class=" ">Rapportering og regnskap for driftstilskudd</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">I tillegg til kravene etter § 3-1, skal mottakere av driftstilskudd sende inn organisasjonens årsregnskap og årsrapport. Mottakere av driftstilskudd skal også redegjøre for andel personer med innvandrerbakgrunn og andel kvinner i organisasjonens styrende organ.</p><p data-uid="0" class="morTag_a avsnitt">Mottakere av driftstilskudd til nasjonale ressurssentre for integrering skal i tillegg redegjøre for resultater fra eventuelle evalueringer, brukerundersøkelser eller forskningsrapporter knyttet til aktivitetene gjennomført av tilskuddsmottakeren.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2025-11-30-2373/§3-3" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§3-4"></a><a name="PARAGRAF_3-4"></a><div data-id="PARAGRAF_3-4" class="morTag_p paragraf" id="PARAGRAF_3-4"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 3-4.</span><span class=" paragrafTittel "><em class=" ">Opplysningsplikt og adgang til å innhente opplysninger</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Organisasjoner som har søkt om eller fått tilskudd, skal gi tilskuddsforvalteren informasjon med en gang det oppstår endringer som er av betydning for organisasjonens prosjekt eller drift, enten tilskuddet er utbetalt eller ikke.</p><p data-uid="0" class="morTag_a avsnitt">Organisasjonen skal gi informasjon til IMDi og kommunen hvis organisasjonen søker om tilskudd både fra kommunen og IMDi, fra flere kommuner som forvalter tilskuddsordningen, andre statlige tilskuddsordninger eller andre finansieringskilder til det samme.</p><p data-uid="0" class="morTag_a avsnitt">Organisasjonen har ansvar for å kunne dokumentere opplysningene de gir i søknader om tilskudd. Organisasjonen skal oppbevare dokumentasjonen i fem år regnet f.o.m. 1. januar i grunnlagsåret.</p><p data-uid="0" class="morTag_a avsnitt">Dersom det er nødvendige for å sikre at kravene for tilskuddet oppfylles, kan tilskuddsforvalteren for det enkelte tilskudd og innenfor rammene av denne forskriften stille flere krav til organisasjonen, kreve at organisasjonen gir mer informasjon eller dokumentasjon og be om særskilt revisorattest når det er eller har vært tvil om søknadsgrunnlaget. Tilskuddsforvalteren kan fastsette nærmere regler om særattestasjon for revisor fra organisasjonene for de enkelte tilskuddsårene.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2025-11-30-2373/§3-4" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§3-5"></a><a name="PARAGRAF_3-5"></a><div data-id="PARAGRAF_3-5" class="morTag_p paragraf" id="PARAGRAF_3-5"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 3-5.</span><span class=" paragrafTittel "><em class=" ">Kontroll</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Tilskuddsforvalteren og Riksrevisjonen har adgang til å kontrollere at tilskuddet brukes i samsvar med kravene i forskriften og tilskuddsbrevet, jf. <a data-id="forskrift/2005-05-26-876/§10" class=" reference" href="/forskrift/2005-05-26-876/%C2%A710">Stortingets bevilgningsreglement § 10 andre ledd</a> og <a data-id="lov/2004-05-07-21/§12" class=" reference" href="/lov/2004-05-07-21/%C2%A712">riksrevisjonsloven § 12 tredje ledd</a>.</p><p data-uid="0" class="morTag_a avsnitt">Tilskuddsforvalteren kan kontrollere at kravene for tilskuddet i forskriften og tilskuddsbrevet er oppfylt ved å</p><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">a.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">kreve opplysninger og dokumentasjon som er nødvendig for kontrollen</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">b.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">innhente opplysninger fra andre offentlige organer som har adgang til å utlevere opplysningene</td></tr></table><table data-level="1" class="morTag_n leftMargin_1 listeItem avsnitt no-text-indent" style="width:100%"><tr><td data-level="1" class="morTag_n leftMargin_1 listeitemNummer morTableVerticalAlignTop morTableAlignRight morTableWidthPercent5">c.</td><td class=" morTableVerticalAlignTop morTableAlignLeft">undersøke organisasjonen. Tilskuddsmottakeren skal hjelpe til med undersøkelsen dersom det er nødvendig.</td></tr></table><p data-uid="0" class="morTag_a avsnitt">Tilskuddsforvalteren kan holde tilbake tilskudd inntil det er gjennomført kontroll av om kravene for tilskudd fortsatt er oppfylt.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2025-11-30-2373/§3-5" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div></div><a class="namedAnchor" name="kap4"></a><div data-level="1" data-id="KAPITTEL_4" data-refID="kap4" class="morTag_b kapittel" id="KAPITTEL_4"><h2 class="  ">Kapittel 4. Tilbakebetaling og klage</h2><a class="documentPart_scrollMargin" name="§4-1"></a><a name="PARAGRAF_4-1"></a><div data-id="PARAGRAF_4-1" class="morTag_p paragraf" id="PARAGRAF_4-1"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 4-1.</span><span class=" paragrafTittel "><em class=" ">Tilbakebetaling av tilskudd, stans i utbetaling mv.</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Hvis en tilskuddsmottaker ikke har oppfylt kravene i forskriften og tilskuddsbrevet, eller har gitt uriktige opplysninger, kan tilskuddsforvalteren stoppe videre utbetalinger eller kreve at tilskuddsmottaker betaler tilbake hele eller deler av tilskuddet.</p><p data-uid="0" class="morTag_a avsnitt">Hvis en tilskuddsmottaker har fått utbetalt for mye tilskudd eller ikke brukt et tilskudd i samsvar med kravene i forskriften og tilskuddsbrevet, kan det som er for mye utbetalt eller som skal tilbakebetales, trekkes fra i senere tilskudd. Ved flerårig tilskudd, kan tilskuddsforvalteren trekke fra ubrukte midler i neste års tilskudd hvis ikke det er innvilget søknad om at midlene overføres til neste år etter § 3-1.</p><p data-uid="0" class="morTag_a avsnitt">Dersom tilskuddet ikke kan brukes til tiltaket, eller ikke kan brukes innen rimelig tid, skal tilskuddsmottaker tilbakebetale tilskuddet.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2025-11-30-2373/§4-1" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§4-2"></a><a name="PARAGRAF_4-2"></a><div data-id="PARAGRAF_4-2" class="morTag_p paragraf" id="PARAGRAF_4-2"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 4-2.</span><span class=" paragrafTittel "><em class=" ">Klage</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Vedtak om tildeling av tilskudd eller avslag på søknad om tilskudd er enkeltvedtak etter <a data-id="lov/1967-02-10" class=" reference" href="/lov/1967-02-10">forvaltningsloven</a> og søkeren kan klage på vedtaket etter <a data-id="lov/1967-02-10/kap6" class=" reference" href="/lov/1967-02-10/kap6">forvaltningsloven kapittel VI</a>. Arbeids- og inkluderingsdepartementet er klageinstans for tilskuddene IMDi forvalter. IMDi er klageinstans for tilskudd kommunene forvalter.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2025-11-30-2373/§4-2" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div></div><a class="namedAnchor" name="kap5"></a><div data-level="1" data-id="KAPITTEL_5" data-refID="kap5" class="morTag_b kapittel" id="KAPITTEL_5"><h2 class="  ">Kapittel 5. Avsluttende bestemmelser</h2><a class="documentPart_scrollMargin" name="§5-1"></a><a name="PARAGRAF_5-1"></a><div data-id="PARAGRAF_5-1" class="morTag_p paragraf" id="PARAGRAF_5-1"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 5-1.</span><span class=" paragrafTittel "><em class=" ">Evaluering</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Departementet, eller IMDi i samråd med departementet, kan beslutte at tilskuddsordningen skal evalueres.</p><p data-uid="0" class="morTag_a avsnitt">Tilskuddsmottakere kan bli pålagt å bidra i evalueringer.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2025-11-30-2373/§5-1" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§5-2"></a><a name="PARAGRAF_5-2"></a><div data-id="PARAGRAF_5-2" class="morTag_p paragraf" id="PARAGRAF_5-2"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 5-2.</span><span class=" paragrafTittel "><em class=" ">Ikrafttredelse</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Forskriften trer i kraft 1. januar 2026. Fra samme tidspunkt oppheves <a data-id="forskrift/2024-01-02-25" class=" reference" href="/forskrift/2024-01-02-25">forskrift 2. januar 2024 nr. 25 om tilskudd til integreringsarbeid i regi av frivillige organisasjoner</a>.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2025-11-30-2373/§5-2" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div><a class="documentPart_scrollMargin" name="§5-3"></a><a name="PARAGRAF_5-3"></a><div data-id="PARAGRAF_5-3" class="morTag_p paragraf" id="PARAGRAF_5-3"><h3 class="paragrafHeader"><span class=" paragrafhode "><span class=" paragrafValue ">§ 5-3.</span><span class=" paragrafTittel "><em class=" ">Overgangsregler</em></span></span></h3><p data-uid="0" class="morTag_a avsnitt">Forskriften gjelder for tildeling av tilskudd fra og med tilskuddsåret 2026. For flerårige tilskudd hvor første tilskuddsår er 2024 eller 2025 gjelder <a data-id="forskrift/2024-01-02-25" class=" reference" href="/forskrift/2024-01-02-25">forskrift 2. januar 2024 nr. 25 om tilskudd til integreringsarbeid i regi av frivillige organisasjoner</a> ut tilskuddsperioden.</p><p data-uid="0" class="morTag_a avsnitt">For tilskuddsåret 2026 kan tilskuddsforvalteren sette egne frister for dokumentasjon av kravet i § 1-4 bokstav f om at organisasjonen har vedtektsfestet de demokratiske rettighetene til medlemmer og kravet i § 1-6 andre ledd bokstav c og d om at organisasjonen har vedtektsfestet at personer med innvandrerbakgrunn skal være representert i organisasjonens styrende organ.</p><a class="share-paragraf" href="#shareModal" data-toggle="modal" data-target="#shareModal" data-id="https://lovdata.no/LTI/forskrift/2025-11-30-2373/§5-3" role="button"><i class="ss-standard ss-icon ss-icon ss-symbolicons-block link">&#x1F517;</i><span class="share-paragraf-title">Del paragraf</span></a></div></div></div></div></div>
+		</div>
+	</div>
+	<ul class="pager">
+
+		<li class="previous">
+        
+		</li>
+				<li class="complete">
+
+				</li>
+		<li class="next ">
+
+		</li>
+	</ul>
+
+
+	</div> <!-- / Wrapper-->
+
+	<div class="modal fade" id="deleModal" tabindex="-1" role="dialog" aria-labelledby="del" aria-hidden="true">
+		<div class="modal-dialog">
+			<div class="modal-content">
+				<div class="modal-header">
+					<button type="button" class="close" data-dismiss="modal" aria-hidden="true">&times;</button>
+					<p id="del" class="modal-title">Del dokument</p>
+				</div>
+						<div class="modal-body">
+							<input id="urlTextInput" aria-label="Lenken som fører til denne siden" class="form-control dele-url" value="https://lovdata.no/LTI/forskrift/2025-11-30-2373" autoselect/>
+							<a class="btn btn-primary btn-block URL" tabindex="0" role="button">Kopier URL</a>
+							<a class="btn btn-primary btn-block twitter" href="" target="_blank" role="button">Del på X</a>
+							<a class="btn btn-primary btn-block facebook" href="" target="_blank" role="button">Del på Facebook</a>
+							<a class="btn btn-primary btn-block linkedin" href="" target="_blank" role="button">Del på LinkedIn</a>
+							<a class="btn btn-primary btn-block email" href="" role="button">Del på e-post</a>
+						</div>
+			</div>
+			<!-- /.modal-content -->
+		</div>
+		<!-- /.modal-dialog -->
+	</div><!-- /.modal -->
+
+</main>
+
+	<script type="text/javascript">
+		$('.btn.btn-primary.btn-block.URL').click(function () {
+			$(".btn.btn-primary.btn-block.URL").select();
+			// Copy text to clipboard
+			document.execCommand('copy');
+		});
+		$(document).ready(function () {
+			var isSafari = /Safari/.test(navigator.userAgent) && /Apple Computer/.test(navigator.vendor);
+			if (navigator.userAgent.match(/(iPhone|iPod|iPad)/i) || isSafari) { // iOS + Safari does not like to have this decoded
+			} else if (location.hash != '' && decodeURIComponent(location.hash) != location.hash) {
+				location.hash = decodeURIComponent(location.hash);
+			} else if (window.location.hash == '') {
+			}
+		});
+	</script>
+
+
+
+<aside role="region" aria-labelledby="faq" class="help closed hidden-xs">
+	<h1 class="sr-only" id="faq">Brukerveiledning</h1>
+	<div class="open-help">
+		<button aria-label="Åpne informasjon om brukerveiledning" aria-expanded="false">
+			<span aria-hidden="true" class="toggle-open ss-icon ss-symbolicons-block">&#x2753;</span>
+			<span aria-hidden="true" class="toggle-close ss-icon ss-symbolicons-block">&#x2421;</span>
+		</button>
+		<noscript>
+			<a aria-label="Gå til hjelpeside" class="open-help-noscript" href="/info/faq"></a>
+		</noscript>
+	</div>
+	<div class="help-container hiddenSidePanel" aria-hidden="true">
+		<h2>Trenger du brukerveiledning?</h2>
+		<p><a class="infolink" href="/info/faq">Få svar på ofte stilte spørsmål her (FAQ)</a></p>
+		<p>Lovdata kan dessverre ikke svare på spørsmål angående juridiske problemer. Lovdata kan heller ikke bidra med å tolke regelverket eller finne frem til rettsregler som passer i et bestemt tilfelle. Kontakt den offentlige etaten spørsmålet gjelder, eventuelt advokat eller rettshjelper hvis du har behov for slik bistand.</p>
+
+		<h2>Fant du ikke det du lette etter?</h2>
+		<p>Send en e-post til <a class="infolink" href="mailto:support@lovdata.no">support@lovdata.no</a></p>
+	</div>
+</aside>
+<footer class="footer">
+	<a href="/info/personvern#cookies" class="cookieInfo" aria-hidden="true"><i class="ss-icon ss-symbolicons-line">&#x1F36A;</i><span class="cookie-label">Om informasjonskapsler</span></a>
+	<ul class="footer-nav">
+		<li><a lang="en" href="/info/information_in_english">Information in English</a></li>
+		<li class="ld-hidden-xs"><p tabindex="0" class="popover-parent" data-placement="top" data-toggle="popover" data-trigger="focus hover" title="" data-content="Hold inne Ctrl-tasten (Cmd-tasten på Mac). Trykk samtidig på + for å forstørre eller - for å forminske.">Juster tekststørrelse<span class="sr-only">Hold inne Ctrl-tasten (Cmd-tasten på Mac). Trykk samtidig på + for å forstørre eller - for å forminske.</span></p></li>
+		<li class="visible-xs"><a href="/info/faq">Hjelp</a></li>
+		<li><a href="/info/kontakt">Kontakt</a></li>
+		<li><a href="/info/brukeravtale">Brukeravtale</a></li>
+	</ul>
+</footer>
+
+	</body>
+</html>
+
