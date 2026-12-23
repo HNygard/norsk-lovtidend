@@ -29,13 +29,25 @@ $a = law('LOV-2026-01-15-3', 'Lov om endring i forvaltningsloven');
 ok('amending law (singular "Lov om endring i ...") without Korttittel gets the law id', resolveShortName($a) === 'LOV-2026-01-15-3');
 
 $a = law('LOV-2026-06-23-75', 'Lov om den uavhengige granskingskommisjonen oppnevnt av Stortinget for å undersøke forhold som har blitt aktualisert gjennom offentliggjøringen av Epstein-dokumentene');
+$got = null;
+try {
+    $got = resolveShortName($a);
+} catch (Exception $e) {
+    $got = 'EXCEPTION: ' . $e->getMessage();
+}
+ok('LOV-2026-06-23-75 gets its hard-coded short title', $got === 'Epsteinkommisjonsloven');
+
+$a = law('LOV-2026-06-23-75', 'Lov om den uavhengige granskingskommisjonen oppnevnt av Stortinget for å undersøke forhold som har blitt aktualisert gjennom offentliggjøringen av Epstein-dokumentene', 'Korttittel fra Lovdata');
+ok('a present Korttittel wins over the per-law override', resolveShortName($a) === 'Korttittel fra Lovdata');
+
+$a = law('LOV-2026-02-10-5', 'Lov om styrking av demokratisk beredskap');
 $threw = false;
 try {
     resolveShortName($a);
 } catch (Exception $e) {
     $threw = true;
 }
-ok('non-amending law without Korttittel still fails loudly', $threw);
+ok('non-amending law without Korttittel and without override still fails loudly', $threw);
 
 echo "$pass passed, $fail failed\n";
 exit($fail ? 1 : 0);
